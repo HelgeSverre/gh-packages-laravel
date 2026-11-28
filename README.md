@@ -3,12 +3,14 @@
 Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 **Total packages tracked:** 8420  
-**Last updated:** 2026-11-28T12:28:17.172Z
+**Last updated:** 2026-11-28T18:26:15.715Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [kruger1984/family_budget](https://github.com/kruger1984/family_budget) | 0 | Family budgeting app: shared accounts, categories, income, expenses and transfer... |
+| [ge-tracker/influxdb-laravel](https://github.com/ge-tracker/influxdb-laravel) | 1 | This package is a Laravel wrapper for the influxdb-php client. |
 | [eramitgupta/InstallerErag](https://github.com/eramitgupta/InstallerErag) | 47 | Laravel Web Installer 🔥🤩 |
 | [laradevsumon/sms-gateway](https://github.com/laradevsumon/sms-gateway) | 0 | Multi-provider SMS gateway package for Laravel 11 & 12 (PHP 8.2+) with zero vend... |
 | [devlixar/optimax-laravel](https://github.com/devlixar/optimax-laravel) | 0 | Laravel package: generate XML sitemaps with the Optimax API by Devlixar |
@@ -27,8 +29,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | [mozout-mz/laravel](https://github.com/mozout-mz/laravel) | 0 | MozOut Mozambique API package for Laravel |
 | [mozout-com/laravel](https://github.com/mozout-com/laravel) | 0 | MozOut API package for Laravel |
 | [interweb-mz/laravel](https://github.com/interweb-mz/laravel) | 0 | Interweb Mozambique API package for Laravel |
-| [interweb-ao/laravel](https://github.com/interweb-ao/laravel) | 0 | Interweb Angola API package for Laravel |
-| [assetfeed/filament-ai-detector](https://github.com/assetfeed/filament-ai-detector) | 0 | Filament infolist entry that checks a text attribute for AI-written passages and... |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -59,26 +59,26 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [capell-app/capell](https://github.com/capell-app/capell) | 6 | 2026-11-28 | Extensible Laravel CMS built on Filament, with multi-site an... |
-| [jeffersongoncalves/website](https://github.com/jeffersongoncalves/website) | 5 | 2026-11-28 | Personal portfolio and developer site of Jefferson Goncalves... |
-| [capell-app/layout-builder](https://github.com/capell-app/layout-builder) | 2 | 2026-11-28 | Visual Capell page composition with reusable widgets, named ... |
-| [capell-app/widget-showcase](https://github.com/capell-app/widget-showcase) | 0 | 2026-11-28 | Dependency bundle that installs all ten Capell Foundation wi... |
-| [capell-app/widget-youtube](https://github.com/capell-app/widget-youtube) | 0 | 2026-11-28 | Privacy-gated YouTube embeds with local posters for Capell. |
-| [capell-app/widget-slideshow](https://github.com/capell-app/widget-slideshow) | 0 | 2026-11-28 | Accessible, theme-neutral slideshow widget for Capell. |
-| [capell-app/widget-location-map](https://github.com/capell-app/widget-location-map) | 0 | 2026-11-28 | Privacy-gated OpenStreetMap location widget for Capell. |
-| [capell-app/widget-live-poll](https://github.com/capell-app/widget-live-poll) | 0 | 2026-11-28 | Transactional privacy-conscious live poll widget for Capell. |
-| [capell-app/widget-hotspots](https://github.com/capell-app/widget-hotspots) | 0 | 2026-11-28 | Accessible image hotspots with ordered placement and secure ... |
-| [capell-app/widget-data-chart](https://github.com/capell-app/widget-data-chart) | 0 | 2026-11-28 | Accessible server-rendered data chart widget for Capell. |
-| [capell-app/widget-countdown](https://github.com/capell-app/widget-countdown) | 0 | 2026-11-28 | Timezone-aware countdown widget with UTC targets and accessi... |
-| [capell-app/widget-content-reveal](https://github.com/capell-app/widget-content-reveal) | 0 | 2026-11-28 | Secure nested content reveal widget for Capell. |
-| [solutionforest/filament-firewall](https://github.com/solutionforest/filament-firewall) | 42 | 2026-11-28 | This package provides a whitelist and blacklist feature to r... |
-| [capell-app/widget-before-after](https://github.com/capell-app/widget-before-after) | 0 | 2026-11-28 | Accessible, keyboard- and touch-friendly before-and-after im... |
-| [capell-app/widget-audio-playlist](https://github.com/capell-app/widget-audio-playlist) | 0 | 2026-11-28 | Accessible uploaded audio playlist widget for Capell. |
-| [LaraBug/LaraBug](https://github.com/LaraBug/LaraBug) | 297 | 2026-11-28 | Laravel error reporting tool |
-| [nvdigitalsolutions/nvoos-laravel-adapter](https://github.com/nvdigitalsolutions/nvoos-laravel-adapter) | 1 | 2026-11-28 | Concrete implementations of the 9 domain interfaces from nvo... |
+| [filagora/filagora-cms](https://github.com/filagora/filagora-cms) | 0 | 2026-11-28 | Pages, blocks, menus, media and a draft, version, schedule a... |
+| [jeffersongoncalves/filament-scanner-guard](https://github.com/jeffersongoncalves/filament-scanner-guard) | 10 | 2026-11-28 | Filament UI for jeffersongoncalves/laravel-scanner-guard: li... |
+| [ge-tracker/influxdb-laravel](https://github.com/ge-tracker/influxdb-laravel) | 1 | 2026-11-28 | This package is a Laravel wrapper for the influxdb-php clien... |
 | [innoboxrr/larapack-generator](https://github.com/innoboxrr/larapack-generator) | 2 | 2026-11-28 | Scaffold a production-ready Laravel package in seconds - str... |
-| [capell-app/marketplace](https://github.com/capell-app/marketplace) | 0 | 2026-11-28 | Extension discovery, account linking, install authorization,... |
-| [capell-app/installer](https://github.com/capell-app/installer) | 0 | 2026-11-28 | Guided browser installer for bootstrapping new Capell CMS ap... |
+| [PhilippKuhlmann/dokuvault](https://github.com/PhilippKuhlmann/dokuvault) | 2 | 2026-11-28 | Open-source, self-hosted IT documentation for MSPs — servers... |
+| [jeffersongoncalves/laravel-scanner-guard](https://github.com/jeffersongoncalves/laravel-scanner-guard) | 9 | 2026-11-28 | Detect and ban vulnerability-scanner traffic on Laravel apps... |
+| [devanoxltd/core](https://github.com/devanoxltd/core) | 0 | 2026-11-28 | Core package for Laravel projects providing module support, ... |
+| [pushery/matomo-analytics-for-laravel](https://github.com/pushery/matomo-analytics-for-laravel) | 4 | 2026-11-28 | Privacy-first Matomo analytics for Laravel with cookieless t... |
+| [capell-app/capell](https://github.com/capell-app/capell) | 6 | 2026-11-28 | Extensible Laravel CMS built on Filament, with multi-site an... |
+| [bkhim/laravel-geolocation](https://github.com/bkhim/laravel-geolocation) | 1 | 2026-11-28 | Modern Laravel geolocation package with 5+ drivers (IpInfo, ... |
+| [escapeboy/agent-fleet-o](https://github.com/escapeboy/agent-fleet-o) | 84 | 2026-11-28 | Open-source AI agent orchestration platform — self-hosted mi... |
+| [ramonrietdijk/livewire-tables](https://github.com/ramonrietdijk/livewire-tables) | 213 | 2026-11-28 | Dynamic tables for models with Laravel Livewire |
+| [pushery/webhooks-for-laravel](https://github.com/pushery/webhooks-for-laravel) | 5 | 2026-11-28 | An all-in-one, config-gated Laravel toolkit for signed inbou... |
+| [packstub/session-replay](https://github.com/packstub/session-replay) | 102 | 2026-11-28 | Session replay for Laravel, built on rrweb: a recorder with ... |
+| [packstub/filament-flow](https://github.com/packstub/filament-flow) | 29 | 2026-11-28 | Visual workflow automation for Filament panels: triggers, co... |
+| [itstructure/laravel-grid-view](https://github.com/itstructure/laravel-grid-view) | 24 | 2026-11-28 | Laravel grid view package: display Eloquent model data in a ... |
+| [haddowg/json-api-laravel](https://github.com/haddowg/json-api-laravel) | 0 | 2026-11-28 | Laravel package for haddowg/json-api: idiomatic routing, con... |
+| [pushery/legal-consent-for-laravel](https://github.com/pushery/legal-consent-for-laravel) | 4 | 2026-11-28 | Built to support GDPR/DSGVO-compliant legal consent workflow... |
+| [nccirtu/Open-FM](https://github.com/nccirtu/Open-FM) | 0 | 2026-11-28 | Selbst gehostete Open-Source-Plattform für Gebäudemanagement... |
+| [fklavyenet/webblocks-cms](https://github.com/fklavyenet/webblocks-cms) | 8 | 2026-11-28 | Open-source Laravel-native CMS for structured, multi-site pu... |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-11-28T18:26 | 2 | 1707 | 8420 |
 | 2026-11-28T12:28 | 6 | 1709 | 8420 |
 | 2026-11-28T06:32 | 5 | 1710 | 8414 |
 | 2026-11-28T00:42 | 8 | 1706 | 8409 |
@@ -95,7 +96,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | 2026-11-27T00:43 | 2 | 1708 | 8386 |
 | 2026-11-26T18:27 | 8 | 1705 | 8384 |
 | 2026-11-26T12:31 | 4 | 1706 | 8376 |
-| 2026-11-26T06:35 | 6 | 1701 | 8372 |
 
 ---
 

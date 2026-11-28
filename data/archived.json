@@ -2417,5 +2417,57 @@
     "discovered_at": "2026-02-19T00:44:48.867Z",
     "archived_at": "2026-11-24T12:31:21.252Z",
     "archive_reason": "Stale: not seen in search results and last pushed 365 days ago"
+  },
+  "beaconphp/beacon": {
+    "name": "beaconphp/beacon",
+    "url": "https://github.com/beaconphp/beacon",
+    "description": "Modern open-source helpdesk built with Laravel",
+    "stars": 1,
+    "forks": 0,
+    "topics": [
+      "helpdesk",
+      "helpdesk-ticketing",
+      "laravel",
+      "laravel-application",
+      "laravel-helpdesk",
+      "livewire",
+      "opensource",
+      "ticketing-system"
+    ],
+    "language": "PHP",
+    "license": "MIT",
+    "created_at": "2025-10-17T20:39:50Z",
+    "updated_at": "2025-11-28T14:22:30Z",
+    "pushed_at": "2025-11-28T14:22:25Z",
+    "discovered_at": "2026-02-19T00:44:48.867Z",
+    "archived_at": "2026-11-28T18:26:15.653Z",
+    "archive_reason": "Stale: not seen in search results and last pushed 365 days ago"
+  },
+  "darlanschmeller/livewire-poll-app": {
+    "name": "DarlanSchmeller/livewire-poll-app",
+    "url": "https://github.com/DarlanSchmeller/livewire-poll-app",
+    "description": "Livewire-powered poll app with real-time voting and a clean UI",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "crud",
+      "laravel",
+      "livewire",
+      "mysql",
+      "php",
+      "poll",
+      "realtime",
+      "sqlite",
+      "tailwindcss",
+      "voting"
+    ],
+    "language": "PHP",
+    "license": null,
+    "created_at": "2025-11-07T14:56:11Z",
+    "updated_at": "2026-02-03T17:34:22Z",
+    "pushed_at": "2025-11-28T13:50:55Z",
+    "discovered_at": "2026-02-19T00:44:48.867Z",
+    "archived_at": "2026-11-28T18:26:15.653Z",
+    "archive_reason": "Stale: not seen in search results and last pushed 365 days ago"
   }
 }

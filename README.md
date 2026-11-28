@@ -2,13 +2,19 @@
 
 Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
-**Total packages tracked:** 8414  
-**Last updated:** 2026-11-28T06:32:21.640Z
+**Total packages tracked:** 8420  
+**Last updated:** 2026-11-28T12:28:17.172Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [eramitgupta/InstallerErag](https://github.com/eramitgupta/InstallerErag) | 47 | Laravel Web Installer 🔥🤩 |
+| [laradevsumon/sms-gateway](https://github.com/laradevsumon/sms-gateway) | 0 | Multi-provider SMS gateway package for Laravel 11 & 12 (PHP 8.2+) with zero vend... |
+| [devlixar/optimax-laravel](https://github.com/devlixar/optimax-laravel) | 0 | Laravel package: generate XML sitemaps with the Optimax API by Devlixar |
+| [firstlightui/chat-server](https://github.com/firstlightui/chat-server) | 0 | Laravel package for Firstlight Chat backends: conversations, ordered messages, r... |
+| [sami-1999/laravel-crud-generator](https://github.com/sami-1999/laravel-crud-generator) | 0 | Laravel API CRUD Generator: Composer package that generates routes, controllers,... |
+| [ighoiggueiruesiri/mobile-app-content-api](https://github.com/ighoiggueiruesiri/mobile-app-content-api) | 0 | Laravel REST API that serves dynamic screen content to a mobile calling app, inc... |
 | [daniel-leiva/astrogames-laravel](https://github.com/daniel-leiva/astrogames-laravel) | 0 | Portal web y foro de videojuegos AstroGames con noticias, reseñas, guías, evento... |
 | [droplopay/droplopay-laravel](https://github.com/droplopay/droplopay-laravel) | 0 | Official Laravel package for DroploPay — accept bKash, Nagad, Rocket & bank paym... |
 | [eubourne/laravel-queue-throttle](https://github.com/eubourne/laravel-queue-throttle) | 0 | A Laravel package to manage and throttle queue job processing with customizable ... |
@@ -23,12 +29,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | [interweb-mz/laravel](https://github.com/interweb-mz/laravel) | 0 | Interweb Mozambique API package for Laravel |
 | [interweb-ao/laravel](https://github.com/interweb-ao/laravel) | 0 | Interweb Angola API package for Laravel |
 | [assetfeed/filament-ai-detector](https://github.com/assetfeed/filament-ai-detector) | 0 | Filament infolist entry that checks a text attribute for AI-written passages and... |
-| [Azharmaulanadzakki/smart-feeding](https://github.com/Azharmaulanadzakki/smart-feeding) | 0 | Smart Feeding — Intelligent Aquaculture Management System (Laravel 13 + Livewire... |
-| [wire-up-dev/wire-up](https://github.com/wire-up-dev/wire-up) | 3 | Wire Up CMS: an open-source, self-hosted Laravel CMS that updates itself, with a... |
-| [xofactory/loggerxo](https://github.com/xofactory/loggerxo) | 1 | Open source error tracking, log search and performance monitoring for Laravel an... |
-| [xofactory/loggerxo-laravel](https://github.com/xofactory/loggerxo-laravel) | 1 | Laravel SDK for Loggerxo: exceptions, log channel, breadcrumbs and performance t... |
-| [abitech-dev/abitech-sso-laravel](https://github.com/abitech-dev/abitech-sso-laravel) | 0 | Conecta apps Laravel con una central en Laravel Passport para el inicio de sesió... |
-| [LaravelPlus/global-settings](https://github.com/LaravelPlus/global-settings) | 0 | Global settings management for Laravel with admin panel support. |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -59,26 +59,26 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [AsteriaCreations/portico](https://github.com/AsteriaCreations/portico) | 2 | 2026-11-28 | Member check-in & membership management for clubs — concurre... |
-| [adamgreenwell/kitsune](https://github.com/adamgreenwell/kitsune) | 0 | 2026-11-28 | A multi-purpose content and application platform for Laravel... |
-| [techenby/sunny](https://github.com/techenby/sunny) | 2 | 2026-11-28 |  |
-| [droplopay/droplopay-laravel](https://github.com/droplopay/droplopay-laravel) | 0 | 2026-11-28 | Official Laravel package for DroploPay — accept bKash, Nagad... |
-| [haddowg/json-api-laravel](https://github.com/haddowg/json-api-laravel) | 0 | 2026-11-28 | Laravel package for haddowg/json-api: idiomatic routing, con... |
-| [mallardduck/blade-lucide-icons](https://github.com/mallardduck/blade-lucide-icons) | 113 | 2026-11-28 | A package to easily make use of Lucide Icons in your Laravel... |
-| [cativo23/amigo-tcg](https://github.com/cativo23/amigo-tcg) | 0 | 2026-11-28 | Personal Pokémon TCG collection tracker with daily-synced ma... |
-| [ubayedtanvir/laravel-tenancy](https://github.com/ubayedtanvir/laravel-tenancy) | 2 | 2026-11-28 | Single-database multi-tenancy for Laravel that fails closed—... |
-| [lara-zeus/bolt](https://github.com/lara-zeus/bolt) | 243 | 2026-11-28 | form builder for your users, with so many use cases |
-| [storyfeed/storyfeed](https://github.com/storyfeed/storyfeed) | 1 | 2026-11-28 | Activity feeds for Laravel, aligned with the W3C Activity St... |
+| [capell-app/capell](https://github.com/capell-app/capell) | 6 | 2026-11-28 | Extensible Laravel CMS built on Filament, with multi-site an... |
+| [jeffersongoncalves/website](https://github.com/jeffersongoncalves/website) | 5 | 2026-11-28 | Personal portfolio and developer site of Jefferson Goncalves... |
+| [capell-app/layout-builder](https://github.com/capell-app/layout-builder) | 2 | 2026-11-28 | Visual Capell page composition with reusable widgets, named ... |
+| [capell-app/widget-showcase](https://github.com/capell-app/widget-showcase) | 0 | 2026-11-28 | Dependency bundle that installs all ten Capell Foundation wi... |
+| [capell-app/widget-youtube](https://github.com/capell-app/widget-youtube) | 0 | 2026-11-28 | Privacy-gated YouTube embeds with local posters for Capell. |
+| [capell-app/widget-slideshow](https://github.com/capell-app/widget-slideshow) | 0 | 2026-11-28 | Accessible, theme-neutral slideshow widget for Capell. |
+| [capell-app/widget-location-map](https://github.com/capell-app/widget-location-map) | 0 | 2026-11-28 | Privacy-gated OpenStreetMap location widget for Capell. |
+| [capell-app/widget-live-poll](https://github.com/capell-app/widget-live-poll) | 0 | 2026-11-28 | Transactional privacy-conscious live poll widget for Capell. |
+| [capell-app/widget-hotspots](https://github.com/capell-app/widget-hotspots) | 0 | 2026-11-28 | Accessible image hotspots with ordered placement and secure ... |
+| [capell-app/widget-data-chart](https://github.com/capell-app/widget-data-chart) | 0 | 2026-11-28 | Accessible server-rendered data chart widget for Capell. |
+| [capell-app/widget-countdown](https://github.com/capell-app/widget-countdown) | 0 | 2026-11-28 | Timezone-aware countdown widget with UTC targets and accessi... |
+| [capell-app/widget-content-reveal](https://github.com/capell-app/widget-content-reveal) | 0 | 2026-11-28 | Secure nested content reveal widget for Capell. |
+| [solutionforest/filament-firewall](https://github.com/solutionforest/filament-firewall) | 42 | 2026-11-28 | This package provides a whitelist and blacklist feature to r... |
+| [capell-app/widget-before-after](https://github.com/capell-app/widget-before-after) | 0 | 2026-11-28 | Accessible, keyboard- and touch-friendly before-and-after im... |
+| [capell-app/widget-audio-playlist](https://github.com/capell-app/widget-audio-playlist) | 0 | 2026-11-28 | Accessible uploaded audio playlist widget for Capell. |
+| [LaraBug/LaraBug](https://github.com/LaraBug/LaraBug) | 297 | 2026-11-28 | Laravel error reporting tool |
 | [nvdigitalsolutions/nvoos-laravel-adapter](https://github.com/nvdigitalsolutions/nvoos-laravel-adapter) | 1 | 2026-11-28 | Concrete implementations of the 9 domain interfaces from nvo... |
-| [escapeboy/agent-fleet-o](https://github.com/escapeboy/agent-fleet-o) | 84 | 2026-11-28 | Open-source AI agent orchestration platform — self-hosted mi... |
-| [haakco/custd-sdk-laravel](https://github.com/haakco/custd-sdk-laravel) | 0 | 2026-11-28 | Laravel integration for Custd (read-only mirror of custd-sdk... |
-| [eubourne/laravel-queue-throttle](https://github.com/eubourne/laravel-queue-throttle) | 0 | 2026-11-28 | A Laravel package to manage and throttle queue job processin... |
-| [redooor/redminportal](https://github.com/redooor/redminportal) | 43 | 2026-11-28 | A Laravel package as a backend administrating tool for Conte... |
-| [GrafiteInc/Forms](https://github.com/GrafiteInc/Forms) | 37 | 2026-11-28 | Form Classes for Laravel - letting you generate HTML forms f... |
-| [gp247-official/core](https://github.com/gp247-official/core) | 4 | 2026-11-28 | [PACKAGE] Core of GP247, an open-source ecosystem on Laravel... |
-| [escalated-dev/escalated-laravel](https://github.com/escalated-dev/escalated-laravel) | 34 | 2026-11-28 | Add a complete open-source helpdesk to Laravel. Support tick... |
-| [pushery/billing-for-laravel](https://github.com/pushery/billing-for-laravel) | 3 | 2026-11-28 | An all-in-one Laravel billing toolkit for subscriptions, inv... |
-| [codemonster-ru/ssr-bridge](https://github.com/codemonster-ru/ssr-bridge) | 0 | 2026-11-28 | PHP bridge to Node.js server-side renderers over a local pro... |
+| [innoboxrr/larapack-generator](https://github.com/innoboxrr/larapack-generator) | 2 | 2026-11-28 | Scaffold a production-ready Laravel package in seconds - str... |
+| [capell-app/marketplace](https://github.com/capell-app/marketplace) | 0 | 2026-11-28 | Extension discovery, account linking, install authorization,... |
+| [capell-app/installer](https://github.com/capell-app/installer) | 0 | 2026-11-28 | Guided browser installer for bootstrapping new Capell CMS ap... |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-11-28T12:28 | 6 | 1709 | 8420 |
 | 2026-11-28T06:32 | 5 | 1710 | 8414 |
 | 2026-11-28T00:42 | 8 | 1706 | 8409 |
 | 2026-11-27T18:26 | 8 | 1704 | 8401 |
@@ -95,7 +96,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | 2026-11-26T18:27 | 8 | 1705 | 8384 |
 | 2026-11-26T12:31 | 4 | 1706 | 8376 |
 | 2026-11-26T06:35 | 6 | 1701 | 8372 |
-| 2026-11-26T00:43 | 5 | 1701 | 8366 |
 
 ---
 

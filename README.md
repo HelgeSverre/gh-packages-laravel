@@ -2,13 +2,18 @@
 
 Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
-**Total packages tracked:** 8431  
-**Last updated:** 2026-11-29T06:33:42.232Z
+**Total packages tracked:** 8435  
+**Last updated:** 2026-11-29T12:28:21.154Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [Pharaonic/laravel-messages](https://github.com/Pharaonic/laravel-messages) | 5 | Store Laravel contact form messages from guests or signed-in models with one cal... |
+| [datashaman/agentic-admin](https://github.com/datashaman/agentic-admin) | 0 | An agentic admin package for Laravel |
+| [Kcabor/kcabor-laravel](https://github.com/Kcabor/kcabor-laravel) | 0 | Official Laravel package for the Kcabor API: facade, config, verified webhooks w... |
+| [imranbru99/spa-and-medical-tourism-package-provider](https://github.com/imranbru99/spa-and-medical-tourism-package-provider) | 0 | Mendora Medical Travel — Laravel 13 + Filament 3 spa and medical tourism package... |
+| [Damoscky/laravel-ecommerce-package](https://github.com/Damoscky/laravel-ecommerce-package) | 8 |  |
 | [Pharaonic/laravel-has-files](https://github.com/Pharaonic/laravel-has-files) | 10 | Attach images, videos, audio, documents and other files to Eloquent models throu... |
 | [bhamner/schema-fox](https://github.com/bhamner/schema-fox) | 1 | Schema-driven HTML form generation for Laravel Eloquent models. |
 | [bhamner/laravel-redis-streams](https://github.com/bhamner/laravel-redis-streams) | 1 | Eloquent- and queue-style API for Redis Streams consumer groups. |
@@ -24,11 +29,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | [ge-tracker/influxdb-laravel](https://github.com/ge-tracker/influxdb-laravel) | 1 | This package is a Laravel wrapper for the influxdb-php client. |
 | [eramitgupta/InstallerErag](https://github.com/eramitgupta/InstallerErag) | 47 | Laravel Web Installer 🔥🤩 |
 | [laradevsumon/sms-gateway](https://github.com/laradevsumon/sms-gateway) | 0 | Multi-provider SMS gateway package for Laravel 11 & 12 (PHP 8.2+) with zero vend... |
-| [devlixar/optimax-laravel](https://github.com/devlixar/optimax-laravel) | 0 | Laravel package: generate XML sitemaps with the Optimax API by Devlixar |
-| [firstlightui/chat-server](https://github.com/firstlightui/chat-server) | 0 | Laravel package for Firstlight Chat backends: conversations, ordered messages, r... |
-| [sami-1999/laravel-crud-generator](https://github.com/sami-1999/laravel-crud-generator) | 0 | Laravel API CRUD Generator: Composer package that generates routes, controllers,... |
-| [ighoiggueiruesiri/mobile-app-content-api](https://github.com/ighoiggueiruesiri/mobile-app-content-api) | 0 | Laravel REST API that serves dynamic screen content to a mobile calling app, inc... |
-| [daniel-leiva/astrogames-laravel](https://github.com/daniel-leiva/astrogames-laravel) | 0 | Portal web y foro de videojuegos AstroGames con noticias, reseñas, guías, evento... |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -59,26 +59,26 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [nishtman1366/laravel-insights](https://github.com/nishtman1366/laravel-insights) | 0 | 2026-11-29 | A reusable Laravel analytics integration package for multipl... |
-| [Pharaonic/laravel-has-files](https://github.com/Pharaonic/laravel-has-files) | 10 | 2026-11-29 | Attach images, videos, audio, documents and other files to E... |
-| [abdurrahamanbabu/index-now](https://github.com/abdurrahamanbabu/index-now) | 0 | 2026-11-29 | A lightweight Laravel package for seamless IndexNow API inte... |
-| [saade/filament-autograph](https://github.com/saade/filament-autograph) | 80 | 2026-11-29 | A Filament package to collect signatures. |
-| [vlados/laravel-blade-crawler-detect](https://github.com/vlados/laravel-blade-crawler-detect) | 0 | 2026-11-29 | Simple package for adding directives to show/hide content fr... |
-| [internetdata/sdk-php-laravel](https://github.com/internetdata/sdk-php-laravel) | 0 | 2026-11-29 | Official Laravel middleware for the InternetData API. Attach... |
-| [techenby/sunny](https://github.com/techenby/sunny) | 2 | 2026-11-29 |  |
-| [bkhim/laravel-geolocation](https://github.com/bkhim/laravel-geolocation) | 1 | 2026-11-29 | Modern Laravel geolocation package with 5+ drivers (IpInfo, ... |
-| [vpndetection-io/sdk-php-laravel](https://github.com/vpndetection-io/sdk-php-laravel) | 0 | 2026-11-29 | Official Laravel middleware for the VPNDetection API. Detect... |
-| [Pharaonic/laravel-uploader](https://github.com/Pharaonic/laravel-uploader) | 4 | 2026-11-29 | Upload files to any Laravel disk with hashed names, image th... |
-| [pushery/sqlens-for-laravel](https://github.com/pushery/sqlens-for-laravel) | 11 | 2026-11-29 | Database safety for Laravel on PostgreSQL and MySQL. SQLens ... |
-| [solutionforest/filament-firewall](https://github.com/solutionforest/filament-firewall) | 43 | 2026-11-29 | This package provides a whitelist and blacklist feature to r... |
-| [mallardduck/blade-lucide-icons](https://github.com/mallardduck/blade-lucide-icons) | 113 | 2026-11-29 | A package to easily make use of Lucide Icons in your Laravel... |
-| [jund-fauz/eloquent-kompact](https://github.com/jund-fauz/eloquent-kompact) | 0 | 2026-11-29 | A set of automatic & helper tools to improve development exp... |
-| [waynestate/rollcall](https://github.com/waynestate/rollcall) | 0 | 2026-11-29 | WELD's fleet scanner: every app answers present with its PHP... |
-| [capell-app/capell](https://github.com/capell-app/capell) | 6 | 2026-11-29 | Extensible Laravel CMS built on Filament, with multi-site an... |
+| [ismailkorkmaz6806/alsepete](https://github.com/ismailkorkmaz6806/alsepete) | 0 | 2026-11-29 | Laravel 12, Livewire 3 ve Gemini AI ile geliştirilen çok sat... |
+| [mirror-and-mountain/meros-framework](https://github.com/mirror-and-mountain/meros-framework) | 1 | 2026-11-29 | A developer-friendly package for creating advanced Wordpress... |
+| [datashaman/agentic-admin](https://github.com/datashaman/agentic-admin) | 0 | 2026-11-29 | An agentic admin package for Laravel |
+| [lara-zeus/demo](https://github.com/lara-zeus/demo) | 11 | 2026-11-29 | demo for all zeus packages based on filamentphp plugins |
+| [Grazulex/laravel-sharelink](https://github.com/Grazulex/laravel-sharelink) | 128 | 2026-11-29 | 🔐 Generate, manage, and secure temporary share links for fi... |
+| [HiteaFR/tirelire](https://github.com/HiteaFR/tirelire) | 0 | 2026-11-29 | Self-hosted personal budget app: bank CSV import, rule-based... |
+| [Grazulex/laravel-safeguard](https://github.com/Grazulex/laravel-safeguard) | 12 | 2026-11-29 | 🔐 Configurable security checks for Laravel applications. Ru... |
 | [Grazulex/laravel-atlas](https://github.com/Grazulex/laravel-atlas) | 24 | 2026-11-29 | 🗺️ Laravel Atlas scans your Laravel project to generate a c... |
-| [liberusoftware/project-maintenance-laravel-filament](https://github.com/liberusoftware/project-maintenance-laravel-filament) | 75 | 2026-11-29 | CMMS - Computerised maintenance management system applicatio... |
-| [Grazulex/laravel-tddraft](https://github.com/Grazulex/laravel-tddraft) | 3 | 2026-11-29 | 🧪 Write, track, and promote exploratory TDD scenarios in La... |
-| [ru5iru/api-mock-service](https://github.com/ru5iru/api-mock-service) | 0 | 2026-11-29 | Self-hosted API mocking with Laravel and Livewire. Import cU... |
+| [Kcabor/kcabor-laravel](https://github.com/Kcabor/kcabor-laravel) | 0 | 2026-11-29 | Official Laravel package for the Kcabor API: facade, config,... |
+| [Grazulex/laravel-devtoolbox](https://github.com/Grazulex/laravel-devtoolbox) | 155 | 2026-11-29 | 🛠️ Swiss-army artisan CLI for Laravel — Scan, inspect, debu... |
+| [Grazulex/laravel-arc](https://github.com/Grazulex/laravel-arc) | 9 | 2026-11-29 | 🧬 Generate clean, typed DTO classes from YAML definitions i... |
+| [Grazulex/laravel-autobuilder](https://github.com/Grazulex/laravel-autobuilder) | 84 | 2026-11-29 | Visual automation builder for Laravel - Create workflows wit... |
+| [formfeed-dev/formfeed-laravel](https://github.com/formfeed-dev/formfeed-laravel) | 0 | 2026-11-29 | Laravel package for the Formfeed API (formfeed/laravel). Wri... |
+| [jeffersongoncalves/servicedeskkitv3](https://github.com/jeffersongoncalves/servicedeskkitv3) | 4 | 2026-11-29 | ServiceDesk starter kit built on Laravel 13.x and Filament 3... |
+| [lara-zeus/bolt](https://github.com/lara-zeus/bolt) | 243 | 2026-11-29 | form builder for your users, with so many use cases |
+| [capell-app/capell](https://github.com/capell-app/capell) | 6 | 2026-11-29 | Extensible Laravel CMS built on Filament, with multi-site an... |
+| [Pharaonic/laravel-messages](https://github.com/Pharaonic/laravel-messages) | 5 | 2026-11-29 | Store Laravel contact form messages from guests or signed-in... |
+| [plin-code/laravel-istat-geography](https://github.com/plin-code/laravel-istat-geography) | 14 | 2026-11-29 | 🇮🇹 Laravel package for importing Italian geography data fr... |
+| [alimarchal/laravel-chart-of-accounts-package](https://github.com/alimarchal/laravel-chart-of-accounts-package) | 5 | 2026-11-29 | Laravel enterprise accounting package: chart of accounts, do... |
+| [ramonrietdijk/livewire-tables](https://github.com/ramonrietdijk/livewire-tables) | 213 | 2026-11-29 | Dynamic tables for models with Laravel Livewire |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-11-29T12:28 | 5 | 1703 | 8435 |
 | 2026-11-29T06:33 | 6 | 1703 | 8431 |
 | 2026-11-29T00:46 | 5 | 1703 | 8425 |
 | 2026-11-28T18:26 | 2 | 1707 | 8420 |
@@ -95,7 +96,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | 2026-11-27T18:26 | 8 | 1704 | 8401 |
 | 2026-11-27T12:30 | 4 | 1706 | 8393 |
 | 2026-11-27T06:35 | 3 | 1708 | 8389 |
-| 2026-11-27T00:43 | 2 | 1708 | 8386 |
 
 ---
 

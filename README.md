@@ -2,13 +2,18 @@
 
 Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
-**Total packages tracked:** 8420  
-**Last updated:** 2026-11-28T18:26:15.715Z
+**Total packages tracked:** 8425  
+**Last updated:** 2026-11-29T00:46:25.877Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [ayjed/SitePulse](https://github.com/ayjed/SitePulse) | 1 | Lightweight, self-hosted website uptime monitoring, TLS expiry tracking and inci... |
+| [capell-app/frontend-authoring](https://github.com/capell-app/frontend-authoring) | 0 | Admin-only in-page editing controls for Capell without leaking editor state into... |
+| [akaunting/laravel-setting](https://github.com/akaunting/laravel-setting) | 490 | Persistent settings package for Laravel |
+| [akaunting/laravel-module](https://github.com/akaunting/laravel-module) | 125 | Module management package for Laravel |
+| [core45/coreshop-videocore](https://github.com/core45/coreshop-videocore) | 0 | Laravel 13 package that connects a CoreShop shop to the VideoCore video platform |
 | [kruger1984/family_budget](https://github.com/kruger1984/family_budget) | 0 | Family budgeting app: shared accounts, categories, income, expenses and transfer... |
 | [ge-tracker/influxdb-laravel](https://github.com/ge-tracker/influxdb-laravel) | 1 | This package is a Laravel wrapper for the influxdb-php client. |
 | [eramitgupta/InstallerErag](https://github.com/eramitgupta/InstallerErag) | 47 | Laravel Web Installer 🔥🤩 |
@@ -24,11 +29,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | [Dev-3bdulrahman/fanzly-whatsapp](https://github.com/Dev-3bdulrahman/fanzly-whatsapp) | 0 | Professional PHP & Laravel package for Fanzly.net WhatsApp Messaging, Campaigns,... |
 | [Voyanara/avito-laravel-client](https://github.com/Voyanara/avito-laravel-client) | 6 | ⚡ Typed Laravel SDK for the Avito API (Авито): messenger, webhooks, account bala... |
 | [siberfx/ploi-laravel](https://github.com/siberfx/ploi-laravel) | 0 | The Ploi.io PHP SDK made for Laravel 12/13 on PHP 8.3+: multiple accounts, Larav... |
-| [signdeck/kinetic](https://github.com/signdeck/kinetic) | 91 | A package that adds view-composer like feature to Inertia.js Laravel adapter. |
-| [cripcha/cripcha-laravel](https://github.com/cripcha/cripcha-laravel) | 0 | Laravel package for Cripcha: validation rule and <x-cripcha /> Blade component f... |
-| [mozout-mz/laravel](https://github.com/mozout-mz/laravel) | 0 | MozOut Mozambique API package for Laravel |
-| [mozout-com/laravel](https://github.com/mozout-com/laravel) | 0 | MozOut API package for Laravel |
-| [interweb-mz/laravel](https://github.com/interweb-mz/laravel) | 0 | Interweb Mozambique API package for Laravel |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -37,6 +37,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | [aimeos/pagible](https://github.com/aimeos/pagible) | 500 | Easy, flexible and powerful cloud-native Laravel CMS package powered by AI with ... |
 | [roadrunner-php/laravel-bridge](https://github.com/roadrunner-php/laravel-bridge) | 500 | Complete Laravel integration for RoadRunner with support for HTTP, Jobs, gRPC, a... |
 | [Kyon147/laravel-shopify](https://github.com/Kyon147/laravel-shopify) | 498 | A full-featured Laravel package for aiding in Shopify App development |
+| [akaunting/laravel-setting](https://github.com/akaunting/laravel-setting) | 490 | Persistent settings package for Laravel |
 | [ash-jc-allen/laravel-exchange-rates](https://github.com/ash-jc-allen/laravel-exchange-rates) | 489 | A Laravel wrapper package for interacting with the exchangeratesapi.io API. |
 | [mikebronner/laravel-sign-in-with-apple](https://github.com/mikebronner/laravel-sign-in-with-apple) | 480 | Provide "Sign In With Apple" functionality to your Laravel app. |
 | [michaeldyrynda/laravel-model-uuid](https://github.com/michaeldyrynda/laravel-model-uuid) | 480 | This package allows you to easily work with UUIDs in your Laravel models |
@@ -53,32 +54,31 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | [clickbar/laravel-magellan](https://github.com/clickbar/laravel-magellan) | 446 | A modern PostGIS toolbox for Laravel |
 | [Zakarialabib/myStockMaster](https://github.com/Zakarialabib/myStockMaster) | 442 | Your All-in-One Inventory and ERP Management with Laravel TALLSTACK |
 | [awcodes/filament-curator](https://github.com/awcodes/filament-curator) | 440 | A media picker plugin for Filament Panels. |
-| [coderflexx/laravel-ticket](https://github.com/coderflexx/laravel-ticket) | 439 | A full-featured support ticket system for Laravel with Eloquent models and a cle... |
 
 ## 🔥 Recently Active
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [filagora/filagora-cms](https://github.com/filagora/filagora-cms) | 0 | 2026-11-28 | Pages, blocks, menus, media and a draft, version, schedule a... |
-| [jeffersongoncalves/filament-scanner-guard](https://github.com/jeffersongoncalves/filament-scanner-guard) | 10 | 2026-11-28 | Filament UI for jeffersongoncalves/laravel-scanner-guard: li... |
-| [ge-tracker/influxdb-laravel](https://github.com/ge-tracker/influxdb-laravel) | 1 | 2026-11-28 | This package is a Laravel wrapper for the influxdb-php clien... |
-| [innoboxrr/larapack-generator](https://github.com/innoboxrr/larapack-generator) | 2 | 2026-11-28 | Scaffold a production-ready Laravel package in seconds - str... |
-| [PhilippKuhlmann/dokuvault](https://github.com/PhilippKuhlmann/dokuvault) | 2 | 2026-11-28 | Open-source, self-hosted IT documentation for MSPs — servers... |
-| [jeffersongoncalves/laravel-scanner-guard](https://github.com/jeffersongoncalves/laravel-scanner-guard) | 9 | 2026-11-28 | Detect and ban vulnerability-scanner traffic on Laravel apps... |
-| [devanoxltd/core](https://github.com/devanoxltd/core) | 0 | 2026-11-28 | Core package for Laravel projects providing module support, ... |
-| [pushery/matomo-analytics-for-laravel](https://github.com/pushery/matomo-analytics-for-laravel) | 4 | 2026-11-28 | Privacy-first Matomo analytics for Laravel with cookieless t... |
-| [capell-app/capell](https://github.com/capell-app/capell) | 6 | 2026-11-28 | Extensible Laravel CMS built on Filament, with multi-site an... |
-| [bkhim/laravel-geolocation](https://github.com/bkhim/laravel-geolocation) | 1 | 2026-11-28 | Modern Laravel geolocation package with 5+ drivers (IpInfo, ... |
-| [escapeboy/agent-fleet-o](https://github.com/escapeboy/agent-fleet-o) | 84 | 2026-11-28 | Open-source AI agent orchestration platform — self-hosted mi... |
-| [ramonrietdijk/livewire-tables](https://github.com/ramonrietdijk/livewire-tables) | 213 | 2026-11-28 | Dynamic tables for models with Laravel Livewire |
-| [pushery/webhooks-for-laravel](https://github.com/pushery/webhooks-for-laravel) | 5 | 2026-11-28 | An all-in-one, config-gated Laravel toolkit for signed inbou... |
-| [packstub/session-replay](https://github.com/packstub/session-replay) | 102 | 2026-11-28 | Session replay for Laravel, built on rrweb: a recorder with ... |
-| [packstub/filament-flow](https://github.com/packstub/filament-flow) | 29 | 2026-11-28 | Visual workflow automation for Filament panels: triggers, co... |
-| [itstructure/laravel-grid-view](https://github.com/itstructure/laravel-grid-view) | 24 | 2026-11-28 | Laravel grid view package: display Eloquent model data in a ... |
-| [haddowg/json-api-laravel](https://github.com/haddowg/json-api-laravel) | 0 | 2026-11-28 | Laravel package for haddowg/json-api: idiomatic routing, con... |
-| [pushery/legal-consent-for-laravel](https://github.com/pushery/legal-consent-for-laravel) | 4 | 2026-11-28 | Built to support GDPR/DSGVO-compliant legal consent workflow... |
-| [nccirtu/Open-FM](https://github.com/nccirtu/Open-FM) | 0 | 2026-11-28 | Selbst gehostete Open-Source-Plattform für Gebäudemanagement... |
-| [fklavyenet/webblocks-cms](https://github.com/fklavyenet/webblocks-cms) | 8 | 2026-11-28 | Open-source Laravel-native CMS for structured, multi-site pu... |
+| [mikeyperes/laravel-hexa-package-publication-onboarding](https://github.com/mikeyperes/laravel-hexa-package-publication-onboarding) | 0 | 2026-11-29 | Reusable Laravel orchestration for onboarding publications i... |
+| [mikeyperes/laravel-hexa-package-wordpress](https://github.com/mikeyperes/laravel-hexa-package-wordpress) | 0 | 2026-11-29 | HWS Package: WordPress REST API connector (create posts, upl... |
+| [Pharaonic/laravel-uploader](https://github.com/Pharaonic/laravel-uploader) | 4 | 2026-11-29 | Upload files to any Laravel disk with hashed names, image th... |
+| [capell-app/capell](https://github.com/capell-app/capell) | 6 | 2026-11-29 | Extensible Laravel CMS built on Filament, with multi-site an... |
+| [mikeyperes/laravel-hexa-package-upload-portal](https://github.com/mikeyperes/laravel-hexa-package-upload-portal) | 0 | 2026-11-29 | Upload Portal — Multi-file upload with progress, temp storag... |
+| [mikeyperes/laravel-hexa-package-unsplash](https://github.com/mikeyperes/laravel-hexa-package-unsplash) | 0 | 2026-11-29 | HWS Package: Unsplash stock photo API integration |
+| [mikeyperes/laravel-hexa-package-sapling](https://github.com/mikeyperes/laravel-hexa-package-sapling) | 0 | 2026-11-29 | HWS Package: Sapling AI content detection API integration |
+| [mikeyperes/laravel-hexa-package-pixabay](https://github.com/mikeyperes/laravel-hexa-package-pixabay) | 0 | 2026-11-29 | HWS Package: Pixabay stock photo API integration |
+| [mikeyperes/laravel-hexa-package-pexels](https://github.com/mikeyperes/laravel-hexa-package-pexels) | 0 | 2026-11-29 | HWS Package: Pexels stock photo API integration |
+| [techenby/sunny](https://github.com/techenby/sunny) | 2 | 2026-11-29 |  |
+| [mikeyperes/laravel-hexa-package-originality](https://github.com/mikeyperes/laravel-hexa-package-originality) | 0 | 2026-11-29 | Originality.ai — AI detection and plagiarism for Hexa Web Sy... |
+| [mikeyperes/laravel-hexa-package-newsdata](https://github.com/mikeyperes/laravel-hexa-package-newsdata) | 0 | 2026-11-29 | HWS Package: NewsData.io article/news API integration |
+| [mikeyperes/laravel-hexa-package-gptzero](https://github.com/mikeyperes/laravel-hexa-package-gptzero) | 0 | 2026-11-29 | GPTZero — AI content detection package for Hexa Web Systems |
+| [mikeyperes/laravel-hexa-package-gnews](https://github.com/mikeyperes/laravel-hexa-package-gnews) | 0 | 2026-11-29 | HWS Package: GNews article/news API integration |
+| [akaunting/laravel-setting](https://github.com/akaunting/laravel-setting) | 490 | 2026-11-29 | Persistent settings package for Laravel |
+| [akaunting/laravel-module](https://github.com/akaunting/laravel-module) | 125 | 2026-11-29 | Module management package for Laravel |
+| [jeffersongoncalves/helpdeskkitv5](https://github.com/jeffersongoncalves/helpdeskkitv5) | 8 | 2026-11-29 | HelpDesk starter kit built on Laravel 13.x and Filament 5.x ... |
+| [abdullahrather/career-craft](https://github.com/abdullahrather/career-craft) | 0 | 2026-11-29 | AI-assisted job search platform: one career profile, tailore... |
+| [ShieldCI/laravel](https://github.com/ShieldCI/laravel) | 4 | 2026-11-29 | Automated code analysis for Laravel applications with 73 ope... |
+| [jeffersongoncalves/laravel-scanner-guard](https://github.com/jeffersongoncalves/laravel-scanner-guard) | 9 | 2026-11-29 | Detect and ban vulnerability-scanner traffic on Laravel apps... |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-11-29T00:46 | 5 | 1703 | 8425 |
 | 2026-11-28T18:26 | 2 | 1707 | 8420 |
 | 2026-11-28T12:28 | 6 | 1709 | 8420 |
 | 2026-11-28T06:32 | 5 | 1710 | 8414 |
@@ -95,7 +96,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | 2026-11-27T06:35 | 3 | 1708 | 8389 |
 | 2026-11-27T00:43 | 2 | 1708 | 8386 |
 | 2026-11-26T18:27 | 8 | 1705 | 8384 |
-| 2026-11-26T12:31 | 4 | 1706 | 8376 |
 
 ---
 

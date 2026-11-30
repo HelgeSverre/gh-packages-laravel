@@ -2,13 +2,16 @@
 
 Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
-**Total packages tracked:** 8447  
-**Last updated:** 2026-11-30T06:46:29.368Z
+**Total packages tracked:** 8450  
+**Last updated:** 2026-11-30T12:31:44.206Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [ik3rurru/arqan-laravel-ai-kit](https://github.com/ik3rurru/arqan-laravel-ai-kit) | 0 | Add semantic search to an existing Laravel app, without touching its tables. Bui... |
+| [sabira-khan/eloquent-mcp](https://github.com/sabira-khan/eloquent-mcp) | 1 | Expose chosen Eloquent models to Claude Code and other MCP clients as a safe, re... |
+| [brkfun/notification-options](https://github.com/brkfun/notification-options) | 1 | Laravel Notification Options Package |
 | [techenby/sunnyhome](https://github.com/techenby/sunnyhome) | 2 |  |
 | [haztakki-yritys/auth](https://github.com/haztakki-yritys/auth) | 0 | Auth is a frontend agnostic authentication backend for Laravel. It includes sign... |
 | [elbanbydev/Tahseel](https://github.com/elbanbydev/Tahseel) | 0 | Tahseel (تحصيل) - a clean, framework-native Laravel package for Egyptian payment... |
@@ -25,10 +28,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | [datashaman/agentic-admin](https://github.com/datashaman/agentic-admin) | 0 | An agentic admin package for Laravel |
 | [Kcabor/kcabor-laravel](https://github.com/Kcabor/kcabor-laravel) | 0 | Official Laravel package for the Kcabor API: facade, config, verified webhooks w... |
 | [imranbru99/spa-and-medical-tourism-package-provider](https://github.com/imranbru99/spa-and-medical-tourism-package-provider) | 0 | Mendora Medical Travel — Laravel 13 + Filament 3 spa and medical tourism package... |
-| [Damoscky/laravel-ecommerce-package](https://github.com/Damoscky/laravel-ecommerce-package) | 10 |  |
-| [Pharaonic/laravel-has-files](https://github.com/Pharaonic/laravel-has-files) | 10 | Attach images, videos, audio, documents and other files to Eloquent models throu... |
-| [bhamner/schema-fox](https://github.com/bhamner/schema-fox) | 1 | Schema-driven HTML form generation for Laravel Eloquent models. |
-| [bhamner/laravel-redis-streams](https://github.com/bhamner/laravel-redis-streams) | 1 | Eloquent- and queue-style API for Redis Streams consumer groups. |
+| [Damoscky/laravel-ecommerce-package](https://github.com/Damoscky/laravel-ecommerce-package) | 11 |  |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -50,8 +50,8 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | [jeremykenedy/laravel-users](https://github.com/jeremykenedy/laravel-users) | 456 | Laravel user management with Bootstrap 4 and 5, roles and permissions, account s... |
 | [chinleung/laravel-multilingual-routes](https://github.com/chinleung/laravel-multilingual-routes) | 448 | A package to handle multilingual routes in your Laravel application. |
 | [mehdi-fathi/eloquent-filter](https://github.com/mehdi-fathi/eloquent-filter) | 448 | Eloquent Filter is a package for filter data of models by the query strings. Eas... |
-| [conedevelopment/bazar](https://github.com/conedevelopment/bazar) | 447 | Bazar is an e-commerce package for Laravel applications. |
 | [clickbar/laravel-magellan](https://github.com/clickbar/laravel-magellan) | 446 | A modern PostGIS toolbox for Laravel |
+| [conedevelopment/bazar](https://github.com/conedevelopment/bazar) | 444 | Bazar is an e-commerce package for Laravel applications. |
 | [Zakarialabib/myStockMaster](https://github.com/Zakarialabib/myStockMaster) | 442 | Your All-in-One Inventory and ERP Management with Laravel TALLSTACK |
 | [awcodes/filament-curator](https://github.com/awcodes/filament-curator) | 440 | A media picker plugin for Filament Panels. |
 
@@ -59,26 +59,26 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [zeroit789/meetcita](https://github.com/zeroit789/meetcita) | 0 | 2026-11-30 | Reservas de citas autoalojadas para Laravel: calendario, cit... |
-| [pushery/sqlens-for-laravel](https://github.com/pushery/sqlens-for-laravel) | 11 | 2026-11-30 | Database safety for Laravel on PostgreSQL and MySQL. SQLens ... |
-| [StarsNet-Internal/project-super_template-laravel-package_12_api](https://github.com/StarsNet-Internal/project-super_template-laravel-package_12_api) | 0 | 2026-11-30 |  |
+| [mooxphp/moox](https://github.com/mooxphp/moox) | 156 | 2026-11-30 | The Moox Project - Packages for Filament and Laravel |
+| [hypersender/hypersender-laravel](https://github.com/hypersender/hypersender-laravel) | 4 | 2026-11-30 | A Robust Laravel SDK for interacting with the Hypersender Ap... |
+| [Abdullah-Zaman/student-support-portal](https://github.com/Abdullah-Zaman/student-support-portal) | 0 | 2026-11-30 | Student support and grievance portal for the SE Department, ... |
+| [webmappsrl/wm-package](https://github.com/webmappsrl/wm-package) | 0 | 2026-11-30 | Main Webampp laravel package for GEOBOX 2.0 |
+| [waynestate/rollcall](https://github.com/waynestate/rollcall) | 0 | 2026-11-30 | WELD's fleet scanner: every app answers present with its PHP... |
+| [sabira-khan/eloquent-mcp](https://github.com/sabira-khan/eloquent-mcp) | 1 | 2026-11-30 | Expose chosen Eloquent models to Claude Code and other MCP c... |
+| [laravel-enso/data-import](https://github.com/laravel-enso/data-import) | 20 | 2026-11-30 | Laravel Enso XLSX Data Import package, built around the box/... |
+| [abdullahrather/career-craft](https://github.com/abdullahrather/career-craft) | 0 | 2026-11-30 | AI-assisted job search platform: one career profile, tailore... |
+| [Sknadim6297/delta-support-laravel](https://github.com/Sknadim6297/delta-support-laravel) | 0 | 2026-11-30 | A Laravel 12-based tours and travel management platform feat... |
 | [OpenSID/Laravel-Filemanager](https://github.com/OpenSID/Laravel-Filemanager) | 2 | 2026-11-30 | Storage/Flysystem-backed Laravel file manager package, deriv... |
-| [internetdata/sdk-php-laravel](https://github.com/internetdata/sdk-php-laravel) | 0 | 2026-11-30 | Official Laravel middleware for the InternetData API. Attach... |
-| [laranail/package-tools](https://github.com/laranail/package-tools) | 0 | 2026-11-30 | Runtime base library for building Laravel packages: fluent P... |
-| [laranail/package-scaffolder](https://github.com/laranail/package-scaffolder) | 0 | 2026-11-30 | Laravel package scaffolder: generate complete, convention-re... |
-| [laranail/db-tools](https://github.com/laranail/db-tools) | 1 | 2026-11-30 | Standalone Laravel database utilities: UUID/ULID traits, sch... |
-| [saroven/laravel-reportify](https://github.com/saroven/laravel-reportify) | 18 | 2026-11-30 | Unified, queue-driven document and report export engine for ... |
-| [JBSommeling/scannr](https://github.com/JBSommeling/scannr) | 0 | 2026-11-30 | A Laravel package that crawls websites to detect broken link... |
-| [sinemacula/laravel-resource-exporter](https://github.com/sinemacula/laravel-resource-exporter) | 0 | 2026-11-30 | A Laravel package that provides flexible and extensible reso... |
-| [sinemacula/laravel-modules](https://github.com/sinemacula/laravel-modules) | 0 | 2026-11-30 | A lightweight, convention-driven modular architecture packag... |
+| [mirror-and-mountain/meros-framework](https://github.com/mirror-and-mountain/meros-framework) | 1 | 2026-11-30 | A developer-friendly package for creating advanced Wordpress... |
+| [Grazulex/laravel-snapshot](https://github.com/Grazulex/laravel-snapshot) | 10 | 2026-11-30 | 📸 Track, store and compare snapshots of your Eloquent model... |
+| [ru5iru/api-mock-service](https://github.com/ru5iru/api-mock-service) | 0 | 2026-11-30 | Self-hosted API mocking with Laravel and Livewire. Import cU... |
+| [Grazulex/laravel-sharelink](https://github.com/Grazulex/laravel-sharelink) | 128 | 2026-11-30 | 🔐 Generate, manage, and secure temporary share links for fi... |
+| [nvdigitalsolutions/nvoos-laravel-adapter](https://github.com/nvdigitalsolutions/nvoos-laravel-adapter) | 1 | 2026-11-30 | Concrete implementations of the 9 domain interfaces from nvo... |
+| [Grazulex/laravel-atlas](https://github.com/Grazulex/laravel-atlas) | 24 | 2026-11-30 | 🗺️ Laravel Atlas scans your Laravel project to generate a c... |
+| [marshmallow-packages/nova-4-menu-builder](https://github.com/marshmallow-packages/nova-4-menu-builder) | 0 | 2026-11-30 | This Laravel Nova package allows you to create and manage me... |
+| [marshmallow-packages/nova-totals-footer](https://github.com/marshmallow-packages/nova-totals-footer) | 2 | 2026-11-30 | This Laravel Nova package is used for calculating the total ... |
+| [Label84/laravel-tagmanager](https://github.com/Label84/laravel-tagmanager) | 45 | 2026-11-30 | Easier way to add Google Tag Manager to your Laravel applica... |
 | [escapeboy/agent-fleet-o](https://github.com/escapeboy/agent-fleet-o) | 84 | 2026-11-30 | Open-source AI agent orchestration platform — self-hosted mi... |
-| [InterWorks/laravel-powerbi](https://github.com/InterWorks/laravel-powerbi) | 2 | 2026-11-30 | A comprehensive Laravel package for interacting with the Mic... |
-| [janczakb/media-studio](https://github.com/janczakb/media-studio) | 1 | 2026-11-30 | Self-hosted media library for Laravel and Filament. Organize... |
-| [njoguamos/laravel-pesapal](https://github.com/njoguamos/laravel-pesapal) | 8 | 2026-11-30 | Laravel Pesapal is a Laravel package designed to facilitate ... |
-| [pushery/visual-feedback-for-laravel](https://github.com/pushery/visual-feedback-for-laravel) | 7 | 2026-11-30 | Visual feedback for Laravel and Livewire with client-side sc... |
-| [wundii/data-mapper-laravel-package](https://github.com/wundii/data-mapper-laravel-package) | 1 | 2026-11-30 | A Laravel Package providing seamless integration for the wun... |
-| [Pharaonic/laravel-api-idempotency](https://github.com/Pharaonic/laravel-api-idempotency) | 0 | 2026-11-30 | Opt-in HTTP idempotency for Laravel APIs: Route::post(...)->... |
-| [ziming/laravel-myinfo-sg](https://github.com/ziming/laravel-myinfo-sg) | 16 | 2026-11-30 | PHP Laravel Singpass MyInfo (Singapore) Package / Library |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-11-30T12:31 | 3 | 1708 | 8450 |
 | 2026-11-30T06:46 | 1 | 1709 | 8447 |
 | 2026-11-30T00:47 | 4 | 1704 | 8446 |
 | 2026-11-29T18:26 | 7 | 1700 | 8442 |
@@ -95,7 +96,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | 2026-11-28T18:26 | 2 | 1707 | 8420 |
 | 2026-11-28T12:28 | 6 | 1709 | 8420 |
 | 2026-11-28T06:32 | 5 | 1710 | 8414 |
-| 2026-11-28T00:42 | 8 | 1706 | 8409 |
 
 ---
 

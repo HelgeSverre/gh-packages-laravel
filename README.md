@@ -2,13 +2,20 @@
 
 Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
-**Total packages tracked:** 8450  
-**Last updated:** 2026-11-30T12:31:44.206Z
+**Total packages tracked:** 8456  
+**Last updated:** 2026-11-30T18:29:42.978Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [owlwire/filament-ai-prompter](https://github.com/owlwire/filament-ai-prompter) | 0 | AI assistant for Filament panels. Ask about your data in plain language, mention... |
+| [pokertour/InboxDrill](https://github.com/pokertour/InboxDrill) | 0 | Self-hosted phishing-awareness training with bilingual quizzes, Entra directory ... |
+| [Pharaonic/laravel-architecture](https://github.com/Pharaonic/laravel-architecture) | 0 | Lightweight architecture for Laravel apps: Action, Task, Service, Data and Conte... |
+| [ArtisanPack-UI/ecommerce-admin-inertia](https://github.com/ArtisanPack-UI/ecommerce-admin-inertia) | 0 | Shared Inertia server layer for the ArtisanPack UI ecommerce admin — routes, con... |
+| [maize-tech/laravel-azure-blob-storage](https://github.com/maize-tech/laravel-azure-blob-storage) | 1 | Laravel filesystem driver for Azure Blob Storage, built on the Blob Storage REST... |
+| [maize-tech/laravel-blender](https://github.com/maize-tech/laravel-blender) | 1 | Run Blender headless from your Laravel application: renders, conversions and Pyt... |
+| [LunguAlexandruMihai/laravel-atlas](https://github.com/LunguAlexandruMihai/laravel-atlas) | 0 | A lightweight Laravel package providing structured country and subdivision data,... |
 | [ik3rurru/arqan-laravel-ai-kit](https://github.com/ik3rurru/arqan-laravel-ai-kit) | 0 | Add semantic search to an existing Laravel app, without touching its tables. Bui... |
 | [sabira-khan/eloquent-mcp](https://github.com/sabira-khan/eloquent-mcp) | 1 | Expose chosen Eloquent models to Claude Code and other MCP clients as a safe, re... |
 | [brkfun/notification-options](https://github.com/brkfun/notification-options) | 1 | Laravel Notification Options Package |
@@ -22,13 +29,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | [mohamed-ali-akir/Triage-](https://github.com/mohamed-ali-akir/Triage-) | 0 | Helpdesk informatique en Laravel : tickets, tri et suggestions de réponse assist... |
 | [mohamed-ali-akir/jobpilot](https://github.com/mohamed-ali-akir/jobpilot) | 0 | Application Laravel de gestion d'offres d'emploi : entreprises, candidats, candi... |
 | [haztakki-yritys/recordings](https://github.com/haztakki-yritys/recordings) | 0 | Recordings gives your Eloquent models a complete history. Every edit becomes a n... |
-| [eSoul-cz/laravel-ai-connector](https://github.com/eSoul-cz/laravel-ai-connector) | 0 | AI connector for eSoul Laravel applications: a thin OAuth/MCP package, an app-te... |
-| [Damoscky/laravel-accounting-finance-package](https://github.com/Damoscky/laravel-accounting-finance-package) | 0 |  |
-| [Pharaonic/laravel-messages](https://github.com/Pharaonic/laravel-messages) | 5 | Store Laravel contact form messages from guests or signed-in models with one cal... |
-| [datashaman/agentic-admin](https://github.com/datashaman/agentic-admin) | 0 | An agentic admin package for Laravel |
-| [Kcabor/kcabor-laravel](https://github.com/Kcabor/kcabor-laravel) | 0 | Official Laravel package for the Kcabor API: facade, config, verified webhooks w... |
-| [imranbru99/spa-and-medical-tourism-package-provider](https://github.com/imranbru99/spa-and-medical-tourism-package-provider) | 0 | Mendora Medical Travel — Laravel 13 + Filament 3 spa and medical tourism package... |
-| [Damoscky/laravel-ecommerce-package](https://github.com/Damoscky/laravel-ecommerce-package) | 11 |  |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -59,26 +59,26 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [mooxphp/moox](https://github.com/mooxphp/moox) | 156 | 2026-11-30 | The Moox Project - Packages for Filament and Laravel |
-| [hypersender/hypersender-laravel](https://github.com/hypersender/hypersender-laravel) | 4 | 2026-11-30 | A Robust Laravel SDK for interacting with the Hypersender Ap... |
-| [Abdullah-Zaman/student-support-portal](https://github.com/Abdullah-Zaman/student-support-portal) | 0 | 2026-11-30 | Student support and grievance portal for the SE Department, ... |
-| [webmappsrl/wm-package](https://github.com/webmappsrl/wm-package) | 0 | 2026-11-30 | Main Webampp laravel package for GEOBOX 2.0 |
-| [waynestate/rollcall](https://github.com/waynestate/rollcall) | 0 | 2026-11-30 | WELD's fleet scanner: every app answers present with its PHP... |
-| [sabira-khan/eloquent-mcp](https://github.com/sabira-khan/eloquent-mcp) | 1 | 2026-11-30 | Expose chosen Eloquent models to Claude Code and other MCP c... |
-| [laravel-enso/data-import](https://github.com/laravel-enso/data-import) | 20 | 2026-11-30 | Laravel Enso XLSX Data Import package, built around the box/... |
+| [techenby/sunnyhome](https://github.com/techenby/sunnyhome) | 2 | 2026-11-30 |  |
+| [XBLOssia/librenms-theme-selector](https://github.com/XBLOssia/librenms-theme-selector) | 0 | 2026-11-30 | Theme Selector for LibreNMS |
+| [liberusoftware/project-boilerplate-laravel-filament](https://github.com/liberusoftware/project-boilerplate-laravel-filament) | 212 | 2026-11-30 | Laravel 13, PHP 8.5, Filament 5 and Livewire 4 SaaS boilerpl... |
+| [mohamed-ali-akir/jobpilot](https://github.com/mohamed-ali-akir/jobpilot) | 0 | 2026-11-30 | Application Laravel de gestion d'offres d'emploi : entrepris... |
 | [abdullahrather/career-craft](https://github.com/abdullahrather/career-craft) | 0 | 2026-11-30 | AI-assisted job search platform: one career profile, tailore... |
-| [Sknadim6297/delta-support-laravel](https://github.com/Sknadim6297/delta-support-laravel) | 0 | 2026-11-30 | A Laravel 12-based tours and travel management platform feat... |
-| [OpenSID/Laravel-Filemanager](https://github.com/OpenSID/Laravel-Filemanager) | 2 | 2026-11-30 | Storage/Flysystem-backed Laravel file manager package, deriv... |
-| [mirror-and-mountain/meros-framework](https://github.com/mirror-and-mountain/meros-framework) | 1 | 2026-11-30 | A developer-friendly package for creating advanced Wordpress... |
-| [Grazulex/laravel-snapshot](https://github.com/Grazulex/laravel-snapshot) | 10 | 2026-11-30 | 📸 Track, store and compare snapshots of your Eloquent model... |
-| [ru5iru/api-mock-service](https://github.com/ru5iru/api-mock-service) | 0 | 2026-11-30 | Self-hosted API mocking with Laravel and Livewire. Import cU... |
-| [Grazulex/laravel-sharelink](https://github.com/Grazulex/laravel-sharelink) | 128 | 2026-11-30 | 🔐 Generate, manage, and secure temporary share links for fi... |
-| [nvdigitalsolutions/nvoos-laravel-adapter](https://github.com/nvdigitalsolutions/nvoos-laravel-adapter) | 1 | 2026-11-30 | Concrete implementations of the 9 domain interfaces from nvo... |
-| [Grazulex/laravel-atlas](https://github.com/Grazulex/laravel-atlas) | 24 | 2026-11-30 | 🗺️ Laravel Atlas scans your Laravel project to generate a c... |
-| [marshmallow-packages/nova-4-menu-builder](https://github.com/marshmallow-packages/nova-4-menu-builder) | 0 | 2026-11-30 | This Laravel Nova package allows you to create and manage me... |
-| [marshmallow-packages/nova-totals-footer](https://github.com/marshmallow-packages/nova-totals-footer) | 2 | 2026-11-30 | This Laravel Nova package is used for calculating the total ... |
-| [Label84/laravel-tagmanager](https://github.com/Label84/laravel-tagmanager) | 45 | 2026-11-30 | Easier way to add Google Tag Manager to your Laravel applica... |
-| [escapeboy/agent-fleet-o](https://github.com/escapeboy/agent-fleet-o) | 84 | 2026-11-30 | Open-source AI agent orchestration platform — self-hosted mi... |
+| [HolgerHatGarKeineNode/einundzwanzig-portal](https://github.com/HolgerHatGarKeineNode/einundzwanzig-portal) | 7 | 2026-11-30 | Code base for the Einundzwanzig Portal — Bitcoin meetups, co... |
+| [maycolmunoz/aventuro](https://github.com/maycolmunoz/aventuro) | 6 | 2026-11-30 | Travel agency web application that allows users to explore t... |
+| [roberteinsle/openwehr](https://github.com/roberteinsle/openwehr) | 1 | 2026-11-30 | Selbst gehostete Open-Source-Web-App für Freiwillige Feuerwe... |
+| [relaticle/custom-fields](https://github.com/relaticle/custom-fields) | 168 | 2026-11-30 | Filament plugin that allows to add dynamic, user-defined for... |
+| [jeffersongoncalves/filakitv4](https://github.com/jeffersongoncalves/filakitv4) | 10 | 2026-11-30 | FilaKit starter kit built on Laravel 13.x and Filament 4.x w... |
+| [adamgreenwell/kitsune](https://github.com/adamgreenwell/kitsune) | 0 | 2026-11-30 | A multi-purpose content and application platform for Laravel... |
+| [PhilippKuhlmann/dokuvault](https://github.com/PhilippKuhlmann/dokuvault) | 2 | 2026-11-30 | Open-source, self-hosted IT documentation for MSPs — servers... |
+| [capell-app/capell](https://github.com/capell-app/capell) | 6 | 2026-11-30 | Extensible Laravel CMS built on Filament, with multi-site an... |
+| [eSoul-cz/laravel-ai-connector](https://github.com/eSoul-cz/laravel-ai-connector) | 0 | 2026-11-30 | AI connector for eSoul Laravel applications: a thin OAuth/MC... |
+| [folkloreinc/laravel-panneau](https://github.com/folkloreinc/laravel-panneau) | 2 | 2026-11-30 | Laravel package to create administration dashboards |
+| [skillbobby/Spiggle-Visual-Dashboards](https://github.com/skillbobby/Spiggle-Visual-Dashboards) | 1 | 2026-11-30 | Dashboard canvas and charts for Laravel Filament. |
+| [sneakyx/motis-php-client](https://github.com/sneakyx/motis-php-client) | 0 | 2026-11-30 | A PHP Composer package for the MOTIS API, enabling multimoda... |
+| [draftsmaninc/draftsman](https://github.com/draftsmaninc/draftsman) | 2 | 2026-11-30 | The Draftsman Laravel Package |
+| [jonytonet/ptah](https://github.com/jonytonet/ptah) | 2 | 2026-11-30 | Ptah — Laravel package that forges complete module structure... |
+| [Thiritin/meteric](https://github.com/Thiritin/meteric) | 2 | 2026-11-30 | Advanced billing engine for Laravel: subscriptions, proratio... |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-11-30T18:29 | 7 | 1707 | 8456 |
 | 2026-11-30T12:31 | 3 | 1708 | 8450 |
 | 2026-11-30T06:46 | 1 | 1709 | 8447 |
 | 2026-11-30T00:47 | 4 | 1704 | 8446 |
@@ -95,7 +96,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | 2026-11-29T00:46 | 5 | 1703 | 8425 |
 | 2026-11-28T18:26 | 2 | 1707 | 8420 |
 | 2026-11-28T12:28 | 6 | 1709 | 8420 |
-| 2026-11-28T06:32 | 5 | 1710 | 8414 |
 
 ---
 

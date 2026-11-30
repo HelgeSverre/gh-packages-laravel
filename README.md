@@ -2,13 +2,14 @@
 
 Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
-**Total packages tracked:** 8446  
-**Last updated:** 2026-11-30T00:47:44.913Z
+**Total packages tracked:** 8447  
+**Last updated:** 2026-11-30T06:46:29.368Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [techenby/sunnyhome](https://github.com/techenby/sunnyhome) | 2 |  |
 | [haztakki-yritys/auth](https://github.com/haztakki-yritys/auth) | 0 | Auth is a frontend agnostic authentication backend for Laravel. It includes sign... |
 | [elbanbydev/Tahseel](https://github.com/elbanbydev/Tahseel) | 0 | Tahseel (تحصيل) - a clean, framework-native Laravel package for Egyptian payment... |
 | [seemoonrise/laravel](https://github.com/seemoonrise/laravel) | 0 | The runtime package for Laravel apps deployed with Moonrise. |
@@ -24,11 +25,10 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | [datashaman/agentic-admin](https://github.com/datashaman/agentic-admin) | 0 | An agentic admin package for Laravel |
 | [Kcabor/kcabor-laravel](https://github.com/Kcabor/kcabor-laravel) | 0 | Official Laravel package for the Kcabor API: facade, config, verified webhooks w... |
 | [imranbru99/spa-and-medical-tourism-package-provider](https://github.com/imranbru99/spa-and-medical-tourism-package-provider) | 0 | Mendora Medical Travel — Laravel 13 + Filament 3 spa and medical tourism package... |
-| [Damoscky/laravel-ecommerce-package](https://github.com/Damoscky/laravel-ecommerce-package) | 9 |  |
+| [Damoscky/laravel-ecommerce-package](https://github.com/Damoscky/laravel-ecommerce-package) | 10 |  |
 | [Pharaonic/laravel-has-files](https://github.com/Pharaonic/laravel-has-files) | 10 | Attach images, videos, audio, documents and other files to Eloquent models throu... |
 | [bhamner/schema-fox](https://github.com/bhamner/schema-fox) | 1 | Schema-driven HTML form generation for Laravel Eloquent models. |
 | [bhamner/laravel-redis-streams](https://github.com/bhamner/laravel-redis-streams) | 1 | Eloquent- and queue-style API for Redis Streams consumer groups. |
-| [abdurrahamanbabu/index-now](https://github.com/abdurrahamanbabu/index-now) | 0 | A lightweight Laravel package for seamless IndexNow API integration, enabling au... |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -59,26 +59,26 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [sinemacula/laravel-modules](https://github.com/sinemacula/laravel-modules) | 0 | 2026-11-30 | A lightweight, convention-driven modular architecture packag... |
+| [zeroit789/meetcita](https://github.com/zeroit789/meetcita) | 0 | 2026-11-30 | Reservas de citas autoalojadas para Laravel: calendario, cit... |
+| [pushery/sqlens-for-laravel](https://github.com/pushery/sqlens-for-laravel) | 11 | 2026-11-30 | Database safety for Laravel on PostgreSQL and MySQL. SQLens ... |
+| [StarsNet-Internal/project-super_template-laravel-package_12_api](https://github.com/StarsNet-Internal/project-super_template-laravel-package_12_api) | 0 | 2026-11-30 |  |
+| [OpenSID/Laravel-Filemanager](https://github.com/OpenSID/Laravel-Filemanager) | 2 | 2026-11-30 | Storage/Flysystem-backed Laravel file manager package, deriv... |
+| [internetdata/sdk-php-laravel](https://github.com/internetdata/sdk-php-laravel) | 0 | 2026-11-30 | Official Laravel middleware for the InternetData API. Attach... |
+| [laranail/package-tools](https://github.com/laranail/package-tools) | 0 | 2026-11-30 | Runtime base library for building Laravel packages: fluent P... |
+| [laranail/package-scaffolder](https://github.com/laranail/package-scaffolder) | 0 | 2026-11-30 | Laravel package scaffolder: generate complete, convention-re... |
+| [laranail/db-tools](https://github.com/laranail/db-tools) | 1 | 2026-11-30 | Standalone Laravel database utilities: UUID/ULID traits, sch... |
+| [saroven/laravel-reportify](https://github.com/saroven/laravel-reportify) | 18 | 2026-11-30 | Unified, queue-driven document and report export engine for ... |
+| [JBSommeling/scannr](https://github.com/JBSommeling/scannr) | 0 | 2026-11-30 | A Laravel package that crawls websites to detect broken link... |
 | [sinemacula/laravel-resource-exporter](https://github.com/sinemacula/laravel-resource-exporter) | 0 | 2026-11-30 | A Laravel package that provides flexible and extensible reso... |
-| [sinemacula/laravel-iam](https://github.com/sinemacula/laravel-iam) | 0 | 2026-11-30 | Identity and access management for Laravel: installs the aut... |
-| [abdullahrather/career-craft](https://github.com/abdullahrather/career-craft) | 0 | 2026-11-30 | AI-assisted job search platform: one career profile, tailore... |
-| [php-regex/regex-laravel](https://github.com/php-regex/regex-laravel) | 0 | 2026-11-30 | [READ-ONLY] Laravel integration for PHPRegex: the Regex serv... |
-| [Laravel-Lang/mona](https://github.com/Laravel-Lang/mona) | 0 | 2026-11-30 | Easily connect the necessary language packs to the applicati... |
-| [elbanbydev/Tahseel](https://github.com/elbanbydev/Tahseel) | 0 | 2026-11-30 | Tahseel (تحصيل) - a clean, framework-native Laravel package ... |
-| [tooinfinity/lingua](https://github.com/tooinfinity/lingua) | 0 | 2026-11-30 | A minimal Laravel localization package for Inertia.js and Re... |
-| [PhilippKuhlmann/dokuvault](https://github.com/PhilippKuhlmann/dokuvault) | 2 | 2026-11-30 | Open-source, self-hosted IT documentation for MSPs — servers... |
-| [roberteinsle/openwehr](https://github.com/roberteinsle/openwehr) | 1 | 2026-11-30 | Selbst gehostete Open-Source-Web-App für Freiwillige Feuerwe... |
-| [mrezdev/laravel-talkto](https://github.com/mrezdev/laravel-talkto) | 1 | 2026-11-30 | Secure Laravel service-to-service command transport with sig... |
-| [njoguamos/laravel-otp](https://github.com/njoguamos/laravel-otp) | 8 | 2026-11-30 | Laravel OTP is a Laravel package that enables developers to ... |
-| [escapeboy/agent-fleet-o](https://github.com/escapeboy/agent-fleet-o) | 84 | 2026-11-29 | Open-source AI agent orchestration platform — self-hosted mi... |
-| [lara-zeus/spatie-translatable](https://github.com/lara-zeus/spatie-translatable) | 37 | 2026-11-29 | Lara Zeus Translatable is Filament support for Spatie's Lara... |
-| [cipi-sh/agent](https://github.com/cipi-sh/agent) | 8 | 2026-11-29 | Cipi Agent for Laravel applications |
-| [jeffersongoncalves/teamkitv5](https://github.com/jeffersongoncalves/teamkitv5) | 16 | 2026-11-29 | TeamKit starter kit built on Laravel 13.x and Filament 5.x w... |
-| [venturedrake/laravel-crm](https://github.com/venturedrake/laravel-crm) | 478 | 2026-11-29 | Open Source Laravel CRM Package |
-| [jooservices/laravel-repository](https://github.com/jooservices/laravel-repository) | 0 | 2026-11-29 | PHP 8.5+ Laravel repository package — trait-based CRUD, filt... |
-| [capell-app/capell](https://github.com/capell-app/capell) | 6 | 2026-11-29 | Extensible Laravel CMS built on Filament, with multi-site an... |
-| [teylabs/concierge](https://github.com/teylabs/concierge) | 0 | 2026-11-29 | A standard suite of essentials for every Laravel app you bui... |
+| [sinemacula/laravel-modules](https://github.com/sinemacula/laravel-modules) | 0 | 2026-11-30 | A lightweight, convention-driven modular architecture packag... |
+| [escapeboy/agent-fleet-o](https://github.com/escapeboy/agent-fleet-o) | 84 | 2026-11-30 | Open-source AI agent orchestration platform — self-hosted mi... |
+| [InterWorks/laravel-powerbi](https://github.com/InterWorks/laravel-powerbi) | 2 | 2026-11-30 | A comprehensive Laravel package for interacting with the Mic... |
+| [janczakb/media-studio](https://github.com/janczakb/media-studio) | 1 | 2026-11-30 | Self-hosted media library for Laravel and Filament. Organize... |
+| [njoguamos/laravel-pesapal](https://github.com/njoguamos/laravel-pesapal) | 8 | 2026-11-30 | Laravel Pesapal is a Laravel package designed to facilitate ... |
+| [pushery/visual-feedback-for-laravel](https://github.com/pushery/visual-feedback-for-laravel) | 7 | 2026-11-30 | Visual feedback for Laravel and Livewire with client-side sc... |
+| [wundii/data-mapper-laravel-package](https://github.com/wundii/data-mapper-laravel-package) | 1 | 2026-11-30 | A Laravel Package providing seamless integration for the wun... |
+| [Pharaonic/laravel-api-idempotency](https://github.com/Pharaonic/laravel-api-idempotency) | 0 | 2026-11-30 | Opt-in HTTP idempotency for Laravel APIs: Route::post(...)->... |
+| [ziming/laravel-myinfo-sg](https://github.com/ziming/laravel-myinfo-sg) | 16 | 2026-11-30 | PHP Laravel Singpass MyInfo (Singapore) Package / Library |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-11-30T06:46 | 1 | 1709 | 8447 |
 | 2026-11-30T00:47 | 4 | 1704 | 8446 |
 | 2026-11-29T18:26 | 7 | 1700 | 8442 |
 | 2026-11-29T12:28 | 5 | 1703 | 8435 |
@@ -95,7 +96,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | 2026-11-28T12:28 | 6 | 1709 | 8420 |
 | 2026-11-28T06:32 | 5 | 1710 | 8414 |
 | 2026-11-28T00:42 | 8 | 1706 | 8409 |
-| 2026-11-27T18:26 | 8 | 1704 | 8401 |
 
 ---
 

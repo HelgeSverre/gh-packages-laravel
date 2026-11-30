@@ -2,13 +2,17 @@
 
 Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
-**Total packages tracked:** 8442  
-**Last updated:** 2026-11-29T18:26:51.511Z
+**Total packages tracked:** 8446  
+**Last updated:** 2026-11-30T00:47:44.913Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [haztakki-yritys/auth](https://github.com/haztakki-yritys/auth) | 0 | Auth is a frontend agnostic authentication backend for Laravel. It includes sign... |
+| [elbanbydev/Tahseel](https://github.com/elbanbydev/Tahseel) | 0 | Tahseel (تحصيل) - a clean, framework-native Laravel package for Egyptian payment... |
+| [seemoonrise/laravel](https://github.com/seemoonrise/laravel) | 0 | The runtime package for Laravel apps deployed with Moonrise. |
+| [abdurrahamanbabu/laravel-bd-payment](https://github.com/abdurrahamanbabu/laravel-bd-payment) | 0 | Universal Laravel Payment Gateway Package for Bangladesh - bKash, Nagad, SSLComm... |
 | [lucassdoro/filament-sheetpilot](https://github.com/lucassdoro/filament-sheetpilot) | 0 | Excel and CSV import action for Filament 4 and 5, compatible with the eightynine... |
 | [rkpacasi24/agenda-eventos-mbos](https://github.com/rkpacasi24/agenda-eventos-mbos) | 0 | Sistema de gestión de eventos, inventario y préstamos para la MBOS · Laravel 10,... |
 | [mohamed-ali-akir/Triage-](https://github.com/mohamed-ali-akir/Triage-) | 0 | Helpdesk informatique en Laravel : tickets, tri et suggestions de réponse assist... |
@@ -25,10 +29,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | [bhamner/schema-fox](https://github.com/bhamner/schema-fox) | 1 | Schema-driven HTML form generation for Laravel Eloquent models. |
 | [bhamner/laravel-redis-streams](https://github.com/bhamner/laravel-redis-streams) | 1 | Eloquent- and queue-style API for Redis Streams consumer groups. |
 | [abdurrahamanbabu/index-now](https://github.com/abdurrahamanbabu/index-now) | 0 | A lightweight Laravel package for seamless IndexNow API integration, enabling au... |
-| [patricpoba/mnotify](https://github.com/patricpoba/mnotify) | 9 | This package enables sending of sms from your laravel application using mNotify.... |
-| [nishtman1366/laravel-insights](https://github.com/nishtman1366/laravel-insights) | 0 | A reusable Laravel analytics integration package for multiple websites and provi... |
-| [ayjed/SitePulse](https://github.com/ayjed/SitePulse) | 1 | Lightweight, self-hosted website uptime monitoring, TLS expiry tracking and inci... |
-| [capell-app/frontend-authoring](https://github.com/capell-app/frontend-authoring) | 0 | Admin-only in-page editing controls for Capell without leaking editor state into... |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -59,26 +59,26 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [rokde/laravel-pergament](https://github.com/rokde/laravel-pergament) | 3 | 2026-11-29 | A file-based CMS package for Laravel. Renders documentation,... |
-| [emoop/easyco](https://github.com/emoop/easyco) | 0 | 2026-11-29 | EasyCo is a modular Laravel commerce platform. Rather than o... |
+| [sinemacula/laravel-modules](https://github.com/sinemacula/laravel-modules) | 0 | 2026-11-30 | A lightweight, convention-driven modular architecture packag... |
+| [sinemacula/laravel-resource-exporter](https://github.com/sinemacula/laravel-resource-exporter) | 0 | 2026-11-30 | A Laravel package that provides flexible and extensible reso... |
+| [sinemacula/laravel-iam](https://github.com/sinemacula/laravel-iam) | 0 | 2026-11-30 | Identity and access management for Laravel: installs the aut... |
+| [abdullahrather/career-craft](https://github.com/abdullahrather/career-craft) | 0 | 2026-11-30 | AI-assisted job search platform: one career profile, tailore... |
+| [php-regex/regex-laravel](https://github.com/php-regex/regex-laravel) | 0 | 2026-11-30 | [READ-ONLY] Laravel integration for PHPRegex: the Regex serv... |
+| [Laravel-Lang/mona](https://github.com/Laravel-Lang/mona) | 0 | 2026-11-30 | Easily connect the necessary language packs to the applicati... |
+| [elbanbydev/Tahseel](https://github.com/elbanbydev/Tahseel) | 0 | 2026-11-30 | Tahseel (تحصيل) - a clean, framework-native Laravel package ... |
+| [tooinfinity/lingua](https://github.com/tooinfinity/lingua) | 0 | 2026-11-30 | A minimal Laravel localization package for Inertia.js and Re... |
+| [PhilippKuhlmann/dokuvault](https://github.com/PhilippKuhlmann/dokuvault) | 2 | 2026-11-30 | Open-source, self-hosted IT documentation for MSPs — servers... |
+| [roberteinsle/openwehr](https://github.com/roberteinsle/openwehr) | 1 | 2026-11-30 | Selbst gehostete Open-Source-Web-App für Freiwillige Feuerwe... |
+| [mrezdev/laravel-talkto](https://github.com/mrezdev/laravel-talkto) | 1 | 2026-11-30 | Secure Laravel service-to-service command transport with sig... |
+| [njoguamos/laravel-otp](https://github.com/njoguamos/laravel-otp) | 8 | 2026-11-30 | Laravel OTP is a Laravel package that enables developers to ... |
 | [escapeboy/agent-fleet-o](https://github.com/escapeboy/agent-fleet-o) | 84 | 2026-11-29 | Open-source AI agent orchestration platform — self-hosted mi... |
-| [mohamed-ali-akir/stagepilot](https://github.com/mohamed-ali-akir/stagepilot) | 1 | 2026-11-29 | Application Laravel qui automatise la recherche de stage : e... |
-| [abdullahrather/career-craft](https://github.com/abdullahrather/career-craft) | 0 | 2026-11-29 | AI-assisted job search platform: one career profile, tailore... |
-| [MarcelWeidum/filament-passkeys](https://github.com/MarcelWeidum/filament-passkeys) | 69 | 2026-11-29 | Use passkeys in your filament app |
-| [mirror-and-mountain/meros-framework](https://github.com/mirror-and-mountain/meros-framework) | 1 | 2026-11-29 | A developer-friendly package for creating advanced Wordpress... |
+| [lara-zeus/spatie-translatable](https://github.com/lara-zeus/spatie-translatable) | 37 | 2026-11-29 | Lara Zeus Translatable is Filament support for Spatie's Lara... |
+| [cipi-sh/agent](https://github.com/cipi-sh/agent) | 8 | 2026-11-29 | Cipi Agent for Laravel applications |
+| [jeffersongoncalves/teamkitv5](https://github.com/jeffersongoncalves/teamkitv5) | 16 | 2026-11-29 | TeamKit starter kit built on Laravel 13.x and Filament 5.x w... |
+| [venturedrake/laravel-crm](https://github.com/venturedrake/laravel-crm) | 478 | 2026-11-29 | Open Source Laravel CRM Package |
+| [jooservices/laravel-repository](https://github.com/jooservices/laravel-repository) | 0 | 2026-11-29 | PHP 8.5+ Laravel repository package — trait-based CRUD, filt... |
 | [capell-app/capell](https://github.com/capell-app/capell) | 6 | 2026-11-29 | Extensible Laravel CMS built on Filament, with multi-site an... |
-| [rkpacasi24/agenda-eventos-mbos](https://github.com/rkpacasi24/agenda-eventos-mbos) | 0 | 2026-11-29 | Sistema de gestión de eventos, inventario y préstamos para l... |
-| [jeffersongoncalves/evolutionkitv5](https://github.com/jeffersongoncalves/evolutionkitv5) | 5 | 2026-11-29 | EvolutionKit starter kit built on Laravel 13.x and Filament ... |
-| [GiorgiGrdzelidze/laravel-shopify-sdk](https://github.com/GiorgiGrdzelidze/laravel-shopify-sdk) | 2 | 2026-11-29 | Production-grade Laravel 12 package for Shopify Admin API in... |
-| [NyonCode/wire-boost](https://github.com/NyonCode/wire-boost) | 0 | 2026-11-29 | AI tooling for the Wire ecosystem – an MCP server, AI guidel... |
-| [NyonCode/wire-module-notifications](https://github.com/NyonCode/wire-module-notifications) | 0 | 2026-11-29 | Stored notifications for wire: the history behind the bell, ... |
-| [NyonCode/wire-sortable](https://github.com/NyonCode/wire-sortable) | 0 | 2026-11-29 | Drag & drop row reordering plugin for wire-table. — READ ONL... |
-| [NyonCode/wire-module-users](https://github.com/NyonCode/wire-module-users) | 0 | 2026-11-29 | User administration for wire: a ready-made module with its r... |
-| [NyonCode/wire-module-auth](https://github.com/NyonCode/wire-module-auth) | 0 | 2026-11-29 | The signed-out screens for wire: login, password reset, emai... |
-| [NyonCode/wire-core](https://github.com/NyonCode/wire-core) | 0 | 2026-11-29 | Shared foundation for the Wire ecosystem – traits, actions, ... |
-| [NyonCode/wire-table](https://github.com/NyonCode/wire-table) | 0 | 2026-11-29 | Enterprise-grade Livewire table system with inline editing, ... |
-| [NyonCode/wire-forms](https://github.com/NyonCode/wire-forms) | 0 | 2026-11-29 | Standalone form system for the Wire ecosystem – fields, vali... |
-| [NyonCode/wire-module-audit](https://github.com/NyonCode/wire-module-audit) | 0 | 2026-11-29 | Audit log administration for wire: the trail core already re... |
+| [teylabs/concierge](https://github.com/teylabs/concierge) | 0 | 2026-11-29 | A standard suite of essentials for every Laravel app you bui... |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-11-30T00:47 | 4 | 1704 | 8446 |
 | 2026-11-29T18:26 | 7 | 1700 | 8442 |
 | 2026-11-29T12:28 | 5 | 1703 | 8435 |
 | 2026-11-29T06:33 | 6 | 1703 | 8431 |
@@ -95,7 +96,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | 2026-11-28T06:32 | 5 | 1710 | 8414 |
 | 2026-11-28T00:42 | 8 | 1706 | 8409 |
 | 2026-11-27T18:26 | 8 | 1704 | 8401 |
-| 2026-11-27T12:30 | 4 | 1706 | 8393 |
 
 ---
 

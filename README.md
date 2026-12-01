@@ -2,13 +2,16 @@
 
 Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
-**Total packages tracked:** 8477  
-**Last updated:** 2026-12-01T12:40:35.786Z
+**Total packages tracked:** 8480  
+**Last updated:** 2026-12-01T18:35:52.896Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [waynehamadi/laravel-datacircle](https://github.com/waynehamadi/laravel-datacircle) | 0 | Find the best GTM APIs. A Laravel facade and artisan commands for Datacircle's p... |
+| [YusainiU/Laravel-Security-Auditor](https://github.com/YusainiU/Laravel-Security-Auditor) | 0 | Laravel package for automated vulnerability detection, security auditing, depend... |
+| [CX-engine/expert-statistics-sdk](https://github.com/CX-engine/expert-statistics-sdk) | 0 | Laravel package for expert statistics |
 | [shuriza/gudang-scan](https://github.com/shuriza/gudang-scan) | 0 | Aplikasi inventaris gudang berbasis barcode scanner — NativePHP Mobile + Laravel... |
 | [roberteinsle/FamilyTask](https://github.com/roberteinsle/FamilyTask) | 0 | FamilyTask – a simple, offline-friendly PWA for families to assign household tas... |
 | [saucebase-dev/announcements](https://github.com/saucebase-dev/announcements) | 1 | Laravel announcement banners for Saucebase: a site-wide bar at the top of every ... |
@@ -26,9 +29,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | [xSAMRATx/laravel-element-flow](https://github.com/xSAMRATx/laravel-element-flow) | 0 | Alt+click any button in your Laravel app and see its full flow: element, CSS, Ja... |
 | [emailreputationapi/reputation](https://github.com/emailreputationapi/reputation) | 0 | Laravel package for EmailReputationAPI |
 | [shipbytes/laravel-ui-kit](https://github.com/shipbytes/laravel-ui-kit) | 0 |  |
-| [jtargosz/laravel-action-otp](https://github.com/jtargosz/laravel-action-otp) | 11 | Action based one time codes for Laravel 13. Each code is linked to an action cla... |
-| [siberfx/laravel-log-bus](https://github.com/siberfx/laravel-log-bus) | 0 | Store every Laravel log record in a database (MongoDB, SQLite, Elasticsearch, Op... |
-| [Versioon/nova-menu-builder](https://github.com/Versioon/nova-menu-builder) | 242 | This Laravel Nova package allows you to create and manage menus and menu items. |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -59,26 +59,26 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [jeffersongoncalves/teamkitv4](https://github.com/jeffersongoncalves/teamkitv4) | 9 | 2026-12-01 | TeamKit starter kit built on Laravel 13.x and Filament 4.x w... |
-| [jeffersongoncalves/teamkit](https://github.com/jeffersongoncalves/teamkit) | 4 | 2026-12-01 | TeamKit starter kit built on Laravel 13.x and Filament 3.x w... |
-| [jeffersongoncalves/servicedeskkitv5](https://github.com/jeffersongoncalves/servicedeskkitv5) | 11 | 2026-12-01 | ServiceDesk starter kit built on Laravel 13.x and Filament 5... |
-| [jeffersongoncalves/servicedeskkitv4](https://github.com/jeffersongoncalves/servicedeskkitv4) | 5 | 2026-12-01 | ServiceDesk starter kit built on Laravel 13.x and Filament 4... |
-| [jeffersongoncalves/servicedeskkitv3](https://github.com/jeffersongoncalves/servicedeskkitv3) | 4 | 2026-12-01 | ServiceDesk starter kit built on Laravel 13.x and Filament 3... |
-| [secondnetwork/blade-tabler-icons](https://github.com/secondnetwork/blade-tabler-icons) | 41 | 2026-12-01 | A Blade icons package for the Tabler icons set. |
-| [jeffersongoncalves/pest-plugin-database-migrations](https://github.com/jeffersongoncalves/pest-plugin-database-migrations) | 2 | 2026-12-01 | Load a package's migrations in tests in the exact order decl... |
-| [stefanzweifel/sidecar-browsershot](https://github.com/stefanzweifel/sidecar-browsershot) | 236 | 2026-12-01 | A Sidecar function to run Browsershot on Lambda. |
-| [jeffersongoncalves/nativekitv5](https://github.com/jeffersongoncalves/nativekitv5) | 7 | 2026-12-01 | NativeKit starter kit built on Laravel 13.x, Filament 5.x an... |
-| [jeffersongoncalves/nativekitv4](https://github.com/jeffersongoncalves/nativekitv4) | 5 | 2026-12-01 | NativeKit starter kit built on Laravel 13.x, Filament 4.x an... |
-| [jeffersongoncalves/nativekit](https://github.com/jeffersongoncalves/nativekit) | 4 | 2026-12-01 | NativeKit starter kit built on Laravel 13.x, Filament 3.x an... |
-| [jeffersongoncalves/mobilekitv5](https://github.com/jeffersongoncalves/mobilekitv5) | 10 | 2026-12-01 | MobileKit starter kit built on Laravel 13.x, Filament 5.x an... |
-| [jeffersongoncalves/mobilekitv4](https://github.com/jeffersongoncalves/mobilekitv4) | 20 | 2026-12-01 | MobileKit starter kit built on Laravel 13.x, Filament 4.x an... |
-| [jeffersongoncalves/mobilekit](https://github.com/jeffersongoncalves/mobilekit) | 10 | 2026-12-01 | MobileKit starter kit built on Laravel 13.x, Filament 3.x an... |
-| [jeffersongoncalves/mfakitv5](https://github.com/jeffersongoncalves/mfakitv5) | 3 | 2026-12-01 | MFAKit starter kit built on Laravel 13.x and Filament 5.x wi... |
-| [jeffersongoncalves/mfakitv4](https://github.com/jeffersongoncalves/mfakitv4) | 10 | 2026-12-01 | MFAKit starter kit built on Laravel 13.x and Filament 4.x wi... |
-| [kitloom/nova-starter](https://github.com/kitloom/nova-starter) | 0 | 2026-12-01 | Laravel starter kit: kitloom with the Laravel Nova admin. Th... |
-| [jeffersongoncalves/livewire-logs](https://github.com/jeffersongoncalves/livewire-logs) | 1 | 2026-12-01 | Log the errors Livewire hides behind a 419 and add component... |
-| [jeffersongoncalves/livewire-horizon](https://github.com/jeffersongoncalves/livewire-horizon) | 1 | 2026-12-01 | Laravel Horizon's dashboard rewritten with Livewire and Flux... |
-| [jeffersongoncalves/laravel-zero-package-scaffold](https://github.com/jeffersongoncalves/laravel-zero-package-scaffold) | 1 | 2026-12-01 | Shared file templates and namespace-casing resolution for pa... |
+| [laranail/package-tools](https://github.com/laranail/package-tools) | 0 | 2026-12-01 | Runtime base library for building Laravel packages: fluent P... |
+| [sinemacula/laravel-iam](https://github.com/sinemacula/laravel-iam) | 0 | 2026-12-01 | Identity and access management for Laravel: installs the aut... |
+| [capell-app/widget-showcase](https://github.com/capell-app/widget-showcase) | 0 | 2026-12-01 | Dependency bundle that installs all ten Capell Foundation wi... |
+| [capell-app/widget-youtube](https://github.com/capell-app/widget-youtube) | 0 | 2026-12-01 | Privacy-gated YouTube embeds with local posters for Capell. |
+| [capell-app/widget-slideshow](https://github.com/capell-app/widget-slideshow) | 0 | 2026-12-01 | Accessible, theme-neutral slideshow widget for Capell. |
+| [capell-app/widget-location-map](https://github.com/capell-app/widget-location-map) | 0 | 2026-12-01 | Privacy-gated OpenStreetMap location widget for Capell. |
+| [capell-app/widget-live-poll](https://github.com/capell-app/widget-live-poll) | 0 | 2026-12-01 | Transactional privacy-conscious live poll widget for Capell. |
+| [capell-app/widget-hotspots](https://github.com/capell-app/widget-hotspots) | 0 | 2026-12-01 | Accessible image hotspots with ordered placement and secure ... |
+| [capell-app/widget-countdown](https://github.com/capell-app/widget-countdown) | 0 | 2026-12-01 | Timezone-aware countdown widget with UTC targets and accessi... |
+| [capell-app/widget-content-reveal](https://github.com/capell-app/widget-content-reveal) | 0 | 2026-12-01 | Secure nested content reveal widget for Capell. |
+| [capell-app/widget-before-after](https://github.com/capell-app/widget-before-after) | 0 | 2026-12-01 | Accessible, keyboard- and touch-friendly before-and-after im... |
+| [capell-app/widget-audio-playlist](https://github.com/capell-app/widget-audio-playlist) | 0 | 2026-12-01 | Accessible uploaded audio playlist widget for Capell. |
+| [Abdullah-Zaman/student-support-portal](https://github.com/Abdullah-Zaman/student-support-portal) | 0 | 2026-12-01 | Student support and grievance portal for the SE Department, ... |
+| [capell-app/frontend-authoring](https://github.com/capell-app/frontend-authoring) | 0 | 2026-12-01 | Admin-only in-page editing controls for Capell without leaki... |
+| [YusainiU/Laravel-Security-Auditor](https://github.com/YusainiU/Laravel-Security-Auditor) | 0 | 2026-12-01 | Laravel package for automated vulnerability detection, secur... |
+| [escapeboy/agent-fleet-o](https://github.com/escapeboy/agent-fleet-o) | 84 | 2026-12-01 | Open-source AI agent orchestration platform — self-hosted mi... |
+| [capell-app/widget-data-chart](https://github.com/capell-app/widget-data-chart) | 0 | 2026-12-01 | Accessible server-rendered data chart widget for Capell. |
+| [mohamed-ali-akir/jobpilot](https://github.com/mohamed-ali-akir/jobpilot) | 0 | 2026-12-01 | Application Laravel de gestion d'offres d'emploi : entrepris... |
+| [P2Flux/laravel](https://github.com/P2Flux/laravel) | 0 | 2026-12-01 | Laravel package for P2Flux: USDC payments and subscriptions ... |
+| [capell-app/layout-builder](https://github.com/capell-app/layout-builder) | 2 | 2026-12-01 | Visual Capell page composition with reusable widgets, named ... |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-01T18:35 | 3 | 1734 | 8480 |
 | 2026-12-01T12:40 | 11 | 1723 | 8477 |
 | 2026-12-01T06:47 | 5 | 1715 | 8466 |
 | 2026-12-01T01:00 | 5 | 1715 | 8461 |
@@ -95,7 +96,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | 2026-11-30T00:47 | 4 | 1704 | 8446 |
 | 2026-11-29T18:26 | 7 | 1700 | 8442 |
 | 2026-11-29T12:28 | 5 | 1703 | 8435 |
-| 2026-11-29T06:33 | 6 | 1703 | 8431 |
 
 ---
 

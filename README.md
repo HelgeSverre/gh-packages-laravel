@@ -2,13 +2,18 @@
 
 Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
-**Total packages tracked:** 8491  
-**Last updated:** 2026-12-02T00:56:23.481Z
+**Total packages tracked:** 8495  
+**Last updated:** 2026-12-02T06:45:47.301Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [creamgod45/CGWebFramework](https://github.com/creamgod45/CGWebFramework) | 1 |  |
+| [hojjatjh/telegram-miniapp-auth](https://github.com/hojjatjh/telegram-miniapp-auth) | 3 | Stateless Telegram Mini App auth for Laravel 10–13: verified initData guard, mid... |
+| [ArtisanPack-UI/ecommerce-kanban-inertia](https://github.com/ArtisanPack-UI/ecommerce-kanban-inertia) | 0 | Shared Inertia server layer for the ArtisanPack UI ecommerce kanban board — rout... |
+| [ravols/lara-logs-toolkit](https://github.com/ravols/lara-logs-toolkit) | 0 | A Laravel package that helps you track deployments and monitor log file growth b... |
+| [restu-lomboe/quarry-ui](https://github.com/restu-lomboe/quarry-ui) | 0 | Quarry: cut UI components out of the package and into your Laravel app. Blade, A... |
 | [apimediaru/filament-tgs](https://github.com/apimediaru/filament-tgs) | 0 | Reusable Filament content canvas with typed blocks, media, library, collections,... |
 | [anselmocossa/filament-reports](https://github.com/anselmocossa/filament-reports) | 0 | A report centre for Filament panels: report wizard, automatic data sources, PDF ... |
 | [apimediaru/laravel-thumbnails](https://github.com/apimediaru/laravel-thumbnails) | 0 | On-demand image thumbnails for Laravel. |
@@ -24,11 +29,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | [YusainiU/Laravel-Security-Auditor](https://github.com/YusainiU/Laravel-Security-Auditor) | 0 | Laravel package for automated vulnerability detection, security auditing, depend... |
 | [CX-engine/expert-statistics-sdk](https://github.com/CX-engine/expert-statistics-sdk) | 0 | Laravel package for expert statistics |
 | [shuriza/gudang-scan](https://github.com/shuriza/gudang-scan) | 0 | Aplikasi inventaris gudang berbasis barcode scanner — NativePHP Mobile + Laravel... |
-| [roberteinsle/FamilyTask](https://github.com/roberteinsle/FamilyTask) | 0 | FamilyTask – a simple, offline-friendly PWA for families to assign household tas... |
-| [saucebase-dev/announcements](https://github.com/saucebase-dev/announcements) | 1 | Laravel announcement banners for Saucebase: a site-wide bar at the top of every ... |
-| [saucebase-dev/auth](https://github.com/saucebase-dev/auth) | 2 | Laravel authentication module for Saucebase: login, registration, social login (... |
-| [saucebase-dev/billing](https://github.com/saucebase-dev/billing) | 2 | Laravel Stripe billing module for Saucebase: checkout, subscriptions, free trial... |
-| [saucebase-dev/roadmap](https://github.com/saucebase-dev/roadmap) | 1 | Laravel public roadmap and feature voting module for Saucebase: feature requests... |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -59,26 +59,26 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [AsteriaCreations/portico](https://github.com/AsteriaCreations/portico) | 2 | 2026-12-02 | Member check-in & membership management for clubs — concurre... |
-| [ichava/icon-sets-octicons](https://github.com/ichava/icon-sets-octicons) | 0 | 2026-12-02 | 716 GitHub Octicons for Laravel, served through the Ichava i... |
-| [ru5iru/api-mock-service](https://github.com/ru5iru/api-mock-service) | 0 | 2026-12-02 | Self-hosted API mocking with Laravel and Livewire. Import cU... |
-| [aporat/laravel-appstore-purchases](https://github.com/aporat/laravel-appstore-purchases) | 5 | 2026-12-02 | Laravel package for handling App Store (Apple, iTunes, Amazo... |
-| [tooinfinity/lingua](https://github.com/tooinfinity/lingua) | 0 | 2026-12-02 | A minimal Laravel localization package for Inertia.js and Re... |
-| [apimediaru/laravel-thumbnails](https://github.com/apimediaru/laravel-thumbnails) | 0 | 2026-12-02 | On-demand image thumbnails for Laravel. |
-| [Larsln/dinnertime](https://github.com/Larsln/dinnertime) | 0 | 2026-12-02 | Self-hosted recipes, meal plan and shopping list for one hou... |
 | [adamgreenwell/kitsune](https://github.com/adamgreenwell/kitsune) | 0 | 2026-12-02 | A multi-purpose content and application platform for Laravel... |
-| [hibira-io/filament](https://github.com/hibira-io/filament) | 0 | 2026-12-02 | Live notifications for Filament panels on Hibira (Pusher-com... |
-| [relaticle/flowforge](https://github.com/relaticle/flowforge) | 422 | 2026-12-02 | Laravel Kanban boards with intelligent pagination, drag-and-... |
-| [teylabs/mod](https://github.com/teylabs/mod) | 0 | 2026-12-02 | Lightweight toolkit for modular development in Laravel, for ... |
-| [liberusoftware/project-cms-laravel-filament](https://github.com/liberusoftware/project-cms-laravel-filament) | 125 | 2026-12-02 | CMS application written in Laravel 13 /  PHP 8.5 using Filam... |
-| [escapeboy/agent-fleet-o](https://github.com/escapeboy/agent-fleet-o) | 84 | 2026-12-02 | Open-source AI agent orchestration platform — self-hosted mi... |
-| [kefyusuf/surfacerelay](https://github.com/kefyusuf/surfacerelay) | 0 | 2026-12-02 | Protocol-neutral action contract and reference runtimes for ... |
-| [reachweb/statamic-resrv](https://github.com/reachweb/statamic-resrv) | 15 | 2026-12-01 | Resrv is a booking engine for Statamic. |
-| [rboschin/music-dir](https://github.com/rboschin/music-dir) | 0 | 2026-12-01 | Laravel package for creating an Alexa skill and play your mu... |
-| [ShieldCI/analyzers-core](https://github.com/ShieldCI/analyzers-core) | 1 | 2026-12-01 | ShieldCI Analyzers Core - Shared foundation for building sta... |
-| [ArtisanPack-UI/ecommerce-storefront-inertia](https://github.com/ArtisanPack-UI/ecommerce-storefront-inertia) | 0 | 2026-12-01 | Shared Inertia server layer for the ArtisanPack UI ecommerce... |
-| [gp247-official/core](https://github.com/gp247-official/core) | 4 | 2026-12-01 | [PACKAGE] Core of GP247, an open-source ecosystem on Laravel... |
-| [spectra-php/laravel-spectra](https://github.com/spectra-php/laravel-spectra) | 46 | 2026-12-01 | Observability for AI and LLM calls in Laravel. Automatically... |
+| [asignua/filament-chat](https://github.com/asignua/filament-chat) | 7 | 2026-12-02 | Team chat inside Filament 5 panels: direct messages and grou... |
+| [sinemacula/laravel-iam](https://github.com/sinemacula/laravel-iam) | 0 | 2026-12-02 | Identity and access management for Laravel: installs the aut... |
+| [Abdullah-Zaman/student-support-portal](https://github.com/Abdullah-Zaman/student-support-portal) | 0 | 2026-12-02 | Student support and grievance portal for the SE Department, ... |
+| [ShieldCI/analyzers-core](https://github.com/ShieldCI/analyzers-core) | 1 | 2026-12-02 | ShieldCI Analyzers Core - Shared foundation for building sta... |
+| [ru5iru/api-mock-service](https://github.com/ru5iru/api-mock-service) | 0 | 2026-12-02 | Self-hosted API mocking with Laravel and Livewire. Import cU... |
+| [tomaraoo/laravel-attachment](https://github.com/tomaraoo/laravel-attachment) | 0 | 2026-12-02 | Single source of truth transactional file attachment package... |
+| [tibor-src/xai-sdk-php](https://github.com/tibor-src/xai-sdk-php) | 0 | 2026-12-02 | PHP port of the official xAI TypeScript SDK, plus a Laravel ... |
+| [abdullahrather/career-craft](https://github.com/abdullahrather/career-craft) | 0 | 2026-12-02 | AI-assisted job search platform: one career profile, tailore... |
+| [tibor-src/a2a-laravel](https://github.com/tibor-src/a2a-laravel) | 4 | 2026-12-02 | Laravel package for the Agent2Agent (A2A) protocol with Lara... |
+| [Laravel-Lang/mona](https://github.com/Laravel-Lang/mona) | 0 | 2026-12-02 | Easily connect the necessary language packs to the applicati... |
+| [Accredifysg/SingPass-Login](https://github.com/Accredifysg/SingPass-Login) | 2 | 2026-12-02 | A Laravel Package for integrating Singpass Login, Myinfo, an... |
+| [Sknadim6297/delta-support-laravel](https://github.com/Sknadim6297/delta-support-laravel) | 0 | 2026-12-02 | A Laravel 12-based tours and travel management platform feat... |
+| [laranail/package-tools](https://github.com/laranail/package-tools) | 0 | 2026-12-02 | Runtime base library for building Laravel packages: fluent P... |
+| [AdilAzhariOmsan/laravel-idempotency](https://github.com/AdilAzhariOmsan/laravel-idempotency) | 3 | 2026-12-02 | Laravel 13 idempotency for APIs and queues. Replay stored HT... |
+| [roberteinsle/openwehr](https://github.com/roberteinsle/openwehr) | 1 | 2026-12-02 | Selbst gehostete Open-Source-Web-App für Freiwillige Feuerwe... |
+| [techenby/sunnyhome](https://github.com/techenby/sunnyhome) | 2 | 2026-12-02 |  |
+| [JaydeepGadhiya/laravel-guarddog](https://github.com/JaydeepGadhiya/laravel-guarddog) | 7 | 2026-12-02 | Laravel security scanner — detects SQL injection, missing au... |
+| [albertoarena/laravel-truss](https://github.com/albertoarena/laravel-truss) | 299 | 2026-12-02 | A live database structure viewer for Laravel that renders yo... |
+| [creamgod45/CGWebFramework](https://github.com/creamgod45/CGWebFramework) | 1 | 2026-12-02 |  |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-02T06:45 | 5 | 1740 | 8495 |
 | 2026-12-02T00:56 | 11 | 1731 | 8491 |
 | 2026-12-01T18:35 | 3 | 1734 | 8480 |
 | 2026-12-01T12:40 | 11 | 1723 | 8477 |
@@ -95,7 +96,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | 2026-11-30T12:31 | 3 | 1708 | 8450 |
 | 2026-11-30T06:46 | 1 | 1709 | 8447 |
 | 2026-11-30T00:47 | 4 | 1704 | 8446 |
-| 2026-11-29T18:26 | 7 | 1700 | 8442 |
 
 ---
 

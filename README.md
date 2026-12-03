@@ -2,13 +2,17 @@
 
 Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
-**Total packages tracked:** 8518  
-**Last updated:** 2026-12-03T00:59:03.840Z
+**Total packages tracked:** 8522  
+**Last updated:** 2026-12-03T06:47:33.827Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [Mu7ic/laravel-russian-requisites](https://github.com/Mu7ic/laravel-russian-requisites) | 0 | Laravel validation rules for Russian requisites: INN, OGRN, OGRNIP, KPP, SNILS, ... |
+| [open-southeners/laravel-filemanager](https://github.com/open-southeners/laravel-filemanager) | 0 | Simple file manager for Laravel (only backend). Works with raw files (models), S... |
+| [open-southeners/larabetter](https://github.com/open-southeners/larabetter) | 0 | A toolset that improves Laravel's stuff |
+| [Santiago1801/time-clock](https://github.com/Santiago1801/time-clock) | 0 | Reusable anti-fraud employee time clock package for Laravel |
 | [anselmocossa/filament-account](https://github.com/anselmocossa/filament-account) | 0 | A complete account area for Filament panels: profile, security with devices and ... |
 | [waynehamadi/filament-datacircle](https://github.com/waynehamadi/filament-datacircle) | 0 | Find the best GTM APIs. A Filament plugin: a dashboard widget and pages with eac... |
 | [nervurejs/laravel](https://github.com/nervurejs/laravel) | 0 | nervure for Laravel: animated SVG charts, maps and dashboards in Blade and Livew... |
@@ -25,10 +29,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | [Shakeelkhan8/php-upgrade-check](https://github.com/Shakeelkhan8/php-upgrade-check) | 0 | Find what breaks when a PHP/Laravel app moves off PHP 8.2: blocking packages, co... |
 | [bijaysah1/nepal-administrative-divisions](https://github.com/bijaysah1/nepal-administrative-divisions) | 0 | Complete Nepal administrative divisios package for laravel |
 | [itstructure/laravel-detail-view](https://github.com/itstructure/laravel-detail-view) | 1 | Laravel detail view package: show one Eloquent model, array or object as a "attr... |
-| [SEngsam/inventory-management](https://github.com/SEngsam/inventory-management) | 0 | Inventory and sales management system built with Laravel and Livewire: stock led... |
-| [niktomo/kura](https://github.com/niktomo/kura) | 0 | QueryBuilder-compatible APCu cache layer for Laravel reference data |
-| [ActivitySmithHQ/activitysmith-laravel](https://github.com/ActivitySmithHQ/activitysmith-laravel) | 1 | Laravel notification channels for ActivitySmith: Push Notifications and Live Act... |
-| [niktomo/konayuki](https://github.com/niktomo/konayuki) | 0 | High-throughput 63-bit Snowflake ID generator for PHP and Laravel, backed by APC... |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -59,26 +59,26 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [joseftraxler/laravel-money](https://github.com/joseftraxler/laravel-money) | 0 | 2026-12-03 | Exact money values for Laravel – Eloquent casts, bcmath arit... |
-| [folkloreinc/laravel-panneau](https://github.com/folkloreinc/laravel-panneau) | 2 | 2026-12-03 | Laravel package to create administration dashboards |
-| [capell-app/capell](https://github.com/capell-app/capell) | 6 | 2026-12-03 | Extensible Laravel CMS built on Filament, with multi-site an... |
-| [skillLeo/summit-uae](https://github.com/skillLeo/summit-uae) | 0 | 2026-12-03 | Trilingual (English, Arabic RTL, Russian) website for Summit... |
-| [Kisame76/filament-advanced-rich-editor](https://github.com/Kisame76/filament-advanced-rich-editor) | 12 | 2026-12-03 | A drop-in Filament v5 RichEditor with a configurable toolbar... |
-| [sinemacula/laravel-iam](https://github.com/sinemacula/laravel-iam) | 0 | 2026-12-03 | Identity and access management for Laravel: installs the aut... |
-| [folkloreinc/laravel-mediatheque](https://github.com/folkloreinc/laravel-mediatheque) | 2 | 2026-12-03 | Package to manage medias within Laravel |
-| [ArtisanPack-UI/ecommerce-kanban-inertia](https://github.com/ArtisanPack-UI/ecommerce-kanban-inertia) | 0 | 2026-12-03 | Shared Inertia server layer for the ArtisanPack UI ecommerce... |
+| [Pharaonic/laravel-messages](https://github.com/Pharaonic/laravel-messages) | 5 | 2026-12-03 | Store Laravel contact form messages from guests or signed-in... |
+| [Pharaonic/laravel-api-idempotency](https://github.com/Pharaonic/laravel-api-idempotency) | 0 | 2026-12-03 | Opt-in HTTP idempotency for Laravel APIs: Route::post(...)->... |
+| [Pharaonic/laravel-has-files](https://github.com/Pharaonic/laravel-has-files) | 10 | 2026-12-03 | Attach images, videos, audio, documents and other files to E... |
+| [Mu7ic/laravel-russian-requisites](https://github.com/Mu7ic/laravel-russian-requisites) | 0 | 2026-12-03 | Laravel validation rules for Russian requisites: INN, OGRN, ... |
+| [filagora/filagora-forums](https://github.com/filagora/filagora-forums) | 0 | 2026-12-03 | Filagora forums: forum groups, forums, threads and posts, vi... |
+| [nvdigitalsolutions/nvoos-laravel-adapter](https://github.com/nvdigitalsolutions/nvoos-laravel-adapter) | 1 | 2026-12-03 | Concrete implementations of the 9 domain interfaces from nvo... |
+| [internetdata/sdk-php-laravel](https://github.com/internetdata/sdk-php-laravel) | 0 | 2026-12-03 | Official Laravel middleware for the InternetData API. Attach... |
+| [foxws/laravel-shaka](https://github.com/foxws/laravel-shaka) | 2 | 2026-12-03 | A Laravel integration for Google's Shaka Packager, enabling ... |
+| [Pharaonic/laravel-api-versioning](https://github.com/Pharaonic/laravel-api-versioning) | 1 | 2026-12-03 | Laravel-native API versioning: version groups and constraint... |
+| [xdelirio/nukevideo](https://github.com/xdelirio/nukevideo) | 0 | 2026-12-03 | Open-source, self-hosted video processing & delivery engine ... |
+| [relaticle/custom-fields](https://github.com/relaticle/custom-fields) | 168 | 2026-12-03 | Filament plugin that allows to add dynamic, user-defined for... |
+| [Pharaonic/laravel-api-response](https://github.com/Pharaonic/laravel-api-response) | 0 | 2026-12-03 | Consistent Laravel API responses: Response::success() and Re... |
+| [Pharaonic/laravel-architecture](https://github.com/Pharaonic/laravel-architecture) | 0 | 2026-12-03 | Lightweight architecture for Laravel apps: Action, Task, Ser... |
+| [mwguerra/web-terminal-stream](https://github.com/mwguerra/web-terminal-stream) | 3 | 2026-12-03 | A Stream-mode web terminal for Filament/Laravel: full intera... |
 | [jonytonet/ptah](https://github.com/jonytonet/ptah) | 2 | 2026-12-03 | Ptah — Laravel package that forges complete module structure... |
-| [Ruvelo/laravel-wiki](https://github.com/Ruvelo/laravel-wiki) | 0 | 2026-12-03 | A drop-in wiki for Laravel: Markdown pages, [[wiki links]], ... |
-| [Ruvelo/laravel-comments](https://github.com/Ruvelo/laravel-comments) | 1 | 2026-12-03 | Free, polished comments for any Eloquent model: threads, rea... |
-| [escapeboy/agent-fleet-o](https://github.com/escapeboy/agent-fleet-o) | 84 | 2026-12-03 | Open-source AI agent orchestration platform — self-hosted mi... |
-| [Ruvelo/laravel-feedback](https://github.com/Ruvelo/laravel-feedback) | 1 | 2026-12-02 | A feedback board, public roadmap and changelog for your Lara... |
-| [Ruvelo/laravel-help-center](https://github.com/Ruvelo/laravel-help-center) | 0 | 2026-12-02 | A public help centre for your Laravel app: searchable articl... |
-| [Ruvelo/laravel-inbox](https://github.com/Ruvelo/laravel-inbox) | 0 | 2026-12-02 | The notification inbox Laravel never shipped: a bell, an inb... |
-| [Ruvelo/laravel-device](https://github.com/Ruvelo/laravel-device) | 1 | 2026-12-02 | Detect devices, browsers, systems and bots (including AI cra... |
-| [Grazulex/laravel-tddraft](https://github.com/Grazulex/laravel-tddraft) | 3 | 2026-12-02 | 🧪 Write, track, and promote exploratory TDD scenarios in La... |
-| [Grazulex/laravel-turbomaker](https://github.com/Grazulex/laravel-turbomaker) | 64 | 2026-12-02 | ⚡ Laravel TurboMaker is a productivity-focused package desig... |
-| [Grazulex/laravel-modelschema](https://github.com/Grazulex/laravel-modelschema) | 8 | 2026-12-02 | 📐 Laravel ModelSchema is a foundational package for definin... |
-| [waynehamadi/filament-datacircle](https://github.com/waynehamadi/filament-datacircle) | 0 | 2026-12-02 | Find the best GTM APIs. A Filament plugin: a dashboard widge... |
+| [zingimmick/package-skeleton-laravel](https://github.com/zingimmick/package-skeleton-laravel) | 6 | 2026-12-03 | A skeleton repository for Laravel Packages |
+| [sinemacula/laravel-iam](https://github.com/sinemacula/laravel-iam) | 0 | 2026-12-03 | Identity and access management for Laravel: installs the aut... |
+| [gammamatrix/playground-auth](https://github.com/gammamatrix/playground-auth) | 0 | 2026-12-03 | The Playground authentication and authorization package for ... |
+| [adamgreenwell/kitsune](https://github.com/adamgreenwell/kitsune) | 0 | 2026-12-03 | A multi-purpose content and application platform for Laravel... |
+| [capell-app/capell](https://github.com/capell-app/capell) | 6 | 2026-12-03 | Extensible Laravel CMS built on Filament, with multi-site an... |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-03T06:47 | 4 | 1746 | 8522 |
 | 2026-12-03T00:59 | 8 | 1736 | 8518 |
 | 2026-12-02T18:38 | 8 | 1735 | 8511 |
 | 2026-12-02T12:40 | 8 | 1737 | 8503 |
@@ -95,7 +96,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | 2026-12-01T12:40 | 11 | 1723 | 8477 |
 | 2026-12-01T06:47 | 5 | 1715 | 8466 |
 | 2026-12-01T01:00 | 5 | 1715 | 8461 |
-| 2026-11-30T18:29 | 7 | 1707 | 8456 |
 
 ---
 

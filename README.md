@@ -2,13 +2,19 @@
 
 Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
-**Total packages tracked:** 8522  
-**Last updated:** 2026-12-03T06:47:33.827Z
+**Total packages tracked:** 8528  
+**Last updated:** 2026-12-03T12:40:45.869Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [jeffreyvr/dropblockeditor](https://github.com/jeffreyvr/dropblockeditor) | 123 | A nice block based editor made with Laravel Livewire. |
+| [DhavalDoriya/call-force-ai](https://github.com/DhavalDoriya/call-force-ai) | 0 | A Laravel + React/TypeScript super-admin panel for managing organizations, AI vo... |
+| [abdallahelhasany/production-readiness-kit](https://github.com/abdallahelhasany/production-readiness-kit) | 0 | Installable Laravel package: production readiness checks and score, /health endp... |
+| [nexence-labs/forehall-laravel](https://github.com/nexence-labs/forehall-laravel) | 0 | Read-only mirror of packages/laravel in nexence-labs/forehall. Issues and PRs go... |
+| [m-umer-farooq/laravel-firewall](https://github.com/m-umer-farooq/laravel-firewall) | 1 | A web application firewall (WAF) for Laravel 10, 11, 12 and 13. It comes as an i... |
+| [flooris/dpd-shipper-laravel](https://github.com/flooris/dpd-shipper-laravel) | 0 | Laravel package for connecting to DPD Shipper API. |
 | [Mu7ic/laravel-russian-requisites](https://github.com/Mu7ic/laravel-russian-requisites) | 0 | Laravel validation rules for Russian requisites: INN, OGRN, OGRNIP, KPP, SNILS, ... |
 | [open-southeners/laravel-filemanager](https://github.com/open-southeners/laravel-filemanager) | 0 | Simple file manager for Laravel (only backend). Works with raw files (models), S... |
 | [open-southeners/larabetter](https://github.com/open-southeners/larabetter) | 0 | A toolset that improves Laravel's stuff |
@@ -23,12 +29,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | [clevyr/laravel-behat-dusk](https://github.com/clevyr/laravel-behat-dusk) | 1 | Simple package that integrates Behat with Laravel and Laravel Dusk. |
 | [gusfing/youtube-automation](https://github.com/gusfing/youtube-automation) | 0 | ReplyDrop — Multi-tenant YouTube creator SaaS that monitors video comments and r... |
 | [apimediaru/laravel-profanity](https://github.com/apimediaru/laravel-profanity) | 0 | Laravel integration for the apimediaru/profanity filter: config dictionaries, da... |
-| [pushery/frontline-api-for-laravel](https://github.com/pushery/frontline-api-for-laravel) | 2 | Puts a Laravel API behind the Frontline API gateway: publishes its routes, tiers... |
-| [mischasigtermans/laravel-toon](https://github.com/mischasigtermans/laravel-toon) | 149 | Laravel TOON: send data to LLMs and MCP clients in about half the tokens of JSON... |
-| [itstructure/laravel-multilingual-tools](https://github.com/itstructure/laravel-multilingual-tools) | 1 | Multilingual content for Laravel: each entity gets its own translations table, l... |
-| [Shakeelkhan8/php-upgrade-check](https://github.com/Shakeelkhan8/php-upgrade-check) | 0 | Find what breaks when a PHP/Laravel app moves off PHP 8.2: blocking packages, co... |
-| [bijaysah1/nepal-administrative-divisions](https://github.com/bijaysah1/nepal-administrative-divisions) | 0 | Complete Nepal administrative divisios package for laravel |
-| [itstructure/laravel-detail-view](https://github.com/itstructure/laravel-detail-view) | 1 | Laravel detail view package: show one Eloquent model, array or object as a "attr... |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -49,9 +49,9 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | [mokhosh/filament-kanban](https://github.com/mokhosh/filament-kanban) | 465 | Add kanban boards to your Filament pages |
 | [jeremykenedy/laravel-users](https://github.com/jeremykenedy/laravel-users) | 456 | Laravel user management with Bootstrap 4 and 5, roles and permissions, account s... |
 | [chinleung/laravel-multilingual-routes](https://github.com/chinleung/laravel-multilingual-routes) | 448 | A package to handle multilingual routes in your Laravel application. |
-| [mehdi-fathi/eloquent-filter](https://github.com/mehdi-fathi/eloquent-filter) | 448 | Eloquent Filter is a package for filter data of models by the query strings. Eas... |
 | [clickbar/laravel-magellan](https://github.com/clickbar/laravel-magellan) | 446 | A modern PostGIS toolbox for Laravel |
 | [conedevelopment/bazar](https://github.com/conedevelopment/bazar) | 444 | Bazar is an e-commerce package for Laravel applications. |
+| [mehdi-fathi/eloquent-filter](https://github.com/mehdi-fathi/eloquent-filter) | 444 | Eloquent Filter is a package for filter data of models by the query strings. Eas... |
 | [Zakarialabib/myStockMaster](https://github.com/Zakarialabib/myStockMaster) | 442 | Your All-in-One Inventory and ERP Management with Laravel TALLSTACK |
 | [awcodes/filament-curator](https://github.com/awcodes/filament-curator) | 440 | A media picker plugin for Filament Panels. |
 
@@ -59,26 +59,26 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [Pharaonic/laravel-messages](https://github.com/Pharaonic/laravel-messages) | 5 | 2026-12-03 | Store Laravel contact form messages from guests or signed-in... |
-| [Pharaonic/laravel-api-idempotency](https://github.com/Pharaonic/laravel-api-idempotency) | 0 | 2026-12-03 | Opt-in HTTP idempotency for Laravel APIs: Route::post(...)->... |
-| [Pharaonic/laravel-has-files](https://github.com/Pharaonic/laravel-has-files) | 10 | 2026-12-03 | Attach images, videos, audio, documents and other files to E... |
-| [Mu7ic/laravel-russian-requisites](https://github.com/Mu7ic/laravel-russian-requisites) | 0 | 2026-12-03 | Laravel validation rules for Russian requisites: INN, OGRN, ... |
-| [filagora/filagora-forums](https://github.com/filagora/filagora-forums) | 0 | 2026-12-03 | Filagora forums: forum groups, forums, threads and posts, vi... |
-| [nvdigitalsolutions/nvoos-laravel-adapter](https://github.com/nvdigitalsolutions/nvoos-laravel-adapter) | 1 | 2026-12-03 | Concrete implementations of the 9 domain interfaces from nvo... |
-| [internetdata/sdk-php-laravel](https://github.com/internetdata/sdk-php-laravel) | 0 | 2026-12-03 | Official Laravel middleware for the InternetData API. Attach... |
-| [foxws/laravel-shaka](https://github.com/foxws/laravel-shaka) | 2 | 2026-12-03 | A Laravel integration for Google's Shaka Packager, enabling ... |
-| [Pharaonic/laravel-api-versioning](https://github.com/Pharaonic/laravel-api-versioning) | 1 | 2026-12-03 | Laravel-native API versioning: version groups and constraint... |
-| [xdelirio/nukevideo](https://github.com/xdelirio/nukevideo) | 0 | 2026-12-03 | Open-source, self-hosted video processing & delivery engine ... |
-| [relaticle/custom-fields](https://github.com/relaticle/custom-fields) | 168 | 2026-12-03 | Filament plugin that allows to add dynamic, user-defined for... |
-| [Pharaonic/laravel-api-response](https://github.com/Pharaonic/laravel-api-response) | 0 | 2026-12-03 | Consistent Laravel API responses: Response::success() and Re... |
-| [Pharaonic/laravel-architecture](https://github.com/Pharaonic/laravel-architecture) | 0 | 2026-12-03 | Lightweight architecture for Laravel apps: Action, Task, Ser... |
-| [mwguerra/web-terminal-stream](https://github.com/mwguerra/web-terminal-stream) | 3 | 2026-12-03 | A Stream-mode web terminal for Filament/Laravel: full intera... |
-| [jonytonet/ptah](https://github.com/jonytonet/ptah) | 2 | 2026-12-03 | Ptah — Laravel package that forges complete module structure... |
-| [zingimmick/package-skeleton-laravel](https://github.com/zingimmick/package-skeleton-laravel) | 6 | 2026-12-03 | A skeleton repository for Laravel Packages |
-| [sinemacula/laravel-iam](https://github.com/sinemacula/laravel-iam) | 0 | 2026-12-03 | Identity and access management for Laravel: installs the aut... |
-| [gammamatrix/playground-auth](https://github.com/gammamatrix/playground-auth) | 0 | 2026-12-03 | The Playground authentication and authorization package for ... |
-| [adamgreenwell/kitsune](https://github.com/adamgreenwell/kitsune) | 0 | 2026-12-03 | A multi-purpose content and application platform for Laravel... |
+| [NETipar/simplepay](https://github.com/NETipar/simplepay) | 3 | 2026-12-03 | Modern Laravel package for SimplePay online payments — start... |
+| [risetechapps/monitoring-for-laravel](https://github.com/risetechapps/monitoring-for-laravel) | 0 | 2026-12-03 | Package Laravel Monitorin and Logs |
+| [escapeboy/agent-fleet-o](https://github.com/escapeboy/agent-fleet-o) | 84 | 2026-12-03 | Open-source AI agent orchestration platform — self-hosted mi... |
+| [DhavalDoriya/call-force-ai](https://github.com/DhavalDoriya/call-force-ai) | 0 | 2026-12-03 | A Laravel + React/TypeScript super-admin panel for managing ... |
+| [BabelQueue/laravel](https://github.com/BabelQueue/laravel) | 2 | 2026-12-03 | Drop-in Laravel queue driver for BabelQueue — dispatch polyg... |
+| [apimediaru/filament-documentation](https://github.com/apimediaru/filament-documentation) | 0 | 2026-12-03 | Markdown customer guides from installed packages in Filament |
+| [apimediaru/filament-tgs](https://github.com/apimediaru/filament-tgs) | 0 | 2026-12-03 | Reusable Filament content canvas with typed blocks, media, l... |
 | [capell-app/capell](https://github.com/capell-app/capell) | 6 | 2026-12-03 | Extensible Laravel CMS built on Filament, with multi-site an... |
+| [adamgreenwell/kitsune](https://github.com/adamgreenwell/kitsune) | 0 | 2026-12-03 | A multi-purpose content and application platform for Laravel... |
+| [NETipar/szamlazzhu](https://github.com/NETipar/szamlazzhu) | 1 | 2026-12-03 | Modern Laravel package for the szamlazz.hu Hungarian invoici... |
+| [Pharaonic/laravel-uploader](https://github.com/Pharaonic/laravel-uploader) | 4 | 2026-12-03 | Upload files to any Laravel disk with hashed names, image th... |
+| [Pharaonic/laravel-sluggable](https://github.com/Pharaonic/laravel-sluggable) | 8 | 2026-12-03 | Automatic and customizable slug generation for Laravel Eloqu... |
+| [mohamed-ali-akir/stagepilot](https://github.com/mohamed-ali-akir/stagepilot) | 1 | 2026-12-03 | Application Laravel qui automatise la recherche de stage : e... |
+| [meshu-dev/devjobs](https://github.com/meshu-dev/devjobs) | 0 | 2026-12-03 | Imports and displays developer jobs |
+| [Grazulex/laravel-turbomaker](https://github.com/Grazulex/laravel-turbomaker) | 64 | 2026-12-03 | ⚡ Laravel TurboMaker is a productivity-focused package desig... |
+| [Grazulex/laravel-configrypt](https://github.com/Grazulex/laravel-configrypt) | 6 | 2026-12-03 | 🔏 Laravel Configrypt lets you encrypt secrets directly in y... |
+| [4lbert4rgolo/alpdesk](https://github.com/4lbert4rgolo/alpdesk) | 0 | 2026-12-03 | Portal interno de suporte de TI: chamados com prioridade e a... |
+| [Grazulex/laravel-chronotrace](https://github.com/Grazulex/laravel-chronotrace) | 134 | 2026-12-03 | 🎥 Record and replay Laravel requests deterministically and ... |
+| [Grazulex/laravel-tddraft](https://github.com/Grazulex/laravel-tddraft) | 3 | 2026-12-03 | 🧪 Write, track, and promote exploratory TDD scenarios in La... |
+| [apimediaru/filament-profanity](https://github.com/apimediaru/filament-profanity) | 0 | 2026-12-03 | Filament 5 plugin for managing apimediaru/laravel-profanity ... |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-03T12:40 | 6 | 1750 | 8528 |
 | 2026-12-03T06:47 | 4 | 1746 | 8522 |
 | 2026-12-03T00:59 | 8 | 1736 | 8518 |
 | 2026-12-02T18:38 | 8 | 1735 | 8511 |
@@ -95,7 +96,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | 2026-12-01T18:35 | 3 | 1734 | 8480 |
 | 2026-12-01T12:40 | 11 | 1723 | 8477 |
 | 2026-12-01T06:47 | 5 | 1715 | 8466 |
-| 2026-12-01T01:00 | 5 | 1715 | 8461 |
 
 ---
 

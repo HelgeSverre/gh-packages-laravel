@@ -2539,5 +2539,31 @@
     "discovered_at": "2026-02-19T00:44:48.867Z",
     "archived_at": "2026-12-02T06:45:47.250Z",
     "archive_reason": "Stale: not seen in search results and last pushed 365 days ago"
+  },
+  "fintrackhq/fintrack": {
+    "name": "FinTrackhq/FinTrack",
+    "url": "https://github.com/FinTrackhq/FinTrack",
+    "description": "FinTrack - is an accounting web application similar to SAP/1C",
+    "stars": 30,
+    "forks": 0,
+    "topics": [
+      "1c",
+      "accounting",
+      "chart",
+      "filamentphp",
+      "fintrack",
+      "laravel",
+      "livewire",
+      "php",
+      "sap"
+    ],
+    "language": "PHP",
+    "license": "MIT",
+    "created_at": "2024-01-14T11:06:15Z",
+    "updated_at": "2025-12-02T19:35:14Z",
+    "pushed_at": "2025-12-02T19:35:15Z",
+    "discovered_at": "2026-02-19T00:44:48.867Z",
+    "archived_at": "2026-12-03T00:59:03.792Z",
+    "archive_reason": "Stale: not seen in search results and last pushed 365 days ago"
   }
 }

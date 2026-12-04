@@ -2,13 +2,15 @@
 
 Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
-**Total packages tracked:** 8562  
-**Last updated:** 2026-12-04T01:13:25.429Z
+**Total packages tracked:** 8564  
+**Last updated:** 2026-12-04T06:35:12.349Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [tnahimana/ai-trading-bot](https://github.com/tnahimana/ai-trading-bot) | 0 | Nexus AI Trader — Full-stack AI-assisted Binance Spot trading platform built wit... |
+| [akaunting/laravel-version](https://github.com/akaunting/laravel-version) | 38 | Version management package for Laravel |
 | [kokjunfoong/olympiadHost](https://github.com/kokjunfoong/olympiadHost) | 0 | Web platform for running an international science olympiad: translation, voting,... |
 | [acocorp/aco.personal](https://github.com/acocorp/aco.personal) | 0 | Gestão de alunos e treinos para personal trainers: agenda, fases de treino, regi... |
 | [amjadiqbal/laravel-commission-plans](https://github.com/amjadiqbal/laravel-commission-plans) | 0 | Open, tested Laravel commission-plan engine for legitimate direct-selling compan... |
@@ -27,8 +29,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | [LaveroAdmin/activity-log](https://github.com/LaveroAdmin/activity-log) | 0 | Track model changes and user activity with a visual audit trail powered by Spati... |
 | [LaveroAdmin/tiptap](https://github.com/LaveroAdmin/tiptap) | 0 | Integrate the TipTap rich-text editor into LaveroAdmin Model-Form fields. |
 | [LaveroAdmin/translations](https://github.com/LaveroAdmin/translations) | 0 | Manage Laravel PHP and JSON translation files through a web-based localization i... |
-| [LaveroAdmin/notifications](https://github.com/LaveroAdmin/notifications) | 0 | Configure Telegram, email, and webhook notifications for application and system ... |
-| [LaveroAdmin/mail-log](https://github.com/LaveroAdmin/mail-log) | 0 | Log and preview outgoing Laravel emails with automatic redaction of sensitive in... |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -59,26 +59,26 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [kokjunfoong/olympiadHost](https://github.com/kokjunfoong/olympiadHost) | 0 | 2026-12-04 | Web platform for running an international science olympiad: ... |
-| [tooinfinity/lingua](https://github.com/tooinfinity/lingua) | 0 | 2026-12-04 | A minimal Laravel localization package for Inertia.js and Re... |
-| [Daworks/simple-n-easy-notification-service](https://github.com/Daworks/simple-n-easy-notification-service) | 0 | 2026-12-04 | Laravel package for Ncloud Simple & Easy Notification Servic... |
-| [MarkColeMukisa/nevela-laravel](https://github.com/MarkColeMukisa/nevela-laravel) | 1 | 2026-12-04 | Nevela for Laravel. Read-only copy of packages/laravel from ... |
-| [Larsln/dinnertime](https://github.com/Larsln/dinnertime) | 0 | 2026-12-04 | Self-hosted recipes, meal plan and shopping list for one hou... |
-| [xdelirio/nukevideo](https://github.com/xdelirio/nukevideo) | 0 | 2026-12-04 | Open-source, self-hosted video processing & delivery engine ... |
-| [coinpay-finance/laravel-integration-package](https://github.com/coinpay-finance/laravel-integration-package) | 0 | 2026-12-04 |  |
-| [abdullahrather/career-craft](https://github.com/abdullahrather/career-craft) | 0 | 2026-12-04 | AI-assisted job search platform: one career profile, tailore... |
+| [ShieldCI/laravel](https://github.com/ShieldCI/laravel) | 5 | 2026-12-04 | Automated code analysis for Laravel applications with 73 ope... |
+| [internetdata/sdk-php-laravel](https://github.com/internetdata/sdk-php-laravel) | 0 | 2026-12-04 | Official Laravel middleware for the InternetData API. Attach... |
+| [Pharaonic/laravel-sluggable](https://github.com/Pharaonic/laravel-sluggable) | 8 | 2026-12-04 | Automatic and customizable slug generation for Laravel Eloqu... |
+| [Sknadim6297/delta-support-laravel](https://github.com/Sknadim6297/delta-support-laravel) | 0 | 2026-12-04 | A Laravel 12-based tours and travel management platform feat... |
+| [php-regex/regex-laravel](https://github.com/php-regex/regex-laravel) | 0 | 2026-12-04 | [READ-ONLY] Laravel integration for PHPRegex: the Regex serv... |
+| [Pharaonic/laravel-modulator](https://github.com/Pharaonic/laravel-modulator) | 8 | 2026-12-04 | Laravel-native modules: convention-based discovery, nested s... |
+| [Pharaonic/laravel-translatable](https://github.com/Pharaonic/laravel-translatable) | 5 | 2026-12-04 | Translated fields for Laravel Eloquent models in three stora... |
+| [lornequinn/blog](https://github.com/lornequinn/blog) | 0 | 2026-12-04 | Modular blog package suite for Laravel. |
 | [joseftraxler/laravel-money](https://github.com/joseftraxler/laravel-money) | 0 | 2026-12-04 | Exact money values for Laravel – Eloquent casts, bcmath arit... |
-| [damms005/laravel-flutterwave](https://github.com/damms005/laravel-flutterwave) | 3 | 2026-12-04 | A Laravel package that makes it easy to use Flutterwave APIs |
-| [olgunozoktas/laravel-security-check](https://github.com/olgunozoktas/laravel-security-check) | 0 | 2026-12-04 | 100 zero-AI static & runtime security checks for Laravel, PH... |
+| [openric/service](https://github.com/openric/service) | 0 | 2026-12-04 | Standalone OpenRiC API service: Laravel 12, extracted from H... |
+| [ru5iru/api-mock-service](https://github.com/ru5iru/api-mock-service) | 0 | 2026-12-04 | Self-hosted API mocking with Laravel and Livewire. Import cU... |
 | [adamgreenwell/kitsune](https://github.com/adamgreenwell/kitsune) | 0 | 2026-12-04 | A multi-purpose content and application platform for Laravel... |
-| [liberusoftware/project-cms-laravel-filament](https://github.com/liberusoftware/project-cms-laravel-filament) | 125 | 2026-12-04 | CMS application written in Laravel 13 /  PHP 8.5 using Filam... |
-| [techenby/sunnyhome](https://github.com/techenby/sunnyhome) | 2 | 2026-12-04 |  |
-| [Power-Components/turbine](https://github.com/Power-Components/turbine) | 2 | 2026-12-03 | Framework-agnostic data engine for Laravel (search, filters,... |
-| [monooso/unobserve](https://github.com/monooso/unobserve) | 83 | 2026-12-03 | Mute and unmute Laravel observers at will. |
-| [monooso/apposite](https://github.com/monooso/apposite) | 34 | 2026-12-03 | Conditionally apply Laravel validation rules, even when you ... |
-| [novius/laravel-filament-page-manager](https://github.com/novius/laravel-filament-page-manager) | 4 | 2026-12-03 | A Laravel Filament package to manage pages. |
-| [abitech-dev/abitech-payments-laravel](https://github.com/abitech-dev/abitech-payments-laravel) | 0 | 2026-12-03 | Cobra, reembolsa, suscribe y recibe webhooks de Mercado Pago... |
-| [mallardduck/blade-lucide-icons](https://github.com/mallardduck/blade-lucide-icons) | 113 | 2026-12-03 | A package to easily make use of Lucide Icons in your Laravel... |
+| [folkloreinc/laravel-panneau](https://github.com/folkloreinc/laravel-panneau) | 2 | 2026-12-04 | Laravel package to create administration dashboards |
+| [kokjunfoong/olympiadHost](https://github.com/kokjunfoong/olympiadHost) | 0 | 2026-12-04 | Web platform for running an international science olympiad: ... |
+| [promptphp/deck](https://github.com/promptphp/deck) | 120 | 2026-12-04 | A Laravel package for versioned AI prompt management with va... |
+| [folkloreinc/laravel-mediatheque](https://github.com/folkloreinc/laravel-mediatheque) | 2 | 2026-12-04 | Package to manage medias within Laravel |
+| [Rizz404/digital-agency-ai](https://github.com/Rizz404/digital-agency-ai) | 0 | 2026-12-04 | Multi-tenant digital agency site with an AI Digital Strategi... |
+| [ubayedtanvir/laravel-tenancy](https://github.com/ubayedtanvir/laravel-tenancy) | 2 | 2026-12-04 | Single-database multi-tenancy for Laravel that fails closed—... |
+| [Zairakai/PHP-Package_laravel_auth](https://github.com/Zairakai/PHP-Package_laravel_auth) | 0 | 2026-12-04 | Read-only mirror of gitlab.com/zairakai/php-packages/laravel... |
+| [Zairakai/PHP-Package_laravel_activity](https://github.com/Zairakai/PHP-Package_laravel_activity) | 0 | 2026-12-04 | Read-only mirror of gitlab.com/zairakai/php-packages/laravel... |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-04T06:35 | 2 | 1764 | 8564 |
 | 2026-12-04T01:13 | 9 | 1757 | 8562 |
 | 2026-12-03T18:34 | 25 | 1740 | 8553 |
 | 2026-12-03T12:40 | 6 | 1750 | 8528 |
@@ -95,7 +96,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | 2026-12-02T12:40 | 8 | 1737 | 8503 |
 | 2026-12-02T06:45 | 5 | 1740 | 8495 |
 | 2026-12-02T00:56 | 11 | 1731 | 8491 |
-| 2026-12-01T18:35 | 3 | 1734 | 8480 |
 
 ---
 

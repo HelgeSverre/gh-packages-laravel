@@ -2,13 +2,15 @@
 
 Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
-**Total packages tracked:** 8564  
-**Last updated:** 2026-12-04T06:35:12.349Z
+**Total packages tracked:** 8566  
+**Last updated:** 2026-12-04T12:31:04.372Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [yahongie2014/Laravel-Clean-Pattern](https://github.com/yahongie2014/Laravel-Clean-Pattern) | 0 | Universal Laravel 12+ Clean Architecture master skill for creating any new proje... |
+| [bowerbird-si/laravel-rust-captcha](https://github.com/bowerbird-si/laravel-rust-captcha) | 0 | Self-hosted image captcha for Laravel for Rust, based on mews/captcha: profiles,... |
 | [tnahimana/ai-trading-bot](https://github.com/tnahimana/ai-trading-bot) | 0 | Nexus AI Trader — Full-stack AI-assisted Binance Spot trading platform built wit... |
 | [akaunting/laravel-version](https://github.com/akaunting/laravel-version) | 38 | Version management package for Laravel |
 | [kokjunfoong/olympiadHost](https://github.com/kokjunfoong/olympiadHost) | 0 | Web platform for running an international science olympiad: translation, voting,... |
@@ -27,8 +29,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | [LaveroAdmin/wafu](https://github.com/LaveroAdmin/wafu) | 0 | Manage web application firewall rules, IP access policies, and security events. |
 | [LaveroAdmin/ckeditor](https://github.com/LaveroAdmin/ckeditor) | 0 | Integrate CKEditor rich-text editing into LaveroAdmin form fields. |
 | [LaveroAdmin/activity-log](https://github.com/LaveroAdmin/activity-log) | 0 | Track model changes and user activity with a visual audit trail powered by Spati... |
-| [LaveroAdmin/tiptap](https://github.com/LaveroAdmin/tiptap) | 0 | Integrate the TipTap rich-text editor into LaveroAdmin Model-Form fields. |
-| [LaveroAdmin/translations](https://github.com/LaveroAdmin/translations) | 0 | Manage Laravel PHP and JSON translation files through a web-based localization i... |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -50,8 +50,8 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | [jeremykenedy/laravel-users](https://github.com/jeremykenedy/laravel-users) | 456 | Laravel user management with Bootstrap 4 and 5, roles and permissions, account s... |
 | [chinleung/laravel-multilingual-routes](https://github.com/chinleung/laravel-multilingual-routes) | 448 | A package to handle multilingual routes in your Laravel application. |
 | [clickbar/laravel-magellan](https://github.com/clickbar/laravel-magellan) | 446 | A modern PostGIS toolbox for Laravel |
-| [conedevelopment/bazar](https://github.com/conedevelopment/bazar) | 444 | Bazar is an e-commerce package for Laravel applications. |
 | [mehdi-fathi/eloquent-filter](https://github.com/mehdi-fathi/eloquent-filter) | 444 | Eloquent Filter is a package for filter data of models by the query strings. Eas... |
+| [conedevelopment/bazar](https://github.com/conedevelopment/bazar) | 443 | Bazar is an e-commerce package for Laravel applications. |
 | [Zakarialabib/myStockMaster](https://github.com/Zakarialabib/myStockMaster) | 442 | Your All-in-One Inventory and ERP Management with Laravel TALLSTACK |
 | [awcodes/filament-curator](https://github.com/awcodes/filament-curator) | 440 | A media picker plugin for Filament Panels. |
 
@@ -59,26 +59,26 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [ShieldCI/laravel](https://github.com/ShieldCI/laravel) | 5 | 2026-12-04 | Automated code analysis for Laravel applications with 73 ope... |
-| [internetdata/sdk-php-laravel](https://github.com/internetdata/sdk-php-laravel) | 0 | 2026-12-04 | Official Laravel middleware for the InternetData API. Attach... |
-| [Pharaonic/laravel-sluggable](https://github.com/Pharaonic/laravel-sluggable) | 8 | 2026-12-04 | Automatic and customizable slug generation for Laravel Eloqu... |
-| [Sknadim6297/delta-support-laravel](https://github.com/Sknadim6297/delta-support-laravel) | 0 | 2026-12-04 | A Laravel 12-based tours and travel management platform feat... |
-| [php-regex/regex-laravel](https://github.com/php-regex/regex-laravel) | 0 | 2026-12-04 | [READ-ONLY] Laravel integration for PHPRegex: the Regex serv... |
-| [Pharaonic/laravel-modulator](https://github.com/Pharaonic/laravel-modulator) | 8 | 2026-12-04 | Laravel-native modules: convention-based discovery, nested s... |
-| [Pharaonic/laravel-translatable](https://github.com/Pharaonic/laravel-translatable) | 5 | 2026-12-04 | Translated fields for Laravel Eloquent models in three stora... |
-| [lornequinn/blog](https://github.com/lornequinn/blog) | 0 | 2026-12-04 | Modular blog package suite for Laravel. |
 | [joseftraxler/laravel-money](https://github.com/joseftraxler/laravel-money) | 0 | 2026-12-04 | Exact money values for Laravel – Eloquent casts, bcmath arit... |
-| [openric/service](https://github.com/openric/service) | 0 | 2026-12-04 | Standalone OpenRiC API service: Laravel 12, extracted from H... |
-| [ru5iru/api-mock-service](https://github.com/ru5iru/api-mock-service) | 0 | 2026-12-04 | Self-hosted API mocking with Laravel and Livewire. Import cU... |
-| [adamgreenwell/kitsune](https://github.com/adamgreenwell/kitsune) | 0 | 2026-12-04 | A multi-purpose content and application platform for Laravel... |
-| [folkloreinc/laravel-panneau](https://github.com/folkloreinc/laravel-panneau) | 2 | 2026-12-04 | Laravel package to create administration dashboards |
-| [kokjunfoong/olympiadHost](https://github.com/kokjunfoong/olympiadHost) | 0 | 2026-12-04 | Web platform for running an international science olympiad: ... |
-| [promptphp/deck](https://github.com/promptphp/deck) | 120 | 2026-12-04 | A Laravel package for versioned AI prompt management with va... |
-| [folkloreinc/laravel-mediatheque](https://github.com/folkloreinc/laravel-mediatheque) | 2 | 2026-12-04 | Package to manage medias within Laravel |
-| [Rizz404/digital-agency-ai](https://github.com/Rizz404/digital-agency-ai) | 0 | 2026-12-04 | Multi-tenant digital agency site with an AI Digital Strategi... |
-| [ubayedtanvir/laravel-tenancy](https://github.com/ubayedtanvir/laravel-tenancy) | 2 | 2026-12-04 | Single-database multi-tenancy for Laravel that fails closed—... |
-| [Zairakai/PHP-Package_laravel_auth](https://github.com/Zairakai/PHP-Package_laravel_auth) | 0 | 2026-12-04 | Read-only mirror of gitlab.com/zairakai/php-packages/laravel... |
-| [Zairakai/PHP-Package_laravel_activity](https://github.com/Zairakai/PHP-Package_laravel_activity) | 0 | 2026-12-04 | Read-only mirror of gitlab.com/zairakai/php-packages/laravel... |
+| [bowerbird-si/laravel-rust-captcha](https://github.com/bowerbird-si/laravel-rust-captcha) | 0 | 2026-12-04 | Self-hosted image captcha for Laravel for Rust, based on mew... |
+| [emoop/easyco](https://github.com/emoop/easyco) | 0 | 2026-12-04 | EasyCo is a modular Laravel commerce platform. Rather than o... |
+| [rokde/laravel-pergament](https://github.com/rokde/laravel-pergament) | 3 | 2026-12-04 | A file-based CMS package for Laravel. Renders documentation,... |
+| [STAFE-GROUP-AB/nonox](https://github.com/STAFE-GROUP-AB/nonox) | 0 | 2026-12-04 | Bokföring med öppen källkod för svenska företag: bokföring, ... |
+| [gfieraru/LaravelQueryBudgetGuard](https://github.com/gfieraru/LaravelQueryBudgetGuard) | 0 | 2026-12-04 | Give every route and every test a query budget. Find N+1 que... |
+| [Grazulex/laravel-turbomaker](https://github.com/Grazulex/laravel-turbomaker) | 64 | 2026-12-04 | ⚡ Laravel TurboMaker is a productivity-focused package desig... |
+| [Grazulex/laravel-arc](https://github.com/Grazulex/laravel-arc) | 9 | 2026-12-04 | 🧬 Generate clean, typed DTO classes from YAML definitions i... |
+| [Grazulex/laravel-modelschema](https://github.com/Grazulex/laravel-modelschema) | 8 | 2026-12-04 | 📐 Laravel ModelSchema is a foundational package for definin... |
+| [mooxphp/moox](https://github.com/mooxphp/moox) | 156 | 2026-12-04 | The Moox Project - Packages for Filament and Laravel |
+| [Sknadim6297/delta-support-laravel](https://github.com/Sknadim6297/delta-support-laravel) | 0 | 2026-12-04 | A Laravel 12-based tours and travel management platform feat... |
+| [mirror-and-mountain/meros-framework](https://github.com/mirror-and-mountain/meros-framework) | 1 | 2026-12-04 | A developer-friendly package for creating advanced Wordpress... |
+| [YusainiU/Laravel-Security-Auditor](https://github.com/YusainiU/Laravel-Security-Auditor) | 0 | 2026-12-04 | Laravel package for automated vulnerability detection, secur... |
+| [ComfyCodersBV/laravel-vue-crud-builder](https://github.com/ComfyCodersBV/laravel-vue-crud-builder) | 0 | 2026-12-04 |  A VueJS/Inertia CRUD Builder package for Laravel  |
+| [ably/laravel-broadcaster](https://github.com/ably/laravel-broadcaster) | 71 | 2026-12-04 | Official Laravel Ably Broadcaster |
+| [ayimdomnic/laragraph](https://github.com/ayimdomnic/laragraph) | 5 | 2026-12-04 | Code-first GraphQL server for Laravel: declarative types, N+... |
+| [korridor/laravel-model-validation-rules](https://github.com/korridor/laravel-model-validation-rules) | 29 | 2026-12-04 | This package is an alternative to the Laravel built-in valid... |
+| [Pharaonic/laravel-hijri](https://github.com/Pharaonic/laravel-hijri) | 14 | 2026-12-04 | Hijri (Islamic) dates for Laravel, powered by Pharaonic PHP ... |
+| [Pharaonic/laravel-modulator](https://github.com/Pharaonic/laravel-modulator) | 8 | 2026-12-04 | Laravel-native modules: convention-based discovery, nested s... |
+| [Pharaonic/laravel-deep-replicate](https://github.com/Pharaonic/laravel-deep-replicate) | 0 | 2026-12-04 | Deep replicate and clone Laravel Eloquent models with their ... |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-04T12:31 | 2 | 1766 | 8566 |
 | 2026-12-04T06:35 | 2 | 1764 | 8564 |
 | 2026-12-04T01:13 | 9 | 1757 | 8562 |
 | 2026-12-03T18:34 | 25 | 1740 | 8553 |
@@ -95,7 +96,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | 2026-12-02T18:38 | 8 | 1735 | 8511 |
 | 2026-12-02T12:40 | 8 | 1737 | 8503 |
 | 2026-12-02T06:45 | 5 | 1740 | 8495 |
-| 2026-12-02T00:56 | 11 | 1731 | 8491 |
 
 ---
 

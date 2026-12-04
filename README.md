@@ -2,33 +2,33 @@
 
 Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
-**Total packages tracked:** 8566  
-**Last updated:** 2026-12-04T12:31:04.372Z
+**Total packages tracked:** 8579  
+**Last updated:** 2026-12-04T18:28:15.803Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [yassir-lazreq/live_wire_demo](https://github.com/yassir-lazreq/live_wire_demo) | 0 | Laravel Livewire demo of a social feed with posts, likes, and comments. |
+| [SandeyYanuar/Kontrakan](https://github.com/SandeyYanuar/Kontrakan) | 0 | Pengelolaan rumah kontrakan: tagihan otomatis, bukti transfer, kuitansi PDF — La... |
+| [jeffersongoncalves/filament-domternal-editor-field](https://github.com/jeffersongoncalves/filament-domternal-editor-field) | 1 | A Filament form field that integrates the Domternal rich text editor (ProseMirro... |
+| [stephenr85/laravel-agreements](https://github.com/stephenr85/laravel-agreements) | 0 | laravel-agreements (family package) |
+| [bowerbird-si/laravel-rust-credit-card](https://github.com/bowerbird-si/laravel-rust-credit-card) | 0 | Rust port of laravel-validation-rules/credit-card: credit card number, expiratio... |
+| [bowerbird-si/laravel-rust-turnstile](https://github.com/bowerbird-si/laravel-rust-turnstile) | 0 | Rust port of ryangjchandler/laravel-cloudflare-turnstile: Cloudflare Turnstile v... |
+| [bowerbird-si/laravel-rust-hashids](https://github.com/bowerbird-si/laravel-rust-hashids) | 0 | Rust port of vinkla/hashids: encode integers into short salted strings and decod... |
+| [bowerbird-si/laravel-rust-avatar](https://github.com/bowerbird-si/laravel-rust-avatar) | 0 | Rust port of laravolt/avatar: initials-based avatar generator (SVG, PNG, JPEG, W... |
+| [bowerbird-si/laravel-rust-gravatar](https://github.com/bowerbird-si/laravel-rust-gravatar) | 0 | Rust port of creativeorange/gravatar: Gravatar image URLs, configuration groups,... |
+| [bowerbird-si/laravel-go-ogm](https://github.com/bowerbird-si/laravel-go-ogm) | 0 | Go port of ruudvdd/ogm: generate, validate and format Belgian structured payment... |
+| [bowerbird-si/laravel-rust-iban](https://github.com/bowerbird-si/laravel-rust-iban) | 0 | Rust port of globalcitizen/php-iban: IBAN validation, formatting, parsing, natio... |
+| [bowerbird-si/laravel-rust-countries](https://github.com/bowerbird-si/laravel-rust-countries) | 0 | Country data, currencies, flags, geodata, divisions, and validation rules for La... |
+| [specsnl/specs-laravel-package-template-test](https://github.com/specsnl/specs-laravel-package-template-test) | 0 | Test repo for https://github.com/specsnl/specs-laravel-package-template |
+| [Motawash-Semeen/laravel-error-reporter](https://github.com/Motawash-Semeen/laravel-error-reporter) | 1 | Laravel package to report errors to Discord, Email, and Slack |
 | [yahongie2014/Laravel-Clean-Pattern](https://github.com/yahongie2014/Laravel-Clean-Pattern) | 0 | Universal Laravel 12+ Clean Architecture master skill for creating any new proje... |
 | [bowerbird-si/laravel-rust-captcha](https://github.com/bowerbird-si/laravel-rust-captcha) | 0 | Self-hosted image captcha for Laravel for Rust, based on mews/captcha: profiles,... |
 | [tnahimana/ai-trading-bot](https://github.com/tnahimana/ai-trading-bot) | 0 | Nexus AI Trader — Full-stack AI-assisted Binance Spot trading platform built wit... |
 | [akaunting/laravel-version](https://github.com/akaunting/laravel-version) | 38 | Version management package for Laravel |
 | [kokjunfoong/olympiadHost](https://github.com/kokjunfoong/olympiadHost) | 0 | Web platform for running an international science olympiad: translation, voting,... |
 | [acocorp/aco.personal](https://github.com/acocorp/aco.personal) | 0 | Gestão de alunos e treinos para personal trainers: agenda, fases de treino, regi... |
-| [amjadiqbal/laravel-commission-plans](https://github.com/amjadiqbal/laravel-commission-plans) | 0 | Open, tested Laravel commission-plan engine for legitimate direct-selling compan... |
-| [ecourier-io/php-laravel](https://github.com/ecourier-io/php-laravel) | 0 | Laravel client package for working with the eCourier API |
-| [Daworks/simple-n-easy-notification-service](https://github.com/Daworks/simple-n-easy-notification-service) | 0 | Laravel package for Ncloud Simple & Easy Notification Service (SMS, LMS, MMS, Al... |
-| [xdelirio/nukevideo-legacy](https://github.com/xdelirio/nukevideo-legacy) | 0 | Open-source, self-hosted video processing & delivery engine — upload, transcode ... |
-| [elbanbydev/rehla](https://github.com/elbanbydev/rehla) | 1 | Laravel package: track every user's journey steps (finished, started, never star... |
-| [opportify/opportify-laravel](https://github.com/opportify/opportify-laravel) | 0 | Official Laravel package for Opportify Fraud Protection, Email Insights and IP I... |
-| [ITHilbert/lv-specbridge](https://github.com/ITHilbert/lv-specbridge) | 0 | SpecBridge: Laravel-Package für Markdown-Specs im Browser (Gegenstück zu chrome-... |
-| [olgunozoktas/laravel-security-check](https://github.com/olgunozoktas/laravel-security-check) | 0 | 100 zero-AI static & runtime security checks for Laravel, PHP, Database, Livewir... |
-| [LaveroAdmin/menus](https://github.com/LaveroAdmin/menus) | 0 | Build and manage website navigation menus with nested drag-and-drop items and ca... |
-| [LaveroAdmin/sessions](https://github.com/LaveroAdmin/sessions) | 0 | Monitor active administrator sessions, revoke access remotely, and review login ... |
-| [LaveroAdmin/cache-manager](https://github.com/LaveroAdmin/cache-manager) | 0 | Manage Laravel caches, PHP OPcache, and storage links directly from the admin pa... |
-| [LaveroAdmin/wafu](https://github.com/LaveroAdmin/wafu) | 0 | Manage web application firewall rules, IP access policies, and security events. |
-| [LaveroAdmin/ckeditor](https://github.com/LaveroAdmin/ckeditor) | 0 | Integrate CKEditor rich-text editing into LaveroAdmin form fields. |
-| [LaveroAdmin/activity-log](https://github.com/LaveroAdmin/activity-log) | 0 | Track model changes and user activity with a visual audit trail powered by Spati... |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -59,26 +59,26 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [joseftraxler/laravel-money](https://github.com/joseftraxler/laravel-money) | 0 | 2026-12-04 | Exact money values for Laravel – Eloquent casts, bcmath arit... |
-| [bowerbird-si/laravel-rust-captcha](https://github.com/bowerbird-si/laravel-rust-captcha) | 0 | 2026-12-04 | Self-hosted image captcha for Laravel for Rust, based on mew... |
+| [abdullahrather/career-craft](https://github.com/abdullahrather/career-craft) | 0 | 2026-12-04 | AI-assisted job search platform: one career profile, tailore... |
+| [capell-app/capell](https://github.com/capell-app/capell) | 6 | 2026-12-04 | Extensible Laravel CMS built on Filament, with multi-site an... |
 | [emoop/easyco](https://github.com/emoop/easyco) | 0 | 2026-12-04 | EasyCo is a modular Laravel commerce platform. Rather than o... |
-| [rokde/laravel-pergament](https://github.com/rokde/laravel-pergament) | 3 | 2026-12-04 | A file-based CMS package for Laravel. Renders documentation,... |
-| [STAFE-GROUP-AB/nonox](https://github.com/STAFE-GROUP-AB/nonox) | 0 | 2026-12-04 | Bokföring med öppen källkod för svenska företag: bokföring, ... |
-| [gfieraru/LaravelQueryBudgetGuard](https://github.com/gfieraru/LaravelQueryBudgetGuard) | 0 | 2026-12-04 | Give every route and every test a query budget. Find N+1 que... |
-| [Grazulex/laravel-turbomaker](https://github.com/Grazulex/laravel-turbomaker) | 64 | 2026-12-04 | ⚡ Laravel TurboMaker is a productivity-focused package desig... |
-| [Grazulex/laravel-arc](https://github.com/Grazulex/laravel-arc) | 9 | 2026-12-04 | 🧬 Generate clean, typed DTO classes from YAML definitions i... |
-| [Grazulex/laravel-modelschema](https://github.com/Grazulex/laravel-modelschema) | 8 | 2026-12-04 | 📐 Laravel ModelSchema is a foundational package for definin... |
-| [mooxphp/moox](https://github.com/mooxphp/moox) | 156 | 2026-12-04 | The Moox Project - Packages for Filament and Laravel |
-| [Sknadim6297/delta-support-laravel](https://github.com/Sknadim6297/delta-support-laravel) | 0 | 2026-12-04 | A Laravel 12-based tours and travel management platform feat... |
-| [mirror-and-mountain/meros-framework](https://github.com/mirror-and-mountain/meros-framework) | 1 | 2026-12-04 | A developer-friendly package for creating advanced Wordpress... |
+| [Motawash-Semeen/laravel-error-reporter](https://github.com/Motawash-Semeen/laravel-error-reporter) | 1 | 2026-12-04 | Laravel package to report errors to Discord, Email, and Slac... |
+| [Pharaonic/laravel-sluggable](https://github.com/Pharaonic/laravel-sluggable) | 8 | 2026-12-04 | Slugs for Laravel Eloquent models, powered by Pharaonic PHP ... |
+| [Pharaonic/laravel-uploader](https://github.com/Pharaonic/laravel-uploader) | 4 | 2026-12-04 | Upload files to any Laravel disk with hashed names, image th... |
+| [Pharaonic/laravel-reacts](https://github.com/Pharaonic/laravel-reacts) | 0 | 2026-12-04 | Polymorphic emoji reactions for Laravel Eloquent models, wit... |
+| [api-platform/laravel](https://github.com/api-platform/laravel) | 58 | 2026-12-04 | [READ ONLY] API Platform for Laravel |
+| [adamgreenwell/kitsune](https://github.com/adamgreenwell/kitsune) | 0 | 2026-12-04 | A multi-purpose content and application platform for Laravel... |
+| [anselmocossa/filament-reports](https://github.com/anselmocossa/filament-reports) | 0 | 2026-12-04 | A report centre for Filament panels: report wizard, automati... |
+| [anselmocossa/filament-account](https://github.com/anselmocossa/filament-account) | 1 | 2026-12-04 | A complete account area for Filament panels: profile, securi... |
+| [PhilippKuhlmann/dokuvault](https://github.com/PhilippKuhlmann/dokuvault) | 2 | 2026-12-04 | Open-source, self-hosted IT documentation for MSPs — servers... |
+| [canyongbs/model-state-machine](https://github.com/canyongbs/model-state-machine) | 9 | 2026-12-04 | This package adds support for creating state machines for at... |
+| [hibira-io/laravel-live-chat](https://github.com/hibira-io/laravel-live-chat) | 0 | 2026-12-04 | Hibira Live Chat for Laravel: one Blade component, verified ... |
+| [folkloreinc/laravel-panneau](https://github.com/folkloreinc/laravel-panneau) | 2 | 2026-12-04 | Laravel package to create administration dashboards |
+| [mohamed-ali-akir/stagepilot](https://github.com/mohamed-ali-akir/stagepilot) | 1 | 2026-12-04 | Application Laravel qui automatise la recherche de stage : e... |
+| [spectra-php/laravel-spectra](https://github.com/spectra-php/laravel-spectra) | 47 | 2026-12-04 | Observability for AI and LLM calls in Laravel. Automatically... |
+| [openric/service](https://github.com/openric/service) | 0 | 2026-12-04 | Standalone OpenRiC API service: Laravel 12, extracted from H... |
+| [mohamed-ali-akir/Triage-](https://github.com/mohamed-ali-akir/Triage-) | 0 | 2026-12-04 | Helpdesk informatique en Laravel : tickets, tri et suggestio... |
 | [YusainiU/Laravel-Security-Auditor](https://github.com/YusainiU/Laravel-Security-Auditor) | 0 | 2026-12-04 | Laravel package for automated vulnerability detection, secur... |
-| [ComfyCodersBV/laravel-vue-crud-builder](https://github.com/ComfyCodersBV/laravel-vue-crud-builder) | 0 | 2026-12-04 |  A VueJS/Inertia CRUD Builder package for Laravel  |
-| [ably/laravel-broadcaster](https://github.com/ably/laravel-broadcaster) | 71 | 2026-12-04 | Official Laravel Ably Broadcaster |
-| [ayimdomnic/laragraph](https://github.com/ayimdomnic/laragraph) | 5 | 2026-12-04 | Code-first GraphQL server for Laravel: declarative types, N+... |
-| [korridor/laravel-model-validation-rules](https://github.com/korridor/laravel-model-validation-rules) | 29 | 2026-12-04 | This package is an alternative to the Laravel built-in valid... |
-| [Pharaonic/laravel-hijri](https://github.com/Pharaonic/laravel-hijri) | 14 | 2026-12-04 | Hijri (Islamic) dates for Laravel, powered by Pharaonic PHP ... |
-| [Pharaonic/laravel-modulator](https://github.com/Pharaonic/laravel-modulator) | 8 | 2026-12-04 | Laravel-native modules: convention-based discovery, nested s... |
-| [Pharaonic/laravel-deep-replicate](https://github.com/Pharaonic/laravel-deep-replicate) | 0 | 2026-12-04 | Deep replicate and clone Laravel Eloquent models with their ... |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-04T18:28 | 14 | 1756 | 8579 |
 | 2026-12-04T12:31 | 2 | 1766 | 8566 |
 | 2026-12-04T06:35 | 2 | 1764 | 8564 |
 | 2026-12-04T01:13 | 9 | 1757 | 8562 |
@@ -95,7 +96,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | 2026-12-03T00:59 | 8 | 1736 | 8518 |
 | 2026-12-02T18:38 | 8 | 1735 | 8511 |
 | 2026-12-02T12:40 | 8 | 1737 | 8503 |
-| 2026-12-02T06:45 | 5 | 1740 | 8495 |
 
 ---
 

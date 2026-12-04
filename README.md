@@ -2,13 +2,22 @@
 
 Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
-**Total packages tracked:** 8553  
-**Last updated:** 2026-12-03T18:34:41.872Z
+**Total packages tracked:** 8562  
+**Last updated:** 2026-12-04T01:13:25.429Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [kokjunfoong/olympiadHost](https://github.com/kokjunfoong/olympiadHost) | 0 | Web platform for running an international science olympiad: translation, voting,... |
+| [acocorp/aco.personal](https://github.com/acocorp/aco.personal) | 0 | Gestão de alunos e treinos para personal trainers: agenda, fases de treino, regi... |
+| [amjadiqbal/laravel-commission-plans](https://github.com/amjadiqbal/laravel-commission-plans) | 0 | Open, tested Laravel commission-plan engine for legitimate direct-selling compan... |
+| [ecourier-io/php-laravel](https://github.com/ecourier-io/php-laravel) | 0 | Laravel client package for working with the eCourier API |
+| [Daworks/simple-n-easy-notification-service](https://github.com/Daworks/simple-n-easy-notification-service) | 0 | Laravel package for Ncloud Simple & Easy Notification Service (SMS, LMS, MMS, Al... |
+| [xdelirio/nukevideo-legacy](https://github.com/xdelirio/nukevideo-legacy) | 0 | Open-source, self-hosted video processing & delivery engine — upload, transcode ... |
+| [elbanbydev/rehla](https://github.com/elbanbydev/rehla) | 1 | Laravel package: track every user's journey steps (finished, started, never star... |
+| [opportify/opportify-laravel](https://github.com/opportify/opportify-laravel) | 0 | Official Laravel package for Opportify Fraud Protection, Email Insights and IP I... |
+| [ITHilbert/lv-specbridge](https://github.com/ITHilbert/lv-specbridge) | 0 | SpecBridge: Laravel-Package für Markdown-Specs im Browser (Gegenstück zu chrome-... |
 | [olgunozoktas/laravel-security-check](https://github.com/olgunozoktas/laravel-security-check) | 0 | 100 zero-AI static & runtime security checks for Laravel, PHP, Database, Livewir... |
 | [LaveroAdmin/menus](https://github.com/LaveroAdmin/menus) | 0 | Build and manage website navigation menus with nested drag-and-drop items and ca... |
 | [LaveroAdmin/sessions](https://github.com/LaveroAdmin/sessions) | 0 | Monitor active administrator sessions, revoke access remotely, and review login ... |
@@ -20,15 +29,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | [LaveroAdmin/translations](https://github.com/LaveroAdmin/translations) | 0 | Manage Laravel PHP and JSON translation files through a web-based localization i... |
 | [LaveroAdmin/notifications](https://github.com/LaveroAdmin/notifications) | 0 | Configure Telegram, email, and webhook notifications for application and system ... |
 | [LaveroAdmin/mail-log](https://github.com/LaveroAdmin/mail-log) | 0 | Log and preview outgoing Laravel emails with automatic redaction of sensitive in... |
-| [LaveroAdmin/forms](https://github.com/LaveroAdmin/forms) | 0 | Build public contact and lead forms, and manage submissions with statuses and no... |
-| [LaveroAdmin/scheduling](https://github.com/LaveroAdmin/scheduling) | 0 | View and manage Laravel scheduled tasks through a web-based administration inter... |
-| [LaveroAdmin/log-viewer](https://github.com/LaveroAdmin/log-viewer) | 0 | View and inspect Laravel application log files directly from the LaveroAdmin pan... |
-| [LaveroAdmin/backup](https://github.com/LaveroAdmin/backup) | 0 | Manage application backups, including databases and files, using Spatie Laravel ... |
-| [LaveroAdmin/reporter](https://github.com/LaveroAdmin/reporter) | 0 | Capture application exceptions and inspect error details and stack traces in the... |
-| [LaveroAdmin/helpers](https://github.com/LaveroAdmin/helpers) | 0 | Development helpers and code scaffolding tools for LaveroAdmin. |
-| [LaveroAdmin/grid-sortable](https://github.com/LaveroAdmin/grid-sortable) | 0 | Add drag-and-drop row sorting to LaveroAdmin data grids. |
-| [jeffersongoncalves/filament-review-rateable](https://github.com/jeffersongoncalves/filament-review-rateable) | 1 | Filament components (star rating field, column, entry and reviews relation manag... |
-| [jtargosz/filament-action-otp](https://github.com/jtargosz/filament-action-otp) | 0 | Confirm dangerous Filament actions (delete, export, bulk actions) with a one-tim... |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -59,26 +59,26 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [capell-app/capell](https://github.com/capell-app/capell) | 6 | 2026-12-03 | Extensible Laravel CMS built on Filament, with multi-site an... |
-| [mohamed-ali-akir/jobpilot](https://github.com/mohamed-ali-akir/jobpilot) | 0 | 2026-12-03 | Application Laravel de gestion d'offres d'emploi : entrepris... |
-| [joseftraxler/laravel-money](https://github.com/joseftraxler/laravel-money) | 0 | 2026-12-03 | Exact money values for Laravel – Eloquent casts, bcmath arit... |
-| [Pollora/framework](https://github.com/Pollora/framework) | 33 | 2026-12-03 | The Laravel framework for WordPress: Blade, Laravel routing ... |
-| [liberusoftware/project-boilerplate-laravel-filament](https://github.com/liberusoftware/project-boilerplate-laravel-filament) | 212 | 2026-12-03 | Laravel 13, PHP 8.5, Filament 5 and Livewire 4 SaaS boilerpl... |
-| [adamgreenwell/kitsune](https://github.com/adamgreenwell/kitsune) | 0 | 2026-12-03 | A multi-purpose content and application platform for Laravel... |
-| [cativo23/amigo-tcg](https://github.com/cativo23/amigo-tcg) | 0 | 2026-12-03 | Personal Pokémon TCG collection tracker with daily-synced ma... |
-| [lacodix/laravel-model-filter](https://github.com/lacodix/laravel-model-filter) | 176 | 2026-12-03 | Offers an simple way to filter and search eloquent models by... |
-| [mohamed-ali-akir/Triage-](https://github.com/mohamed-ali-akir/Triage-) | 0 | 2026-12-03 | Helpdesk informatique en Laravel : tickets, tri et suggestio... |
-| [olgunozoktas/laravel-security-check](https://github.com/olgunozoktas/laravel-security-check) | 0 | 2026-12-03 | 100 zero-AI static & runtime security checks for Laravel, PH... |
-| [waynestate/rollcall](https://github.com/waynestate/rollcall) | 0 | 2026-12-03 | WELD's fleet scanner: every app answers present with its PHP... |
-| [jk-oster/laravel-cron-monitor](https://github.com/jk-oster/laravel-cron-monitor) | 0 | 2026-12-03 | A laravel package to monitor cron jobs. |
-| [PhilippKuhlmann/dokuvault](https://github.com/PhilippKuhlmann/dokuvault) | 2 | 2026-12-03 | Open-source, self-hosted IT documentation for MSPs — servers... |
-| [folkloreinc/laravel-panneau](https://github.com/folkloreinc/laravel-panneau) | 2 | 2026-12-03 | Laravel package to create administration dashboards |
-| [unitpostcom/unitpost-laravel](https://github.com/unitpostcom/unitpost-laravel) | 0 | 2026-12-03 | Laravel package for Unitpost: send email and SMS |
-| [artisan-toolbox/maintainer](https://github.com/artisan-toolbox/maintainer) | 0 | 2026-12-03 | ArtisanToolbox Maintainer provides automated validation, qua... |
-| [YusainiU/Laravel-Security-Auditor](https://github.com/YusainiU/Laravel-Security-Auditor) | 0 | 2026-12-03 | Laravel package for automated vulnerability detection, secur... |
-| [emoop/easyco](https://github.com/emoop/easyco) | 0 | 2026-12-03 | EasyCo is a modular Laravel commerce platform. Rather than o... |
-| [zipavlin/redline-laravel](https://github.com/zipavlin/redline-laravel) | 1 | 2026-12-03 | A Laravel package that adds a local, on-page bug-reporting t... |
-| [filagora/filagora-cms](https://github.com/filagora/filagora-cms) | 0 | 2026-12-03 | Pages, blocks, menus, media and a draft, version, schedule a... |
+| [kokjunfoong/olympiadHost](https://github.com/kokjunfoong/olympiadHost) | 0 | 2026-12-04 | Web platform for running an international science olympiad: ... |
+| [tooinfinity/lingua](https://github.com/tooinfinity/lingua) | 0 | 2026-12-04 | A minimal Laravel localization package for Inertia.js and Re... |
+| [Daworks/simple-n-easy-notification-service](https://github.com/Daworks/simple-n-easy-notification-service) | 0 | 2026-12-04 | Laravel package for Ncloud Simple & Easy Notification Servic... |
+| [MarkColeMukisa/nevela-laravel](https://github.com/MarkColeMukisa/nevela-laravel) | 1 | 2026-12-04 | Nevela for Laravel. Read-only copy of packages/laravel from ... |
+| [Larsln/dinnertime](https://github.com/Larsln/dinnertime) | 0 | 2026-12-04 | Self-hosted recipes, meal plan and shopping list for one hou... |
+| [xdelirio/nukevideo](https://github.com/xdelirio/nukevideo) | 0 | 2026-12-04 | Open-source, self-hosted video processing & delivery engine ... |
+| [coinpay-finance/laravel-integration-package](https://github.com/coinpay-finance/laravel-integration-package) | 0 | 2026-12-04 |  |
+| [abdullahrather/career-craft](https://github.com/abdullahrather/career-craft) | 0 | 2026-12-04 | AI-assisted job search platform: one career profile, tailore... |
+| [joseftraxler/laravel-money](https://github.com/joseftraxler/laravel-money) | 0 | 2026-12-04 | Exact money values for Laravel – Eloquent casts, bcmath arit... |
+| [damms005/laravel-flutterwave](https://github.com/damms005/laravel-flutterwave) | 3 | 2026-12-04 | A Laravel package that makes it easy to use Flutterwave APIs |
+| [olgunozoktas/laravel-security-check](https://github.com/olgunozoktas/laravel-security-check) | 0 | 2026-12-04 | 100 zero-AI static & runtime security checks for Laravel, PH... |
+| [adamgreenwell/kitsune](https://github.com/adamgreenwell/kitsune) | 0 | 2026-12-04 | A multi-purpose content and application platform for Laravel... |
+| [liberusoftware/project-cms-laravel-filament](https://github.com/liberusoftware/project-cms-laravel-filament) | 125 | 2026-12-04 | CMS application written in Laravel 13 /  PHP 8.5 using Filam... |
+| [techenby/sunnyhome](https://github.com/techenby/sunnyhome) | 2 | 2026-12-04 |  |
+| [Power-Components/turbine](https://github.com/Power-Components/turbine) | 2 | 2026-12-03 | Framework-agnostic data engine for Laravel (search, filters,... |
+| [monooso/unobserve](https://github.com/monooso/unobserve) | 83 | 2026-12-03 | Mute and unmute Laravel observers at will. |
+| [monooso/apposite](https://github.com/monooso/apposite) | 34 | 2026-12-03 | Conditionally apply Laravel validation rules, even when you ... |
+| [novius/laravel-filament-page-manager](https://github.com/novius/laravel-filament-page-manager) | 4 | 2026-12-03 | A Laravel Filament package to manage pages. |
+| [abitech-dev/abitech-payments-laravel](https://github.com/abitech-dev/abitech-payments-laravel) | 0 | 2026-12-03 | Cobra, reembolsa, suscribe y recibe webhooks de Mercado Pago... |
+| [mallardduck/blade-lucide-icons](https://github.com/mallardduck/blade-lucide-icons) | 113 | 2026-12-03 | A package to easily make use of Lucide Icons in your Laravel... |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-04T01:13 | 9 | 1757 | 8562 |
 | 2026-12-03T18:34 | 25 | 1740 | 8553 |
 | 2026-12-03T12:40 | 6 | 1750 | 8528 |
 | 2026-12-03T06:47 | 4 | 1746 | 8522 |
@@ -95,7 +96,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | 2026-12-02T06:45 | 5 | 1740 | 8495 |
 | 2026-12-02T00:56 | 11 | 1731 | 8491 |
 | 2026-12-01T18:35 | 3 | 1734 | 8480 |
-| 2026-12-01T12:40 | 11 | 1723 | 8477 |
 
 ---
 

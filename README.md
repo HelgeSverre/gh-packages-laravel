@@ -2,13 +2,25 @@
 
 Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
-**Total packages tracked:** 8579  
-**Last updated:** 2026-12-04T18:28:15.803Z
+**Total packages tracked:** 8591  
+**Last updated:** 2026-12-05T00:42:59.037Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [filamentcraft/starter-multistore](https://github.com/filamentcraft/starter-multistore) | 0 | Multi-tenant commerce starter kit: Laravel 13, Filament 5 and FilamentCraft. Mer... |
+| [filamentcraft/starter-store](https://github.com/filamentcraft/starter-store) | 0 | Single-shop e-commerce starter kit: Laravel 13, Filament 5 and FilamentCraft. Ca... |
+| [filamentcraft/starter-site](https://github.com/filamentcraft/starter-site) | 1 | Company website starter kit: Laravel 13, Filament 5 and FilamentCraft. Five edit... |
+| [manggcen/manggdb-backup](https://github.com/manggcen/manggdb-backup) | 0 | Backup database MySQL, MariaDB, dan PostgreSQL untuk Laravel 11-13: terkompres, ... |
+| [specsnl/specs-laravel-package-template](https://github.com/specsnl/specs-laravel-package-template) | 0 | Scaffold your Laravel composer package with ease... |
+| [anykrowd/laravel-payconiq-api](https://github.com/anykrowd/laravel-payconiq-api) | 0 | A very small package providing some functions to access the Payconiq API |
+| [bowerbird-si/laravel-rust-barcode](https://github.com/bowerbird-si/laravel-rust-barcode) | 0 | Rust port of milon/barcode: 1D and 2D barcode generator (SVG, HTML, PNG, JPEG) f... |
+| [akaunting/laravel-language](https://github.com/akaunting/laravel-language) | 223 | Language switcher package for Laravel |
+| [akaunting/laravel-mutable-observer](https://github.com/akaunting/laravel-mutable-observer) | 11 | Mutable observer package for Laravel |
+| [elbanbydev/stepwise](https://github.com/elbanbydev/stepwise) | 1 | Laravel package: track every user's journey steps (finished, started, never star... |
+| [bowerbird-si/laravel-go-disposable-domains](https://github.com/bowerbird-si/laravel-go-disposable-domains) | 0 | Go port of propaganistas/laravel-disposable-email: a validation rule for Laravel... |
+| [bowerbird-si/laravel-rust-rijksregisternummer](https://github.com/bowerbird-si/laravel-rust-rijksregisternummer) | 0 | Validate, format, parse and create Belgian national register numbers (rijksregis... |
 | [yassir-lazreq/live_wire_demo](https://github.com/yassir-lazreq/live_wire_demo) | 0 | Laravel Livewire demo of a social feed with posts, likes, and comments. |
 | [SandeyYanuar/Kontrakan](https://github.com/SandeyYanuar/Kontrakan) | 0 | Pengelolaan rumah kontrakan: tagihan otomatis, bukti transfer, kuitansi PDF — La... |
 | [jeffersongoncalves/filament-domternal-editor-field](https://github.com/jeffersongoncalves/filament-domternal-editor-field) | 1 | A Filament form field that integrates the Domternal rich text editor (ProseMirro... |
@@ -17,18 +29,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | [bowerbird-si/laravel-rust-turnstile](https://github.com/bowerbird-si/laravel-rust-turnstile) | 0 | Rust port of ryangjchandler/laravel-cloudflare-turnstile: Cloudflare Turnstile v... |
 | [bowerbird-si/laravel-rust-hashids](https://github.com/bowerbird-si/laravel-rust-hashids) | 0 | Rust port of vinkla/hashids: encode integers into short salted strings and decod... |
 | [bowerbird-si/laravel-rust-avatar](https://github.com/bowerbird-si/laravel-rust-avatar) | 0 | Rust port of laravolt/avatar: initials-based avatar generator (SVG, PNG, JPEG, W... |
-| [bowerbird-si/laravel-rust-gravatar](https://github.com/bowerbird-si/laravel-rust-gravatar) | 0 | Rust port of creativeorange/gravatar: Gravatar image URLs, configuration groups,... |
-| [bowerbird-si/laravel-go-ogm](https://github.com/bowerbird-si/laravel-go-ogm) | 0 | Go port of ruudvdd/ogm: generate, validate and format Belgian structured payment... |
-| [bowerbird-si/laravel-rust-iban](https://github.com/bowerbird-si/laravel-rust-iban) | 0 | Rust port of globalcitizen/php-iban: IBAN validation, formatting, parsing, natio... |
-| [bowerbird-si/laravel-rust-countries](https://github.com/bowerbird-si/laravel-rust-countries) | 0 | Country data, currencies, flags, geodata, divisions, and validation rules for La... |
-| [specsnl/specs-laravel-package-template-test](https://github.com/specsnl/specs-laravel-package-template-test) | 0 | Test repo for https://github.com/specsnl/specs-laravel-package-template |
-| [Motawash-Semeen/laravel-error-reporter](https://github.com/Motawash-Semeen/laravel-error-reporter) | 1 | Laravel package to report errors to Discord, Email, and Slack |
-| [yahongie2014/Laravel-Clean-Pattern](https://github.com/yahongie2014/Laravel-Clean-Pattern) | 0 | Universal Laravel 12+ Clean Architecture master skill for creating any new proje... |
-| [bowerbird-si/laravel-rust-captcha](https://github.com/bowerbird-si/laravel-rust-captcha) | 0 | Self-hosted image captcha for Laravel for Rust, based on mews/captcha: profiles,... |
-| [tnahimana/ai-trading-bot](https://github.com/tnahimana/ai-trading-bot) | 0 | Nexus AI Trader — Full-stack AI-assisted Binance Spot trading platform built wit... |
-| [akaunting/laravel-version](https://github.com/akaunting/laravel-version) | 38 | Version management package for Laravel |
-| [kokjunfoong/olympiadHost](https://github.com/kokjunfoong/olympiadHost) | 0 | Web platform for running an international science olympiad: translation, voting,... |
-| [acocorp/aco.personal](https://github.com/acocorp/aco.personal) | 0 | Gestão de alunos e treinos para personal trainers: agenda, fases de treino, regi... |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -59,26 +59,26 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [abdullahrather/career-craft](https://github.com/abdullahrather/career-craft) | 0 | 2026-12-04 | AI-assisted job search platform: one career profile, tailore... |
-| [capell-app/capell](https://github.com/capell-app/capell) | 6 | 2026-12-04 | Extensible Laravel CMS built on Filament, with multi-site an... |
-| [emoop/easyco](https://github.com/emoop/easyco) | 0 | 2026-12-04 | EasyCo is a modular Laravel commerce platform. Rather than o... |
-| [Motawash-Semeen/laravel-error-reporter](https://github.com/Motawash-Semeen/laravel-error-reporter) | 1 | 2026-12-04 | Laravel package to report errors to Discord, Email, and Slac... |
-| [Pharaonic/laravel-sluggable](https://github.com/Pharaonic/laravel-sluggable) | 8 | 2026-12-04 | Slugs for Laravel Eloquent models, powered by Pharaonic PHP ... |
-| [Pharaonic/laravel-uploader](https://github.com/Pharaonic/laravel-uploader) | 4 | 2026-12-04 | Upload files to any Laravel disk with hashed names, image th... |
-| [Pharaonic/laravel-reacts](https://github.com/Pharaonic/laravel-reacts) | 0 | 2026-12-04 | Polymorphic emoji reactions for Laravel Eloquent models, wit... |
-| [api-platform/laravel](https://github.com/api-platform/laravel) | 58 | 2026-12-04 | [READ ONLY] API Platform for Laravel |
-| [adamgreenwell/kitsune](https://github.com/adamgreenwell/kitsune) | 0 | 2026-12-04 | A multi-purpose content and application platform for Laravel... |
-| [anselmocossa/filament-reports](https://github.com/anselmocossa/filament-reports) | 0 | 2026-12-04 | A report centre for Filament panels: report wizard, automati... |
-| [anselmocossa/filament-account](https://github.com/anselmocossa/filament-account) | 1 | 2026-12-04 | A complete account area for Filament panels: profile, securi... |
-| [PhilippKuhlmann/dokuvault](https://github.com/PhilippKuhlmann/dokuvault) | 2 | 2026-12-04 | Open-source, self-hosted IT documentation for MSPs — servers... |
-| [canyongbs/model-state-machine](https://github.com/canyongbs/model-state-machine) | 9 | 2026-12-04 | This package adds support for creating state machines for at... |
-| [hibira-io/laravel-live-chat](https://github.com/hibira-io/laravel-live-chat) | 0 | 2026-12-04 | Hibira Live Chat for Laravel: one Blade component, verified ... |
-| [folkloreinc/laravel-panneau](https://github.com/folkloreinc/laravel-panneau) | 2 | 2026-12-04 | Laravel package to create administration dashboards |
-| [mohamed-ali-akir/stagepilot](https://github.com/mohamed-ali-akir/stagepilot) | 1 | 2026-12-04 | Application Laravel qui automatise la recherche de stage : e... |
-| [spectra-php/laravel-spectra](https://github.com/spectra-php/laravel-spectra) | 47 | 2026-12-04 | Observability for AI and LLM calls in Laravel. Automatically... |
-| [openric/service](https://github.com/openric/service) | 0 | 2026-12-04 | Standalone OpenRiC API service: Laravel 12, extracted from H... |
-| [mohamed-ali-akir/Triage-](https://github.com/mohamed-ali-akir/Triage-) | 0 | 2026-12-04 | Helpdesk informatique en Laravel : tickets, tri et suggestio... |
-| [YusainiU/Laravel-Security-Auditor](https://github.com/YusainiU/Laravel-Security-Auditor) | 0 | 2026-12-04 | Laravel package for automated vulnerability detection, secur... |
+| [One-Learning-Community/grease](https://github.com/One-Learning-Community/grease) | 12 | 2026-12-05 | Opt-in performance for Laravel's hot paths. One trait, byte-... |
+| [roundly-consulting/sentinel-for-laravel](https://github.com/roundly-consulting/sentinel-for-laravel) | 6 | 2026-12-05 | Tamper-evident seals for Eloquent models (keyed MACs and sig... |
+| [jeffersongoncalves/laravel-github-stats](https://github.com/jeffersongoncalves/laravel-github-stats) | 3 | 2026-12-05 | Self-hosted Laravel package that serves dynamic SVG cards wi... |
+| [tooinfinity/lingua](https://github.com/tooinfinity/lingua) | 0 | 2026-12-05 | A minimal Laravel localization package for Inertia.js and Re... |
+| [Kisame76/filament-advanced-rich-editor](https://github.com/Kisame76/filament-advanced-rich-editor) | 12 | 2026-12-05 | A drop-in Filament v5 RichEditor with a configurable toolbar... |
+| [specsnl/specs-laravel-package-template](https://github.com/specsnl/specs-laravel-package-template) | 0 | 2026-12-05 | Scaffold your Laravel composer package with ease... |
+| [roundly-consulting/attributes-for-laravel](https://github.com/roundly-consulting/attributes-for-laravel) | 5 | 2026-12-05 | Attach multiple dynamic key/value attributes to any Eloquent... |
+| [ShieldCI/analyzers-core](https://github.com/ShieldCI/analyzers-core) | 1 | 2026-12-05 | ShieldCI Analyzers Core - Shared foundation for building sta... |
+| [abdullahrather/career-craft](https://github.com/abdullahrather/career-craft) | 0 | 2026-12-05 | AI-assisted job search platform: one career profile, tailore... |
+| [techenby/sunnyhome](https://github.com/techenby/sunnyhome) | 2 | 2026-12-05 |  |
+| [adamgreenwell/kitsune](https://github.com/adamgreenwell/kitsune) | 0 | 2026-12-05 | A multi-purpose content and application platform for Laravel... |
+| [filamentcraft/starter-livewire](https://github.com/filamentcraft/starter-livewire) | 1 | 2026-12-04 | Laravel + Livewire + Flux starter kit with teams, where ever... |
+| [filamentcraft/starter-multistore](https://github.com/filamentcraft/starter-multistore) | 0 | 2026-12-04 | Multi-tenant commerce starter kit: Laravel 13, Filament 5 an... |
+| [filamentcraft/starter-store](https://github.com/filamentcraft/starter-store) | 0 | 2026-12-04 | Single-shop e-commerce starter kit: Laravel 13, Filament 5 a... |
+| [filamentcraft/starter-site](https://github.com/filamentcraft/starter-site) | 1 | 2026-12-04 | Company website starter kit: Laravel 13, Filament 5 and Fila... |
+| [fklavyenet/webblocks-cms](https://github.com/fklavyenet/webblocks-cms) | 8 | 2026-12-04 | Open-source Laravel-native CMS for structured, multi-site pu... |
+| [bowerbird-si/laravel-rust-barcode](https://github.com/bowerbird-si/laravel-rust-barcode) | 0 | 2026-12-04 | Rust port of milon/barcode: 1D and 2D barcode generator (SVG... |
+| [roundly-consulting/qr-for-laravel](https://github.com/roundly-consulting/qr-for-laravel) | 8 | 2026-12-04 | Native QR codes for Laravel: an ISO/IEC 18004 encoder with o... |
+| [anykrowd/laravel-payconiq-api](https://github.com/anykrowd/laravel-payconiq-api) | 0 | 2026-12-04 | A very small package providing some functions to access the ... |
+| [jeffersongoncalves/mobilekitv4](https://github.com/jeffersongoncalves/mobilekitv4) | 21 | 2026-12-04 | MobileKit starter kit built on Laravel 13.x, Filament 4.x an... |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-05T00:42 | 12 | 1765 | 8591 |
 | 2026-12-04T18:28 | 14 | 1756 | 8579 |
 | 2026-12-04T12:31 | 2 | 1766 | 8566 |
 | 2026-12-04T06:35 | 2 | 1764 | 8564 |
@@ -95,7 +96,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | 2026-12-03T06:47 | 4 | 1746 | 8522 |
 | 2026-12-03T00:59 | 8 | 1736 | 8518 |
 | 2026-12-02T18:38 | 8 | 1735 | 8511 |
-| 2026-12-02T12:40 | 8 | 1737 | 8503 |
 
 ---
 

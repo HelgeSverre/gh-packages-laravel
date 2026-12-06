@@ -2,13 +2,16 @@
 
 Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
-**Total packages tracked:** 8601  
-**Last updated:** 2026-12-05T18:26:15.853Z
+**Total packages tracked:** 8603  
+**Last updated:** 2026-12-06T00:45:40.029Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [roduk/StockR](https://github.com/roduk/StockR) | 0 | Self-hosted stock control for datacentre spares: drives, memory, power supplies,... |
+| [MBA20222375/warehouse-management](https://github.com/MBA20222375/warehouse-management) | 0 | Warehouse and inventory management system (Laravel 13 + Livewire). Arabic RTL an... |
+| [neeravp/studeo-cms](https://github.com/neeravp/studeo-cms) | 0 | Headless, presentation-agnostic CMS consumer package for Laravel built on studeo... |
 | [newtox/familienkalender](https://github.com/newtox/familienkalender) | 0 | Self-hosted shared calendar for family and friends with push reminders, Google M... |
 | [xDiego1st/XProject](https://github.com/xDiego1st/XProject) | 0 | ProjectStarter v2.1 — Enterprise Application Platform Foundation: modular Larave... |
 | [musab-darwish/tannour](https://github.com/musab-darwish/tannour) | 0 | Management system for a neighbourhood bakery that sells by the kilo: counter sal... |
@@ -26,9 +29,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | [specsnl/specs-laravel-package-template](https://github.com/specsnl/specs-laravel-package-template) | 0 | Scaffold your Laravel composer package with ease... |
 | [anykrowd/laravel-payconiq-api](https://github.com/anykrowd/laravel-payconiq-api) | 0 | A very small package providing some functions to access the Payconiq API |
 | [bowerbird-si/laravel-rust-barcode](https://github.com/bowerbird-si/laravel-rust-barcode) | 0 | Rust port of milon/barcode: 1D and 2D barcode generator (SVG, HTML, PNG, JPEG) f... |
-| [akaunting/laravel-language](https://github.com/akaunting/laravel-language) | 223 | Language switcher package for Laravel |
-| [akaunting/laravel-mutable-observer](https://github.com/akaunting/laravel-mutable-observer) | 11 | Mutable observer package for Laravel |
-| [elbanbydev/stepwise](https://github.com/elbanbydev/stepwise) | 1 | Laravel package: track every user's journey steps (finished, started, never star... |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -59,26 +59,26 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [mohamed-ali-akir/triage](https://github.com/mohamed-ali-akir/triage) | 1 | 2026-12-05 | Helpdesk informatique en Laravel : tickets, tri et suggestio... |
-| [newtox/familienkalender](https://github.com/newtox/familienkalender) | 0 | 2026-12-05 | Self-hosted shared calendar for family and friends with push... |
-| [relaticle/custom-fields](https://github.com/relaticle/custom-fields) | 168 | 2026-12-05 | Filament plugin that allows to add dynamic, user-defined for... |
-| [YusainiU/Laravel-Security-Auditor](https://github.com/YusainiU/Laravel-Security-Auditor) | 0 | 2026-12-05 | Laravel package for automated vulnerability detection, secur... |
-| [tsitsishvili/elastic-audit](https://github.com/tsitsishvili/elastic-audit) | 0 | 2026-12-05 | Laravel package that logs third-party HTTP traffic (outgoing... |
-| [adamgreenwell/kitsune](https://github.com/adamgreenwell/kitsune) | 0 | 2026-12-05 | A multi-purpose content and application platform for Laravel... |
+| [oe2i/groy-package](https://github.com/oe2i/groy-package) | 0 | 2026-12-06 | Groy Package — An opinionated starter kit for Laravel 13 pac... |
+| [olgunozoktas/laravel-security-check](https://github.com/olgunozoktas/laravel-security-check) | 0 | 2026-12-06 | 100 zero-AI static & runtime security checks for Laravel, PH... |
+| [joseftraxler/laravel-money](https://github.com/joseftraxler/laravel-money) | 0 | 2026-12-06 | Exact money values for Laravel – Eloquent casts, bcmath arit... |
+| [graynb25/papyrus](https://github.com/graynb25/papyrus) | 1 | 2026-12-06 | A self-hosted web manga reader. Laravel 13, Livewire 4, Flux... |
+| [Laravel-Lang/mona](https://github.com/Laravel-Lang/mona) | 0 | 2026-12-06 | Easily connect the necessary language packs to the applicati... |
+| [dowardev/glitchvy](https://github.com/dowardev/glitchvy) | 0 | 2026-12-06 | Error reporter package (cliente + Laravel SDK). Minimal erro... |
+| [capell-app/capell](https://github.com/capell-app/capell) | 6 | 2026-12-06 | Extensible Laravel CMS built on Filament, with multi-site an... |
+| [phattarachai/thaidate](https://github.com/phattarachai/thaidate) | 12 | 2026-12-06 | A Laravel and PHP package for thaidate() function |
+| [ayjed/SitePulse](https://github.com/ayjed/SitePulse) | 21 | 2026-12-06 | Lightweight, self-hosted website uptime monitoring, TLS expi... |
+| [tooinfinity/lingua](https://github.com/tooinfinity/lingua) | 0 | 2026-12-06 | A minimal Laravel localization package for Inertia.js and Re... |
+| [jeffersongoncalves/helpdeskkitv5](https://github.com/jeffersongoncalves/helpdeskkitv5) | 8 | 2026-12-06 | HelpDesk starter kit built on Laravel 13.x and Filament 5.x ... |
+| [roundly-consulting/campaigns-for-laravel](https://github.com/roundly-consulting/campaigns-for-laravel) | 7 | 2026-12-06 | Send campaigns to multiple recipients |
+| [pushery/webhooks-for-laravel](https://github.com/pushery/webhooks-for-laravel) | 5 | 2026-12-06 | An all-in-one, config-gated Laravel toolkit for signed inbou... |
+| [adamgreenwell/kitsune](https://github.com/adamgreenwell/kitsune) | 0 | 2026-12-06 | A multi-purpose content and application platform for Laravel... |
+| [roundly-consulting/sluggable-for-laravel](https://github.com/roundly-consulting/sluggable-for-laravel) | 5 | 2026-12-05 | Single- and multi-language (json/jsonb locale-map) slugs for... |
+| [roundly-consulting/two-factor-for-laravel](https://github.com/roundly-consulting/two-factor-for-laravel) | 5 | 2026-12-05 | Native RFC 6238 TOTP two-factor authentication for Laravel —... |
+| [roduk/StockR](https://github.com/roduk/StockR) | 0 | 2026-12-05 | Self-hosted stock control for datacentre spares: drives, mem... |
+| [roundly-consulting/messages-for-laravel](https://github.com/roundly-consulting/messages-for-laravel) | 7 | 2026-12-05 | Realtime messages between entities using Laravel broadcastin... |
 | [roundly-consulting/auth-for-laravel](https://github.com/roundly-consulting/auth-for-laravel) | 48 | 2026-12-05 | Headless multi-guard authentication for Laravel: password, m... |
-| [mohamed-ali-akir/stagepilot](https://github.com/mohamed-ali-akir/stagepilot) | 1 | 2026-12-05 | Application Laravel qui automatise la recherche de stage : e... |
-| [roundly-consulting/shops-for-laravel](https://github.com/roundly-consulting/shops-for-laravel) | 9 | 2026-12-05 | Manage single or multiple shops with products, categories, a... |
-| [mohamed-ali-akir/jobpilot](https://github.com/mohamed-ali-akir/jobpilot) | 0 | 2026-12-05 | Application Laravel de gestion d'offres d'emploi : entrepris... |
-| [bowerbird-si/laravel-rust-avatar](https://github.com/bowerbird-si/laravel-rust-avatar) | 0 | 2026-12-05 | Rust port of laravolt/avatar: initials-based avatar generato... |
-| [roundly-consulting/teams-for-laravel](https://github.com/roundly-consulting/teams-for-laravel) | 5 | 2026-12-05 | Associate users with teams, roles, permissions, and invitati... |
-| [roundly-consulting/tickets-for-laravel](https://github.com/roundly-consulting/tickets-for-laravel) | 2 | 2026-12-05 | Headless helpdesk ticketing core: categories, swappable stat... |
-| [M-Media-Group/Laravel-SPA](https://github.com/M-Media-Group/Laravel-SPA) | 4 | 2026-12-05 | Helper package for using Fortify + Sanctum on subdomain-sepa... |
-| [bowerbird-si/oxblade-minify](https://github.com/bowerbird-si/oxblade-minify) | 0 | 2026-12-05 | Rust port of fahlisaputra/laravel-minify: minify HTML respon... |
-| [bowerbird-si/laravel-go-rijksregisternummer](https://github.com/bowerbird-si/laravel-go-rijksregisternummer) | 0 | 2026-12-05 | Go port of setbased/rijksregisternummer: validate, format, p... |
-| [jeffersongoncalves/filafluxkitv5](https://github.com/jeffersongoncalves/filafluxkitv5) | 16 | 2026-12-05 | FilaFluxKit — Laravel 13 + Filament v5 starter kit with mult... |
-| [jeffersongoncalves/website](https://github.com/jeffersongoncalves/website) | 5 | 2026-12-05 | Personal portfolio and developer site of Jefferson Goncalves... |
-| [jeffersongoncalves/filament-help-desk](https://github.com/jeffersongoncalves/filament-help-desk) | 17 | 2026-12-05 | Filament plugin for Help Desk ticket management — User, Oper... |
-| [getartisanflow/wireflow](https://github.com/getartisanflow/wireflow) | 100 | 2026-12-05 | Livewire components for AlpineFlow — build interactive flow ... |
+| [roundly-consulting/advertisements-for-laravel](https://github.com/roundly-consulting/advertisements-for-laravel) | 5 | 2026-12-05 | Manage advertisements, placements, and pricing for Laravel a... |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-06T00:45 | 3 | 1777 | 8603 |
 | 2026-12-05T18:26 | 2 | 1777 | 8601 |
 | 2026-12-05T12:28 | 7 | 1772 | 8599 |
 | 2026-12-05T06:32 | 1 | 1781 | 8592 |
@@ -95,7 +96,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | 2026-12-04T06:35 | 2 | 1764 | 8564 |
 | 2026-12-04T01:13 | 9 | 1757 | 8562 |
 | 2026-12-03T18:34 | 25 | 1740 | 8553 |
-| 2026-12-03T12:40 | 6 | 1750 | 8528 |
 
 ---
 

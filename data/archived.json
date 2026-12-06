@@ -2588,5 +2588,26 @@
     "discovered_at": "2026-02-19T00:44:48.867Z",
     "archived_at": "2026-12-04T18:28:15.753Z",
     "archive_reason": "Stale: not seen in search results and last pushed 365 days ago"
+  },
+  "lucas-bardeli/freelance-hours": {
+    "name": "lucas-bardeli/freelance-hours",
+    "url": "https://github.com/lucas-bardeli/freelance-hours",
+    "description": "⌚ FreelanceHours é uma aplicação desenvolvida em PHP, Laravel e Livewire, onde freelancers podem enviar propostas de horas que podem contribuir em determinado projeto.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "laravel",
+      "livewire",
+      "php",
+      "tailwindcss"
+    ],
+    "language": "PHP",
+    "license": null,
+    "created_at": "2025-11-26T00:56:34Z",
+    "updated_at": "2026-02-03T06:39:58Z",
+    "pushed_at": "2025-12-05T22:53:07Z",
+    "discovered_at": "2026-02-19T00:44:48.867Z",
+    "archived_at": "2026-12-06T00:45:39.960Z",
+    "archive_reason": "Stale: not seen in search results and last pushed 365 days ago"
   }
 }

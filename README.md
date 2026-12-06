@@ -2,13 +2,21 @@
 
 Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
-**Total packages tracked:** 8610  
-**Last updated:** 2026-12-06T06:32:54.339Z
+**Total packages tracked:** 8618  
+**Last updated:** 2026-12-06T12:28:40.604Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [Mu7ic/laravel-mini-crm](https://github.com/Mu7ic/laravel-mini-crm) | 0 | Mini CRM for a sales team on Laravel 13 and Filament 5: pipeline board, deals, t... |
+| [HardikDavera06/Dropper](https://github.com/HardikDavera06/Dropper) | 0 | A Laravel package providing Artisan-powered database table management commands. |
+| [bowerbird-si/oxblade-capture](https://github.com/bowerbird-si/oxblade-capture) | 0 | Rust port of ryangjchandler/blade-capture-directive: `@capture` and `@endcapture... |
+| [bowerbird-si/oxdall](https://github.com/bowerbird-si/oxdall) | 0 | Rust port of linuxserver/heimdall: self-hosted application dashboard for Laravel... |
+| [scotchadmins/vtiger-laravel](https://github.com/scotchadmins/vtiger-laravel) | 1 | Laravel package and service provider for integrating vTiger CRM (7.x / 8.x) via ... |
+| [bowerbird-si/laravel-rust-purifier](https://github.com/bowerbird-si/laravel-rust-purifier) | 0 | Rust port of mews/purifier: independent HTML sanitization for Laravel for Rust. ... |
+| [bowerbird-si/laravel-rust-pdf](https://github.com/bowerbird-si/laravel-rust-pdf) | 0 | Rust port of barryvdh/laravel-dompdf: independent pure-Rust HTML-to-PDF renderin... |
+| [shaon-sarker/shopping-cart-solution](https://github.com/shaon-sarker/shopping-cart-solution) | 0 | A powerful Laravel Shopping Cart package for Laravel 11, 12 and 13 with session-... |
 | [hdqsta/coffee-shop-qr-menu](https://github.com/hdqsta/coffee-shop-qr-menu) | 0 | Coffee shop QR table ordering with Dynamic QRIS payments (Midtrans, Xendit, manu... |
 | [EMNayon/eloquent-slug](https://github.com/EMNayon/eloquent-slug) | 0 | Automatic unique slugs for Laravel Eloquent models, with Bangla title support. |
 | [Pharaonic/laravel-tags](https://github.com/Pharaonic/laravel-tags) | 0 | Polymorphic tags for Laravel Eloquent models: a HasTags trait with attach, detac... |
@@ -21,14 +29,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | [neeravp/studeo-cms](https://github.com/neeravp/studeo-cms) | 0 | Headless, presentation-agnostic CMS consumer package for Laravel built on studeo... |
 | [newtox/familienkalender](https://github.com/newtox/familienkalender) | 0 | Self-hosted shared calendar for family and friends with push reminders, Google M... |
 | [xDiego1st/XProject](https://github.com/xDiego1st/XProject) | 0 | ProjectStarter v2.1 — Enterprise Application Platform Foundation: modular Larave... |
-| [musab-darwish/tannour](https://github.com/musab-darwish/tannour) | 0 | Management system for a neighbourhood bakery that sells by the kilo: counter sal... |
-| [mohamed-ali-akir/triage](https://github.com/mohamed-ali-akir/triage) | 1 | Helpdesk informatique en Laravel : tickets, tri et suggestions de réponse assist... |
-| [bowerbird-si/oxblade-matice](https://github.com/bowerbird-si/oxblade-matice) | 0 | Rust port of genl/matice: Laravel translations for JavaScript, from an @translat... |
-| [deskcrew-io/laravel-deskcrew](https://github.com/deskcrew-io/laravel-deskcrew) | 0 | Laravel package for the DeskCrew support widget: a Blade directive for AI live c... |
-| [bowerbird-si/oxblade-mobile-detect](https://github.com/bowerbird-si/oxblade-mobile-detect) | 0 | Rust port of riverskies/laravel-mobile-detect: device detection Blade directives... |
-| [bowerbird-si/laravel-go-rijksregisternummer](https://github.com/bowerbird-si/laravel-go-rijksregisternummer) | 0 | Go port of setbased/rijksregisternummer: validate, format, parse and create Belg... |
-| [bowerbird-si/oxblade-minify](https://github.com/bowerbird-si/oxblade-minify) | 0 | Rust port of fahlisaputra/laravel-minify: minify HTML responses, inline CSS and ... |
-| [Mu7ic/filament-visit-stats](https://github.com/Mu7ic/filament-visit-stats) | 0 | Cookieless visit statistics for Filament: no IP addresses stored, bots filtered ... |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -47,7 +47,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | [rinvex/laravel-categories](https://github.com/rinvex/laravel-categories) | 466 | Rinvex Categorizable is a polymorphic Laravel package, for category management. ... |
 | [ryangjchandler/laravel-cloudflare-turnstile](https://github.com/ryangjchandler/laravel-cloudflare-turnstile) | 465 | A simple package to help integrate Cloudflare Turnstile. |
 | [mokhosh/filament-kanban](https://github.com/mokhosh/filament-kanban) | 465 | Add kanban boards to your Filament pages |
-| [jeremykenedy/laravel-users](https://github.com/jeremykenedy/laravel-users) | 456 | Laravel user management with Bootstrap 4 and 5, roles and permissions, account s... |
+| [jeremykenedy/laravel-users](https://github.com/jeremykenedy/laravel-users) | 457 | Laravel user management with Bootstrap 4 and 5, roles and permissions, account s... |
 | [chinleung/laravel-multilingual-routes](https://github.com/chinleung/laravel-multilingual-routes) | 448 | A package to handle multilingual routes in your Laravel application. |
 | [clickbar/laravel-magellan](https://github.com/clickbar/laravel-magellan) | 446 | A modern PostGIS toolbox for Laravel |
 | [mehdi-fathi/eloquent-filter](https://github.com/mehdi-fathi/eloquent-filter) | 444 | Eloquent Filter is a package for filter data of models by the query strings. Eas... |
@@ -59,26 +59,26 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [nvdigitalsolutions/nvoos-laravel-adapter](https://github.com/nvdigitalsolutions/nvoos-laravel-adapter) | 1 | 2026-12-06 | Concrete implementations of the 9 domain interfaces from nvo... |
-| [Gallyan/md2spip](https://github.com/Gallyan/md2spip) | 0 | 2026-12-06 | Convertisseur Markdown vers SPIP en temps réel. Laravel 13 +... |
-| [LaveroAdmin/wafu](https://github.com/LaveroAdmin/wafu) | 0 | 2026-12-06 | Manage web application firewall rules, IP access policies, a... |
-| [LaveroAdmin/marketplace](https://github.com/LaveroAdmin/marketplace) | 0 | 2026-12-06 | Browse, install, and manage LaveroAdmin extensions directly ... |
-| [saade/filament-autograph](https://github.com/saade/filament-autograph) | 80 | 2026-12-06 | A Filament package to collect signatures. |
-| [albertoarena/laravel-truss](https://github.com/albertoarena/laravel-truss) | 302 | 2026-12-06 | A live database structure viewer for Laravel that renders yo... |
-| [hdqsta/coffee-shop-qr-menu](https://github.com/hdqsta/coffee-shop-qr-menu) | 0 | 2026-12-06 | Coffee shop QR table ordering with Dynamic QRIS payments (Mi... |
-| [mallardduck/blade-lucide-icons](https://github.com/mallardduck/blade-lucide-icons) | 113 | 2026-12-06 | A package to easily make use of Lucide Icons in your Laravel... |
-| [graynb25/papyrus](https://github.com/graynb25/papyrus) | 1 | 2026-12-06 | A self-hosted web manga reader. Laravel 13, Livewire 4, Flux... |
-| [xDiego1st/XProject](https://github.com/xDiego1st/XProject) | 0 | 2026-12-06 | ProjectStarter v2.1 — Enterprise Application Platform Founda... |
-| [schoolaid/assistant](https://github.com/schoolaid/assistant) | 0 | 2026-12-06 | Panel assistant engine shared by SAID apps (Laravel package) |
-| [EMNayon/eloquent-slug](https://github.com/EMNayon/eloquent-slug) | 0 | 2026-12-06 | Automatic unique slugs for Laravel Eloquent models, with Ban... |
+| [capell-app/capell](https://github.com/capell-app/capell) | 6 | 2026-12-06 | Extensible Laravel CMS built on Filament, with multi-site an... |
+| [bowerbird-si/laravel-rust-purifier](https://github.com/bowerbird-si/laravel-rust-purifier) | 0 | 2026-12-06 | Rust port of mews/purifier: independent HTML sanitization fo... |
+| [escapeboy/agent-fleet-o](https://github.com/escapeboy/agent-fleet-o) | 84 | 2026-12-06 | Open-source AI agent orchestration platform — self-hosted mi... |
+| [roberteinsle/openwehr](https://github.com/roberteinsle/openwehr) | 1 | 2026-12-06 | Selbst gehostete Open-Source-Web-App für Freiwillige Feuerwe... |
+| [bowerbird-si/oxblade-capture](https://github.com/bowerbird-si/oxblade-capture) | 0 | 2026-12-06 | Rust port of ryangjchandler/blade-capture-directive: `@captu... |
+| [emoop/easyco](https://github.com/emoop/easyco) | 0 | 2026-12-06 | EasyCo is a modular Laravel commerce platform. Rather than o... |
+| [jeffersongoncalves/filament-qrcode-field](https://github.com/jeffersongoncalves/filament-qrcode-field) | 22 | 2026-12-06 | A Laravel Filament package that provides QR Code field funct... |
+| [bowerbird-si/laravel-rust-pdf](https://github.com/bowerbird-si/laravel-rust-pdf) | 0 | 2026-12-06 | Rust port of barryvdh/laravel-dompdf: independent pure-Rust ... |
+| [bowerbird-si/oxdall](https://github.com/bowerbird-si/oxdall) | 0 | 2026-12-06 | Rust port of linuxserver/heimdall: self-hosted application d... |
+| [denischweya/tandem](https://github.com/denischweya/tandem) | 0 | 2026-12-06 | Tandem monorepo: Next.js web, Laravel API, and shared TypeSc... |
 | [tohawk89/laravel-sso-client](https://github.com/tohawk89/laravel-sso-client) | 0 | 2026-12-06 | Plug-and-play Single Sign-On client for Laravel: OAuth 2.0 +... |
-| [joseftraxler/laravel-money](https://github.com/joseftraxler/laravel-money) | 0 | 2026-12-06 | Exact money values for Laravel – Eloquent casts, bcmath arit... |
-| [pushery/visual-feedback-for-laravel](https://github.com/pushery/visual-feedback-for-laravel) | 7 | 2026-12-06 | Visual feedback for Laravel and Livewire with client-side sc... |
-| [Pharaonic/laravel-tags](https://github.com/Pharaonic/laravel-tags) | 0 | 2026-12-06 | Polymorphic tags for Laravel Eloquent models: a HasTags trai... |
-| [scify/laravel-cookie-guard](https://github.com/scify/laravel-cookie-guard) | 146 | 2026-12-06 | A Laravel package that provides a Cookies consent floating w... |
-| [luinuxscl/lnx](https://github.com/luinuxscl/lnx) | 0 | 2026-12-06 | Kit de desarrollo Laravel + Livewire (MIT) de LikePlatform: ... |
-| [ru5iru/api-mock-service](https://github.com/ru5iru/api-mock-service) | 0 | 2026-12-06 | Self-hosted API mocking with Laravel and Livewire. Import cU... |
-| [bowerbird-si/oxblade-matice](https://github.com/bowerbird-si/oxblade-matice) | 0 | 2026-12-06 | Rust port of genl/matice: Laravel translations for JavaScrip... |
+| [pushery/polyslug-for-laravel](https://github.com/pushery/polyslug-for-laravel) | 6 | 2026-12-06 | Polyslug gives Laravel Eloquent models multilingual, polymor... |
+| [venturedrake/laravel-crm](https://github.com/venturedrake/laravel-crm) | 478 | 2026-12-06 | Open Source Laravel CRM Package |
+| [albertoarena/laravel-truss](https://github.com/albertoarena/laravel-truss) | 302 | 2026-12-06 | A live database structure viewer for Laravel that renders yo... |
+| [HiteaFR/tirelire](https://github.com/HiteaFR/tirelire) | 0 | 2026-12-06 | Self-hosted personal budget app: bank CSV import, rule-based... |
+| [foxws/laravel-media](https://github.com/foxws/laravel-media) | 2 | 2026-12-06 | Probe, encode, package and stream media in Laravel with ffmp... |
+| [scotchadmins/vtiger-laravel](https://github.com/scotchadmins/vtiger-laravel) | 1 | 2026-12-06 | Laravel package and service provider for integrating vTiger ... |
+| [Thiritin/meteric](https://github.com/Thiritin/meteric) | 2 | 2026-12-06 | Advanced billing engine for Laravel: subscriptions, proratio... |
+| [shaon-sarker/shopping-cart-solution](https://github.com/shaon-sarker/shopping-cart-solution) | 0 | 2026-12-06 | A powerful Laravel Shopping Cart package for Laravel 11, 12 ... |
+| [Grazulex/laravel-arc](https://github.com/Grazulex/laravel-arc) | 9 | 2026-12-06 | 🧬 Generate clean, typed DTO classes from YAML definitions i... |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-06T12:28 | 8 | 1773 | 8618 |
 | 2026-12-06T06:32 | 7 | 1774 | 8610 |
 | 2026-12-06T00:45 | 3 | 1777 | 8603 |
 | 2026-12-05T18:26 | 2 | 1777 | 8601 |
@@ -95,7 +96,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | 2026-12-04T18:28 | 14 | 1756 | 8579 |
 | 2026-12-04T12:31 | 2 | 1766 | 8566 |
 | 2026-12-04T06:35 | 2 | 1764 | 8564 |
-| 2026-12-04T01:13 | 9 | 1757 | 8562 |
 
 ---
 

@@ -2,13 +2,23 @@
 
 Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
-**Total packages tracked:** 8642  
-**Last updated:** 2026-12-07T12:31:14.081Z
+**Total packages tracked:** 8652  
+**Last updated:** 2026-12-07T18:28:16.800Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [sachithnim/admin-panel-laravel](https://github.com/sachithnim/admin-panel-laravel) | 0 | Laravel 11 admin panel for products and categories: Jetstream sign-in with email... |
+| [seheca10/inventario-de-propiedades](https://github.com/seheca10/inventario-de-propiedades) | 0 | Sistema de inventarios para inmuebles en arriendo |
+| [daandrade/product-search-advanced-laravel](https://github.com/daandrade/product-search-advanced-laravel) | 0 | Busca avançada de produtos com Laravel 12 e Livewire 3: filtros reativos por nom... |
+| [Bagaas-ind/Kasierin](https://github.com/Bagaas-ind/Kasierin) | 1 | Aplikasi kasir (POS) berbasis web untuk UMKM gratis open source yang dilengkapi ... |
+| [ThaKladd/vector-lite](https://github.com/ThaKladd/vector-lite) | 4 | Vector storage and cosine-similarity search for Laravel on your existing SQLite ... |
+| [touhidurabir/envlens](https://github.com/touhidurabir/envlens) | 7 | Audit, validate and safely edit Laravel .env files. Finds missing, unused and ex... |
+| [sajusun/ARPM](https://github.com/sajusun/ARPM) | 0 | Admin Role And Permission Management Developed by Sakhawat Hossain as (@sajusun) |
+| [Al-Falaq/al-falaq-laravel](https://github.com/Al-Falaq/al-falaq-laravel) | 1 | A Laravel package that wraps the al-falaq Islamic astronomy library, providing c... |
+| [tighten/laravel-package-port](https://github.com/tighten/laravel-package-port) | 5 |  |
+| [coastlogic/syntadox](https://github.com/coastlogic/syntadox) | 0 | A documentation package for Laravel |
 | [Pharaonic/laravel-categories](https://github.com/Pharaonic/laravel-categories) | 0 | Hierarchical categories for Laravel Eloquent models: a HasCategories trait with ... |
 | [compressor-app/compressor-laravel](https://github.com/compressor-app/compressor-laravel) | 0 | The official Laravel package for the Compressor API |
 | [muensmedia/filament-news-feed](https://github.com/muensmedia/filament-news-feed) | 0 | This package adds a news feed to any Filament dashboard, allowing you to inform ... |
@@ -19,16 +29,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | [Rhyru9/Waffle](https://github.com/Rhyru9/Waffle) | 1 | Parameter-level WAF for PHP and JavaScript: SQLi, XSS, RCE, SSRF, and 20+ attack... |
 | [klytron/laravel-schedule-telegram-output](https://github.com/klytron/laravel-schedule-telegram-output) | 0 | Send Laravel scheduled task output and notifications to Telegram. Get real-time ... |
 | [klytron/laravel-backup-complete-restore](https://github.com/klytron/laravel-backup-complete-restore) | 3 | Complete backup restoration for Spatie Laravel Backup - restores both database a... |
-| [mostafawebdev/laravel-queue-monitor](https://github.com/mostafawebdev/laravel-queue-monitor) | 0 | A Laravel package and dashboard for failed and retried queue jobs: failure reaso... |
-| [naufalwapan-glitch/modul-15-Third-Party-Packages-di-Laravel-13](https://github.com/naufalwapan-glitch/modul-15-Third-Party-Packages-di-Laravel-13) | 0 |  |
-| [larapack/mobiledetect](https://github.com/larapack/mobiledetect) | 4 | [No longer maintained] Laravel package for MobileDetect |
-| [Eng-Ahmed-Mostafa/chat_app](https://github.com/Eng-Ahmed-Mostafa/chat_app) | 0 | Real-time chat app with Laravel 11, Livewire 3 and Reverb: private and group cha... |
-| [Eng-Ahmed-Mostafa/school_management_system](https://github.com/Eng-Ahmed-Mostafa/school_management_system) | 0 | Bilingual (Arabic/English) school administration panel built with Laravel and Li... |
-| [Hanzalah45/laravel-stripe-event-guard](https://github.com/Hanzalah45/laravel-stripe-event-guard) | 0 | Process each Stripe webhook event once in Laravel. Rollback-safe de-duplication,... |
-| [wireprobe/companion](https://github.com/wireprobe/companion) | 0 | Server-side companion for the Wireprobe browser extension: per-component timings... |
-| [mishajib/laravel-settings](https://github.com/mishajib/laravel-settings) | 1 | This is a laravel package for application settings. |
-| [abdurrahamanbabu/laravel-app-installer](https://github.com/abdurrahamanbabu/laravel-app-installer) | 0 | A production-ready Laravel application installer package with a modern browser-b... |
-| [knyq/iblislookup](https://github.com/knyq/iblislookup) | 0 | Discord toolbox (Laravel 12, Livewire, Docker, Helm): a modernised DiscordLookup... |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -59,26 +59,26 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [gsferro/filament-starter-kit-easy](https://github.com/gsferro/filament-starter-kit-easy) | 4 | 2026-12-07 |  |
-| [ichava/core](https://github.com/ichava/core) | 0 | 2026-12-07 | Core engine for the Ichava Laravel icon ecosystem. Services,... |
+| [graynb25/papyrus](https://github.com/graynb25/papyrus) | 1 | 2026-12-07 | A self-hosted web manga reader. Laravel 13, Livewire 4, Flux... |
+| [liberusoftware/project-boilerplate-laravel-filament](https://github.com/liberusoftware/project-boilerplate-laravel-filament) | 212 | 2026-12-07 | Laravel 13, PHP 8.5, Filament 5 and Livewire 4 SaaS boilerpl... |
+| [mainstaycms/mainstay](https://github.com/mainstaycms/mainstay) | 2 | 2026-12-07 | A CMS for Laravel: content modelled in PHP, built in a Blade... |
+| [relaticle/custom-fields](https://github.com/relaticle/custom-fields) | 168 | 2026-12-07 | Filament plugin that allows to add dynamic, user-defined for... |
 | [adamgreenwell/kitsune](https://github.com/adamgreenwell/kitsune) | 0 | 2026-12-07 | A multi-purpose content and application platform for Laravel... |
-| [albertoarena/filament-event-sourcing](https://github.com/albertoarena/filament-event-sourcing) | 8 | 2026-12-07 | Integrate spatie/laravel-event-sourcing v7 with Filament v4:... |
-| [YusainiU/Laravel-Security-Auditor](https://github.com/YusainiU/Laravel-Security-Auditor) | 0 | 2026-12-07 | Laravel package for automated vulnerability detection, secur... |
-| [denniepasman/laravel-signals](https://github.com/denniepasman/laravel-signals) | 0 | 2026-12-07 | Laravel package: client error and log intake for DennieOS (c... |
-| [PHP-Arazzo/php-arazzo](https://github.com/PHP-Arazzo/php-arazzo) | 0 | 2026-12-07 | The native Arazzo workflow engine for PHP and Laravel. Parse... |
-| [waynestate/rollcall](https://github.com/waynestate/rollcall) | 0 | 2026-12-07 | WELD's fleet scanner: every app answers present with its PHP... |
-| [albertoarena/laravel-truss](https://github.com/albertoarena/laravel-truss) | 303 | 2026-12-07 | A live database structure viewer for Laravel that renders yo... |
-| [nvl-laravel-suite/core](https://github.com/nvl-laravel-suite/core) | 0 | 2026-12-07 | Shared Support contracts and Data infrastructure for NVL Lar... |
 | [ONyklicek/WireStack](https://github.com/ONyklicek/WireStack) | 0 | 2026-12-07 | WireStack — a Livewire admin framework for Laravel: core, fo... |
-| [Pharaonic/laravel-categories](https://github.com/Pharaonic/laravel-categories) | 0 | 2026-12-07 | Hierarchical categories for Laravel Eloquent models: a HasCa... |
-| [rohanAdhikari1/filament-nepali-datetime](https://github.com/rohanAdhikari1/filament-nepali-datetime) | 5 | 2026-12-07 | A FilamentPHP plugin that adds support for Nepali Date (Bikr... |
-| [Sknadim6297/delta-support-laravel](https://github.com/Sknadim6297/delta-support-laravel) | 0 | 2026-12-07 | A Laravel 12-based tours and travel management platform feat... |
-| [compressor-app/compressor-laravel](https://github.com/compressor-app/compressor-laravel) | 0 | 2026-12-07 | The official Laravel package for the Compressor API |
-| [AIArmada/engagement](https://github.com/AIArmada/engagement) | 0 | 2026-12-07 | Laravel engagement package: follow, bookmark, respond, react... |
-| [Pollora/framework](https://github.com/Pollora/framework) | 33 | 2026-12-07 | The Laravel framework for WordPress: Blade, Laravel routing ... |
-| [joseftraxler/laravel-money](https://github.com/joseftraxler/laravel-money) | 0 | 2026-12-07 | Exact money values for Laravel – Eloquent casts, bcmath arit... |
-| [Grazulex/laravel-arc](https://github.com/Grazulex/laravel-arc) | 9 | 2026-12-07 | 🧬 Generate clean, typed DTO classes from YAML definitions i... |
-| [laranail/waitlist-kit](https://github.com/laranail/waitlist-kit) | 0 | 2026-12-07 | Waitlists, coming-soon and early-access pages for Laravel: l... |
+| [jeffersongoncalves/filakitv4](https://github.com/jeffersongoncalves/filakitv4) | 10 | 2026-12-07 | FilaKit starter kit built on Laravel 13.x and Filament 4.x w... |
+| [sinemacula/laravel-iam](https://github.com/sinemacula/laravel-iam) | 0 | 2026-12-07 | Identity and access management for Laravel: installs the aut... |
+| [sinemacula/laravel-modules](https://github.com/sinemacula/laravel-modules) | 0 | 2026-12-07 | A lightweight, convention-driven modular architecture packag... |
+| [sinemacula/laravel-resource-exporter](https://github.com/sinemacula/laravel-resource-exporter) | 0 | 2026-12-07 | A Laravel package that provides flexible and extensible reso... |
+| [formfeed-dev/formfeed-laravel](https://github.com/formfeed-dev/formfeed-laravel) | 0 | 2026-12-07 | Laravel package for the Formfeed API (formfeed/laravel). Wri... |
+| [seheca10/inventario-de-propiedades](https://github.com/seheca10/inventario-de-propiedades) | 0 | 2026-12-07 | Sistema de inventarios para inmuebles en arriendo |
+| [jeffersongoncalves/filament-help-desk](https://github.com/jeffersongoncalves/filament-help-desk) | 17 | 2026-12-07 | Filament plugin for Help Desk ticket management — User, Oper... |
+| [capell-app/capell](https://github.com/capell-app/capell) | 6 | 2026-12-07 | Extensible Laravel CMS built on Filament, with multi-site an... |
+| [techenby/sunnyhome](https://github.com/techenby/sunnyhome) | 2 | 2026-12-07 |  |
+| [daandrade/product-search-advanced-laravel](https://github.com/daandrade/product-search-advanced-laravel) | 0 | 2026-12-07 | Busca avançada de produtos com Laravel 12 e Livewire 3: filt... |
+| [Al-Falaq/al-falaq-laravel](https://github.com/Al-Falaq/al-falaq-laravel) | 1 | 2026-12-07 | A Laravel package that wraps the al-falaq Islamic astronomy ... |
+| [qiick-io/excubia-core](https://github.com/qiick-io/excubia-core) | 1 | 2026-12-07 | Excubia: health checks for Laravel apps (lockfiles, EOL, vul... |
+| [PhilippKuhlmann/dokuvault](https://github.com/PhilippKuhlmann/dokuvault) | 2 | 2026-12-07 | Open-source, self-hosted IT documentation for MSPs — servers... |
+| [backstagephp/laravel-mails](https://github.com/backstagephp/laravel-mails) | 254 | 2026-12-07 | Collect everything about sent mails in your Laravel app |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-07T18:28 | 10 | 1776 | 8652 |
 | 2026-12-07T12:31 | 5 | 1785 | 8642 |
 | 2026-12-07T06:46 | 8 | 1780 | 8637 |
 | 2026-12-07T00:45 | 6 | 1779 | 8629 |
@@ -95,7 +96,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | 2026-12-06T00:45 | 3 | 1777 | 8603 |
 | 2026-12-05T18:26 | 2 | 1777 | 8601 |
 | 2026-12-05T12:28 | 7 | 1772 | 8599 |
-| 2026-12-05T06:32 | 1 | 1781 | 8592 |
 
 ---
 

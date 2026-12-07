@@ -2,13 +2,19 @@
 
 Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
-**Total packages tracked:** 8623  
-**Last updated:** 2026-12-06T18:26:04.476Z
+**Total packages tracked:** 8629  
+**Last updated:** 2026-12-07T00:45:35.325Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [Eng-Ahmed-Mostafa/chat_app](https://github.com/Eng-Ahmed-Mostafa/chat_app) | 0 | Real-time chat app with Laravel 11, Livewire 3 and Reverb: private and group cha... |
+| [Eng-Ahmed-Mostafa/school_management_system](https://github.com/Eng-Ahmed-Mostafa/school_management_system) | 0 | Bilingual (Arabic/English) school administration panel built with Laravel and Li... |
+| [Hanzalah45/laravel-stripe-event-guard](https://github.com/Hanzalah45/laravel-stripe-event-guard) | 0 | Process each Stripe webhook event once in Laravel. Rollback-safe de-duplication,... |
+| [wireprobe/companion](https://github.com/wireprobe/companion) | 0 | Server-side companion for the Wireprobe browser extension: per-component timings... |
+| [mishajib/laravel-settings](https://github.com/mishajib/laravel-settings) | 1 | This is a laravel package for application settings. |
+| [abdurrahamanbabu/laravel-app-installer](https://github.com/abdurrahamanbabu/laravel-app-installer) | 0 | A production-ready Laravel application installer package with a modern browser-b... |
 | [knyq/iblislookup](https://github.com/knyq/iblislookup) | 0 | Discord toolbox (Laravel 12, Livewire, Docker, Helm): a modernised DiscordLookup... |
 | [eznix86/laravel-computer](https://github.com/eznix86/laravel-computer) | 0 | Give AI agents a computer: one API for sandboxes, WebAssembly Linux, SSH servers... |
 | [Tarandaly/laravel-data-api](https://github.com/Tarandaly/laravel-data-api) | 0 | Publish Laravel models to the Tarandaly desktop app with the Tarandaly Data API:... |
@@ -23,12 +29,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | [bowerbird-si/laravel-rust-pdf](https://github.com/bowerbird-si/laravel-rust-pdf) | 0 | Rust port of barryvdh/laravel-dompdf: independent pure-Rust HTML-to-PDF renderin... |
 | [shaon-sarker/shopping-cart-solution](https://github.com/shaon-sarker/shopping-cart-solution) | 0 | A powerful Laravel Shopping Cart package for Laravel 11, 12 and 13 with session-... |
 | [hdqsta/coffee-shop-qr-menu](https://github.com/hdqsta/coffee-shop-qr-menu) | 0 | Coffee shop QR table ordering with Dynamic QRIS payments (Midtrans, Xendit, manu... |
-| [EMNayon/eloquent-slug](https://github.com/EMNayon/eloquent-slug) | 0 | Automatic unique slugs for Laravel Eloquent models, with Bangla title support. |
-| [Pharaonic/laravel-tags](https://github.com/Pharaonic/laravel-tags) | 0 | Polymorphic tags for Laravel Eloquent models: a HasTags trait with attach, detac... |
-| [malisahin89/laravel-demo-mode](https://github.com/malisahin89/laravel-demo-mode) | 0 | Read-only demo mode for Laravel: blocks database writes, file uploads and destru... |
-| [bowerbird-si/oxblade-spaceless](https://github.com/bowerbird-si/oxblade-spaceless) | 0 | Rust port of hedronium/spaceless-blade: remove whitespace between HTML tags with... |
-| [miracuthbert/laravel-roles](https://github.com/miracuthbert/laravel-roles) | 2 | An Eloquent roles and permissions package for Laravel 5.8 and up |
-| [oe2i/package](https://github.com/oe2i/package) | 0 | Groy Package — An opinionated starter kit for Laravel 13 package development. |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -36,7 +36,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 |---------|-----|-------------|
 | [aimeos/pagible](https://github.com/aimeos/pagible) | 500 | Easy, flexible and powerful cloud-native Laravel CMS package powered by AI with ... |
 | [roadrunner-php/laravel-bridge](https://github.com/roadrunner-php/laravel-bridge) | 500 | Complete Laravel integration for RoadRunner with support for HTTP, Jobs, gRPC, a... |
-| [Kyon147/laravel-shopify](https://github.com/Kyon147/laravel-shopify) | 498 | A full-featured Laravel package for aiding in Shopify App development |
+| [Kyon147/laravel-shopify](https://github.com/Kyon147/laravel-shopify) | 499 | A full-featured Laravel package for aiding in Shopify App development |
 | [akaunting/laravel-setting](https://github.com/akaunting/laravel-setting) | 490 | Persistent settings package for Laravel |
 | [ash-jc-allen/laravel-exchange-rates](https://github.com/ash-jc-allen/laravel-exchange-rates) | 488 | A Laravel wrapper package for interacting with the exchangeratesapi.io API. |
 | [mikebronner/laravel-sign-in-with-apple](https://github.com/mikebronner/laravel-sign-in-with-apple) | 480 | Provide "Sign In With Apple" functionality to your Laravel app. |
@@ -59,26 +59,26 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [rokde/laravel-pergament](https://github.com/rokde/laravel-pergament) | 3 | 2026-12-06 | A file-based CMS package for Laravel. Renders documentation,... |
-| [graynb25/papyrus](https://github.com/graynb25/papyrus) | 1 | 2026-12-06 | A self-hosted web manga reader. Laravel 13, Livewire 4, Flux... |
-| [YusainiU/Laravel-Security-Auditor](https://github.com/YusainiU/Laravel-Security-Auditor) | 0 | 2026-12-06 | Laravel package for automated vulnerability detection, secur... |
-| [eznix86/laravel-computer](https://github.com/eznix86/laravel-computer) | 0 | 2026-12-06 | Give AI agents a computer: one API for sandboxes, WebAssembl... |
-| [capell-app/capell](https://github.com/capell-app/capell) | 6 | 2026-12-06 | Extensible Laravel CMS built on Filament, with multi-site an... |
-| [PHP-Arazzo/php-arazzo](https://github.com/PHP-Arazzo/php-arazzo) | 0 | 2026-12-06 | The native Arazzo workflow engine for PHP and Laravel. Parse... |
-| [kyledoesdev/songrank.dev](https://github.com/kyledoesdev/songrank.dev) | 9 | 2026-12-06 | https://songrank.dev - Rank your favorite artists' tracks. |
-| [ShieldCI/laravel](https://github.com/ShieldCI/laravel) | 5 | 2026-12-06 | Automated code analysis for Laravel applications with 73 ope... |
-| [emoop/easyco](https://github.com/emoop/easyco) | 0 | 2026-12-06 | EasyCo is a modular Laravel commerce platform. Rather than o... |
-| [jeffersongoncalves/evolutionkitv5](https://github.com/jeffersongoncalves/evolutionkitv5) | 5 | 2026-12-06 | EvolutionKit starter kit built on Laravel 13.x and Filament ... |
-| [jeffersongoncalves/laravel-whatsapp-widget](https://github.com/jeffersongoncalves/laravel-whatsapp-widget) | 9 | 2026-12-06 | This Laravel package provides a simple yet customizable What... |
-| [AIArmada/engagement](https://github.com/AIArmada/engagement) | 0 | 2026-12-06 | Laravel engagement package: follow, bookmark, respond, react... |
-| [Pollora/framework](https://github.com/Pollora/framework) | 33 | 2026-12-06 | The Laravel framework for WordPress: Blade, Laravel routing ... |
-| [chieftools/pkgtrends](https://github.com/chieftools/pkgtrends) | 12 | 2026-12-06 | A quick way to compare package downloads across languages. |
-| [adamgreenwell/kitsune](https://github.com/adamgreenwell/kitsune) | 0 | 2026-12-06 | A multi-purpose content and application platform for Laravel... |
-| [thealirazadev/ledgerkit](https://github.com/thealirazadev/ledgerkit) | 0 | 2026-12-06 | Double-entry money ledger package for Laravel: immutable pos... |
-| [ProofAge/laravel-client](https://github.com/ProofAge/laravel-client) | 0 | 2026-12-06 | Official Laravel package for seamless ProofAge API integrati... |
-| [jeffersongoncalves/servicedeskkitv4](https://github.com/jeffersongoncalves/servicedeskkitv4) | 5 | 2026-12-06 | ServiceDesk starter kit built on Laravel 13.x and Filament 4... |
-| [jeffersongoncalves/servicedeskkitv3](https://github.com/jeffersongoncalves/servicedeskkitv3) | 4 | 2026-12-06 | ServiceDesk starter kit built on Laravel 13.x and Filament 3... |
-| [jeffersongoncalves/filament-qrcode-field](https://github.com/jeffersongoncalves/filament-qrcode-field) | 22 | 2026-12-06 | A Laravel Filament package that provides QR Code field funct... |
+| [adamgreenwell/kitsune](https://github.com/adamgreenwell/kitsune) | 0 | 2026-12-07 | A multi-purpose content and application platform for Laravel... |
+| [benhartwich/leihregal](https://github.com/benhartwich/leihregal) | 0 | 2026-12-07 | Medienbibliothek mit Ausleihe, Reservierung und KI-gestützte... |
+| [Larsln/dinnertime](https://github.com/Larsln/dinnertime) | 0 | 2026-12-07 | Self-hosted recipes, meal plan and shopping list for one hou... |
+| [PhilippKuhlmann/dokuvault](https://github.com/PhilippKuhlmann/dokuvault) | 2 | 2026-12-07 | Open-source, self-hosted IT documentation for MSPs — servers... |
+| [omarRaafat/package-paymob-payouts](https://github.com/omarRaafat/package-paymob-payouts) | 1 | 2026-12-07 | PHP package for Paymob Payouts: send money to Egyptian mobil... |
+| [roberteinsle/openwehr](https://github.com/roberteinsle/openwehr) | 1 | 2026-12-07 | Selbst gehostete Open-Source-Web-App für Freiwillige Feuerwe... |
+| [liberusoftware/project-cms-laravel-filament](https://github.com/liberusoftware/project-cms-laravel-filament) | 125 | 2026-12-07 | CMS application written in Laravel 13 /  PHP 8.5 using Filam... |
+| [escapeboy/agent-fleet-o](https://github.com/escapeboy/agent-fleet-o) | 84 | 2026-12-07 | Open-source AI agent orchestration platform — self-hosted mi... |
+| [graynb25/papyrus](https://github.com/graynb25/papyrus) | 1 | 2026-12-07 | A self-hosted web manga reader. Laravel 13, Livewire 4, Flux... |
+| [capell-app/capell](https://github.com/capell-app/capell) | 6 | 2026-12-07 | Extensible Laravel CMS built on Filament, with multi-site an... |
+| [njoguamos/laravel-otp](https://github.com/njoguamos/laravel-otp) | 8 | 2026-12-07 | Laravel OTP is a Laravel package that enables developers to ... |
+| [jeffersongoncalves/teamkitv5](https://github.com/jeffersongoncalves/teamkitv5) | 16 | 2026-12-07 | TeamKit starter kit built on Laravel 13.x and Filament 5.x w... |
+| [tooinfinity/lingua](https://github.com/tooinfinity/lingua) | 0 | 2026-12-06 | A minimal Laravel localization package for Inertia.js and Re... |
+| [oe2i/package](https://github.com/oe2i/package) | 0 | 2026-12-06 | Groy Package — An opinionated starter kit for Laravel 13 pac... |
+| [mishajib/laravel-settings](https://github.com/mishajib/laravel-settings) | 1 | 2026-12-06 | This is a laravel package for application settings. |
+| [ekstremedia/laravel-netatmo-weather](https://github.com/ekstremedia/laravel-netatmo-weather) | 1 | 2026-12-06 | Laravel package for getting data from Netatmo Weather Statio... |
+| [NativePHP/nativephp.com](https://github.com/NativePHP/nativephp.com) | 344 | 2026-12-06 | The NativePHP website |
+| [ayjed/SitePulse](https://github.com/ayjed/SitePulse) | 21 | 2026-12-06 | Lightweight, self-hosted website uptime monitoring, TLS expi... |
+| [bowerbird-si/oxblade-minify](https://github.com/bowerbird-si/oxblade-minify) | 0 | 2026-12-06 | Rust port of fahlisaputra/laravel-minify: minify HTML respon... |
+| [Tarandaly/laravel-data-api](https://github.com/Tarandaly/laravel-data-api) | 0 | 2026-12-06 | Publish Laravel models to the Tarandaly desktop app with the... |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-07T00:45 | 6 | 1779 | 8629 |
 | 2026-12-06T18:26 | 5 | 1778 | 8623 |
 | 2026-12-06T12:28 | 8 | 1773 | 8618 |
 | 2026-12-06T06:32 | 7 | 1774 | 8610 |
@@ -95,7 +96,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | 2026-12-05T06:32 | 1 | 1781 | 8592 |
 | 2026-12-05T00:42 | 12 | 1765 | 8591 |
 | 2026-12-04T18:28 | 14 | 1756 | 8579 |
-| 2026-12-04T12:31 | 2 | 1766 | 8566 |
 
 ---
 

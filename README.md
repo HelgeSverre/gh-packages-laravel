@@ -2,13 +2,18 @@
 
 Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
-**Total packages tracked:** 8637  
-**Last updated:** 2026-12-07T06:46:24.273Z
+**Total packages tracked:** 8642  
+**Last updated:** 2026-12-07T12:31:14.081Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [Pharaonic/laravel-categories](https://github.com/Pharaonic/laravel-categories) | 0 | Hierarchical categories for Laravel Eloquent models: a HasCategories trait with ... |
+| [compressor-app/compressor-laravel](https://github.com/compressor-app/compressor-laravel) | 0 | The official Laravel package for the Compressor API |
+| [muensmedia/filament-news-feed](https://github.com/muensmedia/filament-news-feed) | 0 | This package adds a news feed to any Filament dashboard, allowing you to inform ... |
+| [piiizzzaaa/laravel-glance](https://github.com/piiizzzaaa/laravel-glance) | 0 | Laravel Glance is a lightweight, high-performance web analytics package built fo... |
+| [nafisaindaaisyahrobbiha/laravel-third-party-packages-modul15](https://github.com/nafisaindaaisyahrobbiha/laravel-third-party-packages-modul15) | 0 |  |
 | [ilmi2809/DesaPreneur](https://github.com/ilmi2809/DesaPreneur) | 0 | Village MSME (UMKM) marketplace to discover local businesses and products by cat... |
 | [AshutoshKharat/laravel-log-lens](https://github.com/AshutoshKharat/laravel-log-lens) | 0 | Fast, safe log viewer for Laravel. Opens and searches multi-GB log files, groups... |
 | [Rhyru9/Waffle](https://github.com/Rhyru9/Waffle) | 1 | Parameter-level WAF for PHP and JavaScript: SQLi, XSS, RCE, SSRF, and 20+ attack... |
@@ -24,11 +29,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | [mishajib/laravel-settings](https://github.com/mishajib/laravel-settings) | 1 | This is a laravel package for application settings. |
 | [abdurrahamanbabu/laravel-app-installer](https://github.com/abdurrahamanbabu/laravel-app-installer) | 0 | A production-ready Laravel application installer package with a modern browser-b... |
 | [knyq/iblislookup](https://github.com/knyq/iblislookup) | 0 | Discord toolbox (Laravel 12, Livewire, Docker, Helm): a modernised DiscordLookup... |
-| [eznix86/laravel-computer](https://github.com/eznix86/laravel-computer) | 0 | Give AI agents a computer: one API for sandboxes, WebAssembly Linux, SSH servers... |
-| [Tarandaly/laravel-data-api](https://github.com/Tarandaly/laravel-data-api) | 0 | Publish Laravel models to the Tarandaly desktop app with the Tarandaly Data API:... |
-| [Zilleali/mikrotik-laravel](https://github.com/Zilleali/mikrotik-laravel) | 18 | MikroTik RouterOS API for Laravel: PPPoE, Hotspot, Queues, Firewall and RouterOS... |
-| [SanderMuller/rector-preset](https://github.com/SanderMuller/rector-preset) | 1 | Shared Rector presets for Laravel apps and PHP packages, versioned with Rector |
-| [Mu7ic/laravel-mini-crm](https://github.com/Mu7ic/laravel-mini-crm) | 0 | Mini CRM for a sales team on Laravel 13 and Filament 5: pipeline board, deals, t... |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -59,26 +59,26 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [Rhyru9/Waffle](https://github.com/Rhyru9/Waffle) | 1 | 2026-12-07 | Parameter-level WAF for PHP and JavaScript: SQLi, XSS, RCE, ... |
-| [richardDobron/blade-google-material-symbols-100](https://github.com/richardDobron/blade-google-material-symbols-100) | 0 | 2026-12-07 | A package to easily make use of Google's Material Symbols (1... |
-| [richardDobron/blade-google-material-symbols-700](https://github.com/richardDobron/blade-google-material-symbols-700) | 0 | 2026-12-07 | A package to easily make use of Google's Material Symbols (7... |
-| [richardDobron/blade-google-material-symbols-600](https://github.com/richardDobron/blade-google-material-symbols-600) | 0 | 2026-12-07 | A package to easily make use of Google's Material Symbols (6... |
-| [richardDobron/blade-google-material-symbols-200](https://github.com/richardDobron/blade-google-material-symbols-200) | 0 | 2026-12-07 | A package to easily make use of Google's Material Symbols (2... |
-| [richardDobron/blade-google-material-symbols-400](https://github.com/richardDobron/blade-google-material-symbols-400) | 0 | 2026-12-07 | A package to easily make use of Google's Material Symbols (4... |
-| [richardDobron/blade-google-material-symbols-500](https://github.com/richardDobron/blade-google-material-symbols-500) | 0 | 2026-12-07 | A package to easily make use of Google's Material Symbols (5... |
-| [richardDobron/blade-google-material-symbols-300](https://github.com/richardDobron/blade-google-material-symbols-300) | 0 | 2026-12-07 | A package to easily make use of Google's Material Symbols (3... |
-| [richardDobron/blade-google-material-symbols](https://github.com/richardDobron/blade-google-material-symbols) | 0 | 2026-12-07 | A package to easily make use of Google's Material Symbols in... |
-| [ITMOSOFT/laravel-payments](https://github.com/ITMOSOFT/laravel-payments) | 0 | 2026-12-07 | This will provide a payment-management layer that connects c... |
-| [internetdata/sdk-php-laravel](https://github.com/internetdata/sdk-php-laravel) | 0 | 2026-12-07 | Official Laravel middleware for the InternetData API. Attach... |
+| [gsferro/filament-starter-kit-easy](https://github.com/gsferro/filament-starter-kit-easy) | 4 | 2026-12-07 |  |
+| [ichava/core](https://github.com/ichava/core) | 0 | 2026-12-07 | Core engine for the Ichava Laravel icon ecosystem. Services,... |
 | [adamgreenwell/kitsune](https://github.com/adamgreenwell/kitsune) | 0 | 2026-12-07 | A multi-purpose content and application platform for Laravel... |
-| [larapack/mobiledetect](https://github.com/larapack/mobiledetect) | 4 | 2026-12-07 | [No longer maintained] Laravel package for MobileDetect |
-| [ITMOSOFT/laravel-commerce-adapters](https://github.com/ITMOSOFT/laravel-commerce-adapters) | 0 | 2026-12-07 | Optional integration adapters connecting independent ITMOSOF... |
-| [benhartwich/leihregal](https://github.com/benhartwich/leihregal) | 0 | 2026-12-07 | Medienbibliothek mit Ausleihe, Reservierung und KI-gestützte... |
-| [laranail/package-tools](https://github.com/laranail/package-tools) | 0 | 2026-12-07 | Runtime base library for building Laravel packages: fluent P... |
-| [laranail/package-scaffolder](https://github.com/laranail/package-scaffolder) | 0 | 2026-12-07 | Laravel package scaffolder: generate complete, convention-re... |
-| [laranail/db-tools](https://github.com/laranail/db-tools) | 1 | 2026-12-07 | Standalone Laravel database utilities: UUID/ULID traits, sch... |
-| [JBSommeling/scannr](https://github.com/JBSommeling/scannr) | 0 | 2026-12-07 | A Laravel package that crawls websites to detect broken link... |
-| [njoguamos/laravel-pesapal](https://github.com/njoguamos/laravel-pesapal) | 8 | 2026-12-07 | Laravel Pesapal is a Laravel package designed to facilitate ... |
+| [albertoarena/filament-event-sourcing](https://github.com/albertoarena/filament-event-sourcing) | 8 | 2026-12-07 | Integrate spatie/laravel-event-sourcing v7 with Filament v4:... |
+| [YusainiU/Laravel-Security-Auditor](https://github.com/YusainiU/Laravel-Security-Auditor) | 0 | 2026-12-07 | Laravel package for automated vulnerability detection, secur... |
+| [denniepasman/laravel-signals](https://github.com/denniepasman/laravel-signals) | 0 | 2026-12-07 | Laravel package: client error and log intake for DennieOS (c... |
+| [PHP-Arazzo/php-arazzo](https://github.com/PHP-Arazzo/php-arazzo) | 0 | 2026-12-07 | The native Arazzo workflow engine for PHP and Laravel. Parse... |
+| [waynestate/rollcall](https://github.com/waynestate/rollcall) | 0 | 2026-12-07 | WELD's fleet scanner: every app answers present with its PHP... |
+| [albertoarena/laravel-truss](https://github.com/albertoarena/laravel-truss) | 303 | 2026-12-07 | A live database structure viewer for Laravel that renders yo... |
+| [nvl-laravel-suite/core](https://github.com/nvl-laravel-suite/core) | 0 | 2026-12-07 | Shared Support contracts and Data infrastructure for NVL Lar... |
+| [ONyklicek/WireStack](https://github.com/ONyklicek/WireStack) | 0 | 2026-12-07 | WireStack — a Livewire admin framework for Laravel: core, fo... |
+| [Pharaonic/laravel-categories](https://github.com/Pharaonic/laravel-categories) | 0 | 2026-12-07 | Hierarchical categories for Laravel Eloquent models: a HasCa... |
+| [rohanAdhikari1/filament-nepali-datetime](https://github.com/rohanAdhikari1/filament-nepali-datetime) | 5 | 2026-12-07 | A FilamentPHP plugin that adds support for Nepali Date (Bikr... |
+| [Sknadim6297/delta-support-laravel](https://github.com/Sknadim6297/delta-support-laravel) | 0 | 2026-12-07 | A Laravel 12-based tours and travel management platform feat... |
+| [compressor-app/compressor-laravel](https://github.com/compressor-app/compressor-laravel) | 0 | 2026-12-07 | The official Laravel package for the Compressor API |
+| [AIArmada/engagement](https://github.com/AIArmada/engagement) | 0 | 2026-12-07 | Laravel engagement package: follow, bookmark, respond, react... |
+| [Pollora/framework](https://github.com/Pollora/framework) | 33 | 2026-12-07 | The Laravel framework for WordPress: Blade, Laravel routing ... |
+| [joseftraxler/laravel-money](https://github.com/joseftraxler/laravel-money) | 0 | 2026-12-07 | Exact money values for Laravel – Eloquent casts, bcmath arit... |
+| [Grazulex/laravel-arc](https://github.com/Grazulex/laravel-arc) | 9 | 2026-12-07 | 🧬 Generate clean, typed DTO classes from YAML definitions i... |
+| [laranail/waitlist-kit](https://github.com/laranail/waitlist-kit) | 0 | 2026-12-07 | Waitlists, coming-soon and early-access pages for Laravel: l... |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-07T12:31 | 5 | 1785 | 8642 |
 | 2026-12-07T06:46 | 8 | 1780 | 8637 |
 | 2026-12-07T00:45 | 6 | 1779 | 8629 |
 | 2026-12-06T18:26 | 5 | 1778 | 8623 |
@@ -95,7 +96,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | 2026-12-05T18:26 | 2 | 1777 | 8601 |
 | 2026-12-05T12:28 | 7 | 1772 | 8599 |
 | 2026-12-05T06:32 | 1 | 1781 | 8592 |
-| 2026-12-05T00:42 | 12 | 1765 | 8591 |
 
 ---
 

@@ -2,13 +2,21 @@
 
 Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
-**Total packages tracked:** 8629  
-**Last updated:** 2026-12-07T00:45:35.325Z
+**Total packages tracked:** 8637  
+**Last updated:** 2026-12-07T06:46:24.273Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [ilmi2809/DesaPreneur](https://github.com/ilmi2809/DesaPreneur) | 0 | Village MSME (UMKM) marketplace to discover local businesses and products by cat... |
+| [AshutoshKharat/laravel-log-lens](https://github.com/AshutoshKharat/laravel-log-lens) | 0 | Fast, safe log viewer for Laravel. Opens and searches multi-GB log files, groups... |
+| [Rhyru9/Waffle](https://github.com/Rhyru9/Waffle) | 1 | Parameter-level WAF for PHP and JavaScript: SQLi, XSS, RCE, SSRF, and 20+ attack... |
+| [klytron/laravel-schedule-telegram-output](https://github.com/klytron/laravel-schedule-telegram-output) | 0 | Send Laravel scheduled task output and notifications to Telegram. Get real-time ... |
+| [klytron/laravel-backup-complete-restore](https://github.com/klytron/laravel-backup-complete-restore) | 3 | Complete backup restoration for Spatie Laravel Backup - restores both database a... |
+| [mostafawebdev/laravel-queue-monitor](https://github.com/mostafawebdev/laravel-queue-monitor) | 0 | A Laravel package and dashboard for failed and retried queue jobs: failure reaso... |
+| [naufalwapan-glitch/modul-15-Third-Party-Packages-di-Laravel-13](https://github.com/naufalwapan-glitch/modul-15-Third-Party-Packages-di-Laravel-13) | 0 |  |
+| [larapack/mobiledetect](https://github.com/larapack/mobiledetect) | 4 | [No longer maintained] Laravel package for MobileDetect |
 | [Eng-Ahmed-Mostafa/chat_app](https://github.com/Eng-Ahmed-Mostafa/chat_app) | 0 | Real-time chat app with Laravel 11, Livewire 3 and Reverb: private and group cha... |
 | [Eng-Ahmed-Mostafa/school_management_system](https://github.com/Eng-Ahmed-Mostafa/school_management_system) | 0 | Bilingual (Arabic/English) school administration panel built with Laravel and Li... |
 | [Hanzalah45/laravel-stripe-event-guard](https://github.com/Hanzalah45/laravel-stripe-event-guard) | 0 | Process each Stripe webhook event once in Laravel. Rollback-safe de-duplication,... |
@@ -21,14 +29,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | [Zilleali/mikrotik-laravel](https://github.com/Zilleali/mikrotik-laravel) | 18 | MikroTik RouterOS API for Laravel: PPPoE, Hotspot, Queues, Firewall and RouterOS... |
 | [SanderMuller/rector-preset](https://github.com/SanderMuller/rector-preset) | 1 | Shared Rector presets for Laravel apps and PHP packages, versioned with Rector |
 | [Mu7ic/laravel-mini-crm](https://github.com/Mu7ic/laravel-mini-crm) | 0 | Mini CRM for a sales team on Laravel 13 and Filament 5: pipeline board, deals, t... |
-| [HardikDavera06/Dropper](https://github.com/HardikDavera06/Dropper) | 0 | A Laravel package providing Artisan-powered database table management commands. |
-| [bowerbird-si/oxblade-capture](https://github.com/bowerbird-si/oxblade-capture) | 0 | Rust port of ryangjchandler/blade-capture-directive: `@capture` and `@endcapture... |
-| [bowerbird-si/oxdall](https://github.com/bowerbird-si/oxdall) | 0 | Rust port of linuxserver/heimdall: self-hosted application dashboard for Laravel... |
-| [scotchadmins/vtiger-laravel](https://github.com/scotchadmins/vtiger-laravel) | 1 | Laravel package and service provider for integrating vTiger CRM (7.x / 8.x) via ... |
-| [bowerbird-si/laravel-rust-purifier](https://github.com/bowerbird-si/laravel-rust-purifier) | 0 | Rust port of mews/purifier: independent HTML sanitization for Laravel for Rust. ... |
-| [bowerbird-si/laravel-rust-pdf](https://github.com/bowerbird-si/laravel-rust-pdf) | 0 | Rust port of barryvdh/laravel-dompdf: independent pure-Rust HTML-to-PDF renderin... |
-| [shaon-sarker/shopping-cart-solution](https://github.com/shaon-sarker/shopping-cart-solution) | 0 | A powerful Laravel Shopping Cart package for Laravel 11, 12 and 13 with session-... |
-| [hdqsta/coffee-shop-qr-menu](https://github.com/hdqsta/coffee-shop-qr-menu) | 0 | Coffee shop QR table ordering with Dynamic QRIS payments (Midtrans, Xendit, manu... |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -59,26 +59,26 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
+| [Rhyru9/Waffle](https://github.com/Rhyru9/Waffle) | 1 | 2026-12-07 | Parameter-level WAF for PHP and JavaScript: SQLi, XSS, RCE, ... |
+| [richardDobron/blade-google-material-symbols-100](https://github.com/richardDobron/blade-google-material-symbols-100) | 0 | 2026-12-07 | A package to easily make use of Google's Material Symbols (1... |
+| [richardDobron/blade-google-material-symbols-700](https://github.com/richardDobron/blade-google-material-symbols-700) | 0 | 2026-12-07 | A package to easily make use of Google's Material Symbols (7... |
+| [richardDobron/blade-google-material-symbols-600](https://github.com/richardDobron/blade-google-material-symbols-600) | 0 | 2026-12-07 | A package to easily make use of Google's Material Symbols (6... |
+| [richardDobron/blade-google-material-symbols-200](https://github.com/richardDobron/blade-google-material-symbols-200) | 0 | 2026-12-07 | A package to easily make use of Google's Material Symbols (2... |
+| [richardDobron/blade-google-material-symbols-400](https://github.com/richardDobron/blade-google-material-symbols-400) | 0 | 2026-12-07 | A package to easily make use of Google's Material Symbols (4... |
+| [richardDobron/blade-google-material-symbols-500](https://github.com/richardDobron/blade-google-material-symbols-500) | 0 | 2026-12-07 | A package to easily make use of Google's Material Symbols (5... |
+| [richardDobron/blade-google-material-symbols-300](https://github.com/richardDobron/blade-google-material-symbols-300) | 0 | 2026-12-07 | A package to easily make use of Google's Material Symbols (3... |
+| [richardDobron/blade-google-material-symbols](https://github.com/richardDobron/blade-google-material-symbols) | 0 | 2026-12-07 | A package to easily make use of Google's Material Symbols in... |
+| [ITMOSOFT/laravel-payments](https://github.com/ITMOSOFT/laravel-payments) | 0 | 2026-12-07 | This will provide a payment-management layer that connects c... |
+| [internetdata/sdk-php-laravel](https://github.com/internetdata/sdk-php-laravel) | 0 | 2026-12-07 | Official Laravel middleware for the InternetData API. Attach... |
 | [adamgreenwell/kitsune](https://github.com/adamgreenwell/kitsune) | 0 | 2026-12-07 | A multi-purpose content and application platform for Laravel... |
+| [larapack/mobiledetect](https://github.com/larapack/mobiledetect) | 4 | 2026-12-07 | [No longer maintained] Laravel package for MobileDetect |
+| [ITMOSOFT/laravel-commerce-adapters](https://github.com/ITMOSOFT/laravel-commerce-adapters) | 0 | 2026-12-07 | Optional integration adapters connecting independent ITMOSOF... |
 | [benhartwich/leihregal](https://github.com/benhartwich/leihregal) | 0 | 2026-12-07 | Medienbibliothek mit Ausleihe, Reservierung und KI-gestützte... |
-| [Larsln/dinnertime](https://github.com/Larsln/dinnertime) | 0 | 2026-12-07 | Self-hosted recipes, meal plan and shopping list for one hou... |
-| [PhilippKuhlmann/dokuvault](https://github.com/PhilippKuhlmann/dokuvault) | 2 | 2026-12-07 | Open-source, self-hosted IT documentation for MSPs — servers... |
-| [omarRaafat/package-paymob-payouts](https://github.com/omarRaafat/package-paymob-payouts) | 1 | 2026-12-07 | PHP package for Paymob Payouts: send money to Egyptian mobil... |
-| [roberteinsle/openwehr](https://github.com/roberteinsle/openwehr) | 1 | 2026-12-07 | Selbst gehostete Open-Source-Web-App für Freiwillige Feuerwe... |
-| [liberusoftware/project-cms-laravel-filament](https://github.com/liberusoftware/project-cms-laravel-filament) | 125 | 2026-12-07 | CMS application written in Laravel 13 /  PHP 8.5 using Filam... |
-| [escapeboy/agent-fleet-o](https://github.com/escapeboy/agent-fleet-o) | 84 | 2026-12-07 | Open-source AI agent orchestration platform — self-hosted mi... |
-| [graynb25/papyrus](https://github.com/graynb25/papyrus) | 1 | 2026-12-07 | A self-hosted web manga reader. Laravel 13, Livewire 4, Flux... |
-| [capell-app/capell](https://github.com/capell-app/capell) | 6 | 2026-12-07 | Extensible Laravel CMS built on Filament, with multi-site an... |
-| [njoguamos/laravel-otp](https://github.com/njoguamos/laravel-otp) | 8 | 2026-12-07 | Laravel OTP is a Laravel package that enables developers to ... |
-| [jeffersongoncalves/teamkitv5](https://github.com/jeffersongoncalves/teamkitv5) | 16 | 2026-12-07 | TeamKit starter kit built on Laravel 13.x and Filament 5.x w... |
-| [tooinfinity/lingua](https://github.com/tooinfinity/lingua) | 0 | 2026-12-06 | A minimal Laravel localization package for Inertia.js and Re... |
-| [oe2i/package](https://github.com/oe2i/package) | 0 | 2026-12-06 | Groy Package — An opinionated starter kit for Laravel 13 pac... |
-| [mishajib/laravel-settings](https://github.com/mishajib/laravel-settings) | 1 | 2026-12-06 | This is a laravel package for application settings. |
-| [ekstremedia/laravel-netatmo-weather](https://github.com/ekstremedia/laravel-netatmo-weather) | 1 | 2026-12-06 | Laravel package for getting data from Netatmo Weather Statio... |
-| [NativePHP/nativephp.com](https://github.com/NativePHP/nativephp.com) | 344 | 2026-12-06 | The NativePHP website |
-| [ayjed/SitePulse](https://github.com/ayjed/SitePulse) | 21 | 2026-12-06 | Lightweight, self-hosted website uptime monitoring, TLS expi... |
-| [bowerbird-si/oxblade-minify](https://github.com/bowerbird-si/oxblade-minify) | 0 | 2026-12-06 | Rust port of fahlisaputra/laravel-minify: minify HTML respon... |
-| [Tarandaly/laravel-data-api](https://github.com/Tarandaly/laravel-data-api) | 0 | 2026-12-06 | Publish Laravel models to the Tarandaly desktop app with the... |
+| [laranail/package-tools](https://github.com/laranail/package-tools) | 0 | 2026-12-07 | Runtime base library for building Laravel packages: fluent P... |
+| [laranail/package-scaffolder](https://github.com/laranail/package-scaffolder) | 0 | 2026-12-07 | Laravel package scaffolder: generate complete, convention-re... |
+| [laranail/db-tools](https://github.com/laranail/db-tools) | 1 | 2026-12-07 | Standalone Laravel database utilities: UUID/ULID traits, sch... |
+| [JBSommeling/scannr](https://github.com/JBSommeling/scannr) | 0 | 2026-12-07 | A Laravel package that crawls websites to detect broken link... |
+| [njoguamos/laravel-pesapal](https://github.com/njoguamos/laravel-pesapal) | 8 | 2026-12-07 | Laravel Pesapal is a Laravel package designed to facilitate ... |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-07T06:46 | 8 | 1780 | 8637 |
 | 2026-12-07T00:45 | 6 | 1779 | 8629 |
 | 2026-12-06T18:26 | 5 | 1778 | 8623 |
 | 2026-12-06T12:28 | 8 | 1773 | 8618 |
@@ -95,7 +96,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | 2026-12-05T12:28 | 7 | 1772 | 8599 |
 | 2026-12-05T06:32 | 1 | 1781 | 8592 |
 | 2026-12-05T00:42 | 12 | 1765 | 8591 |
-| 2026-12-04T18:28 | 14 | 1756 | 8579 |
 
 ---
 

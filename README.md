@@ -2,13 +2,24 @@
 
 Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
-**Total packages tracked:** 8662  
-**Last updated:** 2026-12-08T06:34:49.943Z
+**Total packages tracked:** 8673  
+**Last updated:** 2026-12-08T12:31:15.812Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [Mu7ic/laravel-college-journal](https://github.com/Mu7ic/laravel-college-journal) | 0 | Электронный журнал колледжа на Laravel и Filament: журнал преподавателя, посещае... |
+| [deva7mad/laravel-couriers-eg](https://github.com/deva7mad/laravel-couriers-eg) | 0 | Egyptian couriers for Laravel: Bosta, J&T, SideUp, Fincart, Speedaf, iMile, DHL,... |
+| [codebar-ag/laravel-json-body-guard](https://github.com/codebar-ag/laravel-json-body-guard) | 1 | Rejects JSON request bodies before Laravel decodes them, except on allow-listed ... |
+| [Samy-Green/laravel-eloquent-traits](https://github.com/Samy-Green/laravel-eloquent-traits) | 0 | Packages fournissant quelques traits laravel. |
+| [sloukapetr/bank-statements-laravel-package](https://github.com/sloukapetr/bank-statements-laravel-package) | 0 | Czech bank statement parsers (GPC/ABO, CAMT.053, MT940) for sloukapetr/bank-core... |
+| [sloukapetr/fio-laravel-package](https://github.com/sloukapetr/fio-laravel-package) | 0 | Laravel package for the Fio banka API (transactions, official statements) and th... |
+| [yazan-alnugnugh/laravel-datatable](https://github.com/yazan-alnugnugh/laravel-datatable) | 36 | Laravel and Vue packages to create Data Table |
+| [sloukapetr/bank-core-laravel-package](https://github.com/sloukapetr/bank-core-laravel-package) | 0 | Shared banking core for Laravel: DTOs, contracts, normalization and deduplicatio... |
+| [presttec/laravel-modules](https://github.com/presttec/laravel-modules) | 0 | Package base for managing Laravel modules. |
+| [killukeren/tarsier-sso](https://github.com/killukeren/tarsier-sso) | 1 | Zero-Trust OAuth 2.1 & OIDC Single Sign-On package for Laravel. Designed to elim... |
+| [serafianoriwu-creator/modul15](https://github.com/serafianoriwu-creator/modul15) | 0 | Praktikum Pemrograman Aplikasi Web Modul 15 - Third Party Packages di Laravel 13 |
 | [bencariaga/novel-book-maker](https://github.com/bencariaga/novel-book-maker) | 0 | A web app for making novel books |
 | [hussiensulyman/modulate](https://github.com/hussiensulyman/modulate) | 1 | The pragmatic middle ground between monolith spaghetti and microservices complex... |
 | [Rmdmostakim/bdsms](https://github.com/Rmdmostakim/bdsms) | 0 | A flexible and extensible Laravel package for sending SMS through multiple Bangl... |
@@ -18,17 +29,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | [andesteban09-eng/sistemaAgendamiento](https://github.com/andesteban09-eng/sistemaAgendamiento) | 0 | SIGAC (Sistema Integral Web de Gestión, Automatización y Agendamiento de Citas) ... |
 | [AlpetGexha/Voting-App](https://github.com/AlpetGexha/Voting-App) | 7 | TALL Stack Project Introducing solution for secure, easy and efficient online vo... |
 | [deva7mad/laravel-cybersource](https://github.com/deva7mad/laravel-cybersource) | 12 | Laravel integration for the CyberSource REST API: payments, Unified Checkout / M... |
-| [33dew/mosaic-laravel](https://github.com/33dew/mosaic-laravel) | 0 | Read-only split of the mosaickit/laravel Composer package. Issues and PRs go to ... |
-| [sachithnim/admin-panel-laravel](https://github.com/sachithnim/admin-panel-laravel) | 0 | Laravel 11 admin panel for products and categories: Jetstream sign-in with email... |
-| [seheca10/inventario-de-propiedades](https://github.com/seheca10/inventario-de-propiedades) | 0 | Sistema de inventarios para inmuebles en arriendo |
-| [daandrade/product-search-advanced-laravel](https://github.com/daandrade/product-search-advanced-laravel) | 0 | Busca avançada de produtos com Laravel 12 e Livewire 3: filtros reativos por nom... |
-| [Bagaas-ind/Kasierin](https://github.com/Bagaas-ind/Kasierin) | 1 | Aplikasi kasir (POS) berbasis web untuk UMKM gratis open source yang dilengkapi ... |
-| [ThaKladd/vector-lite](https://github.com/ThaKladd/vector-lite) | 4 | Vector storage and cosine-similarity search for Laravel on your existing SQLite ... |
-| [touhidurabir/envlens](https://github.com/touhidurabir/envlens) | 7 | Audit, validate and safely edit Laravel .env files. Finds missing, unused and ex... |
-| [sajusun/ARPM](https://github.com/sajusun/ARPM) | 0 | Admin Role And Permission Management Developed by Sakhawat Hossain as (@sajusun) |
-| [Al-Falaq/al-falaq-laravel](https://github.com/Al-Falaq/al-falaq-laravel) | 1 | A Laravel package that wraps the al-falaq Islamic astronomy library, providing c... |
-| [tighten/laravel-package-port](https://github.com/tighten/laravel-package-port) | 5 |  |
-| [coastlogic/syntadox](https://github.com/coastlogic/syntadox) | 0 | A documentation package for Laravel |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -59,26 +59,26 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [internetdata/sdk-php-laravel](https://github.com/internetdata/sdk-php-laravel) | 0 | 2026-12-08 | Official Laravel middleware for the InternetData API. Attach... |
-| [dowardev/glitchvy](https://github.com/dowardev/glitchvy) | 0 | 2026-12-08 | Error reporter package (cliente + Laravel SDK). Minimal erro... |
-| [sinemacula/laravel-iam](https://github.com/sinemacula/laravel-iam) | 0 | 2026-12-08 | Identity and access management for Laravel: installs the aut... |
-| [adamgreenwell/kitsune](https://github.com/adamgreenwell/kitsune) | 0 | 2026-12-08 | A multi-purpose content and application platform for Laravel... |
+| [Bagaas-ind/Kasierin](https://github.com/Bagaas-ind/Kasierin) | 1 | 2026-12-08 | Aplikasi kasir (POS) berbasis web untuk UMKM gratis open sou... |
+| [PHP-Arazzo/php-arazzo](https://github.com/PHP-Arazzo/php-arazzo) | 0 | 2026-12-08 | The native Arazzo workflow engine for PHP and Laravel. Parse... |
 | [capell-app/capell](https://github.com/capell-app/capell) | 6 | 2026-12-08 | Extensible Laravel CMS built on Filament, with multi-site an... |
-| [ONyklicek/WireStack](https://github.com/ONyklicek/WireStack) | 0 | 2026-12-08 | WireStack — a Livewire admin framework for Laravel: core, fo... |
-| [njoguamos/laravel-paystack](https://github.com/njoguamos/laravel-paystack) | 1 | 2026-12-08 | Laravel Paystack is a Laravel package that integrates the Pa... |
-| [sinemacula/laravel-resource-exporter](https://github.com/sinemacula/laravel-resource-exporter) | 0 | 2026-12-08 | A Laravel package that provides flexible and extensible reso... |
-| [sinemacula/laravel-modules](https://github.com/sinemacula/laravel-modules) | 0 | 2026-12-08 | A lightweight, convention-driven modular architecture packag... |
-| [NyonCode/wire-module-audit](https://github.com/NyonCode/wire-module-audit) | 0 | 2026-12-08 | Audit log administration for wire: the trail core already re... |
-| [NyonCode/wire-module-media](https://github.com/NyonCode/wire-module-media) | 0 | 2026-12-08 | A media library for wire: uploads, a browsable list and a pi... |
-| [NyonCode/wire-module-settings](https://github.com/NyonCode/wire-module-settings) | 0 | 2026-12-08 | Application settings for wire: typed key/value settings with... |
-| [NyonCode/wire-module-tenants](https://github.com/NyonCode/wire-module-tenants) | 0 | 2026-12-08 | Companies for wire: register a company, keep its profile, an... |
-| [NyonCode/wire-panels](https://github.com/NyonCode/wire-panels) | 0 | 2026-12-08 | Application owner layer for wire: resources and their pages.... |
-| [NyonCode/wire-module-notifications](https://github.com/NyonCode/wire-module-notifications) | 0 | 2026-12-08 | Stored notifications for wire: the history behind the bell, ... |
-| [NyonCode/wire-core](https://github.com/NyonCode/wire-core) | 0 | 2026-12-08 | Shared foundation for the Wire ecosystem – traits, actions, ... |
-| [NyonCode/wire-admin](https://github.com/NyonCode/wire-admin) | 0 | 2026-12-08 | The optional admin shell for wire: a layout and a sidebar ov... |
-| [NyonCode/wire-sortable](https://github.com/NyonCode/wire-sortable) | 0 | 2026-12-08 | Drag & drop row reordering plugin for wire-table. — READ ONL... |
-| [NyonCode/wire-module-auth](https://github.com/NyonCode/wire-module-auth) | 0 | 2026-12-08 | The signed-out screens for wire: login, password reset, emai... |
-| [NyonCode/wire-table](https://github.com/NyonCode/wire-table) | 0 | 2026-12-08 | Enterprise-grade Livewire table system with inline editing, ... |
+| [codebar-ag/laravel-zendesk](https://github.com/codebar-ag/laravel-zendesk) | 0 | 2026-12-08 | Laravel Zendesk Package. |
+| [codebar-ag/laravel-zammad](https://github.com/codebar-ag/laravel-zammad) | 9 | 2026-12-08 | Zammad integration with Laravel. |
+| [codebar-ag/laravel-translations](https://github.com/codebar-ag/laravel-translations) | 0 | 2026-12-08 |  |
+| [codebar-ag/laravel-pwa](https://github.com/codebar-ag/laravel-pwa) | 0 | 2026-12-08 | Laravel PWA Starter Kit |
+| [codebar-ag/laravel-postfinance-b2b](https://github.com/codebar-ag/laravel-postfinance-b2b) | 1 | 2026-12-08 | Postfinance B2B Service integration for Laravel |
+| [codebar-ag/laravel-odoo](https://github.com/codebar-ag/laravel-odoo) | 0 | 2026-12-08 |  |
+| [codebar-ag/laravel-miro](https://github.com/codebar-ag/laravel-miro) | 0 | 2026-12-08 | A package for Miro |
+| [codebar-ag/laravel-microsoft-entra-sso](https://github.com/codebar-ag/laravel-microsoft-entra-sso) | 0 | 2026-12-08 |  |
+| [codebar-ag/laravel-microsoft-azure](https://github.com/codebar-ag/laravel-microsoft-azure) | 0 | 2026-12-08 |  |
+| [codebar-ag/laravel-m-files](https://github.com/codebar-ag/laravel-m-files) | 0 | 2026-12-08 |  |
+| [codebar-ag/laravel-json-body-guard](https://github.com/codebar-ag/laravel-json-body-guard) | 1 | 2026-12-08 | Rejects JSON request bodies before Laravel decodes them, exc... |
+| [tighten/laravel-package-port](https://github.com/tighten/laravel-package-port) | 5 | 2026-12-08 |  |
+| [codebar-ag/laravel-event-logs](https://github.com/codebar-ag/laravel-event-logs) | 0 | 2026-12-08 | Event logging for HTTP requests and model events with plugga... |
+| [codebar-ag/laravel-docuware](https://github.com/codebar-ag/laravel-docuware) | 12 | 2026-12-08 | Laravel DocuWare Package |
+| [codebar-ag/laravel-bexio](https://github.com/codebar-ag/laravel-bexio) | 5 | 2026-12-08 | Laravel Bexio Package |
+| [codebar-ag/laravel-flysystem-cloudinary-nova](https://github.com/codebar-ag/laravel-flysystem-cloudinary-nova) | 0 | 2026-12-08 | A Cloudinary Image Field for Laravel Nova |
+| [codebar-ag/laravel-flysystem-cloudinary](https://github.com/codebar-ag/laravel-flysystem-cloudinary) | 12 | 2026-12-08 | Cloudinary Flysystem integration with Laravel. |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-08T12:31 | 11 | 1773 | 8673 |
 | 2026-12-08T06:34 | 5 | 1781 | 8662 |
 | 2026-12-08T00:42 | 5 | 1781 | 8657 |
 | 2026-12-07T18:28 | 10 | 1776 | 8652 |
@@ -95,7 +96,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | 2026-12-06T18:26 | 5 | 1778 | 8623 |
 | 2026-12-06T12:28 | 8 | 1773 | 8618 |
 | 2026-12-06T06:32 | 7 | 1774 | 8610 |
-| 2026-12-06T00:45 | 3 | 1777 | 8603 |
 
 ---
 

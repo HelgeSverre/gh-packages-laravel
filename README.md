@@ -2,13 +2,18 @@
 
 Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
-**Total packages tracked:** 8673  
-**Last updated:** 2026-12-08T12:31:15.812Z
+**Total packages tracked:** 8678  
+**Last updated:** 2026-12-08T18:28:03.717Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [Tech-Bato-Privated-Limited/wplekhak-laravel](https://github.com/Tech-Bato-Privated-Limited/wplekhak-laravel) | 0 | Publish WPLekhak articles to any Laravel website. composer require wplekhak/lara... |
+| [farjadtahir/milepost](https://github.com/farjadtahir/milepost) | 0 | Progress tracking for long running work in Laravel: imports, exports, syncs and ... |
+| [Pharaonic/laravel-filterable](https://github.com/Pharaonic/laravel-filterable) | 0 | Model-bound, source-aware Eloquent filtering for Laravel: declare filter classes... |
+| [msyifaabdika/Third-Party-Packages-diLaravel13](https://github.com/msyifaabdika/Third-Party-Packages-diLaravel13) | 0 |  |
+| [rizkan-jpeg/framestudio](https://github.com/rizkan-jpeg/framestudio) | 0 | Photography booking (portfolio demo): packages, photographer availability with o... |
 | [Mu7ic/laravel-college-journal](https://github.com/Mu7ic/laravel-college-journal) | 0 | Электронный журнал колледжа на Laravel и Filament: журнал преподавателя, посещае... |
 | [deva7mad/laravel-couriers-eg](https://github.com/deva7mad/laravel-couriers-eg) | 0 | Egyptian couriers for Laravel: Bosta, J&T, SideUp, Fincart, Speedaf, iMile, DHL,... |
 | [codebar-ag/laravel-json-body-guard](https://github.com/codebar-ag/laravel-json-body-guard) | 1 | Rejects JSON request bodies before Laravel decodes them, except on allow-listed ... |
@@ -24,11 +29,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | [hussiensulyman/modulate](https://github.com/hussiensulyman/modulate) | 1 | The pragmatic middle ground between monolith spaghetti and microservices complex... |
 | [Rmdmostakim/bdsms](https://github.com/Rmdmostakim/bdsms) | 0 | A flexible and extensible Laravel package for sending SMS through multiple Bangl... |
 | [Rmdmostakim/bdpayment](https://github.com/Rmdmostakim/bdpayment) | 0 | A simple and extensible Laravel package for integrating **bKash** and **Nagad** ... |
-| [irsyadazaki77-beep/paw-modul15](https://github.com/irsyadazaki77-beep/paw-modul15) | 0 | Praktikum PAW Modul 15 - Third Party Packages di Laravel 13 (Zaki 108052500069) |
-| [BrendonPietro/laravel-admin-panel](https://github.com/BrendonPietro/laravel-admin-panel) | 0 | Reusable, framework-free admin panel for Laravel 13 (Blade, Livewire, own SCSS d... |
-| [andesteban09-eng/sistemaAgendamiento](https://github.com/andesteban09-eng/sistemaAgendamiento) | 0 | SIGAC (Sistema Integral Web de Gestión, Automatización y Agendamiento de Citas) ... |
-| [AlpetGexha/Voting-App](https://github.com/AlpetGexha/Voting-App) | 7 | TALL Stack Project Introducing solution for secure, easy and efficient online vo... |
-| [deva7mad/laravel-cybersource](https://github.com/deva7mad/laravel-cybersource) | 12 | Laravel integration for the CyberSource REST API: payments, Unified Checkout / M... |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -59,26 +59,26 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [Bagaas-ind/Kasierin](https://github.com/Bagaas-ind/Kasierin) | 1 | 2026-12-08 | Aplikasi kasir (POS) berbasis web untuk UMKM gratis open sou... |
-| [PHP-Arazzo/php-arazzo](https://github.com/PHP-Arazzo/php-arazzo) | 0 | 2026-12-08 | The native Arazzo workflow engine for PHP and Laravel. Parse... |
 | [capell-app/capell](https://github.com/capell-app/capell) | 6 | 2026-12-08 | Extensible Laravel CMS built on Filament, with multi-site an... |
-| [codebar-ag/laravel-zendesk](https://github.com/codebar-ag/laravel-zendesk) | 0 | 2026-12-08 | Laravel Zendesk Package. |
-| [codebar-ag/laravel-zammad](https://github.com/codebar-ag/laravel-zammad) | 9 | 2026-12-08 | Zammad integration with Laravel. |
-| [codebar-ag/laravel-translations](https://github.com/codebar-ag/laravel-translations) | 0 | 2026-12-08 |  |
-| [codebar-ag/laravel-pwa](https://github.com/codebar-ag/laravel-pwa) | 0 | 2026-12-08 | Laravel PWA Starter Kit |
-| [codebar-ag/laravel-postfinance-b2b](https://github.com/codebar-ag/laravel-postfinance-b2b) | 1 | 2026-12-08 | Postfinance B2B Service integration for Laravel |
-| [codebar-ag/laravel-odoo](https://github.com/codebar-ag/laravel-odoo) | 0 | 2026-12-08 |  |
-| [codebar-ag/laravel-miro](https://github.com/codebar-ag/laravel-miro) | 0 | 2026-12-08 | A package for Miro |
-| [codebar-ag/laravel-microsoft-entra-sso](https://github.com/codebar-ag/laravel-microsoft-entra-sso) | 0 | 2026-12-08 |  |
-| [codebar-ag/laravel-microsoft-azure](https://github.com/codebar-ag/laravel-microsoft-azure) | 0 | 2026-12-08 |  |
-| [codebar-ag/laravel-m-files](https://github.com/codebar-ag/laravel-m-files) | 0 | 2026-12-08 |  |
-| [codebar-ag/laravel-json-body-guard](https://github.com/codebar-ag/laravel-json-body-guard) | 1 | 2026-12-08 | Rejects JSON request bodies before Laravel decodes them, exc... |
-| [tighten/laravel-package-port](https://github.com/tighten/laravel-package-port) | 5 | 2026-12-08 |  |
-| [codebar-ag/laravel-event-logs](https://github.com/codebar-ag/laravel-event-logs) | 0 | 2026-12-08 | Event logging for HTTP requests and model events with plugga... |
-| [codebar-ag/laravel-docuware](https://github.com/codebar-ag/laravel-docuware) | 12 | 2026-12-08 | Laravel DocuWare Package |
-| [codebar-ag/laravel-bexio](https://github.com/codebar-ag/laravel-bexio) | 5 | 2026-12-08 | Laravel Bexio Package |
+| [osoobe/dimepay-laravel-sdk](https://github.com/osoobe/dimepay-laravel-sdk) | 0 | 2026-12-08 | Reusable Laravel SDK package for DimePay API integration |
+| [YusainiU/Laravel-Security-Auditor](https://github.com/YusainiU/Laravel-Security-Auditor) | 0 | 2026-12-08 | Laravel package for automated vulnerability detection, secur... |
+| [PHP-Arazzo/php-arazzo](https://github.com/PHP-Arazzo/php-arazzo) | 0 | 2026-12-08 | The native Arazzo workflow engine for PHP and Laravel. Parse... |
+| [square1-io/www.payforgoals.com](https://github.com/square1-io/www.payforgoals.com) | 0 | 2026-12-08 | Reference implementation for the Laravel MPP agentic payment... |
+| [emoop/easyco](https://github.com/emoop/easyco) | 0 | 2026-12-08 | EasyCo is a modular Laravel commerce platform. Rather than o... |
+| [graynb25/papyrus](https://github.com/graynb25/papyrus) | 1 | 2026-12-08 | A self-hosted web manga reader. Laravel 13, Livewire 4, Flux... |
+| [ArtemYurov/moonshine-command-schedule-job](https://github.com/ArtemYurov/moonshine-command-schedule-job) | 1 | 2026-12-08 | MoonShine Command Schedule Job Service |
+| [adamgreenwell/kitsune](https://github.com/adamgreenwell/kitsune) | 0 | 2026-12-08 | A multi-purpose content and application platform for Laravel... |
+| [itxshakil/laravel-form-shield](https://github.com/itxshakil/laravel-form-shield) | 0 | 2026-12-08 | CAPTCHA-free spam scoring for Laravel forms |
+| [Team-Nifty-GmbH/tall-datatables](https://github.com/Team-Nifty-GmbH/tall-datatables) | 14 | 2026-12-08 | A package to create datatables using alpinejs, tailwind, liv... |
+| [VeliraPay/velirapay-laravel](https://github.com/VeliraPay/velirapay-laravel) | 0 | 2026-12-08 | Official Laravel package for VeliraPay crypto payments: a fa... |
+| [PhilippKuhlmann/dokuvault](https://github.com/PhilippKuhlmann/dokuvault) | 2 | 2026-12-08 | Open-source, self-hosted IT documentation for MSPs — servers... |
+| [relaticle/custom-fields](https://github.com/relaticle/custom-fields) | 168 | 2026-12-08 | Filament plugin that allows to add dynamic, user-defined for... |
 | [codebar-ag/laravel-flysystem-cloudinary-nova](https://github.com/codebar-ag/laravel-flysystem-cloudinary-nova) | 0 | 2026-12-08 | A Cloudinary Image Field for Laravel Nova |
+| [codebar-ag/laravel-json-body-guard](https://github.com/codebar-ag/laravel-json-body-guard) | 1 | 2026-12-08 | Rejects JSON request bodies before Laravel decodes them, exc... |
 | [codebar-ag/laravel-flysystem-cloudinary](https://github.com/codebar-ag/laravel-flysystem-cloudinary) | 12 | 2026-12-08 | Cloudinary Flysystem integration with Laravel. |
+| [tighten/laravel-package-port](https://github.com/tighten/laravel-package-port) | 5 | 2026-12-08 |  |
+| [Grazulex/laravel-modelschema](https://github.com/Grazulex/laravel-modelschema) | 8 | 2026-12-08 | 📐 Laravel ModelSchema is a foundational package for definin... |
+| [BabelQueue/laravel](https://github.com/BabelQueue/laravel) | 2 | 2026-12-08 | Drop-in Laravel queue driver for BabelQueue — dispatch polyg... |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-08T18:28 | 5 | 1751 | 8678 |
 | 2026-12-08T12:31 | 11 | 1773 | 8673 |
 | 2026-12-08T06:34 | 5 | 1781 | 8662 |
 | 2026-12-08T00:42 | 5 | 1781 | 8657 |
@@ -95,7 +96,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | 2026-12-07T00:45 | 6 | 1779 | 8629 |
 | 2026-12-06T18:26 | 5 | 1778 | 8623 |
 | 2026-12-06T12:28 | 8 | 1773 | 8618 |
-| 2026-12-06T06:32 | 7 | 1774 | 8610 |
 
 ---
 

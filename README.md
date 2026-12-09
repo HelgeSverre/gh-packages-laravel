@@ -2,13 +2,14 @@
 
 Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
-**Total packages tracked:** 8678  
-**Last updated:** 2026-12-08T18:28:03.717Z
+**Total packages tracked:** 8679  
+**Last updated:** 2026-12-09T00:43:38.557Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [axiocloud/comuni-italiani](https://github.com/axiocloud/comuni-italiani) | 10 | Pacchetto Laravel per la gestione dei comuni italiani |
 | [Tech-Bato-Privated-Limited/wplekhak-laravel](https://github.com/Tech-Bato-Privated-Limited/wplekhak-laravel) | 0 | Publish WPLekhak articles to any Laravel website. composer require wplekhak/lara... |
 | [farjadtahir/milepost](https://github.com/farjadtahir/milepost) | 0 | Progress tracking for long running work in Laravel: imports, exports, syncs and ... |
 | [Pharaonic/laravel-filterable](https://github.com/Pharaonic/laravel-filterable) | 0 | Model-bound, source-aware Eloquent filtering for Laravel: declare filter classes... |
@@ -28,7 +29,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | [bencariaga/novel-book-maker](https://github.com/bencariaga/novel-book-maker) | 0 | A web app for making novel books |
 | [hussiensulyman/modulate](https://github.com/hussiensulyman/modulate) | 1 | The pragmatic middle ground between monolith spaghetti and microservices complex... |
 | [Rmdmostakim/bdsms](https://github.com/Rmdmostakim/bdsms) | 0 | A flexible and extensible Laravel package for sending SMS through multiple Bangl... |
-| [Rmdmostakim/bdpayment](https://github.com/Rmdmostakim/bdpayment) | 0 | A simple and extensible Laravel package for integrating **bKash** and **Nagad** ... |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -59,26 +59,26 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [capell-app/capell](https://github.com/capell-app/capell) | 6 | 2026-12-08 | Extensible Laravel CMS built on Filament, with multi-site an... |
-| [osoobe/dimepay-laravel-sdk](https://github.com/osoobe/dimepay-laravel-sdk) | 0 | 2026-12-08 | Reusable Laravel SDK package for DimePay API integration |
-| [YusainiU/Laravel-Security-Auditor](https://github.com/YusainiU/Laravel-Security-Auditor) | 0 | 2026-12-08 | Laravel package for automated vulnerability detection, secur... |
+| [techenby/sunnyhome](https://github.com/techenby/sunnyhome) | 2 | 2026-12-09 |  |
+| [ShieldCI/laravel](https://github.com/ShieldCI/laravel) | 5 | 2026-12-09 | Automated code analysis for Laravel applications with 73 ope... |
+| [capell-app/capell](https://github.com/capell-app/capell) | 6 | 2026-12-09 | Extensible Laravel CMS built on Filament, with multi-site an... |
+| [Rhyru9/Waffle](https://github.com/Rhyru9/Waffle) | 3 | 2026-12-09 | Parameter-level WAF for PHP and JavaScript: SQLi, XSS, RCE, ... |
+| [AsteriaCreations/portico](https://github.com/AsteriaCreations/portico) | 2 | 2026-12-09 | Member check-in & membership management for clubs — concurre... |
+| [tighten/laravel-package-port](https://github.com/tighten/laravel-package-port) | 5 | 2026-12-09 |  |
+| [hihaho/laravel-js-store](https://github.com/hihaho/laravel-js-store) | 4 | 2026-12-09 | Laravel JS Store - Easily render data to your blade template... |
+| [SanderMuller/package-boost-laravel](https://github.com/SanderMuller/package-boost-laravel) | 3 | 2026-12-09 | AI agent skills for Laravel package authors. Adds Laravel sk... |
+| [Laravel-Lang/mona](https://github.com/Laravel-Lang/mona) | 0 | 2026-12-08 | Easily connect the necessary language packs to the applicati... |
+| [cc-consulting-nv/laravel-cc-blog](https://github.com/cc-consulting-nv/laravel-cc-blog) | 0 | 2026-12-08 | Reusable Laravel package for CC Platform blog integration wi... |
+| [tooinfinity/lingua](https://github.com/tooinfinity/lingua) | 0 | 2026-12-08 | A minimal Laravel localization package for Inertia.js and Re... |
 | [PHP-Arazzo/php-arazzo](https://github.com/PHP-Arazzo/php-arazzo) | 0 | 2026-12-08 | The native Arazzo workflow engine for PHP and Laravel. Parse... |
-| [square1-io/www.payforgoals.com](https://github.com/square1-io/www.payforgoals.com) | 0 | 2026-12-08 | Reference implementation for the Laravel MPP agentic payment... |
-| [emoop/easyco](https://github.com/emoop/easyco) | 0 | 2026-12-08 | EasyCo is a modular Laravel commerce platform. Rather than o... |
-| [graynb25/papyrus](https://github.com/graynb25/papyrus) | 1 | 2026-12-08 | A self-hosted web manga reader. Laravel 13, Livewire 4, Flux... |
-| [ArtemYurov/moonshine-command-schedule-job](https://github.com/ArtemYurov/moonshine-command-schedule-job) | 1 | 2026-12-08 | MoonShine Command Schedule Job Service |
-| [adamgreenwell/kitsune](https://github.com/adamgreenwell/kitsune) | 0 | 2026-12-08 | A multi-purpose content and application platform for Laravel... |
-| [itxshakil/laravel-form-shield](https://github.com/itxshakil/laravel-form-shield) | 0 | 2026-12-08 | CAPTCHA-free spam scoring for Laravel forms |
-| [Team-Nifty-GmbH/tall-datatables](https://github.com/Team-Nifty-GmbH/tall-datatables) | 14 | 2026-12-08 | A package to create datatables using alpinejs, tailwind, liv... |
-| [VeliraPay/velirapay-laravel](https://github.com/VeliraPay/velirapay-laravel) | 0 | 2026-12-08 | Official Laravel package for VeliraPay crypto payments: a fa... |
-| [PhilippKuhlmann/dokuvault](https://github.com/PhilippKuhlmann/dokuvault) | 2 | 2026-12-08 | Open-source, self-hosted IT documentation for MSPs — servers... |
-| [relaticle/custom-fields](https://github.com/relaticle/custom-fields) | 168 | 2026-12-08 | Filament plugin that allows to add dynamic, user-defined for... |
-| [codebar-ag/laravel-flysystem-cloudinary-nova](https://github.com/codebar-ag/laravel-flysystem-cloudinary-nova) | 0 | 2026-12-08 | A Cloudinary Image Field for Laravel Nova |
-| [codebar-ag/laravel-json-body-guard](https://github.com/codebar-ag/laravel-json-body-guard) | 1 | 2026-12-08 | Rejects JSON request bodies before Laravel decodes them, exc... |
-| [codebar-ag/laravel-flysystem-cloudinary](https://github.com/codebar-ag/laravel-flysystem-cloudinary) | 12 | 2026-12-08 | Cloudinary Flysystem integration with Laravel. |
-| [tighten/laravel-package-port](https://github.com/tighten/laravel-package-port) | 5 | 2026-12-08 |  |
-| [Grazulex/laravel-modelschema](https://github.com/Grazulex/laravel-modelschema) | 8 | 2026-12-08 | 📐 Laravel ModelSchema is a foundational package for definin... |
-| [BabelQueue/laravel](https://github.com/BabelQueue/laravel) | 2 | 2026-12-08 | Drop-in Laravel queue driver for BabelQueue — dispatch polyg... |
+| [NyonCode/wire-module-tenants](https://github.com/NyonCode/wire-module-tenants) | 0 | 2026-12-08 | Companies for wire: register a company, keep its profile, an... |
+| [NyonCode/wire-module-notifications](https://github.com/NyonCode/wire-module-notifications) | 0 | 2026-12-08 | Stored notifications for wire: the history behind the bell, ... |
+| [NyonCode/wire-module-media](https://github.com/NyonCode/wire-module-media) | 0 | 2026-12-08 | A media library for wire: uploads, a browsable list and a pi... |
+| [NyonCode/wire-module-auth](https://github.com/NyonCode/wire-module-auth) | 0 | 2026-12-08 | The signed-out screens for wire: login, password reset, emai... |
+| [NyonCode/wire-module-settings](https://github.com/NyonCode/wire-module-settings) | 0 | 2026-12-08 | Application settings for wire: typed key/value settings with... |
+| [NyonCode/wire-core](https://github.com/NyonCode/wire-core) | 0 | 2026-12-08 | Shared foundation for the Wire ecosystem – traits, actions, ... |
+| [NyonCode/wire-boost](https://github.com/NyonCode/wire-boost) | 0 | 2026-12-08 | AI tooling for the Wire ecosystem – an MCP server, AI guidel... |
+| [NyonCode/wire-panels](https://github.com/NyonCode/wire-panels) | 0 | 2026-12-08 | Application owner layer for wire: resources and their pages.... |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-09T00:43 | 1 | 1754 | 8679 |
 | 2026-12-08T18:28 | 5 | 1751 | 8678 |
 | 2026-12-08T12:31 | 11 | 1773 | 8673 |
 | 2026-12-08T06:34 | 5 | 1781 | 8662 |
@@ -95,7 +96,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | 2026-12-07T06:46 | 8 | 1780 | 8637 |
 | 2026-12-07T00:45 | 6 | 1779 | 8629 |
 | 2026-12-06T18:26 | 5 | 1778 | 8623 |
-| 2026-12-06T12:28 | 8 | 1773 | 8618 |
 
 ---
 

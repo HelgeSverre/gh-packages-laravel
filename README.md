@@ -2,13 +2,15 @@
 
 Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
-**Total packages tracked:** 8679  
-**Last updated:** 2026-12-09T00:43:38.557Z
+**Total packages tracked:** 8681  
+**Last updated:** 2026-12-09T06:41:52.476Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [bernadine-hub/modul15](https://github.com/bernadine-hub/modul15) | 0 | THIRD PARTY PACKAGES DI LARAVEL 13-BERNADINE |
+| [Cmy0309/Laravel-Shelf-Package](https://github.com/Cmy0309/Laravel-Shelf-Package) | 0 | Laravel Shelf Package |
 | [axiocloud/comuni-italiani](https://github.com/axiocloud/comuni-italiani) | 10 | Pacchetto Laravel per la gestione dei comuni italiani |
 | [Tech-Bato-Privated-Limited/wplekhak-laravel](https://github.com/Tech-Bato-Privated-Limited/wplekhak-laravel) | 0 | Publish WPLekhak articles to any Laravel website. composer require wplekhak/lara... |
 | [farjadtahir/milepost](https://github.com/farjadtahir/milepost) | 0 | Progress tracking for long running work in Laravel: imports, exports, syncs and ... |
@@ -27,8 +29,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | [killukeren/tarsier-sso](https://github.com/killukeren/tarsier-sso) | 1 | Zero-Trust OAuth 2.1 & OIDC Single Sign-On package for Laravel. Designed to elim... |
 | [serafianoriwu-creator/modul15](https://github.com/serafianoriwu-creator/modul15) | 0 | Praktikum Pemrograman Aplikasi Web Modul 15 - Third Party Packages di Laravel 13 |
 | [bencariaga/novel-book-maker](https://github.com/bencariaga/novel-book-maker) | 0 | A web app for making novel books |
-| [hussiensulyman/modulate](https://github.com/hussiensulyman/modulate) | 1 | The pragmatic middle ground between monolith spaghetti and microservices complex... |
-| [Rmdmostakim/bdsms](https://github.com/Rmdmostakim/bdsms) | 0 | A flexible and extensible Laravel package for sending SMS through multiple Bangl... |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -59,26 +59,26 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [techenby/sunnyhome](https://github.com/techenby/sunnyhome) | 2 | 2026-12-09 |  |
-| [ShieldCI/laravel](https://github.com/ShieldCI/laravel) | 5 | 2026-12-09 | Automated code analysis for Laravel applications with 73 ope... |
-| [capell-app/capell](https://github.com/capell-app/capell) | 6 | 2026-12-09 | Extensible Laravel CMS built on Filament, with multi-site an... |
 | [Rhyru9/Waffle](https://github.com/Rhyru9/Waffle) | 3 | 2026-12-09 | Parameter-level WAF for PHP and JavaScript: SQLi, XSS, RCE, ... |
-| [AsteriaCreations/portico](https://github.com/AsteriaCreations/portico) | 2 | 2026-12-09 | Member check-in & membership management for clubs — concurre... |
+| [capell-app/capell](https://github.com/capell-app/capell) | 6 | 2026-12-09 | Extensible Laravel CMS built on Filament, with multi-site an... |
+| [laratribe/native-php-datepicker](https://github.com/laratribe/native-php-datepicker) | 8 | 2026-12-09 | A lightweight Laravel-nativephp datepicker package for seaml... |
+| [packstub/filament-flow](https://github.com/packstub/filament-flow) | 32 | 2026-12-09 | Visual workflow automation for Filament panels: triggers, co... |
+| [NyonCode/wire-core](https://github.com/NyonCode/wire-core) | 0 | 2026-12-09 | Shared foundation for the Wire ecosystem – traits, actions, ... |
+| [NyonCode/wire-module-notifications](https://github.com/NyonCode/wire-module-notifications) | 0 | 2026-12-09 | Stored notifications for wire: the history behind the bell, ... |
+| [NyonCode/wire-panels](https://github.com/NyonCode/wire-panels) | 0 | 2026-12-09 | Application owner layer for wire: resources and their pages.... |
+| [NyonCode/wire-module-tenants](https://github.com/NyonCode/wire-module-tenants) | 0 | 2026-12-09 | Companies for wire: register a company, keep its profile, an... |
+| [NyonCode/wire-module-media](https://github.com/NyonCode/wire-module-media) | 0 | 2026-12-09 | A media library for wire: uploads, a browsable list and a pi... |
+| [NyonCode/wire-admin](https://github.com/NyonCode/wire-admin) | 0 | 2026-12-09 | The optional admin shell for wire: a layout and a sidebar ov... |
+| [NyonCode/wire-boost](https://github.com/NyonCode/wire-boost) | 0 | 2026-12-09 | AI tooling for the Wire ecosystem – an MCP server, AI guidel... |
+| [NyonCode/wire-module-audit](https://github.com/NyonCode/wire-module-audit) | 0 | 2026-12-09 | Audit log administration for wire: the trail core already re... |
+| [NyonCode/wire-module-users](https://github.com/NyonCode/wire-module-users) | 0 | 2026-12-09 | User administration for wire: a ready-made module with its r... |
+| [NyonCode/wire-forms](https://github.com/NyonCode/wire-forms) | 0 | 2026-12-09 | Standalone form system for the Wire ecosystem – fields, vali... |
+| [ONyklicek/WireStack](https://github.com/ONyklicek/WireStack) | 0 | 2026-12-09 | WireStack — a Livewire admin framework for Laravel: core, fo... |
+| [NyonCode/wire-sortable](https://github.com/NyonCode/wire-sortable) | 0 | 2026-12-09 | Drag & drop row reordering plugin for wire-table. — READ ONL... |
+| [NyonCode/wire-module-auth](https://github.com/NyonCode/wire-module-auth) | 0 | 2026-12-09 | The signed-out screens for wire: login, password reset, emai... |
+| [NyonCode/wire-table](https://github.com/NyonCode/wire-table) | 0 | 2026-12-09 | Enterprise-grade Livewire table system with inline editing, ... |
+| [NyonCode/wire-module-settings](https://github.com/NyonCode/wire-module-settings) | 0 | 2026-12-09 | Application settings for wire: typed key/value settings with... |
 | [tighten/laravel-package-port](https://github.com/tighten/laravel-package-port) | 5 | 2026-12-09 |  |
-| [hihaho/laravel-js-store](https://github.com/hihaho/laravel-js-store) | 4 | 2026-12-09 | Laravel JS Store - Easily render data to your blade template... |
-| [SanderMuller/package-boost-laravel](https://github.com/SanderMuller/package-boost-laravel) | 3 | 2026-12-09 | AI agent skills for Laravel package authors. Adds Laravel sk... |
-| [Laravel-Lang/mona](https://github.com/Laravel-Lang/mona) | 0 | 2026-12-08 | Easily connect the necessary language packs to the applicati... |
-| [cc-consulting-nv/laravel-cc-blog](https://github.com/cc-consulting-nv/laravel-cc-blog) | 0 | 2026-12-08 | Reusable Laravel package for CC Platform blog integration wi... |
-| [tooinfinity/lingua](https://github.com/tooinfinity/lingua) | 0 | 2026-12-08 | A minimal Laravel localization package for Inertia.js and Re... |
-| [PHP-Arazzo/php-arazzo](https://github.com/PHP-Arazzo/php-arazzo) | 0 | 2026-12-08 | The native Arazzo workflow engine for PHP and Laravel. Parse... |
-| [NyonCode/wire-module-tenants](https://github.com/NyonCode/wire-module-tenants) | 0 | 2026-12-08 | Companies for wire: register a company, keep its profile, an... |
-| [NyonCode/wire-module-notifications](https://github.com/NyonCode/wire-module-notifications) | 0 | 2026-12-08 | Stored notifications for wire: the history behind the bell, ... |
-| [NyonCode/wire-module-media](https://github.com/NyonCode/wire-module-media) | 0 | 2026-12-08 | A media library for wire: uploads, a browsable list and a pi... |
-| [NyonCode/wire-module-auth](https://github.com/NyonCode/wire-module-auth) | 0 | 2026-12-08 | The signed-out screens for wire: login, password reset, emai... |
-| [NyonCode/wire-module-settings](https://github.com/NyonCode/wire-module-settings) | 0 | 2026-12-08 | Application settings for wire: typed key/value settings with... |
-| [NyonCode/wire-core](https://github.com/NyonCode/wire-core) | 0 | 2026-12-08 | Shared foundation for the Wire ecosystem – traits, actions, ... |
-| [NyonCode/wire-boost](https://github.com/NyonCode/wire-boost) | 0 | 2026-12-08 | AI tooling for the Wire ecosystem – an MCP server, AI guidel... |
-| [NyonCode/wire-panels](https://github.com/NyonCode/wire-panels) | 0 | 2026-12-08 | Application owner layer for wire: resources and their pages.... |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-09T06:41 | 2 | 1751 | 8681 |
 | 2026-12-09T00:43 | 1 | 1754 | 8679 |
 | 2026-12-08T18:28 | 5 | 1751 | 8678 |
 | 2026-12-08T12:31 | 11 | 1773 | 8673 |
@@ -95,7 +96,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | 2026-12-07T12:31 | 5 | 1785 | 8642 |
 | 2026-12-07T06:46 | 8 | 1780 | 8637 |
 | 2026-12-07T00:45 | 6 | 1779 | 8629 |
-| 2026-12-06T18:26 | 5 | 1778 | 8623 |
 
 ---
 

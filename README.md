@@ -2,33 +2,33 @@
 
 Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
-**Total packages tracked:** 8701  
-**Last updated:** 2026-12-10T06:41:53.863Z
+**Total packages tracked:** 8710  
+**Last updated:** 2026-12-10T12:37:40.441Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [mytel-one/MytelRemot](https://github.com/mytel-one/MytelRemot) | 0 | MyTel Remote: self-hosted remote desktop and support platform with a bilingual (... |
+| [JorisvanW/medialibrary](https://github.com/JorisvanW/medialibrary) | 5 | A Laravel media library. |
+| [umohpyro/nuvion-laravel](https://github.com/umohpyro/nuvion-laravel) | 0 | Unofficial Laravel package for Nuvion: open banking and bank transfer payments, ... |
+| [laravel-interaction/support](https://github.com/laravel-interaction/support) | 2 | The Laravel Interaction Support package |
+| [enesthedev/laravel-parasut](https://github.com/enesthedev/laravel-parasut) | 0 | Laravel client for the Paraşüt accounting API (work in progress) |
+| [enesthedev/laravel-postgres](https://github.com/enesthedev/laravel-postgres) | 0 | PostgreSQL column types, GIN/GiST indexes and table inheritance for Laravel |
+| [dg-fuadmhnr/bilingual-core](https://github.com/dg-fuadmhnr/bilingual-core) | 0 | Core Packages for Laravel + Filament Billingual CMS |
+| [lizinting/laravel-modul-15](https://github.com/lizinting/laravel-modul-15) | 0 | Praktikum PAW Modul 15 - Third Party Packages di Laravel |
+| [michaeljennings/broker](https://github.com/michaeljennings/broker) | 0 | A laravel package for caching keys against an object |
 | [tanvirahmmed8/nhims](https://github.com/tanvirahmmed8/nhims) | 0 | NHIMS — National Health Insurance Management System built with Laravel, PHP, MyS... |
 | [SunnysApartment/daystack](https://github.com/SunnysApartment/daystack) | 0 | A private diary you can share on purpose. Laravel 13, Filament 5, Livewire 4. |
 | [yeriksinggalen/tourism360](https://github.com/yeriksinggalen/tourism360) | 0 | Smart tourism, reservasi tiket QR, monitoring kapasitas & Learning Lab |
 | [newgeode/detectagent](https://github.com/newgeode/detectagent) | 0 | User-Agent detection package for Laravel to detect OS, bots, clients, browsers, ... |
 | [krivbass3D/support-copilot](https://github.com/krivbass3D/support-copilot) | 0 | AI support assistant for Laravel shops: cited answers, own-order lookup via auth... |
 | [aantanaskovic/shadowfall](https://github.com/aantanaskovic/shadowfall) | 0 | A dark fantasy browser RPG built with Laravel and Livewire, featuring turn-based... |
-| [stallyons/pressbridge](https://github.com/stallyons/pressbridge) | 0 | Use WordPress as the backend of your Laravel or PHP app. The maintained Corcel s... |
+| [stallyons/pressbridge](https://github.com/stallyons/pressbridge) | 1 | Use WordPress as the backend of your Laravel or PHP app. The maintained Corcel s... |
 | [xcesaralejandro/lti1p3](https://github.com/xcesaralejandro/lti1p3) | 11 | This package allow create a simple laravel integration for lti 1.3 + Deep Linkin... |
 | [imranbru99/travel-agency-management-system-laravel](https://github.com/imranbru99/travel-agency-management-system-laravel) | 0 | Production-ready Travel Agency Management System & ERP built with Laravel 12, Fi... |
 | [utecca/number](https://github.com/utecca/number) | 1 | A package for working with arbitrary precision numbers in Laravel |
 | [stephenr85/laravel-nav-orchard](https://github.com/stephenr85/laravel-nav-orchard) | 0 | A package for laravel navigation |
-| [neuromomentum-ai/plexus](https://github.com/neuromomentum-ai/plexus) | 0 | Visual AI agent flows for Laravel, built on the official laravel/ai SDK. |
-| [Voyanara/yandex-disk](https://github.com/Voyanara/yandex-disk) | 0 | Yandex Disk for PHP 8.4+: SDK, Laravel Storage disk and Flysystem v3 adapter |
-| [PiranhaSoftware/laravel-toast](https://github.com/PiranhaSoftware/laravel-toast) | 1 | It's toasts, but extra tasty. PiranhaToast is a simple, but powerful, Laravel pa... |
-| [jxd-ltd/borough-laravel](https://github.com/jxd-ltd/borough-laravel) | 1 | Borough's Laravel package, borough/laravel. Read-only: published from Borough's ... |
-| [Senses-Web-Solutions/teamleaf-laravel-messenger](https://github.com/Senses-Web-Solutions/teamleaf-laravel-messenger) | 0 | MIT-licensed laravel-messenger package for Teamleaf |
-| [Senses-Web-Solutions/teamleaf-builder-laravel](https://github.com/Senses-Web-Solutions/teamleaf-builder-laravel) | 0 | MIT-licensed builder-laravel package for Teamleaf |
-| [hkgunawan/shop-ledger](https://github.com/hkgunawan/shop-ledger) | 0 | Sales, stock, credit and cash records for a small shop. Laravel 13, Livewire 4, ... |
-| [ElsanLab/elsan-confluence-rag-laravel-package](https://github.com/ElsanLab/elsan-confluence-rag-laravel-package) | 0 |  |
-| [atendwa/mpesa-artisan](https://github.com/atendwa/mpesa-artisan) | 2 | A Laravel package designed to seamlessly integrate M-Pesa daraja APIs in your la... |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -59,26 +59,26 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [techenby/sunnyhome](https://github.com/techenby/sunnyhome) | 2 | 2026-12-10 |  |
+| [neuromomentum-ai/plexus](https://github.com/neuromomentum-ai/plexus) | 0 | 2026-12-10 | Visual AI agent flows for Laravel, built on the official lar... |
+| [mytel-one/MytelRemot](https://github.com/mytel-one/MytelRemot) | 0 | 2026-12-10 | MyTel Remote: self-hosted remote desktop and support platfor... |
+| [luinuxscl/lnx](https://github.com/luinuxscl/lnx) | 0 | 2026-12-10 | Kit de desarrollo Laravel + Livewire (MIT) de LikePlatform: ... |
+| [ranetrace/ranetrace-laravel](https://github.com/ranetrace/ranetrace-laravel) | 2 | 2026-12-10 | Laravel package for integrating with Ranetrace – error track... |
+| [tighten/laravel-package-port](https://github.com/tighten/laravel-package-port) | 6 | 2026-12-10 |  |
+| [christiaanschmid/daily-updates](https://github.com/christiaanschmid/daily-updates) | 0 | 2026-12-10 | Log your workday and share it at the morning huddle |
+| [api-platform/laravel](https://github.com/api-platform/laravel) | 58 | 2026-12-10 | [READ ONLY] API Platform for Laravel |
+| [Smansilla98/SistemaDeGestion](https://github.com/Smansilla98/SistemaDeGestion) | 0 | 2026-12-10 | Sistema de gestion para restaurantes: mesas, pedidos, cocina... |
+| [YusainiU/Laravel-Security-Auditor](https://github.com/YusainiU/Laravel-Security-Auditor) | 0 | 2026-12-10 | Laravel package for automated vulnerability detection, secur... |
+| [mertaydin/laravel-queue-monitor](https://github.com/mertaydin/laravel-queue-monitor) | 1 | 2026-12-10 | Laravel queue monitoring and management package |
+| [enesthedev/laravel-parasut](https://github.com/enesthedev/laravel-parasut) | 0 | 2026-12-10 | Laravel client for the Paraşüt accounting API (work in progr... |
 | [capell-app/capell](https://github.com/capell-app/capell) | 6 | 2026-12-10 | Extensible Laravel CMS built on Filament, with multi-site an... |
-| [Gallyan/md2spip](https://github.com/Gallyan/md2spip) | 0 | 2026-12-10 | Convertisseur Markdown vers SPIP en temps réel. Laravel 13 +... |
-| [Rhyru9/Waffle](https://github.com/Rhyru9/Waffle) | 3 | 2026-12-10 | Parameter-level WAF for PHP and JavaScript: SQLi, XSS, RCE, ... |
-| [olgunozoktas/laravel-security-check](https://github.com/olgunozoktas/laravel-security-check) | 0 | 2026-12-10 | 100 zero-AI static & runtime security checks for Laravel, PH... |
-| [tighten/laravel-package-port](https://github.com/tighten/laravel-package-port) | 5 | 2026-12-10 |  |
-| [internetdata/sdk-php-laravel](https://github.com/internetdata/sdk-php-laravel) | 0 | 2026-12-10 | Official Laravel middleware for the InternetData API. Attach... |
-| [SunnysApartment/daystack](https://github.com/SunnysApartment/daystack) | 0 | 2026-12-10 | A private diary you can share on purpose. Laravel 13, Filame... |
-| [foxws/laravel-shaka](https://github.com/foxws/laravel-shaka) | 2 | 2026-12-10 | A Laravel integration for Google's Shaka Packager, enabling ... |
-| [eznix86/laravel-computer](https://github.com/eznix86/laravel-computer) | 2 | 2026-12-10 | Give AI agents a computer: one API for sandboxes, WebAssembl... |
-| [diviky/bright](https://github.com/diviky/bright) | 1 | 2026-12-10 | Laravel package |
-| [ArtemYurov/moonshine-command-schedule-job](https://github.com/ArtemYurov/moonshine-command-schedule-job) | 1 | 2026-12-10 | MoonShine Command Schedule Job Service |
-| [mertaydin/laravel-server-security-update-monitor](https://github.com/mertaydin/laravel-server-security-update-monitor) | 1 | 2026-12-10 | A Laravel dashboard for Linux server package updates and sec... |
-| [ONyklicek/WireStack](https://github.com/ONyklicek/WireStack) | 0 | 2026-12-10 | WireStack — a Livewire admin framework for Laravel: core, fo... |
-| [sinemacula/laravel-iam](https://github.com/sinemacula/laravel-iam) | 0 | 2026-12-10 | Identity and access management for Laravel: installs the aut... |
-| [kaizerenrique/SistemaGremioLinhir](https://github.com/kaizerenrique/SistemaGremioLinhir) | 0 | 2026-12-10 | Gremio Linhir |
-| [stallyons/pressbridge](https://github.com/stallyons/pressbridge) | 0 | 2026-12-10 | Use WordPress as the backend of your Laravel or PHP app. The... |
-| [packstub/filament-gantt](https://github.com/packstub/filament-gantt) | 4 | 2026-12-10 | A fast Gantt chart and resource timeline for Filament: any E... |
-| [Omnia-Global/visns-packages](https://github.com/Omnia-Global/visns-packages) | 0 | 2026-12-10 | PHP / Laravel packages used by Visns Studio |
-| [newgeode/detectagent](https://github.com/newgeode/detectagent) | 0 | 2026-12-10 | User-Agent detection package for Laravel to detect OS, bots,... |
+| [enesthedev/laravel-postgres](https://github.com/enesthedev/laravel-postgres) | 0 | 2026-12-10 | PostgreSQL column types, GIN/GiST indexes and table inherita... |
+| [anselmocossa/filament-account](https://github.com/anselmocossa/filament-account) | 3 | 2026-12-10 | A complete account area for Filament panels: profile, securi... |
+| [laranail/package-scaffolder](https://github.com/laranail/package-scaffolder) | 0 | 2026-12-10 | Laravel package scaffolder: generate complete, convention-re... |
+| [laranail/env-kit-webui](https://github.com/laranail/env-kit-webui) | 0 | 2026-12-10 | A framework-agnostic web UI for editing .env: JSON API and t... |
+| [jonytonet/ptah](https://github.com/jonytonet/ptah) | 2 | 2026-12-10 | Ptah — Laravel package that forges complete module structure... |
+| [InteractionDesignFoundation/coding-standard](https://github.com/InteractionDesignFoundation/coding-standard) | 7 | 2026-12-10 | 🪷 PHPCS coding-standard for Laravel applications and packag... |
+| [thinktomorrow/chief](https://github.com/thinktomorrow/chief) | 5 | 2026-12-10 | Chief admin package |
+| [hatemsweileh/planvio](https://github.com/hatemsweileh/planvio) | 11 | 2026-12-10 | Plan the work. Let AI run it. An open-source, self-hosted pr... |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-10T12:37 | 9 | 1740 | 8710 |
 | 2026-12-10T06:41 | 4 | 1745 | 8701 |
 | 2026-12-10T00:51 | 7 | 1743 | 8697 |
 | 2026-12-09T18:28 | 6 | 1747 | 8690 |
@@ -95,7 +96,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | 2026-12-08T18:28 | 5 | 1751 | 8678 |
 | 2026-12-08T12:31 | 11 | 1773 | 8673 |
 | 2026-12-08T06:34 | 5 | 1781 | 8662 |
-| 2026-12-08T00:42 | 5 | 1781 | 8657 |
 
 ---
 

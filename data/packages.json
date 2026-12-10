@@ -908,8 +908,8 @@
     "language": "PHP",
     "license": "MIT",
     "created_at": "2021-06-25T01:53:10Z",
-    "updated_at": "2026-09-02T15:26:54Z",
-    "pushed_at": "2026-12-04T06:46:13Z",
+    "updated_at": "2026-12-10T03:24:41Z",
+    "pushed_at": "2026-12-10T03:16:45Z",
     "discovered_at": "2026-01-29T01:22:25.333Z"
   },
   "mr-mr7/laravel-shahin": {
@@ -2278,7 +2278,7 @@
     "license": "MIT",
     "created_at": "2025-12-18T19:38:37Z",
     "updated_at": "2026-11-05T06:24:05Z",
-    "pushed_at": "2026-12-03T06:23:36Z",
+    "pushed_at": "2026-12-10T06:22:50Z",
     "discovered_at": "2026-01-29T01:22:25.333Z"
   },
   "web-dev-nav/codec-web-installer": {
@@ -5475,7 +5475,7 @@
     "license": "MIT",
     "created_at": "2020-10-20T13:46:59Z",
     "updated_at": "2026-10-07T10:59:00Z",
-    "pushed_at": "2026-11-25T13:15:06Z",
+    "pushed_at": "2026-12-10T06:07:15Z",
     "discovered_at": "2026-01-29T01:22:25.334Z"
   },
   "orchestral/sidekick": {
@@ -5980,7 +5980,7 @@
     "license": null,
     "created_at": "2025-07-29T07:07:17Z",
     "updated_at": "2026-11-06T04:39:42Z",
-    "pushed_at": "2026-12-09T03:29:47Z",
+    "pushed_at": "2026-12-10T03:33:32Z",
     "discovered_at": "2026-01-29T01:22:25.334Z"
   },
   "hosmelq/laravel-package-template": {
@@ -6831,7 +6831,7 @@
     "license": "MIT",
     "created_at": "2025-11-23T13:31:00Z",
     "updated_at": "2026-07-18T03:12:51Z",
-    "pushed_at": "2026-11-26T01:39:13Z",
+    "pushed_at": "2026-12-10T01:23:31Z",
     "discovered_at": "2026-01-29T01:22:25.334Z"
   },
   "gowelle/laravel-route-matrix": {
@@ -7054,7 +7054,7 @@
     "license": null,
     "created_at": "2023-04-14T13:55:48Z",
     "updated_at": "2026-11-05T13:37:43Z",
-    "pushed_at": "2026-12-09T05:59:34Z",
+    "pushed_at": "2026-12-10T02:05:47Z",
     "discovered_at": "2026-01-29T01:22:25.334Z"
   },
   "dragonofmercy/laravel-gaia": {
@@ -21210,7 +21210,7 @@
     "license": "MIT",
     "created_at": "2022-05-14T16:34:23Z",
     "updated_at": "2026-12-07T16:52:56Z",
-    "pushed_at": "2026-12-03T10:25:45Z",
+    "pushed_at": "2026-12-10T03:40:51Z",
     "discovered_at": "2026-02-12T12:15:53.149Z"
   },
   "taiwanleaftea/tlt-verifactu": {
@@ -26074,7 +26074,7 @@
     "name": "creasico/laravel-nusa",
     "url": "https://github.com/creasico/laravel-nusa",
     "description": "Complete, ready-to-use Indonesian administrative region data for Laravel applications",
-    "stars": 101,
+    "stars": 102,
     "forks": 21,
     "topics": [
       "indonesia",
@@ -26083,7 +26083,7 @@
     "language": "PHP",
     "license": "MIT",
     "created_at": "2023-06-15T22:06:28Z",
-    "updated_at": "2026-12-07T23:44:13Z",
+    "updated_at": "2026-12-10T03:00:11Z",
     "pushed_at": "2026-12-06T10:29:15Z",
     "discovered_at": "2026-02-19T00:44:48.866Z"
   },
@@ -26569,7 +26569,7 @@
     "license": "MIT",
     "created_at": "2024-05-25T20:25:04Z",
     "updated_at": "2026-09-04T17:23:01Z",
-    "pushed_at": "2026-09-04T17:22:55Z",
+    "pushed_at": "2026-12-10T01:27:27Z",
     "discovered_at": "2026-02-19T00:44:48.866Z"
   },
   "stackmasteraliza/laravel-api-response-builder": {
@@ -30963,7 +30963,7 @@
     "license": "MIT",
     "created_at": "2025-10-30T20:17:08Z",
     "updated_at": "2026-10-15T04:14:32Z",
-    "pushed_at": "2026-12-08T20:58:38Z",
+    "pushed_at": "2026-12-10T04:12:23Z",
     "discovered_at": "2026-02-19T00:44:48.867Z"
   },
   "bezhansalleh/filament-language-switch": {
@@ -33660,7 +33660,7 @@
     "license": null,
     "created_at": "2020-04-05T23:28:46Z",
     "updated_at": "2026-11-16T23:49:57Z",
-    "pushed_at": "2026-12-04T17:31:08Z",
+    "pushed_at": "2026-12-10T02:48:16Z",
     "discovered_at": "2026-02-19T00:44:48.867Z"
   },
   "xchimx/laravel-filament-crm-cms": {
@@ -52873,7 +52873,7 @@
     "license": null,
     "created_at": "2026-03-23T12:21:05Z",
     "updated_at": "2026-10-27T04:33:44Z",
-    "pushed_at": "2026-12-08T18:09:11Z",
+    "pushed_at": "2026-12-10T05:58:17Z",
     "discovered_at": "2026-03-23T18:18:50.064Z"
   },
   "barreralabs/laravel-package-hello-world": {
@@ -64006,7 +64006,7 @@
     "license": "MIT",
     "created_at": "2026-04-19T16:39:55Z",
     "updated_at": "2026-11-05T04:38:54Z",
-    "pushed_at": "2026-12-07T01:47:39Z",
+    "pushed_at": "2026-12-10T03:34:46Z",
     "discovered_at": "2026-04-19T18:43:03.278Z"
   },
   "zairakai/php-package_laravel_essentials": {
@@ -64027,7 +64027,7 @@
     "license": "MIT",
     "created_at": "2026-04-19T16:39:53Z",
     "updated_at": "2026-11-12T04:21:54Z",
-    "pushed_at": "2026-12-07T01:45:04Z",
+    "pushed_at": "2026-12-10T03:25:34Z",
     "discovered_at": "2026-04-19T18:43:03.278Z"
   },
   "zairakai/php-package_laravel_eloquent": {
@@ -64048,7 +64048,7 @@
     "license": "MIT",
     "created_at": "2026-04-19T16:39:52Z",
     "updated_at": "2026-11-08T16:01:24Z",
-    "pushed_at": "2026-12-07T01:46:30Z",
+    "pushed_at": "2026-12-10T03:27:47Z",
     "discovered_at": "2026-04-19T18:43:03.278Z"
   },
   "zairakai/php-package_laravel_dev_tools": {
@@ -64090,7 +64090,7 @@
     "license": "MIT",
     "created_at": "2026-04-19T16:39:47Z",
     "updated_at": "2026-11-05T04:39:53Z",
-    "pushed_at": "2026-12-07T01:50:16Z",
+    "pushed_at": "2026-12-10T03:26:08Z",
     "discovered_at": "2026-04-19T18:43:03.278Z"
   },
   "finaegis/cli": {
@@ -73139,7 +73139,7 @@
     "license": "MIT",
     "created_at": "2026-05-04T19:04:24Z",
     "updated_at": "2026-11-08T16:01:48Z",
-    "pushed_at": "2026-12-07T01:42:51Z",
+    "pushed_at": "2026-12-10T03:32:02Z",
     "discovered_at": "2026-05-16T13:14:37.329Z"
   },
   "lornequinn/blog": {
@@ -75141,7 +75141,7 @@
     "license": "MIT",
     "created_at": "2025-07-19T07:58:44Z",
     "updated_at": "2026-11-08T03:04:48Z",
-    "pushed_at": "2026-12-04T03:05:06Z",
+    "pushed_at": "2026-12-10T03:05:54Z",
     "discovered_at": "2026-05-20T12:53:42.456Z"
   },
   "vanons/laravel-translations-sync": {
@@ -82770,7 +82770,7 @@
     "license": null,
     "created_at": "2023-11-06T06:12:43Z",
     "updated_at": "2026-10-31T14:16:59Z",
-    "pushed_at": "2026-12-07T02:46:37Z",
+    "pushed_at": "2026-12-10T04:48:34Z",
     "discovered_at": "2026-06-14T07:37:16.218Z"
   },
   "ghostcompiler/laravel-hetzner-cloud": {
@@ -83811,7 +83811,7 @@
     "license": "MIT",
     "created_at": "2026-05-07T06:27:15Z",
     "updated_at": "2026-11-11T19:52:16Z",
-    "pushed_at": "2026-12-09T19:40:01Z",
+    "pushed_at": "2026-12-10T01:30:13Z",
     "discovered_at": "2026-06-17T13:17:20.712Z"
   },
   "codegenie-be/laravel-config-cache-guard": {
@@ -89147,7 +89147,7 @@
     "license": "MIT",
     "created_at": "2026-06-29T10:02:35Z",
     "updated_at": "2026-10-19T14:52:13Z",
-    "pushed_at": "2026-12-07T11:11:32Z",
+    "pushed_at": "2026-12-10T02:08:59Z",
     "discovered_at": "2026-06-29T13:30:25.717Z"
   },
   "vizor-vr/laravel-vizor": {
@@ -91277,7 +91277,7 @@
     "name": "dinushchathurya/uk-post-code",
     "url": "https://github.com/dinushchathurya/uk-post-code",
     "description": "Laravel package that validates all UK post codes.",
-    "stars": 1,
+    "stars": 0,
     "forks": 0,
     "topics": [
       "dinush",
@@ -91297,8 +91297,8 @@
     "language": "PHP",
     "license": "MIT",
     "created_at": "2023-03-22T10:36:31Z",
-    "updated_at": "2026-07-13T03:08:57Z",
-    "pushed_at": "2026-07-13T03:08:54Z",
+    "updated_at": "2026-07-13T08:34:56Z",
+    "pushed_at": "2026-12-04T15:49:28Z",
     "discovered_at": "2026-07-03T07:06:36.911Z"
   },
   "dinushchathurya/uk-mobile-number-validator": {
@@ -91317,15 +91317,15 @@
     "language": "PHP",
     "license": null,
     "created_at": "2022-04-17T14:39:05Z",
-    "updated_at": "2026-07-13T03:08:54Z",
-    "pushed_at": "2026-07-13T03:08:50Z",
+    "updated_at": "2026-07-13T08:34:50Z",
+    "pushed_at": "2026-12-04T15:50:27Z",
     "discovered_at": "2026-07-03T07:06:36.911Z"
   },
   "dinushchathurya/srilankan-mobile-number-validator": {
     "name": "dinushchathurya/srilankan-mobile-number-validator",
     "url": "https://github.com/dinushchathurya/srilankan-mobile-number-validator",
     "description": "This Laravel package validates all Sri Lankan telephone numbers including mobile & landline numbers.",
-    "stars": 1,
+    "stars": 0,
     "forks": 0,
     "topics": [
       "mobile-number-vaidator",
@@ -91337,8 +91337,8 @@
     "language": "PHP",
     "license": null,
     "created_at": "2022-02-15T16:02:01Z",
-    "updated_at": "2026-07-12T22:14:55Z",
-    "pushed_at": "2026-07-12T22:14:52Z",
+    "updated_at": "2026-07-13T08:34:48Z",
+    "pushed_at": "2026-12-05T07:08:42Z",
     "discovered_at": "2026-07-03T07:06:36.911Z"
   },
   "dinushchathurya/nationality-list": {
@@ -91361,8 +91361,8 @@
     "language": "PHP",
     "license": null,
     "created_at": "2022-03-08T16:21:08Z",
-    "updated_at": "2026-07-12T22:09:39Z",
-    "pushed_at": "2026-07-12T22:09:34Z",
+    "updated_at": "2026-07-13T08:34:49Z",
+    "pushed_at": "2026-12-05T07:59:09Z",
     "discovered_at": "2026-07-03T07:06:36.911Z"
   },
   "dinushchathurya/laravel-test-package-development": {
@@ -91375,8 +91375,8 @@
     "language": "PHP",
     "license": null,
     "created_at": "2021-11-01T15:17:21Z",
-    "updated_at": "2026-07-12T22:07:43Z",
-    "pushed_at": "2026-07-12T22:07:21Z",
+    "updated_at": "2026-07-13T08:34:46Z",
+    "pushed_at": "2026-12-05T08:24:28Z",
     "discovered_at": "2026-07-03T07:06:36.911Z"
   },
   "dinushchathurya/laravel-roles-and-permission": {
@@ -91397,8 +91397,8 @@
     "language": "PHP",
     "license": null,
     "created_at": "2021-06-20T15:46:58Z",
-    "updated_at": "2026-07-12T22:07:02Z",
-    "pushed_at": "2026-07-12T22:06:56Z",
+    "updated_at": "2026-07-13T08:34:41Z",
+    "pushed_at": "2026-12-05T08:29:32Z",
     "discovered_at": "2026-07-03T07:06:36.911Z"
   },
   "luffyzhao/laravel-boost-trae-extension": {
@@ -91435,8 +91435,8 @@
     "language": "PHP",
     "license": null,
     "created_at": "2021-11-26T06:03:31Z",
-    "updated_at": "2026-07-13T00:38:10Z",
-    "pushed_at": "2026-07-13T00:38:07Z",
+    "updated_at": "2026-07-13T08:34:47Z",
+    "pushed_at": "2026-12-05T05:10:04Z",
     "discovered_at": "2026-07-03T07:06:36.911Z"
   },
   "rakibdevs/openweather-laravel-api": {
@@ -91477,7 +91477,7 @@
     "name": "dinushchathurya/srilankan-universities-faculties-degrees",
     "url": "https://github.com/dinushchathurya/srilankan-universities-faculties-degrees",
     "description": ":computer: All Srilankan Universities, Faculties and Undegraduate Degrees.",
-    "stars": 1,
+    "stars": 0,
     "forks": 0,
     "topics": [
       "all-universities-in-srilanka",
@@ -91496,8 +91496,8 @@
     "language": "PHP",
     "license": null,
     "created_at": "2020-04-25T07:15:05Z",
-    "updated_at": "2026-07-12T22:15:21Z",
-    "pushed_at": "2026-07-12T22:15:14Z",
+    "updated_at": "2026-07-13T08:34:34Z",
+    "pushed_at": "2026-12-05T07:04:53Z",
     "discovered_at": "2026-07-03T07:06:36.913Z"
   },
   "poshtive/laravel-router": {
@@ -91535,8 +91535,8 @@
     "language": "PHP",
     "license": null,
     "created_at": "2021-03-21T10:57:53Z",
-    "updated_at": "2026-07-13T03:04:52Z",
-    "pushed_at": "2026-07-13T03:04:48Z",
+    "updated_at": "2026-07-13T08:34:38Z",
+    "pushed_at": "2026-12-05T02:57:03Z",
     "discovered_at": "2026-07-03T07:06:36.915Z"
   },
   "mjedari/larafilter": {
@@ -91780,7 +91780,7 @@
     "license": null,
     "created_at": "2025-07-25T18:12:59Z",
     "updated_at": "2026-11-11T16:55:53Z",
-    "pushed_at": "2026-12-09T17:21:23Z",
+    "pushed_at": "2026-12-10T05:45:56Z",
     "discovered_at": "2026-07-04T07:21:47.057Z"
   },
   "haddowg/json-api-laravel": {
@@ -94260,7 +94260,7 @@
     "license": "MIT",
     "created_at": "2026-07-11T11:11:40Z",
     "updated_at": "2026-11-12T17:25:50Z",
-    "pushed_at": "2026-12-09T23:12:06Z",
+    "pushed_at": "2026-12-10T06:37:59Z",
     "discovered_at": "2026-07-12T07:13:34.299Z"
   },
   "capell-app/navigation": {
@@ -111551,7 +111551,7 @@
     "license": "MIT",
     "created_at": "2024-06-30T15:26:25Z",
     "updated_at": "2026-12-10T00:40:28Z",
-    "pushed_at": "2026-12-09T19:57:43Z",
+    "pushed_at": "2026-12-10T00:56:43Z",
     "discovered_at": "2026-08-30T18:29:54.273Z"
   },
   "lilkizarmie/sheffa-blog": {
@@ -114635,7 +114635,7 @@
     "license": "MPL-2.0",
     "created_at": "2026-09-07T15:17:15Z",
     "updated_at": "2026-10-31T13:02:36Z",
-    "pushed_at": "2026-12-09T20:26:16Z",
+    "pushed_at": "2026-12-10T01:24:04Z",
     "discovered_at": "2026-09-07T18:33:15.226Z"
   },
   "isaidgitmenow/laravel-errors": {
@@ -116155,7 +116155,7 @@
     "license": "MIT",
     "created_at": "2026-04-30T05:22:14Z",
     "updated_at": "2026-11-11T22:34:45Z",
-    "pushed_at": "2026-12-09T22:34:21Z",
+    "pushed_at": "2026-12-10T05:50:17Z",
     "discovered_at": "2026-09-09T12:40:36.213Z"
   },
   "teamchallengeapps/upcloud-metrics": {
@@ -119235,7 +119235,7 @@
     "license": "AGPL-3.0",
     "created_at": "2026-01-11T23:14:16Z",
     "updated_at": "2026-11-05T15:47:02Z",
-    "pushed_at": "2026-12-09T22:11:35Z",
+    "pushed_at": "2026-12-10T06:36:07Z",
     "discovered_at": "2026-09-15T17:07:34.279Z"
   },
   "artisan-toolbox/mosaicast": {
@@ -123528,7 +123528,7 @@
     "license": null,
     "created_at": "2026-09-25T18:32:53Z",
     "updated_at": "2026-11-10T21:39:56Z",
-    "pushed_at": "2026-12-09T18:07:58Z",
+    "pushed_at": "2026-12-10T02:01:09Z",
     "discovered_at": "2026-09-26T06:43:21.772Z"
   },
   "martinsoenen/pulse-mcp": {
@@ -128849,7 +128849,7 @@
     "license": "MIT",
     "created_at": "2026-04-19T16:39:48Z",
     "updated_at": "2026-11-12T04:22:33Z",
-    "pushed_at": "2026-12-07T01:47:50Z",
+    "pushed_at": "2026-12-10T03:24:58Z",
     "discovered_at": "2026-10-07T01:11:33.107Z"
   },
   "bajoski34/laravel": {
@@ -128870,7 +128870,7 @@
     "license": "MIT",
     "created_at": "2022-11-09T20:27:50Z",
     "updated_at": "2026-11-21T06:38:52Z",
-    "pushed_at": "2026-12-01T04:27:13Z",
+    "pushed_at": "2026-12-10T04:13:44Z",
     "discovered_at": "2026-10-07T01:11:33.107Z"
   },
   "aminulbd/laravel-packages": {
@@ -130094,7 +130094,7 @@
     "url": "https://github.com/marcpope/cortendesk",
     "description": "A web based, open-source console for managing the RustDesk OSS Server and Client.",
     "stars": 326,
-    "forks": 55,
+    "forks": 56,
     "topics": [
       "admin-dashboard",
       "anydesk",
@@ -130767,7 +130767,7 @@
     "license": "MIT",
     "created_at": "2026-10-08T12:37:31Z",
     "updated_at": "2026-11-22T14:09:28Z",
-    "pushed_at": "2026-12-07T21:41:45Z",
+    "pushed_at": "2026-12-10T04:14:14Z",
     "discovered_at": "2026-10-08T18:39:54.981Z"
   },
   "jeffersongoncalves/editorialthemev5": {
@@ -136309,7 +136309,7 @@
     "license": "MIT",
     "created_at": "2026-10-09T21:22:34Z",
     "updated_at": "2026-10-18T16:53:41Z",
-    "pushed_at": "2026-12-05T15:32:14Z",
+    "pushed_at": "2026-12-10T01:59:19Z",
     "discovered_at": "2026-10-14T18:38:44.623Z"
   },
   "geraldj92020/soketi-app-manager-filament": {
@@ -143831,7 +143831,7 @@
     "license": "MIT",
     "created_at": "2026-09-18T14:43:36Z",
     "updated_at": "2026-11-08T19:25:45Z",
-    "pushed_at": "2026-12-08T17:02:10Z",
+    "pushed_at": "2026-12-10T03:15:50Z",
     "discovered_at": "2026-10-26T18:46:41.199Z"
   },
   "stayuptimistic/uptimistic-laravel": {
@@ -144508,7 +144508,7 @@
     "license": "MIT",
     "created_at": "2026-10-01T06:46:58Z",
     "updated_at": "2026-11-16T15:12:14Z",
-    "pushed_at": "2026-12-09T17:47:20Z",
+    "pushed_at": "2026-12-10T05:12:41Z",
     "discovered_at": "2026-10-28T12:33:04.680Z"
   },
   "privatus-analytics/filament-analytics": {
@@ -145166,7 +145166,7 @@
     "license": "MIT",
     "created_at": "2026-10-29T01:03:23Z",
     "updated_at": "2026-11-11T12:00:52Z",
-    "pushed_at": "2026-12-09T10:50:33Z",
+    "pushed_at": "2026-12-10T01:56:01Z",
     "discovered_at": "2026-10-29T18:29:30.009Z"
   },
   "padosoft/product_image_discovery_admin": {
@@ -147543,7 +147543,7 @@
     "name": "dehnavi/filaforge-studio",
     "url": "https://github.com/dehnavi/filaforge-studio",
     "description": "A visual page builder for Laravel and Filament 5, with Persian and RTL authoring built in. Create responsive pages with drag and drop, reusable sections, media, dynamic data, and server-rendered Blade output.",
-    "stars": 3,
+    "stars": 4,
     "forks": 1,
     "topics": [
       "filament",
@@ -147557,8 +147557,8 @@
     "language": "PHP",
     "license": "MIT",
     "created_at": "2026-11-02T11:00:45Z",
-    "updated_at": "2026-11-29T07:05:55Z",
-    "pushed_at": "2026-11-25T10:41:20Z",
+    "updated_at": "2026-12-10T01:16:02Z",
+    "pushed_at": "2026-12-08T22:49:10Z",
     "discovered_at": "2026-11-02T18:26:10.115Z"
   },
   "philippkuhlmann/dokuvault": {
@@ -149553,7 +149553,7 @@
     "license": "MIT",
     "created_at": "2026-10-26T15:37:12Z",
     "updated_at": "2026-11-04T16:46:35Z",
-    "pushed_at": "2026-12-09T10:50:55Z",
+    "pushed_at": "2026-12-10T03:54:45Z",
     "discovered_at": "2026-11-04T18:26:00.842Z"
   },
   "ayr77on/nexo-commerce": {
@@ -150515,7 +150515,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-04-05T07:00:36Z",
     "updated_at": "2026-11-12T15:29:31Z",
-    "pushed_at": "2026-12-08T06:46:28Z",
+    "pushed_at": "2026-12-10T05:47:09Z",
     "discovered_at": "2026-11-05T18:27:07.059Z"
   },
   "3assy2018/nationals": {
@@ -151912,7 +151912,7 @@
     "license": "MIT",
     "created_at": "2026-07-19T14:35:32Z",
     "updated_at": "2026-12-02T04:12:58Z",
-    "pushed_at": "2026-12-02T12:03:05Z",
+    "pushed_at": "2026-12-10T03:01:34Z",
     "discovered_at": "2026-11-08T18:23:56.964Z"
   },
   "goaop/goaop-laravel-bridge": {
@@ -154696,7 +154696,7 @@
     "license": "MIT",
     "created_at": "2026-11-14T00:51:56Z",
     "updated_at": "2026-11-14T02:39:52Z",
-    "pushed_at": "2026-12-09T06:22:23Z",
+    "pushed_at": "2026-12-10T06:24:12Z",
     "discovered_at": "2026-11-14T06:29:59.979Z"
   },
   "dockcodes/a11y-checker-laravel": {
@@ -155060,7 +155060,7 @@
     "license": "MIT",
     "created_at": "2026-10-22T22:32:35Z",
     "updated_at": "2026-11-15T07:08:38Z",
-    "pushed_at": "2026-12-09T03:02:22Z",
+    "pushed_at": "2026-12-10T04:08:01Z",
     "discovered_at": "2026-11-15T12:27:20.349Z"
   },
   "jund-fauz/filament-kompact": {
@@ -157600,7 +157600,7 @@
     "license": "MIT",
     "created_at": "2026-02-07T03:44:30Z",
     "updated_at": "2026-11-18T22:39:23Z",
-    "pushed_at": "2026-12-07T22:14:06Z",
+    "pushed_at": "2026-12-10T04:19:28Z",
     "discovered_at": "2026-11-19T00:43:12.981Z"
   },
   "asteriacreations/portico": {
@@ -157688,7 +157688,7 @@
     "license": "NOASSERTION",
     "created_at": "2026-11-16T20:46:55Z",
     "updated_at": "2026-11-27T08:55:47Z",
-    "pushed_at": "2026-11-23T09:27:47Z",
+    "pushed_at": "2026-12-10T02:54:17Z",
     "discovered_at": "2026-11-19T12:29:39.449Z"
   },
   "mertaydin/laravel-server-security-update-monitor": {
@@ -157716,7 +157716,7 @@
     "license": "NOASSERTION",
     "created_at": "2026-11-19T07:57:27Z",
     "updated_at": "2026-11-19T11:59:27Z",
-    "pushed_at": "2026-11-23T09:28:00Z",
+    "pushed_at": "2026-12-10T05:54:08Z",
     "discovered_at": "2026-11-19T12:29:39.449Z"
   },
   "raviroshanmehta/laravel-stripe-billing": {
@@ -158942,7 +158942,7 @@
     "name": "liberusoftware/project-real-estate-laravel-filament",
     "url": "https://github.com/liberusoftware/project-real-estate-laravel-filament",
     "description": "Real Estate / Estate Agent, solution for your Property Agency. Application written in Laravel 13 / PHP 8.5 using Filament 5. Support for Rightmove, Zoopla, OnTheMarket",
-    "stars": 117,
+    "stars": 118,
     "forks": 75,
     "topics": [
       "database",
@@ -158960,7 +158960,7 @@
     "language": "PHP",
     "license": "MIT",
     "created_at": "2024-02-04T14:40:42Z",
-    "updated_at": "2026-11-21T19:19:18Z",
+    "updated_at": "2026-12-10T06:19:44Z",
     "pushed_at": "2026-12-07T09:36:41Z",
     "discovered_at": "2026-11-22T00:45:24.284Z"
   },
@@ -160976,7 +160976,7 @@
     "license": "MIT",
     "created_at": "2026-11-27T03:31:32Z",
     "updated_at": "2026-11-27T04:06:11Z",
-    "pushed_at": "2026-12-09T02:20:32Z",
+    "pushed_at": "2026-12-10T02:14:13Z",
     "discovered_at": "2026-11-27T06:35:13.969Z"
   },
   "ilhamuket/tripay": {
@@ -161240,7 +161240,7 @@
     "name": "wire-up-dev/wire-up",
     "url": "https://github.com/wire-up-dev/wire-up",
     "description": "Wire Up CMS: an open-source, self-hosted Laravel CMS that updates itself, with a built-in MCP server for AI agents.",
-    "stars": 7,
+    "stars": 8,
     "forks": 1,
     "topics": [
       "cms",
@@ -161257,7 +161257,7 @@
     "language": "PHP",
     "license": "MIT",
     "created_at": "2025-10-31T03:14:38Z",
-    "updated_at": "2026-12-05T05:50:25Z",
+    "updated_at": "2026-12-10T00:55:55Z",
     "pushed_at": "2026-12-07T09:48:25Z",
     "discovered_at": "2026-11-27T18:26:50.109Z"
   },
@@ -162261,7 +162261,7 @@
     "license": "MIT",
     "created_at": "2026-02-24T20:39:35Z",
     "updated_at": "2026-11-30T03:57:19Z",
-    "pushed_at": "2026-12-10T00:23:44Z",
+    "pushed_at": "2026-12-10T06:40:55Z",
     "discovered_at": "2026-11-30T06:46:29.105Z"
   },
   "brkfun/notification-options": {
@@ -164571,7 +164571,7 @@
     "license": "MIT",
     "created_at": "2026-11-06T15:55:39Z",
     "updated_at": "2026-12-03T14:09:24Z",
-    "pushed_at": "2026-12-06T01:20:29Z",
+    "pushed_at": "2026-12-10T06:29:24Z",
     "discovered_at": "2026-12-03T18:34:41.816Z"
   },
   "daworks/simple-n-easy-notification-service": {
@@ -166061,7 +166061,7 @@
     "license": "MIT",
     "created_at": "2026-12-06T17:10:04Z",
     "updated_at": "2026-12-07T08:12:32Z",
-    "pushed_at": "2026-12-06T18:20:37Z",
+    "pushed_at": "2026-12-10T06:19:07Z",
     "discovered_at": "2026-12-06T18:26:04.417Z"
   },
   "tarandaly/laravel-data-api": {
@@ -166346,7 +166346,7 @@
     "license": "MIT",
     "created_at": "2026-12-06T10:49:53Z",
     "updated_at": "2026-12-07T22:37:54Z",
-    "pushed_at": "2026-12-09T21:20:06Z",
+    "pushed_at": "2026-12-10T06:29:52Z",
     "discovered_at": "2026-12-07T06:46:24.231Z"
   },
   "klytron/laravel-schedule-telegram-output": {
@@ -166551,7 +166551,7 @@
     "license": "MIT",
     "created_at": "2026-12-02T17:35:34Z",
     "updated_at": "2026-12-07T18:26:09Z",
-    "pushed_at": "2026-12-10T00:26:59Z",
+    "pushed_at": "2026-12-10T06:26:28Z",
     "discovered_at": "2026-12-07T18:28:16.743Z"
   },
   "coastlogic/syntadox": {
@@ -166833,7 +166833,7 @@
     "license": "MIT",
     "created_at": "2026-12-08T00:24:05Z",
     "updated_at": "2026-12-08T00:24:15Z",
-    "pushed_at": "2026-12-09T23:29:53Z",
+    "pushed_at": "2026-12-10T03:05:15Z",
     "discovered_at": "2026-12-08T00:42:14.344Z"
   },
   "andesteban09-eng/sistemaagendamiento": {
@@ -167375,7 +167375,7 @@
     "license": null,
     "created_at": "2026-12-08T14:12:24Z",
     "updated_at": "2026-12-09T01:07:04Z",
-    "pushed_at": "2026-12-09T14:01:01Z",
+    "pushed_at": "2026-12-10T02:17:53Z",
     "discovered_at": "2026-12-09T06:41:52.411Z"
   },
   "elsanlab/elsan-confluence-rag-laravel-package": {
@@ -167617,7 +167617,7 @@
     "license": null,
     "created_at": "2023-01-13T14:45:12Z",
     "updated_at": "2023-01-13T21:20:04Z",
-    "pushed_at": "2026-12-09T18:13:22Z",
+    "pushed_at": "2026-12-10T01:44:39Z",
     "discovered_at": "2026-12-10T00:51:03.687Z"
   },
   "stallyons/pressbridge": {
@@ -167644,7 +167644,7 @@
     "license": "MIT",
     "created_at": "2026-12-07T21:48:19Z",
     "updated_at": "2026-12-09T19:36:21Z",
-    "pushed_at": "2026-12-09T23:29:54Z",
+    "pushed_at": "2026-12-10T05:28:12Z",
     "discovered_at": "2026-12-10T00:51:03.688Z"
   },
   "krivbass3d/support-copilot": {
@@ -167679,7 +167679,7 @@
     "license": "MIT",
     "created_at": "2026-12-04T15:26:56Z",
     "updated_at": "2026-12-09T22:02:30Z",
-    "pushed_at": "2026-12-10T00:44:40Z",
+    "pushed_at": "2026-12-10T00:53:50Z",
     "discovered_at": "2026-12-10T00:51:03.690Z"
   },
   "aantanaskovic/shadowfall": {
@@ -167711,5 +167711,92 @@
     "updated_at": "2026-12-09T23:29:43Z",
     "pushed_at": "2026-12-10T00:35:34Z",
     "discovered_at": "2026-12-10T00:51:03.690Z"
+  },
+  "newgeode/detectagent": {
+    "name": "newgeode/detectagent",
+    "url": "https://github.com/newgeode/detectagent",
+    "description": "User-Agent detection package for Laravel to detect OS, bots, clients, browsers, and platform (console, tv, tablet, mobile, desktop).",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "bot-detection",
+      "browser",
+      "device-detection",
+      "laravel",
+      "laravel-framework",
+      "laravel-package",
+      "operating-system",
+      "user-agent",
+      "useragent"
+    ],
+    "language": "PHP",
+    "license": null,
+    "created_at": "2026-12-10T04:36:43Z",
+    "updated_at": "2026-12-10T04:41:25Z",
+    "pushed_at": "2026-12-10T04:42:27Z",
+    "discovered_at": "2026-12-10T06:41:53.805Z"
+  },
+  "sunnysapartment/daystack": {
+    "name": "SunnysApartment/daystack",
+    "url": "https://github.com/SunnysApartment/daystack",
+    "description": "A private diary you can share on purpose. Laravel 13, Filament 5, Livewire 4.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "diary",
+      "filament",
+      "journal",
+      "laravel",
+      "livewire",
+      "php"
+    ],
+    "language": "PHP",
+    "license": "MIT",
+    "created_at": "2026-12-10T03:44:33Z",
+    "updated_at": "2026-12-10T05:51:02Z",
+    "pushed_at": "2026-12-10T06:23:53Z",
+    "discovered_at": "2026-12-10T06:41:53.808Z"
+  },
+  "yeriksinggalen/tourism360": {
+    "name": "yeriksinggalen/tourism360",
+    "url": "https://github.com/yeriksinggalen/tourism360",
+    "description": "Smart tourism, reservasi tiket QR, monitoring kapasitas & Learning Lab",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "buku-sim",
+      "laravel",
+      "livewire",
+      "pwa",
+      "sistem-informasi-manajemen",
+      "smart-tourism",
+      "tourism"
+    ],
+    "language": "PHP",
+    "license": "MIT",
+    "created_at": "2026-12-10T00:42:13Z",
+    "updated_at": "2026-12-10T01:07:24Z",
+    "pushed_at": "2026-12-10T04:22:45Z",
+    "discovered_at": "2026-12-10T06:41:53.808Z"
+  },
+  "tanvirahmmed8/nhims": {
+    "name": "tanvirahmmed8/nhims",
+    "url": "https://github.com/tanvirahmmed8/nhims",
+    "description": "NHIMS — National Health Insurance Management System built with Laravel, PHP, MySQL, Livewire and Filament.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "filament",
+      "laravel",
+      "livewire",
+      "mysql",
+      "php"
+    ],
+    "language": "PHP",
+    "license": null,
+    "created_at": "2026-11-25T08:43:51Z",
+    "updated_at": "2026-12-10T05:35:58Z",
+    "pushed_at": "2026-12-03T04:46:07Z",
+    "discovered_at": "2026-12-10T06:41:53.809Z"
   }
 }

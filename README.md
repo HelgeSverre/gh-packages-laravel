@@ -2,13 +2,18 @@
 
 Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
-**Total packages tracked:** 8712  
-**Last updated:** 2026-12-10T18:32:36.950Z
+**Total packages tracked:** 8717  
+**Last updated:** 2026-12-11T00:49:41.948Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [NikolasRaposo/tcc-quero-script-sou-sapo](https://github.com/NikolasRaposo/tcc-quero-script-sou-sapo) | 2 | Quero Script, Sou Sapo: plataforma de quadrinhos online em Laravel 8 + Livewire ... |
+| [imranbru99/orphanage-madrasa-management-system](https://github.com/imranbru99/orphanage-madrasa-management-system) | 0 | Complete Laravel 13 & Filament v5 Orphanage & Madrasa (এতিমখানা মাদ্রাসা) Websit... |
+| [hoseininjast/laravel-security-scan](https://github.com/hoseininjast/laravel-security-scan) | 0 | Read-only security configuration scanner for Laravel: php artisan security:scan.... |
+| [vizrex/laravel-db-utils](https://github.com/vizrex/laravel-db-utils) | 1 | This package contains useful commands to create, backup and restore databases. |
+| [vizrex/laravel-cleaner](https://github.com/vizrex/laravel-cleaner) | 4 | This a utility package to clean-up temporary files of Laravel applications. |
 | [daffa-putra/D-Resto-Reservation](https://github.com/daffa-putra/D-Resto-Reservation) | 0 | D'Resto — web-based restaurant reservation & table management system. Customers ... |
 | [asciisd/zoho-v3](https://github.com/asciisd/zoho-v3) | 19 | Laravel Zoho API V3 Package |
 | [mytel-one/MytelRemot](https://github.com/mytel-one/MytelRemot) | 0 | MyTel Remote: self-hosted remote desktop and support platform with a bilingual (... |
@@ -24,11 +29,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | [SunnysApartment/daystack](https://github.com/SunnysApartment/daystack) | 0 | A private diary you can share on purpose. Laravel 13, Filament 5, Livewire 4. |
 | [yeriksinggalen/tourism360](https://github.com/yeriksinggalen/tourism360) | 0 | Smart tourism, reservasi tiket QR, monitoring kapasitas & Learning Lab |
 | [newgeode/detectagent](https://github.com/newgeode/detectagent) | 0 | User-Agent detection package for Laravel to detect OS, bots, clients, browsers, ... |
-| [krivbass3D/support-copilot](https://github.com/krivbass3D/support-copilot) | 0 | AI support assistant for Laravel shops: cited answers, own-order lookup via auth... |
-| [aantanaskovic/shadowfall](https://github.com/aantanaskovic/shadowfall) | 0 | A dark fantasy browser RPG built with Laravel and Livewire, featuring turn-based... |
-| [stallyons/pressbridge](https://github.com/stallyons/pressbridge) | 1 | Use WordPress as the backend of your Laravel or PHP app. The maintained Corcel s... |
-| [xcesaralejandro/lti1p3](https://github.com/xcesaralejandro/lti1p3) | 11 | This package allow create a simple laravel integration for lti 1.3 + Deep Linkin... |
-| [imranbru99/travel-agency-management-system-laravel](https://github.com/imranbru99/travel-agency-management-system-laravel) | 0 | Production-ready Travel Agency Management System & ERP built with Laravel 12, Fi... |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -59,26 +59,26 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [NeftaliYagua/reservas](https://github.com/NeftaliYagua/reservas) | 0 | 2026-12-10 | Sistema de Reservas Genérico PaaS - Laravel 12 + Filament 5 ... |
-| [capell-app/capell](https://github.com/capell-app/capell) | 6 | 2026-12-10 | Extensible Laravel CMS built on Filament, with multi-site an... |
-| [Smansilla98/SistemaDeGestion](https://github.com/Smansilla98/SistemaDeGestion) | 0 | 2026-12-10 | Sistema de gestion para restaurantes: mesas, pedidos, cocina... |
-| [Thiritin/meteric](https://github.com/Thiritin/meteric) | 2 | 2026-12-10 | Advanced billing engine for Laravel: subscriptions, proratio... |
-| [YusainiU/Laravel-Security-Auditor](https://github.com/YusainiU/Laravel-Security-Auditor) | 0 | 2026-12-10 | Laravel package for automated vulnerability detection, secur... |
-| [emoop/easyco](https://github.com/emoop/easyco) | 0 | 2026-12-10 | EasyCo is a modular Laravel commerce platform. Rather than o... |
-| [tighten/laravel-package-port](https://github.com/tighten/laravel-package-port) | 6 | 2026-12-10 |  |
-| [cable8mm/laravel-portone](https://github.com/cable8mm/laravel-portone) | 0 | 2026-12-10 | 한국의 PG사 포트원(PortOne) V2 단건 결제를 위한 Laravel 패키지입니다. Laravel Ca... |
+| [capell-app/capell](https://github.com/capell-app/capell) | 6 | 2026-12-11 | Extensible Laravel CMS built on Filament, with multi-site an... |
+| [ShieldCI/analyzers-core](https://github.com/ShieldCI/analyzers-core) | 1 | 2026-12-11 | ShieldCI Analyzers Core - Shared foundation for building sta... |
+| [adamgreenwell/kitsune](https://github.com/adamgreenwell/kitsune) | 0 | 2026-12-11 | A multi-purpose content and application platform for Laravel... |
+| [tooinfinity/lingua](https://github.com/tooinfinity/lingua) | 0 | 2026-12-11 | A minimal Laravel localization package for Inertia.js and Re... |
+| [tighten/laravel-package-port](https://github.com/tighten/laravel-package-port) | 6 | 2026-12-11 |  |
+| [luinuxscl/lnx](https://github.com/luinuxscl/lnx) | 0 | 2026-12-11 | Kit de desarrollo Laravel + Livewire (MIT) de LikePlatform: ... |
+| [ShieldCI/laravel](https://github.com/ShieldCI/laravel) | 5 | 2026-12-11 | Automated code analysis for Laravel applications with 73 ope... |
+| [NeftaliYagua/reservas](https://github.com/NeftaliYagua/reservas) | 0 | 2026-12-11 | Sistema de Reservas Genérico PaaS - Laravel 12 + Filament 5 ... |
+| [Pharaonic/laravel-ratings](https://github.com/Pharaonic/laravel-ratings) | 0 | 2026-12-11 | Polymorphic ratings for Laravel Eloquent models: CanRate and... |
+| [escalated-dev/escalated-laravel](https://github.com/escalated-dev/escalated-laravel) | 34 | 2026-12-11 | Add a complete open-source helpdesk to Laravel. Support tick... |
+| [ProofAge/laravel-client](https://github.com/ProofAge/laravel-client) | 0 | 2026-12-10 | Official Laravel package for seamless ProofAge API integrati... |
+| [venturedrake/laravel-crm](https://github.com/venturedrake/laravel-crm) | 478 | 2026-12-10 | Open Source Laravel CRM Package |
+| [Power-Components/turbine](https://github.com/Power-Components/turbine) | 2 | 2026-12-10 | Framework-agnostic data engine for Laravel (search, filters,... |
+| [HigorJSilva/controle-aluguel](https://github.com/HigorJSilva/controle-aluguel) | 0 | 2026-12-10 | A complete saas for managing property renting. Includes Dock... |
+| [SachinPawaskarUNO/human-examinations](https://github.com/SachinPawaskarUNO/human-examinations) | 0 | 2026-12-10 | This package allows you to add human examinations & related ... |
+| [waynestate/rollcall](https://github.com/waynestate/rollcall) | 0 | 2026-12-10 | WELD's fleet scanner: every app answers present with its PHP... |
+| [BrendonPietro/laravel-admin-panel](https://github.com/BrendonPietro/laravel-admin-panel) | 0 | 2026-12-10 | Reusable, framework-free admin panel for Laravel 13 (Blade, ... |
 | [mytel-one/MytelRemot](https://github.com/mytel-one/MytelRemot) | 0 | 2026-12-10 | MyTel Remote: self-hosted remote desktop and support platfor... |
-| [mertaydin/laravel-server-security-update-monitor](https://github.com/mertaydin/laravel-server-security-update-monitor) | 1 | 2026-12-10 | A Laravel dashboard for Linux server package updates and sec... |
-| [mertaydin/laravel-queue-monitor](https://github.com/mertaydin/laravel-queue-monitor) | 1 | 2026-12-10 | Laravel queue monitoring and management package |
-| [mertaydin/laravel-composer-monitor](https://github.com/mertaydin/laravel-composer-monitor) | 2 | 2026-12-10 | A lightweight Laravel dashboard for monitoring Composer depe... |
-| [Pollora/framework](https://github.com/Pollora/framework) | 35 | 2026-12-10 | The Laravel framework for WordPress: Blade, Laravel routing ... |
-| [mertaydin/laravel-backup-manager](https://github.com/mertaydin/laravel-backup-manager) | 1 | 2026-12-10 | A Laravel package for database and application file backups,... |
-| [adamgreenwell/kitsune](https://github.com/adamgreenwell/kitsune) | 0 | 2026-12-10 | A multi-purpose content and application platform for Laravel... |
-| [haddowg/json-api-laravel](https://github.com/haddowg/json-api-laravel) | 0 | 2026-12-10 | Laravel package for haddowg/json-api: idiomatic routing, con... |
 | [nvdigitalsolutions/nvoos-laravel-adapter](https://github.com/nvdigitalsolutions/nvoos-laravel-adapter) | 1 | 2026-12-10 | Concrete implementations of the 9 domain interfaces from nvo... |
-| [Pharaonic/laravel-localization](https://github.com/Pharaonic/laravel-localization) | 4 | 2026-12-10 | Localized routing for Laravel: static, cacheable locale-pref... |
-| [laranail/package-scaffolder](https://github.com/laranail/package-scaffolder) | 0 | 2026-12-10 | Laravel package scaffolder: generate complete, convention-re... |
-| [laranail/db-tools](https://github.com/laranail/db-tools) | 1 | 2026-12-10 | Standalone Laravel database utilities: UUID/ULID traits, sch... |
+| [Pharaonic/laravel-favorites](https://github.com/Pharaonic/laravel-favorites) | 0 | 2026-12-10 | Polymorphic favorites for Laravel Eloquent models: CanFavori... |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-11T00:49 | 5 | 1743 | 8717 |
 | 2026-12-10T18:32 | 2 | 1745 | 8712 |
 | 2026-12-10T12:37 | 9 | 1740 | 8710 |
 | 2026-12-10T06:41 | 4 | 1745 | 8701 |
@@ -95,7 +96,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | 2026-12-09T06:41 | 2 | 1751 | 8681 |
 | 2026-12-09T00:43 | 1 | 1754 | 8679 |
 | 2026-12-08T18:28 | 5 | 1751 | 8678 |
-| 2026-12-08T12:31 | 11 | 1773 | 8673 |
 
 ---
 

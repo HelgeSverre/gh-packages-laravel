@@ -2,13 +2,22 @@
 
 Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
-**Total packages tracked:** 8720  
-**Last updated:** 2026-12-11T06:41:57.443Z
+**Total packages tracked:** 8729  
+**Last updated:** 2026-12-11T12:35:53.189Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [DmitryArnaut/filament-deploy-indicator](https://github.com/DmitryArnaut/filament-deploy-indicator) | 2 | Show application ENV and latest deployment info inside your Filament admin. |
+| [naylacitrap/modul15-Third-Party-Packages-di-Laravel-13](https://github.com/naylacitrap/modul15-Third-Party-Packages-di-Laravel-13) | 0 |  |
+| [ef2-digital/cockpit-reporter](https://github.com/ef2-digital/cockpit-reporter) | 0 | Laravel package that reports app health, queues, scheduler and versions to Cockp... |
+| [mooxphp/e-billing](https://github.com/mooxphp/e-billing) | 5 | e-Billing Gateway is a Laravel package that converts invoices into e-Invoices |
+| [codebyhweb/laravel-doctor](https://github.com/codebyhweb/laravel-doctor) | 0 | Laravel package that diagnoses production-only failures: stale config cache, str... |
+| [venfriti/didds](https://github.com/venfriti/didds) | 0 | Multi-package e-commerce backend and storefront built in PHP 8.3 (Laravel 12 / B... |
+| [prawnwire/prawnwire-laravel](https://github.com/prawnwire/prawnwire-laravel) | 0 | The official Prawnwire package for Laravel: mail transport, facade and webhooks |
+| [vishwjeet-45/jobbot](https://github.com/vishwjeet-45/jobbot) | 0 | Plug-and-play AI chatbot package for Laravel — candidate & job search, AI resume... |
+| [offline-agency/laravel-mongo-auto-sync](https://github.com/offline-agency/laravel-mongo-auto-sync) | 16 | This package provides a better support for MongoDB relationships in Laravel Proj... |
 | [moladoust/laravel-sms-fake](https://github.com/moladoust/laravel-sms-fake) | 0 | A Laravel package for faking SMS messages in automated tests. |
 | [elcreator/aFina](https://github.com/elcreator/aFina) | 1 | aFina helps Evolution CMS shop owners and package authors move payments, refunds... |
 | [mnaimjons/laravel-stories](https://github.com/mnaimjons/laravel-stories) | 0 | A Laravel package to add stories functionality to any model. |
@@ -20,15 +29,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | [daffa-putra/D-Resto-Reservation](https://github.com/daffa-putra/D-Resto-Reservation) | 0 | D'Resto — web-based restaurant reservation & table management system. Customers ... |
 | [asciisd/zoho-v3](https://github.com/asciisd/zoho-v3) | 19 | Laravel Zoho API V3 Package |
 | [mytel-one/MytelRemot](https://github.com/mytel-one/MytelRemot) | 0 | MyTel Remote: self-hosted remote desktop and support platform with a bilingual (... |
-| [JorisvanW/medialibrary](https://github.com/JorisvanW/medialibrary) | 5 | A Laravel media library. |
-| [umohpyro/nuvion-laravel](https://github.com/umohpyro/nuvion-laravel) | 0 | Unofficial Laravel package for Nuvion: open banking and bank transfer payments, ... |
-| [laravel-interaction/support](https://github.com/laravel-interaction/support) | 2 | The Laravel Interaction Support package |
-| [enesthedev/laravel-parasut](https://github.com/enesthedev/laravel-parasut) | 0 | Laravel client for the Paraşüt accounting API (work in progress) |
-| [enesthedev/laravel-postgres](https://github.com/enesthedev/laravel-postgres) | 0 | PostgreSQL column types, GIN/GiST indexes and table inheritance for Laravel |
-| [dg-fuadmhnr/bilingual-core](https://github.com/dg-fuadmhnr/bilingual-core) | 0 | Core Packages for Laravel + Filament Billingual CMS |
-| [lizinting/laravel-modul-15](https://github.com/lizinting/laravel-modul-15) | 0 | Praktikum PAW Modul 15 - Third Party Packages di Laravel |
-| [michaeljennings/broker](https://github.com/michaeljennings/broker) | 0 | A laravel package for caching keys against an object |
-| [tanvirahmmed8/nhims](https://github.com/tanvirahmmed8/nhims) | 0 | NHIMS — National Health Insurance Management System built with Laravel, PHP, MyS... |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -59,26 +59,26 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [tsitsishvili/documentator](https://github.com/tsitsishvili/documentator) | 17 | 2026-12-11 | Zero-config interactive API docs for Laravel — auto-inferred... |
+| [hkgunawan/shop-ledger](https://github.com/hkgunawan/shop-ledger) | 0 | 2026-12-11 | Sales, stock, credit and cash records for a small shop. Lara... |
 | [capell-app/capell](https://github.com/capell-app/capell) | 6 | 2026-12-11 | Extensible Laravel CMS built on Filament, with multi-site an... |
-| [internetdata/sdk-php-laravel](https://github.com/internetdata/sdk-php-laravel) | 0 | 2026-12-11 | Official Laravel middleware for the InternetData API. Attach... |
-| [waynestate/rollcall](https://github.com/waynestate/rollcall) | 0 | 2026-12-11 | WELD's fleet scanner: every app answers present with its PHP... |
-| [tsitsishvili/elastic-audit](https://github.com/tsitsishvili/elastic-audit) | 0 | 2026-12-11 | Laravel package that logs third-party HTTP traffic (outgoing... |
-| [nvdigitalsolutions/nvoos-laravel-adapter](https://github.com/nvdigitalsolutions/nvoos-laravel-adapter) | 1 | 2026-12-11 | Concrete implementations of the 9 domain interfaces from nvo... |
-| [Cmy0309/Laravel-Shelf-Package](https://github.com/Cmy0309/Laravel-Shelf-Package) | 0 | 2026-12-11 | Laravel Shelf Package |
-| [Team-Nifty-GmbH/tall-datatables](https://github.com/Team-Nifty-GmbH/tall-datatables) | 14 | 2026-12-11 | A package to create datatables using alpinejs, tailwind, liv... |
-| [atendwa/filament-feedback](https://github.com/atendwa/filament-feedback) | 0 | 2026-12-11 | Feedback for Filament apps: a public form with anonymous or ... |
-| [atendwa/filament-page-guide](https://github.com/atendwa/filament-page-guide) | 0 | 2026-12-11 | A "Guide" button and modal for Filament pages, showing a Bla... |
-| [moladoust/laravel-sms-fake](https://github.com/moladoust/laravel-sms-fake) | 0 | 2026-12-11 | A Laravel package for faking SMS messages in automated tests... |
-| [NeftaliYagua/reservas](https://github.com/NeftaliYagua/reservas) | 0 | 2026-12-11 | Sistema de Reservas Genérico PaaS - Laravel 12 + Filament 5 ... |
-| [WendellAdriel/laravel-idempotency](https://github.com/WendellAdriel/laravel-idempotency) | 170 | 2026-12-11 | HTTP Idempotency Middleware for Laravel applications |
-| [luinuxscl/lnx](https://github.com/luinuxscl/lnx) | 0 | 2026-12-11 | Kit de desarrollo Laravel + Livewire (MIT) de LikePlatform: ... |
-| [emoop/easyco](https://github.com/emoop/easyco) | 0 | 2026-12-11 | EasyCo is a modular Laravel commerce platform. Rather than o... |
-| [neuromomentum-ai/plexus](https://github.com/neuromomentum-ai/plexus) | 0 | 2026-12-11 | Visual AI agent flows for Laravel, built on the official lar... |
-| [xdelirio/nukevideo](https://github.com/xdelirio/nukevideo) | 0 | 2026-12-11 | Open-source, self-hosted video processing & delivery engine ... |
-| [fklavyenet/webblocks-cms](https://github.com/fklavyenet/webblocks-cms) | 8 | 2026-12-11 | Open-source Laravel-native CMS for structured, multi-site pu... |
+| [jeffersongoncalves/mobilekit](https://github.com/jeffersongoncalves/mobilekit) | 11 | 2026-12-11 | MobileKit starter kit built on Laravel 13.x, Filament 3.x an... |
+| [escapeboy/agent-fleet-o](https://github.com/escapeboy/agent-fleet-o) | 84 | 2026-12-11 | Open-source AI agent orchestration platform — self-hosted mi... |
+| [mytel-one/MytelRemot](https://github.com/mytel-one/MytelRemot) | 0 | 2026-12-11 | MyTel Remote: self-hosted remote desktop and support platfor... |
+| [haddowg/json-api-laravel](https://github.com/haddowg/json-api-laravel) | 0 | 2026-12-11 | Laravel package for haddowg/json-api: idiomatic routing, con... |
+| [HigorJSilva/controle-aluguel](https://github.com/HigorJSilva/controle-aluguel) | 0 | 2026-12-11 | A complete saas for managing property renting. Includes Dock... |
+| [Thiritin/meteric](https://github.com/Thiritin/meteric) | 2 | 2026-12-11 | Advanced billing engine for Laravel: subscriptions, proratio... |
+| [dowardev/glitchvy](https://github.com/dowardev/glitchvy) | 0 | 2026-12-11 | Error reporter package (cliente + Laravel SDK). Minimal erro... |
 | [tighten/laravel-package-port](https://github.com/tighten/laravel-package-port) | 6 | 2026-12-11 |  |
-| [elcreator/aFina](https://github.com/elcreator/aFina) | 1 | 2026-12-11 | aFina helps Evolution CMS shop owners and package authors mo... |
+| [ably/laravel-broadcaster](https://github.com/ably/laravel-broadcaster) | 71 | 2026-12-11 | Official Laravel Ably Broadcaster |
+| [naylacitrap/modul15-Third-Party-Packages-di-Laravel-13](https://github.com/naylacitrap/modul15-Third-Party-Packages-di-Laravel-13) | 0 | 2026-12-11 |  |
+| [mooxphp/moox](https://github.com/mooxphp/moox) | 156 | 2026-12-11 | The Moox Project - Packages for Filament and Laravel |
+| [WendellAdriel/laravel-idempotency](https://github.com/WendellAdriel/laravel-idempotency) | 169 | 2026-12-11 | HTTP Idempotency Middleware for Laravel applications |
+| [WendellAdriel/laravel-expressive](https://github.com/WendellAdriel/laravel-expressive) | 73 | 2026-12-11 | Typed Objects for Eloquent |
+| [laranail/db-tools](https://github.com/laranail/db-tools) | 1 | 2026-12-11 | Standalone Laravel database utilities: UUID/ULID traits, sch... |
+| [emoop/easyco](https://github.com/emoop/easyco) | 0 | 2026-12-11 | EasyCo is a modular Laravel commerce platform. Rather than o... |
+| [janczakb/filament-flex-fields](https://github.com/janczakb/filament-flex-fields) | 85 | 2026-12-11 | The ultimate form components kit and custom fields builder f... |
+| [qiick-io/excubia-core](https://github.com/qiick-io/excubia-core) | 1 | 2026-12-11 | Excubia: health checks for Laravel apps (lockfiles, EOL, vul... |
+| [api-platform/laravel](https://github.com/api-platform/laravel) | 58 | 2026-12-11 | [READ ONLY] API Platform for Laravel |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-11T12:35 | 9 | 1737 | 8729 |
 | 2026-12-11T06:41 | 3 | 1744 | 8720 |
 | 2026-12-11T00:49 | 5 | 1743 | 8717 |
 | 2026-12-10T18:32 | 2 | 1745 | 8712 |
@@ -95,7 +96,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | 2026-12-09T18:28 | 6 | 1747 | 8690 |
 | 2026-12-09T12:36 | 3 | 1748 | 8684 |
 | 2026-12-09T06:41 | 2 | 1751 | 8681 |
-| 2026-12-09T00:43 | 1 | 1754 | 8679 |
 
 ---
 

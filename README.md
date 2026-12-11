@@ -2,13 +2,16 @@
 
 Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
-**Total packages tracked:** 8717  
-**Last updated:** 2026-12-11T00:49:41.948Z
+**Total packages tracked:** 8720  
+**Last updated:** 2026-12-11T06:41:57.443Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [moladoust/laravel-sms-fake](https://github.com/moladoust/laravel-sms-fake) | 0 | A Laravel package for faking SMS messages in automated tests. |
+| [elcreator/aFina](https://github.com/elcreator/aFina) | 1 | aFina helps Evolution CMS shop owners and package authors move payments, refunds... |
+| [mnaimjons/laravel-stories](https://github.com/mnaimjons/laravel-stories) | 0 | A Laravel package to add stories functionality to any model. |
 | [NikolasRaposo/tcc-quero-script-sou-sapo](https://github.com/NikolasRaposo/tcc-quero-script-sou-sapo) | 2 | Quero Script, Sou Sapo: plataforma de quadrinhos online em Laravel 8 + Livewire ... |
 | [imranbru99/orphanage-madrasa-management-system](https://github.com/imranbru99/orphanage-madrasa-management-system) | 0 | Complete Laravel 13 & Filament v5 Orphanage & Madrasa (এতিমখানা মাদ্রাসা) Websit... |
 | [hoseininjast/laravel-security-scan](https://github.com/hoseininjast/laravel-security-scan) | 0 | Read-only security configuration scanner for Laravel: php artisan security:scan.... |
@@ -26,9 +29,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | [lizinting/laravel-modul-15](https://github.com/lizinting/laravel-modul-15) | 0 | Praktikum PAW Modul 15 - Third Party Packages di Laravel |
 | [michaeljennings/broker](https://github.com/michaeljennings/broker) | 0 | A laravel package for caching keys against an object |
 | [tanvirahmmed8/nhims](https://github.com/tanvirahmmed8/nhims) | 0 | NHIMS — National Health Insurance Management System built with Laravel, PHP, MyS... |
-| [SunnysApartment/daystack](https://github.com/SunnysApartment/daystack) | 0 | A private diary you can share on purpose. Laravel 13, Filament 5, Livewire 4. |
-| [yeriksinggalen/tourism360](https://github.com/yeriksinggalen/tourism360) | 0 | Smart tourism, reservasi tiket QR, monitoring kapasitas & Learning Lab |
-| [newgeode/detectagent](https://github.com/newgeode/detectagent) | 0 | User-Agent detection package for Laravel to detect OS, bots, clients, browsers, ... |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -49,7 +49,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | [mokhosh/filament-kanban](https://github.com/mokhosh/filament-kanban) | 465 | Add kanban boards to your Filament pages |
 | [jeremykenedy/laravel-users](https://github.com/jeremykenedy/laravel-users) | 457 | Laravel user management with Bootstrap 4 and 5, roles and permissions, account s... |
 | [chinleung/laravel-multilingual-routes](https://github.com/chinleung/laravel-multilingual-routes) | 448 | A package to handle multilingual routes in your Laravel application. |
-| [clickbar/laravel-magellan](https://github.com/clickbar/laravel-magellan) | 446 | A modern PostGIS toolbox for Laravel |
+| [clickbar/laravel-magellan](https://github.com/clickbar/laravel-magellan) | 445 | A modern PostGIS toolbox for Laravel |
 | [mehdi-fathi/eloquent-filter](https://github.com/mehdi-fathi/eloquent-filter) | 444 | Eloquent Filter is a package for filter data of models by the query strings. Eas... |
 | [conedevelopment/bazar](https://github.com/conedevelopment/bazar) | 443 | Bazar is an e-commerce package for Laravel applications. |
 | [Zakarialabib/myStockMaster](https://github.com/Zakarialabib/myStockMaster) | 442 | Your All-in-One Inventory and ERP Management with Laravel TALLSTACK |
@@ -59,26 +59,26 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
+| [tsitsishvili/documentator](https://github.com/tsitsishvili/documentator) | 17 | 2026-12-11 | Zero-config interactive API docs for Laravel — auto-inferred... |
 | [capell-app/capell](https://github.com/capell-app/capell) | 6 | 2026-12-11 | Extensible Laravel CMS built on Filament, with multi-site an... |
-| [ShieldCI/analyzers-core](https://github.com/ShieldCI/analyzers-core) | 1 | 2026-12-11 | ShieldCI Analyzers Core - Shared foundation for building sta... |
-| [adamgreenwell/kitsune](https://github.com/adamgreenwell/kitsune) | 0 | 2026-12-11 | A multi-purpose content and application platform for Laravel... |
-| [tooinfinity/lingua](https://github.com/tooinfinity/lingua) | 0 | 2026-12-11 | A minimal Laravel localization package for Inertia.js and Re... |
-| [tighten/laravel-package-port](https://github.com/tighten/laravel-package-port) | 6 | 2026-12-11 |  |
-| [luinuxscl/lnx](https://github.com/luinuxscl/lnx) | 0 | 2026-12-11 | Kit de desarrollo Laravel + Livewire (MIT) de LikePlatform: ... |
-| [ShieldCI/laravel](https://github.com/ShieldCI/laravel) | 5 | 2026-12-11 | Automated code analysis for Laravel applications with 73 ope... |
+| [internetdata/sdk-php-laravel](https://github.com/internetdata/sdk-php-laravel) | 0 | 2026-12-11 | Official Laravel middleware for the InternetData API. Attach... |
+| [waynestate/rollcall](https://github.com/waynestate/rollcall) | 0 | 2026-12-11 | WELD's fleet scanner: every app answers present with its PHP... |
+| [tsitsishvili/elastic-audit](https://github.com/tsitsishvili/elastic-audit) | 0 | 2026-12-11 | Laravel package that logs third-party HTTP traffic (outgoing... |
+| [nvdigitalsolutions/nvoos-laravel-adapter](https://github.com/nvdigitalsolutions/nvoos-laravel-adapter) | 1 | 2026-12-11 | Concrete implementations of the 9 domain interfaces from nvo... |
+| [Cmy0309/Laravel-Shelf-Package](https://github.com/Cmy0309/Laravel-Shelf-Package) | 0 | 2026-12-11 | Laravel Shelf Package |
+| [Team-Nifty-GmbH/tall-datatables](https://github.com/Team-Nifty-GmbH/tall-datatables) | 14 | 2026-12-11 | A package to create datatables using alpinejs, tailwind, liv... |
+| [atendwa/filament-feedback](https://github.com/atendwa/filament-feedback) | 0 | 2026-12-11 | Feedback for Filament apps: a public form with anonymous or ... |
+| [atendwa/filament-page-guide](https://github.com/atendwa/filament-page-guide) | 0 | 2026-12-11 | A "Guide" button and modal for Filament pages, showing a Bla... |
+| [moladoust/laravel-sms-fake](https://github.com/moladoust/laravel-sms-fake) | 0 | 2026-12-11 | A Laravel package for faking SMS messages in automated tests... |
 | [NeftaliYagua/reservas](https://github.com/NeftaliYagua/reservas) | 0 | 2026-12-11 | Sistema de Reservas Genérico PaaS - Laravel 12 + Filament 5 ... |
-| [Pharaonic/laravel-ratings](https://github.com/Pharaonic/laravel-ratings) | 0 | 2026-12-11 | Polymorphic ratings for Laravel Eloquent models: CanRate and... |
-| [escalated-dev/escalated-laravel](https://github.com/escalated-dev/escalated-laravel) | 34 | 2026-12-11 | Add a complete open-source helpdesk to Laravel. Support tick... |
-| [ProofAge/laravel-client](https://github.com/ProofAge/laravel-client) | 0 | 2026-12-10 | Official Laravel package for seamless ProofAge API integrati... |
-| [venturedrake/laravel-crm](https://github.com/venturedrake/laravel-crm) | 478 | 2026-12-10 | Open Source Laravel CRM Package |
-| [Power-Components/turbine](https://github.com/Power-Components/turbine) | 2 | 2026-12-10 | Framework-agnostic data engine for Laravel (search, filters,... |
-| [HigorJSilva/controle-aluguel](https://github.com/HigorJSilva/controle-aluguel) | 0 | 2026-12-10 | A complete saas for managing property renting. Includes Dock... |
-| [SachinPawaskarUNO/human-examinations](https://github.com/SachinPawaskarUNO/human-examinations) | 0 | 2026-12-10 | This package allows you to add human examinations & related ... |
-| [waynestate/rollcall](https://github.com/waynestate/rollcall) | 0 | 2026-12-10 | WELD's fleet scanner: every app answers present with its PHP... |
-| [BrendonPietro/laravel-admin-panel](https://github.com/BrendonPietro/laravel-admin-panel) | 0 | 2026-12-10 | Reusable, framework-free admin panel for Laravel 13 (Blade, ... |
-| [mytel-one/MytelRemot](https://github.com/mytel-one/MytelRemot) | 0 | 2026-12-10 | MyTel Remote: self-hosted remote desktop and support platfor... |
-| [nvdigitalsolutions/nvoos-laravel-adapter](https://github.com/nvdigitalsolutions/nvoos-laravel-adapter) | 1 | 2026-12-10 | Concrete implementations of the 9 domain interfaces from nvo... |
-| [Pharaonic/laravel-favorites](https://github.com/Pharaonic/laravel-favorites) | 0 | 2026-12-10 | Polymorphic favorites for Laravel Eloquent models: CanFavori... |
+| [WendellAdriel/laravel-idempotency](https://github.com/WendellAdriel/laravel-idempotency) | 170 | 2026-12-11 | HTTP Idempotency Middleware for Laravel applications |
+| [luinuxscl/lnx](https://github.com/luinuxscl/lnx) | 0 | 2026-12-11 | Kit de desarrollo Laravel + Livewire (MIT) de LikePlatform: ... |
+| [emoop/easyco](https://github.com/emoop/easyco) | 0 | 2026-12-11 | EasyCo is a modular Laravel commerce platform. Rather than o... |
+| [neuromomentum-ai/plexus](https://github.com/neuromomentum-ai/plexus) | 0 | 2026-12-11 | Visual AI agent flows for Laravel, built on the official lar... |
+| [xdelirio/nukevideo](https://github.com/xdelirio/nukevideo) | 0 | 2026-12-11 | Open-source, self-hosted video processing & delivery engine ... |
+| [fklavyenet/webblocks-cms](https://github.com/fklavyenet/webblocks-cms) | 8 | 2026-12-11 | Open-source Laravel-native CMS for structured, multi-site pu... |
+| [tighten/laravel-package-port](https://github.com/tighten/laravel-package-port) | 6 | 2026-12-11 |  |
+| [elcreator/aFina](https://github.com/elcreator/aFina) | 1 | 2026-12-11 | aFina helps Evolution CMS shop owners and package authors mo... |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-11T06:41 | 3 | 1744 | 8720 |
 | 2026-12-11T00:49 | 5 | 1743 | 8717 |
 | 2026-12-10T18:32 | 2 | 1745 | 8712 |
 | 2026-12-10T12:37 | 9 | 1740 | 8710 |
@@ -95,7 +96,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | 2026-12-09T12:36 | 3 | 1748 | 8684 |
 | 2026-12-09T06:41 | 2 | 1751 | 8681 |
 | 2026-12-09T00:43 | 1 | 1754 | 8679 |
-| 2026-12-08T18:28 | 5 | 1751 | 8678 |
 
 ---
 

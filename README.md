@@ -2,15 +2,17 @@
 
 Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
-**Total packages tracked:** 8739  
-**Last updated:** 2026-12-12T00:50:02.624Z
+**Total packages tracked:** 8741  
+**Last updated:** 2026-12-12T06:38:32.570Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [balancedesk/laravel-balances](https://github.com/balancedesk/laravel-balances) | 0 | Safe, audited balance changes for Laravel on bavix/laravel-wallet: a reason on e... |
+| [oe2i/groy](https://github.com/oe2i/groy) | 0 | Oe2i™ Groy is a Laravel package designed to accelerate web application developme... |
 | [DamienHarper/auditor-laravel](https://github.com/DamienHarper/auditor-laravel) | 1 | Laravel integration for the auditor audit-log library. |
-| [oe2i/packager](https://github.com/oe2i/packager) | 0 | Groy Package — An opinionated starter kit for Laravel 13 package development. |
+| [oe2i/packager](https://github.com/oe2i/packager) | 0 | Oe2i™ Packager is an opinionated starter kit for Laravel 13 package development. |
 | [LuisRodOnCCS/laravel-simplest-ui](https://github.com/LuisRodOnCCS/laravel-simplest-ui) | 1 | Blade components and layouts for Simplest UI in Laravel applications and package... |
 | [liviu-hariton/newsforge](https://github.com/liviu-hariton/newsforge) | 0 | Open-source newsroom and news publishing platform on Laravel: planning, desks an... |
 | [sonuyadav51/laravel-ai-agent](https://github.com/sonuyadav51/laravel-ai-agent) | 0 | Controlled AI agents for Laravel: tool calling with Claude or OpenAI, human appr... |
@@ -27,8 +29,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | [venfriti/didds](https://github.com/venfriti/didds) | 0 | Multi-package e-commerce backend and storefront built in PHP 8.3 (Laravel 12 / B... |
 | [prawnwire/prawnwire-laravel](https://github.com/prawnwire/prawnwire-laravel) | 0 | The official Prawnwire package for Laravel: mail transport, facade and webhooks |
 | [vishwjeet-45/jobbot](https://github.com/vishwjeet-45/jobbot) | 0 | Plug-and-play AI chatbot package for Laravel — candidate & job search, AI resume... |
-| [offline-agency/laravel-mongo-auto-sync](https://github.com/offline-agency/laravel-mongo-auto-sync) | 16 | This package provides a better support for MongoDB relationships in Laravel Proj... |
-| [moladoust/laravel-sms-fake](https://github.com/moladoust/laravel-sms-fake) | 0 | A Laravel package for faking SMS messages in automated tests. |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -59,26 +59,26 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [ash-jc-allen/email-utilities](https://github.com/ash-jc-allen/email-utilities) | 132 | 2026-12-12 | A small Laravel package that can be used for interacting wit... |
-| [oe2i/packager](https://github.com/oe2i/packager) | 0 | 2026-12-12 | Groy Package — An opinionated starter kit for Laravel 13 pac... |
-| [ash-jc-allen/redactable-models](https://github.com/ash-jc-allen/redactable-models) | 118 | 2026-12-12 | A package that allows you to redact, obfuscate, or mask data... |
-| [Eduard9969/blade-polaris-icons](https://github.com/Eduard9969/blade-polaris-icons) | 4 | 2026-12-12 | A package to easily make use of Polaris Icons in your Larave... |
-| [ShieldCI/laravel](https://github.com/ShieldCI/laravel) | 5 | 2026-12-12 | Automated code analysis for Laravel applications with 73 ope... |
-| [ShieldCI/analyzers-core](https://github.com/ShieldCI/analyzers-core) | 1 | 2026-12-12 | ShieldCI Analyzers Core - Shared foundation for building sta... |
-| [NativePHP/nativephp.com](https://github.com/NativePHP/nativephp.com) | 344 | 2026-12-12 | The NativePHP website |
-| [Kisame76/filament-advanced-rich-editor](https://github.com/Kisame76/filament-advanced-rich-editor) | 13 | 2026-12-12 | A drop-in Filament v5 RichEditor with a configurable toolbar... |
+| [neuromomentum-ai/plexus](https://github.com/neuromomentum-ai/plexus) | 0 | 2026-12-12 | Visual AI agent flows for Laravel, built on the official lar... |
 | [tighten/laravel-package-port](https://github.com/tighten/laravel-package-port) | 7 | 2026-12-12 |  |
-| [adamgreenwell/kitsune](https://github.com/adamgreenwell/kitsune) | 0 | 2026-12-12 | A multi-purpose content and application platform for Laravel... |
-| [elcreator/aFina](https://github.com/elcreator/aFina) | 1 | 2026-12-12 | aFina helps Evolution CMS shop owners and package authors mo... |
-| [haakco/custd-sdk-laravel](https://github.com/haakco/custd-sdk-laravel) | 0 | 2026-12-12 | Laravel integration for Custd (read-only mirror of custd-sdk... |
-| [mooxphp/moox](https://github.com/mooxphp/moox) | 156 | 2026-12-11 | The Moox Project - Packages for Filament and Laravel |
-| [NikolasRaposo/tcc-quero-script-sou-sapo](https://github.com/NikolasRaposo/tcc-quero-script-sou-sapo) | 2 | 2026-12-11 | Quero Script, Sou Sapo: plataforma de quadrinhos online em L... |
-| [ash-jc-allen/favicon-fetcher](https://github.com/ash-jc-allen/favicon-fetcher) | 195 | 2026-12-11 | A Laravel package for fetching favicons from websites. |
-| [ONyklicek/WireStack](https://github.com/ONyklicek/WireStack) | 0 | 2026-12-11 | WireStack — a Livewire admin framework for Laravel: core, fo... |
-| [DamienHarper/auditor-laravel](https://github.com/DamienHarper/auditor-laravel) | 1 | 2026-12-11 | Laravel integration for the auditor audit-log library. |
-| [wire-up-dev/wire-up](https://github.com/wire-up-dev/wire-up) | 12 | 2026-12-11 | Wire Up CMS: an open-source, self-hosted Laravel CMS that up... |
-| [abitech-dev/abitech-payments-laravel](https://github.com/abitech-dev/abitech-payments-laravel) | 0 | 2026-12-11 | Cobra, reembolsa, suscribe y recibe webhooks de Mercado Pago... |
-| [PHP-Arazzo/php-arazzo](https://github.com/PHP-Arazzo/php-arazzo) | 0 | 2026-12-11 | The native Arazzo workflow engine for PHP and Laravel. Parse... |
+| [Al-Falaq/al-falaq-laravel](https://github.com/Al-Falaq/al-falaq-laravel) | 1 | 2026-12-12 | A Laravel package that wraps the al-falaq Islamic astronomy ... |
+| [internetdata/sdk-php-laravel](https://github.com/internetdata/sdk-php-laravel) | 0 | 2026-12-12 | Official Laravel middleware for the InternetData API. Attach... |
+| [ShieldCI/analyzers-core](https://github.com/ShieldCI/analyzers-core) | 1 | 2026-12-12 | ShieldCI Analyzers Core - Shared foundation for building sta... |
+| [fklavyenet/webblocks-cms](https://github.com/fklavyenet/webblocks-cms) | 8 | 2026-12-12 | Open-source Laravel-native CMS for structured, multi-site pu... |
+| [dowardev/glitchvy](https://github.com/dowardev/glitchvy) | 0 | 2026-12-12 | Error reporter package (cliente + Laravel SDK). Minimal erro... |
+| [Turjo101365/Travel-World](https://github.com/Turjo101365/Travel-World) | 0 | 2026-12-12 | TravelWorld is a comprehensive travel management system buil... |
+| [escalated-dev/escalated-laravel](https://github.com/escalated-dev/escalated-laravel) | 34 | 2026-12-12 | Add a complete open-source helpdesk to Laravel. Support tick... |
+| [codemonster-ru/ssr-bridge](https://github.com/codemonster-ru/ssr-bridge) | 0 | 2026-12-12 | PHP bridge to Node.js server-side renderers over a local pro... |
+| [hibira-io/filament](https://github.com/hibira-io/filament) | 0 | 2026-12-12 | Live notifications for Filament panels on Hibira (Pusher-com... |
+| [hibira-io/livewire](https://github.com/hibira-io/livewire) | 0 | 2026-12-12 | Realtime Livewire components on Hibira: who's online, connec... |
+| [hibira-io/laravel](https://github.com/hibira-io/laravel) | 5 | 2026-12-12 | Laravel broadcasting, push notifications, webhooks, waiting ... |
+| [ShieldCI/laravel](https://github.com/ShieldCI/laravel) | 5 | 2026-12-12 | Automated code analysis for Laravel applications with 73 ope... |
+| [jund-fauz/filament-kompact](https://github.com/jund-fauz/filament-kompact) | 0 | 2026-12-12 | A set of helper functions and macros in building app using F... |
+| [jund-fauz/eloquent-kompact](https://github.com/jund-fauz/eloquent-kompact) | 0 | 2026-12-12 | A set of automatic & helper tools to improve development exp... |
+| [luinuxscl/lnx](https://github.com/luinuxscl/lnx) | 0 | 2026-12-12 | Kit de desarrollo Laravel + Livewire (MIT) de LikePlatform: ... |
+| [ONyklicek/WireStack](https://github.com/ONyklicek/WireStack) | 0 | 2026-12-12 | WireStack — a Livewire admin framework for Laravel: core, fo... |
+| [techenby/sunnyhome](https://github.com/techenby/sunnyhome) | 2 | 2026-12-12 |  |
+| [Grazulex/laravel-turbomaker](https://github.com/Grazulex/laravel-turbomaker) | 64 | 2026-12-12 | ⚡ Laravel TurboMaker is a productivity-focused package desig... |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-12T06:38 | 2 | 1742 | 8741 |
 | 2026-12-12T00:50 | 3 | 1740 | 8739 |
 | 2026-12-11T18:31 | 7 | 1735 | 8736 |
 | 2026-12-11T12:35 | 9 | 1737 | 8729 |
@@ -95,7 +96,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | 2026-12-10T12:37 | 9 | 1740 | 8710 |
 | 2026-12-10T06:41 | 4 | 1745 | 8701 |
 | 2026-12-10T00:51 | 7 | 1743 | 8697 |
-| 2026-12-09T18:28 | 6 | 1747 | 8690 |
 
 ---
 

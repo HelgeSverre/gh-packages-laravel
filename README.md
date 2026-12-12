@@ -3,7 +3,7 @@
 Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 **Total packages tracked:** 8741  
-**Last updated:** 2026-12-12T06:38:32.570Z
+**Last updated:** 2026-12-12T12:33:09.938Z
 
 ## 📦 Recently Discovered
 
@@ -59,26 +59,26 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [neuromomentum-ai/plexus](https://github.com/neuromomentum-ai/plexus) | 0 | 2026-12-12 | Visual AI agent flows for Laravel, built on the official lar... |
+| [DamienHarper/auditor-laravel](https://github.com/DamienHarper/auditor-laravel) | 1 | 2026-12-12 | Laravel integration for the auditor audit-log library. |
 | [tighten/laravel-package-port](https://github.com/tighten/laravel-package-port) | 7 | 2026-12-12 |  |
-| [Al-Falaq/al-falaq-laravel](https://github.com/Al-Falaq/al-falaq-laravel) | 1 | 2026-12-12 | A Laravel package that wraps the al-falaq Islamic astronomy ... |
-| [internetdata/sdk-php-laravel](https://github.com/internetdata/sdk-php-laravel) | 0 | 2026-12-12 | Official Laravel middleware for the InternetData API. Attach... |
-| [ShieldCI/analyzers-core](https://github.com/ShieldCI/analyzers-core) | 1 | 2026-12-12 | ShieldCI Analyzers Core - Shared foundation for building sta... |
-| [fklavyenet/webblocks-cms](https://github.com/fklavyenet/webblocks-cms) | 8 | 2026-12-12 | Open-source Laravel-native CMS for structured, multi-site pu... |
-| [dowardev/glitchvy](https://github.com/dowardev/glitchvy) | 0 | 2026-12-12 | Error reporter package (cliente + Laravel SDK). Minimal erro... |
-| [Turjo101365/Travel-World](https://github.com/Turjo101365/Travel-World) | 0 | 2026-12-12 | TravelWorld is a comprehensive travel management system buil... |
-| [escalated-dev/escalated-laravel](https://github.com/escalated-dev/escalated-laravel) | 34 | 2026-12-12 | Add a complete open-source helpdesk to Laravel. Support tick... |
-| [codemonster-ru/ssr-bridge](https://github.com/codemonster-ru/ssr-bridge) | 0 | 2026-12-12 | PHP bridge to Node.js server-side renderers over a local pro... |
-| [hibira-io/filament](https://github.com/hibira-io/filament) | 0 | 2026-12-12 | Live notifications for Filament panels on Hibira (Pusher-com... |
-| [hibira-io/livewire](https://github.com/hibira-io/livewire) | 0 | 2026-12-12 | Realtime Livewire components on Hibira: who's online, connec... |
-| [hibira-io/laravel](https://github.com/hibira-io/laravel) | 5 | 2026-12-12 | Laravel broadcasting, push notifications, webhooks, waiting ... |
-| [ShieldCI/laravel](https://github.com/ShieldCI/laravel) | 5 | 2026-12-12 | Automated code analysis for Laravel applications with 73 ope... |
-| [jund-fauz/filament-kompact](https://github.com/jund-fauz/filament-kompact) | 0 | 2026-12-12 | A set of helper functions and macros in building app using F... |
-| [jund-fauz/eloquent-kompact](https://github.com/jund-fauz/eloquent-kompact) | 0 | 2026-12-12 | A set of automatic & helper tools to improve development exp... |
-| [luinuxscl/lnx](https://github.com/luinuxscl/lnx) | 0 | 2026-12-12 | Kit de desarrollo Laravel + Livewire (MIT) de LikePlatform: ... |
+| [adamgreenwell/kitsune](https://github.com/adamgreenwell/kitsune) | 0 | 2026-12-12 | A multi-purpose content and application platform for Laravel... |
+| [capell-app/capell](https://github.com/capell-app/capell) | 6 | 2026-12-12 | Extensible Laravel CMS built on Filament, with multi-site an... |
+| [capell-app/marketplace](https://github.com/capell-app/marketplace) | 0 | 2026-12-12 | Extension discovery, account linking, install authorization,... |
+| [capell-app/frontend](https://github.com/capell-app/frontend) | 0 | 2026-12-12 | Public routing, rendering, caching boundaries, and theme int... |
+| [capell-app/admin](https://github.com/capell-app/admin) | 0 | 2026-12-12 | Filament admin panel, editor workflows, settings, and extens... |
+| [capell-app/core](https://github.com/capell-app/core) | 0 | 2026-12-12 | Shared content models, services, contracts, and extension fo... |
 | [ONyklicek/WireStack](https://github.com/ONyklicek/WireStack) | 0 | 2026-12-12 | WireStack — a Livewire admin framework for Laravel: core, fo... |
-| [techenby/sunnyhome](https://github.com/techenby/sunnyhome) | 2 | 2026-12-12 |  |
-| [Grazulex/laravel-turbomaker](https://github.com/Grazulex/laravel-turbomaker) | 64 | 2026-12-12 | ⚡ Laravel TurboMaker is a productivity-focused package desig... |
+| [jeffersongoncalves/website](https://github.com/jeffersongoncalves/website) | 5 | 2026-12-12 | Personal portfolio and developer site of Jefferson Goncalves... |
+| [frizennwave/siakad-manm](https://github.com/frizennwave/siakad-manm) | 0 | 2026-12-12 | Integrated Academic Information System with Laravel, MySQL, ... |
+| [haakco/custd-sdk-laravel](https://github.com/haakco/custd-sdk-laravel) | 0 | 2026-12-12 | Laravel integration for Custd (read-only mirror of custd-sdk... |
+| [christopheraseidl/laravel-email-composer](https://github.com/christopheraseidl/laravel-email-composer) | 0 | 2026-12-12 | A simple Laravel package to compose email drafts and send to... |
+| [lacodix/laravel-model-filter](https://github.com/lacodix/laravel-model-filter) | 176 | 2026-12-12 | Offers an simple way to filter and search eloquent models by... |
+| [imdhemy/laravel-in-app-purchases](https://github.com/imdhemy/laravel-in-app-purchases) | 391 | 2026-12-12 | Validate products and subscription receipts. Handle subscrip... |
+| [HolgerHatGarKeineNode/twenty-one-esports](https://github.com/HolgerHatGarKeineNode/twenty-one-esports) | 1 | 2026-12-12 | TWENTY ONE Esports — a ladder platform for Bitcoiners by the... |
+| [roberteinsle/FamilyTask](https://github.com/roberteinsle/FamilyTask) | 0 | 2026-12-12 | FamilyTask – a simple, offline-friendly PWA for families to ... |
+| [skybleak333/hindsight-php](https://github.com/skybleak333/hindsight-php) | 1 | 2026-12-12 | PHP client for Hindsight agent memory: long-term memory for ... |
+| [offline-agency/laravel-mongo-auto-sync](https://github.com/offline-agency/laravel-mongo-auto-sync) | 16 | 2026-12-12 | This package provides a better support for MongoDB relations... |
+| [secondnetwork/blade-tabler-icons](https://github.com/secondnetwork/blade-tabler-icons) | 41 | 2026-12-12 | A Blade icons package for the Tabler icons set. |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-12T12:33 | 0 | 1745 | 8741 |
 | 2026-12-12T06:38 | 2 | 1742 | 8741 |
 | 2026-12-12T00:50 | 3 | 1740 | 8739 |
 | 2026-12-11T18:31 | 7 | 1735 | 8736 |
@@ -95,7 +96,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | 2026-12-10T18:32 | 2 | 1745 | 8712 |
 | 2026-12-10T12:37 | 9 | 1740 | 8710 |
 | 2026-12-10T06:41 | 4 | 1745 | 8701 |
-| 2026-12-10T00:51 | 7 | 1743 | 8697 |
 
 ---
 

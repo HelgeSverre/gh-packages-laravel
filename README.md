@@ -2,13 +2,17 @@
 
 Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
-**Total packages tracked:** 8741  
-**Last updated:** 2026-12-12T12:33:09.938Z
+**Total packages tracked:** 8745  
+**Last updated:** 2026-12-12T18:30:10.904Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [roberteinsle/FamilyOS](https://github.com/roberteinsle/FamilyOS) | 0 | FamilyOS – a self-hostable, offline-friendly family hub: shared tasks, shopping ... |
+| [mohamedgalal280500/factory-inventory-livewire](https://github.com/mohamedgalal280500/factory-inventory-livewire) | 0 | Inventory and order processing for a manufacturing factory: stock ledger, reserv... |
+| [mohsinmomin440/college-erp](https://github.com/mohsinmomin440/college-erp) | 0 | College ERP built with Laravel 13, Livewire & PHP 8.4 — admissions, academics, t... |
+| [zanyy006/Modul-15-Third-Party-Packages-Laravel-13](https://github.com/zanyy006/Modul-15-Third-Party-Packages-Laravel-13) | 0 |  |
 | [balancedesk/laravel-balances](https://github.com/balancedesk/laravel-balances) | 0 | Safe, audited balance changes for Laravel on bavix/laravel-wallet: a reason on e... |
 | [oe2i/groy](https://github.com/oe2i/groy) | 0 | Oe2i™ Groy is a Laravel package designed to accelerate web application developme... |
 | [DamienHarper/auditor-laravel](https://github.com/DamienHarper/auditor-laravel) | 1 | Laravel integration for the auditor audit-log library. |
@@ -25,10 +29,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | [naylacitrap/modul15-Third-Party-Packages-di-Laravel-13](https://github.com/naylacitrap/modul15-Third-Party-Packages-di-Laravel-13) | 0 |  |
 | [ef2-digital/cockpit-reporter](https://github.com/ef2-digital/cockpit-reporter) | 0 | Laravel package that reports app health, queues, scheduler and versions to Cockp... |
 | [mooxphp/e-billing](https://github.com/mooxphp/e-billing) | 5 | e-Billing Gateway is a Laravel package that converts invoices into e-Invoices |
-| [codebyhweb/laravel-doctor](https://github.com/codebyhweb/laravel-doctor) | 0 | Laravel package that diagnoses production-only failures: stale config cache, str... |
-| [venfriti/didds](https://github.com/venfriti/didds) | 0 | Multi-package e-commerce backend and storefront built in PHP 8.3 (Laravel 12 / B... |
-| [prawnwire/prawnwire-laravel](https://github.com/prawnwire/prawnwire-laravel) | 0 | The official Prawnwire package for Laravel: mail transport, facade and webhooks |
-| [vishwjeet-45/jobbot](https://github.com/vishwjeet-45/jobbot) | 0 | Plug-and-play AI chatbot package for Laravel — candidate & job search, AI resume... |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -59,26 +59,26 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [DamienHarper/auditor-laravel](https://github.com/DamienHarper/auditor-laravel) | 1 | 2026-12-12 | Laravel integration for the auditor audit-log library. |
-| [tighten/laravel-package-port](https://github.com/tighten/laravel-package-port) | 7 | 2026-12-12 |  |
-| [adamgreenwell/kitsune](https://github.com/adamgreenwell/kitsune) | 0 | 2026-12-12 | A multi-purpose content and application platform for Laravel... |
-| [capell-app/capell](https://github.com/capell-app/capell) | 6 | 2026-12-12 | Extensible Laravel CMS built on Filament, with multi-site an... |
-| [capell-app/marketplace](https://github.com/capell-app/marketplace) | 0 | 2026-12-12 | Extension discovery, account linking, install authorization,... |
-| [capell-app/frontend](https://github.com/capell-app/frontend) | 0 | 2026-12-12 | Public routing, rendering, caching boundaries, and theme int... |
-| [capell-app/admin](https://github.com/capell-app/admin) | 0 | 2026-12-12 | Filament admin panel, editor workflows, settings, and extens... |
-| [capell-app/core](https://github.com/capell-app/core) | 0 | 2026-12-12 | Shared content models, services, contracts, and extension fo... |
 | [ONyklicek/WireStack](https://github.com/ONyklicek/WireStack) | 0 | 2026-12-12 | WireStack — a Livewire admin framework for Laravel: core, fo... |
-| [jeffersongoncalves/website](https://github.com/jeffersongoncalves/website) | 5 | 2026-12-12 | Personal portfolio and developer site of Jefferson Goncalves... |
-| [frizennwave/siakad-manm](https://github.com/frizennwave/siakad-manm) | 0 | 2026-12-12 | Integrated Academic Information System with Laravel, MySQL, ... |
-| [haakco/custd-sdk-laravel](https://github.com/haakco/custd-sdk-laravel) | 0 | 2026-12-12 | Laravel integration for Custd (read-only mirror of custd-sdk... |
+| [tighten/laravel-package-port](https://github.com/tighten/laravel-package-port) | 7 | 2026-12-12 |  |
+| [neuromomentum-ai/plexus](https://github.com/neuromomentum-ai/plexus) | 0 | 2026-12-12 | Plexus helps you add AI to the Laravel application you alrea... |
 | [christopheraseidl/laravel-email-composer](https://github.com/christopheraseidl/laravel-email-composer) | 0 | 2026-12-12 | A simple Laravel package to compose email drafts and send to... |
-| [lacodix/laravel-model-filter](https://github.com/lacodix/laravel-model-filter) | 176 | 2026-12-12 | Offers an simple way to filter and search eloquent models by... |
-| [imdhemy/laravel-in-app-purchases](https://github.com/imdhemy/laravel-in-app-purchases) | 391 | 2026-12-12 | Validate products and subscription receipts. Handle subscrip... |
-| [HolgerHatGarKeineNode/twenty-one-esports](https://github.com/HolgerHatGarKeineNode/twenty-one-esports) | 1 | 2026-12-12 | TWENTY ONE Esports — a ladder platform for Bitcoiners by the... |
-| [roberteinsle/FamilyTask](https://github.com/roberteinsle/FamilyTask) | 0 | 2026-12-12 | FamilyTask – a simple, offline-friendly PWA for families to ... |
-| [skybleak333/hindsight-php](https://github.com/skybleak333/hindsight-php) | 1 | 2026-12-12 | PHP client for Hindsight agent memory: long-term memory for ... |
+| [NativePHP/nativephp.com](https://github.com/NativePHP/nativephp.com) | 344 | 2026-12-12 | The NativePHP website |
+| [ShieldCI/laravel](https://github.com/ShieldCI/laravel) | 5 | 2026-12-12 | Automated code analysis for Laravel applications with 73 ope... |
+| [waynestate/rollcall](https://github.com/waynestate/rollcall) | 0 | 2026-12-12 | WELD's fleet scanner: every app answers present with its PHP... |
+| [fklavyenet/webblocks-cms](https://github.com/fklavyenet/webblocks-cms) | 8 | 2026-12-12 | Open-source Laravel-native CMS for structured, multi-site pu... |
+| [qiick-io/excubia-core](https://github.com/qiick-io/excubia-core) | 1 | 2026-12-12 | Excubia: health checks for Laravel apps (lockfiles, EOL, vul... |
+| [escapeboy/agent-fleet-o](https://github.com/escapeboy/agent-fleet-o) | 83 | 2026-12-12 | Open-source AI agent orchestration platform — self-hosted mi... |
+| [makroz/mk-director-laravel](https://github.com/makroz/mk-director-laravel) | 0 | 2026-12-12 | Laravel package for mk-director monorepo — admin module scaf... |
+| [ades4827/sprintflow](https://github.com/ades4827/sprintflow) | 1 | 2026-12-12 | Laravel Package for speed up your project development |
+| [mohamed-ali-akir/triage](https://github.com/mohamed-ali-akir/triage) | 1 | 2026-12-12 | Helpdesk informatique en Laravel : tickets, tri et suggestio... |
+| [mytel-one/MytelRemot](https://github.com/mytel-one/MytelRemot) | 0 | 2026-12-12 | MyTel Remote: self-hosted remote desktop and support platfor... |
+| [hughcube/laravel-knight](https://github.com/hughcube/laravel-knight) | 1 | 2026-12-12 | A powerful Laravel extension package providing enhanced Eloq... |
+| [albertoarena/filament-event-sourcing](https://github.com/albertoarena/filament-event-sourcing) | 8 | 2026-12-12 | Integrate spatie/laravel-event-sourcing v7 with Filament v4:... |
+| [roberteinsle/FamilyOS](https://github.com/roberteinsle/FamilyOS) | 0 | 2026-12-12 | FamilyOS – a self-hostable, offline-friendly family hub: sha... |
 | [offline-agency/laravel-mongo-auto-sync](https://github.com/offline-agency/laravel-mongo-auto-sync) | 16 | 2026-12-12 | This package provides a better support for MongoDB relations... |
-| [secondnetwork/blade-tabler-icons](https://github.com/secondnetwork/blade-tabler-icons) | 41 | 2026-12-12 | A Blade icons package for the Tabler icons set. |
+| [roduk/StockR](https://github.com/roduk/StockR) | 0 | 2026-12-12 | Self-hosted stock control for datacentre spares: drives, mem... |
+| [filagora/filagora-forums](https://github.com/filagora/filagora-forums) | 0 | 2026-12-12 | Filagora forums: forum groups, forums, threads and posts, vi... |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-12T18:30 | 4 | 1741 | 8745 |
 | 2026-12-12T12:33 | 0 | 1745 | 8741 |
 | 2026-12-12T06:38 | 2 | 1742 | 8741 |
 | 2026-12-12T00:50 | 3 | 1740 | 8739 |
@@ -95,7 +96,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | 2026-12-11T00:49 | 5 | 1743 | 8717 |
 | 2026-12-10T18:32 | 2 | 1745 | 8712 |
 | 2026-12-10T12:37 | 9 | 1740 | 8710 |
-| 2026-12-10T06:41 | 4 | 1745 | 8701 |
 
 ---
 

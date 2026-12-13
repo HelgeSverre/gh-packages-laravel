@@ -2,13 +2,18 @@
 
 Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
-**Total packages tracked:** 8745  
-**Last updated:** 2026-12-12T18:30:10.904Z
+**Total packages tracked:** 8750  
+**Last updated:** 2026-12-13T00:54:23.366Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [imranbru99/laravel-ai-agency-platform](https://github.com/imranbru99/laravel-ai-agency-platform) | 0 | Production-ready Laravel 13 & Filament 5 platform for AI implementation agencies... |
+| [ombabush/laravel-hearthis](https://github.com/ombabush/laravel-hearthis) | 0 | A Laravel client for the hearthis.at API: read a profile without a key, upload a... |
+| [ombabush/laravel-fourthwall](https://github.com/ombabush/laravel-fourthwall) | 0 | Put a Fourthwall merch shop on a Laravel site: shelves, filtered lists, product ... |
+| [Thorrdu/filament-upgrade-check](https://github.com/Thorrdu/filament-upgrade-check) | 0 | Know what blocks your Filament v3 → v4/v5 upgrade before you start: plugins with... |
+| [Thorrdu/filament-state-transitions](https://github.com/Thorrdu/filament-state-transitions) | 0 | State workflows for Filament v4/v5: enum or spatie model states as badges, tabs,... |
 | [roberteinsle/FamilyOS](https://github.com/roberteinsle/FamilyOS) | 0 | FamilyOS – a self-hostable, offline-friendly family hub: shared tasks, shopping ... |
 | [mohamedgalal280500/factory-inventory-livewire](https://github.com/mohamedgalal280500/factory-inventory-livewire) | 0 | Inventory and order processing for a manufacturing factory: stock ledger, reserv... |
 | [mohsinmomin440/college-erp](https://github.com/mohsinmomin440/college-erp) | 0 | College ERP built with Laravel 13, Livewire & PHP 8.4 — admissions, academics, t... |
@@ -24,11 +29,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | [ahshiri834/webarta-messenger](https://github.com/ahshiri834/webarta-messenger) | 0 | Laravel package: send internal notifications to Telegram and Bale (queued, relay... |
 | [charchyy/charchy-send-laravel](https://github.com/charchyy/charchy-send-laravel) | 0 | Official Laravel package for Charchy Send — transactional email from your own do... |
 | [sonuyadav51/shopify-laravel-starter](https://github.com/sonuyadav51/shopify-laravel-starter) | 0 | Embedded Shopify app starter on Laravel 13 and Shopify's official PHP package: s... |
-| [damianulan/laravel-fleksja](https://github.com/damianulan/laravel-fleksja) | 0 | Polish grammar string manipulation package. It handles declension, and verb conj... |
-| [DmitryArnaut/filament-deploy-indicator](https://github.com/DmitryArnaut/filament-deploy-indicator) | 2 | Show application ENV and latest deployment info inside your Filament admin. |
-| [naylacitrap/modul15-Third-Party-Packages-di-Laravel-13](https://github.com/naylacitrap/modul15-Third-Party-Packages-di-Laravel-13) | 0 |  |
-| [ef2-digital/cockpit-reporter](https://github.com/ef2-digital/cockpit-reporter) | 0 | Laravel package that reports app health, queues, scheduler and versions to Cockp... |
-| [mooxphp/e-billing](https://github.com/mooxphp/e-billing) | 5 | e-Billing Gateway is a Laravel package that converts invoices into e-Invoices |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -59,26 +59,26 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [ONyklicek/WireStack](https://github.com/ONyklicek/WireStack) | 0 | 2026-12-12 | WireStack — a Livewire admin framework for Laravel: core, fo... |
-| [tighten/laravel-package-port](https://github.com/tighten/laravel-package-port) | 7 | 2026-12-12 |  |
-| [neuromomentum-ai/plexus](https://github.com/neuromomentum-ai/plexus) | 0 | 2026-12-12 | Plexus helps you add AI to the Laravel application you alrea... |
-| [christopheraseidl/laravel-email-composer](https://github.com/christopheraseidl/laravel-email-composer) | 0 | 2026-12-12 | A simple Laravel package to compose email drafts and send to... |
-| [NativePHP/nativephp.com](https://github.com/NativePHP/nativephp.com) | 344 | 2026-12-12 | The NativePHP website |
-| [ShieldCI/laravel](https://github.com/ShieldCI/laravel) | 5 | 2026-12-12 | Automated code analysis for Laravel applications with 73 ope... |
-| [waynestate/rollcall](https://github.com/waynestate/rollcall) | 0 | 2026-12-12 | WELD's fleet scanner: every app answers present with its PHP... |
-| [fklavyenet/webblocks-cms](https://github.com/fklavyenet/webblocks-cms) | 8 | 2026-12-12 | Open-source Laravel-native CMS for structured, multi-site pu... |
-| [qiick-io/excubia-core](https://github.com/qiick-io/excubia-core) | 1 | 2026-12-12 | Excubia: health checks for Laravel apps (lockfiles, EOL, vul... |
-| [escapeboy/agent-fleet-o](https://github.com/escapeboy/agent-fleet-o) | 83 | 2026-12-12 | Open-source AI agent orchestration platform — self-hosted mi... |
-| [makroz/mk-director-laravel](https://github.com/makroz/mk-director-laravel) | 0 | 2026-12-12 | Laravel package for mk-director monorepo — admin module scaf... |
-| [ades4827/sprintflow](https://github.com/ades4827/sprintflow) | 1 | 2026-12-12 | Laravel Package for speed up your project development |
-| [mohamed-ali-akir/triage](https://github.com/mohamed-ali-akir/triage) | 1 | 2026-12-12 | Helpdesk informatique en Laravel : tickets, tri et suggestio... |
+| [fklavyenet/webblocks-cms](https://github.com/fklavyenet/webblocks-cms) | 8 | 2026-12-13 | Open-source Laravel-native CMS for structured, multi-site pu... |
+| [neuromomentum-ai/plexus](https://github.com/neuromomentum-ai/plexus) | 0 | 2026-12-13 | Plexus helps you add AI to the Laravel application you alrea... |
+| [ONyklicek/WireStack](https://github.com/ONyklicek/WireStack) | 0 | 2026-12-13 | WireStack — a Livewire admin framework for Laravel: core, fo... |
+| [PHP-Arazzo/php-arazzo](https://github.com/PHP-Arazzo/php-arazzo) | 0 | 2026-12-13 | The native Arazzo workflow engine for PHP and Laravel. Parse... |
+| [tooinfinity/lingua](https://github.com/tooinfinity/lingua) | 0 | 2026-12-13 | A minimal Laravel localization package for Inertia.js and Re... |
+| [escalated-dev/escalated-laravel](https://github.com/escalated-dev/escalated-laravel) | 34 | 2026-12-13 | Add a complete open-source helpdesk to Laravel. Support tick... |
+| [NativePHP/nativephp.com](https://github.com/NativePHP/nativephp.com) | 344 | 2026-12-13 | The NativePHP website |
+| [ShieldCI/analyzers-core](https://github.com/ShieldCI/analyzers-core) | 1 | 2026-12-13 | ShieldCI Analyzers Core - Shared foundation for building sta... |
+| [capell-app/capell](https://github.com/capell-app/capell) | 6 | 2026-12-13 | Extensible Laravel CMS built on Filament, with multi-site an... |
+| [tighten/laravel-package-port](https://github.com/tighten/laravel-package-port) | 7 | 2026-12-13 |  |
+| [escapeboy/agent-fleet-o](https://github.com/escapeboy/agent-fleet-o) | 83 | 2026-12-13 | Open-source AI agent orchestration platform — self-hosted mi... |
+| [Pharaonic/laravel-tags](https://github.com/Pharaonic/laravel-tags) | 0 | 2026-12-13 | Polymorphic tags for Laravel Eloquent models: a HasTags trai... |
+| [jeffersongoncalves/helpdeskkitv5](https://github.com/jeffersongoncalves/helpdeskkitv5) | 8 | 2026-12-13 | HelpDesk starter kit built on Laravel 13.x and Filament 5.x ... |
+| [venturedrake/laravel-crm](https://github.com/venturedrake/laravel-crm) | 478 | 2026-12-13 | Open Source Laravel CRM Package |
+| [ombabush/laravel-fourthwall](https://github.com/ombabush/laravel-fourthwall) | 0 | 2026-12-13 | Put a Fourthwall merch shop on a Laravel site: shelves, filt... |
+| [ombabush/story-studio](https://github.com/ombabush/story-studio) | 0 | 2026-12-13 | Laravel package for paged stories — comics, manga, illustrat... |
+| [ombabush/laravel-hearthis](https://github.com/ombabush/laravel-hearthis) | 0 | 2026-12-13 | A Laravel client for the hearthis.at API: read a profile wit... |
+| [Thiritin/meteric](https://github.com/Thiritin/meteric) | 3 | 2026-12-13 | Advanced billing engine for Laravel: subscriptions, proratio... |
 | [mytel-one/MytelRemot](https://github.com/mytel-one/MytelRemot) | 0 | 2026-12-12 | MyTel Remote: self-hosted remote desktop and support platfor... |
-| [hughcube/laravel-knight](https://github.com/hughcube/laravel-knight) | 1 | 2026-12-12 | A powerful Laravel extension package providing enhanced Eloq... |
-| [albertoarena/filament-event-sourcing](https://github.com/albertoarena/filament-event-sourcing) | 8 | 2026-12-12 | Integrate spatie/laravel-event-sourcing v7 with Filament v4:... |
-| [roberteinsle/FamilyOS](https://github.com/roberteinsle/FamilyOS) | 0 | 2026-12-12 | FamilyOS – a self-hostable, offline-friendly family hub: sha... |
 | [offline-agency/laravel-mongo-auto-sync](https://github.com/offline-agency/laravel-mongo-auto-sync) | 16 | 2026-12-12 | This package provides a better support for MongoDB relations... |
-| [roduk/StockR](https://github.com/roduk/StockR) | 0 | 2026-12-12 | Self-hosted stock control for datacentre spares: drives, mem... |
-| [filagora/filagora-forums](https://github.com/filagora/filagora-forums) | 0 | 2026-12-12 | Filagora forums: forum groups, forums, threads and posts, vi... |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-13T00:54 | 5 | 1741 | 8750 |
 | 2026-12-12T18:30 | 4 | 1741 | 8745 |
 | 2026-12-12T12:33 | 0 | 1745 | 8741 |
 | 2026-12-12T06:38 | 2 | 1742 | 8741 |
@@ -95,7 +96,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | 2026-12-11T06:41 | 3 | 1744 | 8720 |
 | 2026-12-11T00:49 | 5 | 1743 | 8717 |
 | 2026-12-10T18:32 | 2 | 1745 | 8712 |
-| 2026-12-10T12:37 | 9 | 1740 | 8710 |
 
 ---
 

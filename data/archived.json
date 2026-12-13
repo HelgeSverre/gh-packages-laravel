@@ -2651,5 +2651,32 @@
     "discovered_at": "2026-02-19T00:44:48.867Z",
     "archived_at": "2026-12-13T12:33:46.244Z",
     "archive_reason": "Stale: not seen in search results and last pushed 365 days ago"
+  },
+  "tranhohoangvu/web-programming-and-applications": {
+    "name": "tranhohoangvu/Web-Programming-and-Applications",
+    "url": "https://github.com/tranhohoangvu/Web-Programming-and-Applications",
+    "description": "AN KHANG STORE – an internal Laravel 10 POS system for a phone shop, featuring sales & order management, inventory tracking, product/customer/staff management, revenue reporting, and PDF invoice generation.",
+    "stars": 3,
+    "forks": 0,
+    "topics": [
+      "bootstrap",
+      "dompdf",
+      "inventory",
+      "laravel10",
+      "livewire",
+      "mysql",
+      "order-management",
+      "php",
+      "pos",
+      "reporting"
+    ],
+    "language": "PHP",
+    "license": null,
+    "created_at": "2025-11-05T03:04:04Z",
+    "updated_at": "2025-12-13T18:26:07Z",
+    "pushed_at": "2025-12-13T18:10:35Z",
+    "discovered_at": "2026-02-19T00:44:48.867Z",
+    "archived_at": "2026-12-13T18:30:15.135Z",
+    "archive_reason": "Stale: not seen in search results and last pushed 365 days ago"
   }
 }

@@ -2,14 +2,19 @@
 
 Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
-**Total packages tracked:** 8761  
-**Last updated:** 2026-12-14T00:54:02.944Z
+**Total packages tracked:** 8766  
+**Last updated:** 2026-12-14T06:53:31.021Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
-| [justiceroyale1/laravel-webhook-shield](https://github.com/justiceroyale1/laravel-webhook-shield) | 0 | Self-hosted webhook ingestion for Laravel with Redis Streams buffering, transact... |
+| [tahir242/online-exam](https://github.com/tahir242/online-exam) | 0 | Free, self-hosted online & on-site examination system: paper authoring with revi... |
+| [SabbirHR/larashield](https://github.com/SabbirHR/larashield) | 0 | Authentication, roles and permissions for Laravel: Sanctum tokens, policies, aud... |
+| [gmllasacas/logistics-api](https://github.com/gmllasacas/logistics-api) | 0 | A Laravel 8 REST API for managing deliveries, consolidated shipments, stores, sa... |
+| [SohaibKhaliq/botble-ai-chatbot](https://github.com/SohaibKhaliq/botble-ai-chatbot) | 0 | Multi-provider AI chatbot plugin for Botble CMS — Gemini, ChatGPT, Claude, DeepS... |
+| [DefectiveCode/qrcode](https://github.com/DefectiveCode/qrcode) | 2 | A Laravel-first QR code package for PHP. Writes styled QR codes in nine formats,... |
+| [justiceroyale1/laravel-webhook-shield](https://github.com/justiceroyale1/laravel-webhook-shield) | 1 | Self-hosted webhook ingestion for Laravel with Redis Streams buffering, transact... |
 | [ark-manager/site-failure-alerts-laravel](https://github.com/ark-manager/site-failure-alerts-laravel) | 0 | E-mails you when a Laravel app fails quietly: scheduler stopped, queue not worke... |
 | [imranbru99/dance-studio-management-system](https://github.com/imranbru99/dance-studio-management-system) | 0 | All-in-one Dance Studio, Club & Academy Management System built with Laravel 13,... |
 | [nadiakurmeila18/Third-Party-Packages-di-Laravel-13](https://github.com/nadiakurmeila18/Third-Party-Packages-di-Laravel-13) | 0 | Employee management web application built with Laravel 13, featuring server-side... |
@@ -24,11 +29,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | [fahmihasan31/modul-15-paw](https://github.com/fahmihasan31/modul-15-paw) | 0 | third party packages di laravel 13 |
 | [windhanur026-jpg/modul-15](https://github.com/windhanur026-jpg/modul-15) | 0 | Third Party Packages di Laravel 13 |
 | [parrotsoft/supergiros](https://github.com/parrotsoft/supergiros) | 1 | This package allows you to obtain the result of the lotteries managed by the Sup... |
-| [imranbru99/laravel-ai-agency-platform](https://github.com/imranbru99/laravel-ai-agency-platform) | 0 | Production-ready Laravel 13 & Filament 5 platform for AI implementation agencies... |
-| [ombabush/laravel-hearthis](https://github.com/ombabush/laravel-hearthis) | 0 | A Laravel client for the hearthis.at API: read a profile without a key, upload a... |
-| [ombabush/laravel-fourthwall](https://github.com/ombabush/laravel-fourthwall) | 0 | Put a Fourthwall merch shop on a Laravel site: shelves, filtered lists, product ... |
-| [Thorrdu/filament-upgrade-check](https://github.com/Thorrdu/filament-upgrade-check) | 0 | Know what blocks your Filament v3 → v4/v5 upgrade before you start: plugins with... |
-| [Thorrdu/filament-state-transitions](https://github.com/Thorrdu/filament-state-transitions) | 0 | State workflows for Filament v4/v5: enum or spatie model states as badges, tabs,... |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -59,26 +59,26 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [jeffersongoncalves/filament-widget-configuration](https://github.com/jeffersongoncalves/filament-widget-configuration) | 1 | 2026-12-14 | Configure global Filament widget defaults (polling interval,... |
-| [jeffersongoncalves/filament-sensible-defaults](https://github.com/jeffersongoncalves/filament-sensible-defaults) | 2 | 2026-12-14 | Opinionated global Filament defaults for forms, tables, acti... |
-| [oe2i/groy](https://github.com/oe2i/groy) | 0 | 2026-12-14 | Oe2i™ Groy is a Laravel package designed to accelerate web a... |
-| [jeffersongoncalves/filament-pwa](https://github.com/jeffersongoncalves/filament-pwa) | 4 | 2026-12-14 | Inject PWA head tags (manifest, theme-color, apple-touch) in... |
-| [jeffersongoncalves/filament-teams](https://github.com/jeffersongoncalves/filament-teams) | 3 | 2026-12-14 | A Filament plugin that adds multi-tenancy with Teams, member... |
-| [jeffersongoncalves/filament-metrics-fathom](https://github.com/jeffersongoncalves/filament-metrics-fathom) | 1 | 2026-12-14 | Filament plugin for Fathom Analytics metrics - dashboard wid... |
-| [jeffersongoncalves/filament-lgpd-dsar](https://github.com/jeffersongoncalves/filament-lgpd-dsar) | 1 | 2026-12-14 | Filament plugin to handle LGPD data subject requests (art. 1... |
-| [jeffersongoncalves/filament-gdpr-dsar](https://github.com/jeffersongoncalves/filament-gdpr-dsar) | 1 | 2026-12-14 | Filament plugin for laravel-gdpr-dsar: handle GDPR data subj... |
-| [jeffersongoncalves/filament-translation-manager](https://github.com/jeffersongoncalves/filament-translation-manager) | 1 | 2026-12-14 | Translation manager for Filament: edit app, JSON and vendor ... |
-| [jeffersongoncalves/filament-umami](https://github.com/jeffersongoncalves/filament-umami) | 4 | 2026-12-14 | Filament plugin for Umami analytics — tracking script inject... |
-| [jeffersongoncalves/filament-us-privacy-assessments](https://github.com/jeffersongoncalves/filament-us-privacy-assessments) | 2 | 2026-12-14 | Filament plugin for laravel-us-privacy-assessments: data pro... |
-| [jeffersongoncalves/filament-us-privacy](https://github.com/jeffersongoncalves/filament-us-privacy) | 1 | 2026-12-14 | Filament plugin for laravel-us-privacy: the personal data in... |
-| [jeffersongoncalves/filament-testimonial](https://github.com/jeffersongoncalves/filament-testimonial) | 1 | 2026-12-14 | Filament admin UI (CRUD) for jeffersongoncalves/laravel-test... |
-| [jeffersongoncalves/filament-skeleton](https://github.com/jeffersongoncalves/filament-skeleton) | 1 | 2026-12-14 | Automatic Flux-style skeleton loading states for Filament in... |
-| [jeffersongoncalves/filament-ccpa-requests](https://github.com/jeffersongoncalves/filament-ccpa-requests) | 1 | 2026-12-14 | Filament plugin for laravel-ccpa-requests: handle CCPA consu... |
-| [jeffersongoncalves/filament-simple-analytics](https://github.com/jeffersongoncalves/filament-simple-analytics) | 1 | 2026-12-14 | Filament plugin for Simple Analytics: injects the tracking s... |
-| [jeffersongoncalves/filament-short-url](https://github.com/jeffersongoncalves/filament-short-url) | 3 | 2026-12-14 | Filament admin resource for jeffersongoncalves/laravel-short... |
-| [jeffersongoncalves/filament-session-management](https://github.com/jeffersongoncalves/filament-session-management) | 1 | 2026-12-14 | A Filament plugin to read and manage Laravel's database sess... |
-| [jeffersongoncalves/filament-security-headers](https://github.com/jeffersongoncalves/filament-security-headers) | 1 | 2026-12-14 | Filament settings page for laravel-security-headers: edit th... |
+| [cable8mm/laravel-portone](https://github.com/cable8mm/laravel-portone) | 0 | 2026-12-14 | 한국의 PG사 포트원(PortOne) V2 단건 결제를 위한 Laravel 패키지입니다. Laravel Ca... |
+| [Thiritin/meteric](https://github.com/Thiritin/meteric) | 3 | 2026-12-14 | Advanced billing engine for Laravel: subscriptions, proratio... |
+| [tighten/laravel-package-port](https://github.com/tighten/laravel-package-port) | 7 | 2026-12-14 |  |
+| [ichinya/lekalo-php-laravel](https://github.com/ichinya/lekalo-php-laravel) | 0 | 2026-12-14 | Lekalo framework package for Laravel on top of the lekalo-ph... |
+| [Grazulex/laravel-statecraft](https://github.com/Grazulex/laravel-statecraft) | 8 | 2026-12-14 | 🧩 Define entity workflows declaratively (YAML), and control... |
 | [capell-app/capell](https://github.com/capell-app/capell) | 6 | 2026-12-14 | Extensible Laravel CMS built on Filament, with multi-site an... |
+| [openric/service](https://github.com/openric/service) | 0 | 2026-12-14 | Standalone OpenRiC API service: Laravel 12, extracted from H... |
+| [internetdata/sdk-php-laravel](https://github.com/internetdata/sdk-php-laravel) | 0 | 2026-12-14 | Official Laravel middleware for the InternetData API. Attach... |
+| [JBSommeling/scannr](https://github.com/JBSommeling/scannr) | 0 | 2026-12-14 | A Laravel package that crawls websites to detect broken link... |
+| [jund-fauz/eloquent-kompact](https://github.com/jund-fauz/eloquent-kompact) | 0 | 2026-12-14 | A set of automatic & helper tools to improve development exp... |
+| [SabbirHR/larashield](https://github.com/SabbirHR/larashield) | 0 | 2026-12-14 | Authentication, roles and permissions for Laravel: Sanctum t... |
+| [tahir242/online-exam](https://github.com/tahir242/online-exam) | 0 | 2026-12-14 | Free, self-hosted online & on-site examination system: paper... |
+| [njoguamos/laravel-pesapal](https://github.com/njoguamos/laravel-pesapal) | 8 | 2026-12-14 | Laravel Pesapal is a Laravel package designed to facilitate ... |
+| [Grazulex/laravel-atlas](https://github.com/Grazulex/laravel-atlas) | 25 | 2026-12-14 | 🗺️ Laravel Atlas scans your Laravel project to generate a c... |
+| [wundii/data-mapper-laravel-package](https://github.com/wundii/data-mapper-laravel-package) | 1 | 2026-12-14 | A Laravel Package providing seamless integration for the wun... |
+| [whoami15/payrex-laravel](https://github.com/whoami15/payrex-laravel) | 0 | 2026-12-14 | Unofficial Laravel package for PayRex - Modern payment platf... |
+| [liviu-hariton/newsforge](https://github.com/liviu-hariton/newsforge) | 2 | 2026-12-14 | Open-source newsroom and news publishing platform on Laravel... |
+| [Pharaonic/laravel-api-idempotency](https://github.com/Pharaonic/laravel-api-idempotency) | 0 | 2026-12-14 | Opt-in HTTP idempotency for Laravel APIs: Route::post(...)->... |
+| [gmllasacas/logistics-api](https://github.com/gmllasacas/logistics-api) | 0 | 2026-12-14 | A Laravel 8 REST API for managing deliveries, consolidated s... |
+| [mohsinmomin440/college-erp](https://github.com/mohsinmomin440/college-erp) | 0 | 2026-12-14 | College ERP built with Laravel 13, Livewire & PHP 8.4 — admi... |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-14T06:53 | 5 | 1741 | 8766 |
 | 2026-12-14T00:54 | 2 | 1744 | 8761 |
 | 2026-12-13T18:30 | 4 | 1741 | 8760 |
 | 2026-12-13T12:33 | 8 | 1737 | 8757 |
@@ -95,7 +96,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | 2026-12-12T12:33 | 0 | 1745 | 8741 |
 | 2026-12-12T06:38 | 2 | 1742 | 8741 |
 | 2026-12-12T00:50 | 3 | 1740 | 8739 |
-| 2026-12-11T18:31 | 7 | 1735 | 8736 |
 
 ---
 

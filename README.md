@@ -2,13 +2,19 @@
 
 Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
-**Total packages tracked:** 8766  
-**Last updated:** 2026-12-14T06:53:31.021Z
+**Total packages tracked:** 8772  
+**Last updated:** 2026-12-14T12:36:53.024Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [evanrden/mini-hris](https://github.com/evanrden/mini-hris) | 0 | HR system for Indonesian companies: employees, attendance, fingerprint import, h... |
+| [fomongole/Laravel-School-Management-API](https://github.com/fomongole/Laravel-School-Management-API) | 0 | A Laravel API for managing school operations across multiple schools. The codeba... |
+| [ceajans/verisunucu-bayi-laravel](https://github.com/ceajans/verisunucu-bayi-laravel) | 0 | Verisunucu.net Bayi API Laravel 8–12 paketi: VerisunucuBayi facade, artisan bağl... |
+| [syeniaazzahrama/laravel-modul15](https://github.com/syeniaazzahrama/laravel-modul15) | 0 | Third Party Packages di Laravel 13  |
+| [tikanaya430-lab/Modul-15](https://github.com/tikanaya430-lab/Modul-15) | 0 | Praktikum Laravel 13 - Third Party Packages |
+| [TyronBech/project-axiom](https://github.com/TyronBech/project-axiom) | 0 | Practice Laravel project for reviewing Laravel 13 fundamentals and packages. App... |
 | [tahir242/online-exam](https://github.com/tahir242/online-exam) | 0 | Free, self-hosted online & on-site examination system: paper authoring with revi... |
 | [SabbirHR/larashield](https://github.com/SabbirHR/larashield) | 0 | Authentication, roles and permissions for Laravel: Sanctum tokens, policies, aud... |
 | [gmllasacas/logistics-api](https://github.com/gmllasacas/logistics-api) | 0 | A Laravel 8 REST API for managing deliveries, consolidated shipments, stores, sa... |
@@ -23,12 +29,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | [Asah-cloud/church-management-system](https://github.com/Asah-cloud/church-management-system) | 0 | Church management system: members, sacraments, societies, donations, SMS notific... |
 | [behzadiziy/treoThings](https://github.com/behzadiziy/treoThings) | 2 | Open-source Trello-inspired task management platform built with Laravel, Livewir... |
 | [sachingupta0203/laravel-pulse-api](https://github.com/sachingupta0203/laravel-pulse-api) | 0 | Read-only REST/JSON API for every Laravel Pulse card. Build your own Pulse dashb... |
-| [mahmoudgammal/licentra-laravel](https://github.com/mahmoudgammal/licentra-laravel) | 0 | Licentra for Laravel · Issue licenses after checkout, handle refunds and manage ... |
-| [opensendhq/opensend-laravel](https://github.com/opensendhq/opensend-laravel) | 0 | OpenSend for Laravel: send your application's mail through OpenSend, call the AP... |
-| [Al-Falaq/laravel](https://github.com/Al-Falaq/laravel) | 1 | A Laravel package that wraps the al-falaq Islamic astronomy library, providing c... |
-| [fahmihasan31/modul-15-paw](https://github.com/fahmihasan31/modul-15-paw) | 0 | third party packages di laravel 13 |
-| [windhanur026-jpg/modul-15](https://github.com/windhanur026-jpg/modul-15) | 0 | Third Party Packages di Laravel 13 |
-| [parrotsoft/supergiros](https://github.com/parrotsoft/supergiros) | 1 | This package allows you to obtain the result of the lotteries managed by the Sup... |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -51,34 +51,34 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | [chinleung/laravel-multilingual-routes](https://github.com/chinleung/laravel-multilingual-routes) | 448 | A package to handle multilingual routes in your Laravel application. |
 | [clickbar/laravel-magellan](https://github.com/clickbar/laravel-magellan) | 445 | A modern PostGIS toolbox for Laravel |
 | [mehdi-fathi/eloquent-filter](https://github.com/mehdi-fathi/eloquent-filter) | 444 | Eloquent Filter is a package for filter data of models by the query strings. Eas... |
+| [Zakarialabib/myStockMaster](https://github.com/Zakarialabib/myStockMaster) | 444 | Laravel TALL Stack inventory and ERP for SMEs - multi-warehouse, reports, permis... |
 | [conedevelopment/bazar](https://github.com/conedevelopment/bazar) | 443 | Bazar is an e-commerce package for Laravel applications. |
-| [Zakarialabib/myStockMaster](https://github.com/Zakarialabib/myStockMaster) | 442 | Your All-in-One Inventory and ERP Management with Laravel TALLSTACK |
 | [awcodes/filament-curator](https://github.com/awcodes/filament-curator) | 440 | A media picker plugin for Filament Panels. |
 
 ## 🔥 Recently Active
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
+| [polirium/polirium](https://github.com/polirium/polirium) | 42 | 2026-12-14 | Polirium là một nền tảng ERP (Enterprise Resource Planning) ... |
+| [Smansilla98/SistemaDeGestion](https://github.com/Smansilla98/SistemaDeGestion) | 0 | 2026-12-14 | Sistema de gestion para restaurantes: mesas, pedidos, cocina... |
+| [evanrden/mini-hris](https://github.com/evanrden/mini-hris) | 0 | 2026-12-14 | HR system for Indonesian companies: employees, attendance, f... |
 | [cable8mm/laravel-portone](https://github.com/cable8mm/laravel-portone) | 0 | 2026-12-14 | 한국의 PG사 포트원(PortOne) V2 단건 결제를 위한 Laravel 패키지입니다. Laravel Ca... |
-| [Thiritin/meteric](https://github.com/Thiritin/meteric) | 3 | 2026-12-14 | Advanced billing engine for Laravel: subscriptions, proratio... |
-| [tighten/laravel-package-port](https://github.com/tighten/laravel-package-port) | 7 | 2026-12-14 |  |
-| [ichinya/lekalo-php-laravel](https://github.com/ichinya/lekalo-php-laravel) | 0 | 2026-12-14 | Lekalo framework package for Laravel on top of the lekalo-ph... |
-| [Grazulex/laravel-statecraft](https://github.com/Grazulex/laravel-statecraft) | 8 | 2026-12-14 | 🧩 Define entity workflows declaratively (YAML), and control... |
-| [capell-app/capell](https://github.com/capell-app/capell) | 6 | 2026-12-14 | Extensible Laravel CMS built on Filament, with multi-site an... |
-| [openric/service](https://github.com/openric/service) | 0 | 2026-12-14 | Standalone OpenRiC API service: Laravel 12, extracted from H... |
-| [internetdata/sdk-php-laravel](https://github.com/internetdata/sdk-php-laravel) | 0 | 2026-12-14 | Official Laravel middleware for the InternetData API. Attach... |
-| [JBSommeling/scannr](https://github.com/JBSommeling/scannr) | 0 | 2026-12-14 | A Laravel package that crawls websites to detect broken link... |
-| [jund-fauz/eloquent-kompact](https://github.com/jund-fauz/eloquent-kompact) | 0 | 2026-12-14 | A set of automatic & helper tools to improve development exp... |
-| [SabbirHR/larashield](https://github.com/SabbirHR/larashield) | 0 | 2026-12-14 | Authentication, roles and permissions for Laravel: Sanctum t... |
-| [tahir242/online-exam](https://github.com/tahir242/online-exam) | 0 | 2026-12-14 | Free, self-hosted online & on-site examination system: paper... |
+| [escapeboy/agent-fleet-o](https://github.com/escapeboy/agent-fleet-o) | 83 | 2026-12-14 | Open-source AI agent orchestration platform — self-hosted mi... |
+| [compressor-app/compressor-laravel](https://github.com/compressor-app/compressor-laravel) | 0 | 2026-12-14 | The official Laravel package for the Compressor API |
+| [haddowg/json-api-laravel](https://github.com/haddowg/json-api-laravel) | 0 | 2026-12-14 | Laravel package for haddowg/json-api: idiomatic routing, con... |
+| [ayjed/SitePulse](https://github.com/ayjed/SitePulse) | 21 | 2026-12-14 | Lightweight, self-hosted website uptime monitoring, TLS expi... |
+| [eznix86/laravel-computer](https://github.com/eznix86/laravel-computer) | 2 | 2026-12-14 | Give AI agents a computer: one API for sandboxes, WebAssembl... |
+| [liberusoftware/project-genealogy-laravel-filament](https://github.com/liberusoftware/project-genealogy-laravel-filament) | 195 | 2026-12-14 | Full genealogy and family tree building application using La... |
+| [Baspa/laravel-timezones](https://github.com/Baspa/laravel-timezones) | 2 | 2026-12-14 | This package offers a convenient solution for Laravel develo... |
+| [haakco/custd-sdk-laravel](https://github.com/haakco/custd-sdk-laravel) | 0 | 2026-12-14 | Laravel integration for Custd (read-only mirror of custd-sdk... |
+| [ranetrace/ranetrace-laravel](https://github.com/ranetrace/ranetrace-laravel) | 2 | 2026-12-14 | Laravel package for integrating with Ranetrace – error track... |
+| [Pollora/framework](https://github.com/Pollora/framework) | 35 | 2026-12-14 | The Laravel framework for WordPress: Blade, Laravel routing ... |
+| [njoguamos/laravel-otp](https://github.com/njoguamos/laravel-otp) | 8 | 2026-12-14 | Laravel OTP is a Laravel package that enables developers to ... |
 | [njoguamos/laravel-pesapal](https://github.com/njoguamos/laravel-pesapal) | 8 | 2026-12-14 | Laravel Pesapal is a Laravel package designed to facilitate ... |
-| [Grazulex/laravel-atlas](https://github.com/Grazulex/laravel-atlas) | 25 | 2026-12-14 | 🗺️ Laravel Atlas scans your Laravel project to generate a c... |
-| [wundii/data-mapper-laravel-package](https://github.com/wundii/data-mapper-laravel-package) | 1 | 2026-12-14 | A Laravel Package providing seamless integration for the wun... |
-| [whoami15/payrex-laravel](https://github.com/whoami15/payrex-laravel) | 0 | 2026-12-14 | Unofficial Laravel package for PayRex - Modern payment platf... |
-| [liviu-hariton/newsforge](https://github.com/liviu-hariton/newsforge) | 2 | 2026-12-14 | Open-source newsroom and news publishing platform on Laravel... |
-| [Pharaonic/laravel-api-idempotency](https://github.com/Pharaonic/laravel-api-idempotency) | 0 | 2026-12-14 | Opt-in HTTP idempotency for Laravel APIs: Route::post(...)->... |
-| [gmllasacas/logistics-api](https://github.com/gmllasacas/logistics-api) | 0 | 2026-12-14 | A Laravel 8 REST API for managing deliveries, consolidated s... |
-| [mohsinmomin440/college-erp](https://github.com/mohsinmomin440/college-erp) | 0 | 2026-12-14 | College ERP built with Laravel 13, Livewire & PHP 8.4 — admi... |
+| [waynestate/rollcall](https://github.com/waynestate/rollcall) | 0 | 2026-12-14 | WELD's fleet scanner: every app answers present with its PHP... |
+| [neuromomentum-ai/plexus](https://github.com/neuromomentum-ai/plexus) | 0 | 2026-12-14 | Plexus helps you add AI to the Laravel application you alrea... |
+| [mallardduck/blade-lucide-icons](https://github.com/mallardduck/blade-lucide-icons) | 112 | 2026-12-14 | A package to easily make use of Lucide Icons in your Laravel... |
+| [liberusoftware/project-real-estate-laravel-filament](https://github.com/liberusoftware/project-real-estate-laravel-filament) | 117 | 2026-12-14 | Real Estate / Estate Agent, solution for your Property Agenc... |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-14T12:36 | 6 | 1736 | 8772 |
 | 2026-12-14T06:53 | 5 | 1741 | 8766 |
 | 2026-12-14T00:54 | 2 | 1744 | 8761 |
 | 2026-12-13T18:30 | 4 | 1741 | 8760 |
@@ -95,7 +96,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | 2026-12-12T18:30 | 4 | 1741 | 8745 |
 | 2026-12-12T12:33 | 0 | 1745 | 8741 |
 | 2026-12-12T06:38 | 2 | 1742 | 8741 |
-| 2026-12-12T00:50 | 3 | 1740 | 8739 |
 
 ---
 

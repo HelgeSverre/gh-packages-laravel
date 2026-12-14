@@ -2678,5 +2678,25 @@
     "discovered_at": "2026-02-19T00:44:48.867Z",
     "archived_at": "2026-12-13T18:30:15.135Z",
     "archive_reason": "Stale: not seen in search results and last pushed 365 days ago"
+  },
+  "nahidnfr123/laravel-searchable": {
+    "name": "nahidnfr123/laravel-searchable",
+    "url": "https://github.com/nahidnfr123/laravel-searchable",
+    "description": "Laravel Package To make Eloquent Queries Shorter.",
+    "stars": 2,
+    "forks": 1,
+    "topics": [
+      "laravel-package",
+      "search",
+      "trait"
+    ],
+    "language": "PHP",
+    "license": null,
+    "created_at": "2023-08-09T09:49:40Z",
+    "updated_at": "2025-12-13T19:24:06Z",
+    "pushed_at": "2025-12-13T19:24:03Z",
+    "discovered_at": "2026-02-19T00:44:48.867Z",
+    "archived_at": "2026-12-14T00:54:02.893Z",
+    "archive_reason": "Stale: not seen in search results and last pushed 365 days ago"
   }
 }

@@ -2,13 +2,15 @@
 
 Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
-**Total packages tracked:** 8760  
-**Last updated:** 2026-12-13T18:30:15.192Z
+**Total packages tracked:** 8761  
+**Last updated:** 2026-12-14T00:54:02.944Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [justiceroyale1/laravel-webhook-shield](https://github.com/justiceroyale1/laravel-webhook-shield) | 0 | Self-hosted webhook ingestion for Laravel with Redis Streams buffering, transact... |
+| [ark-manager/site-failure-alerts-laravel](https://github.com/ark-manager/site-failure-alerts-laravel) | 0 | E-mails you when a Laravel app fails quietly: scheduler stopped, queue not worke... |
 | [imranbru99/dance-studio-management-system](https://github.com/imranbru99/dance-studio-management-system) | 0 | All-in-one Dance Studio, Club & Academy Management System built with Laravel 13,... |
 | [nadiakurmeila18/Third-Party-Packages-di-Laravel-13](https://github.com/nadiakurmeila18/Third-Party-Packages-di-Laravel-13) | 0 | Employee management web application built with Laravel 13, featuring server-side... |
 | [whoptools/cashier-whop](https://github.com/whoptools/cashier-whop) | 0 | Cashier-style Whop billing for Laravel: signed webhooks, events and a REST clien... |
@@ -27,8 +29,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | [ombabush/laravel-fourthwall](https://github.com/ombabush/laravel-fourthwall) | 0 | Put a Fourthwall merch shop on a Laravel site: shelves, filtered lists, product ... |
 | [Thorrdu/filament-upgrade-check](https://github.com/Thorrdu/filament-upgrade-check) | 0 | Know what blocks your Filament v3 → v4/v5 upgrade before you start: plugins with... |
 | [Thorrdu/filament-state-transitions](https://github.com/Thorrdu/filament-state-transitions) | 0 | State workflows for Filament v4/v5: enum or spatie model states as badges, tabs,... |
-| [roberteinsle/FamilyOS](https://github.com/roberteinsle/FamilyOS) | 0 | FamilyOS – a self-hostable, offline-friendly family hub: shared tasks, shopping ... |
-| [mohamedgalal280500/factory-inventory-livewire](https://github.com/mohamedgalal280500/factory-inventory-livewire) | 0 | Inventory and order processing for a manufacturing factory: stock ledger, reserv... |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -59,26 +59,26 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [rokde/laravel-pergament](https://github.com/rokde/laravel-pergament) | 3 | 2026-12-13 | A file-based CMS package for Laravel. Renders documentation,... |
-| [kaizerenrique/SistemaGremioLinhir](https://github.com/kaizerenrique/SistemaGremioLinhir) | 0 | 2026-12-13 | Gremio Linhir |
-| [neuromomentum-ai/plexus](https://github.com/neuromomentum-ai/plexus) | 0 | 2026-12-13 | Plexus helps you add AI to the Laravel application you alrea... |
-| [haddowg/json-api-laravel](https://github.com/haddowg/json-api-laravel) | 0 | 2026-12-13 | Laravel package for haddowg/json-api: idiomatic routing, con... |
-| [jeffersongoncalves/evolutionkitv5](https://github.com/jeffersongoncalves/evolutionkitv5) | 5 | 2026-12-13 | EvolutionKit starter kit built on Laravel 13.x and Filament ... |
-| [jeffersongoncalves/laravel-whatsapp-widget](https://github.com/jeffersongoncalves/laravel-whatsapp-widget) | 9 | 2026-12-13 | This Laravel package provides a simple yet customizable What... |
-| [dowardev/glitchvy](https://github.com/dowardev/glitchvy) | 0 | 2026-12-13 | Error reporter package (cliente + Laravel SDK). Minimal erro... |
-| [NativePHP/nativephp.com](https://github.com/NativePHP/nativephp.com) | 344 | 2026-12-13 | The NativePHP website |
-| [escapeboy/agent-fleet-o](https://github.com/escapeboy/agent-fleet-o) | 83 | 2026-12-13 | Open-source AI agent orchestration platform — self-hosted mi... |
-| [elcreator/aFina](https://github.com/elcreator/aFina) | 1 | 2026-12-13 | aFina helps Evolution CMS shop owners and package authors mo... |
-| [roduk/StockR](https://github.com/roduk/StockR) | 0 | 2026-12-13 | Self-hosted stock control for datacentre spares: drives, mem... |
-| [mytel-one/MytelRemot](https://github.com/mytel-one/MytelRemot) | 0 | 2026-12-13 | MyTel Remote: self-hosted remote desktop and remote support ... |
-| [Al-Falaq/laravel](https://github.com/Al-Falaq/laravel) | 1 | 2026-12-13 | A Laravel package that wraps the al-falaq Islamic astronomy ... |
-| [offload-project/laravel-toggle](https://github.com/offload-project/laravel-toggle) | 32 | 2026-12-13 | A simple and flexible feature toggle (feature flag) package ... |
-| [kyledoesdev/songrank.dev](https://github.com/kyledoesdev/songrank.dev) | 9 | 2026-12-13 | https://songrank.dev - Rank your favorite artists' tracks. |
-| [techenby/sunnyhome](https://github.com/techenby/sunnyhome) | 2 | 2026-12-13 |  |
-| [iazaran/smart-cache](https://github.com/iazaran/smart-cache) | 215 | 2026-12-13 | Laravel SmartCache - Optimize Caching for Large Data |
-| [YusainiU/Laravel-Security-Auditor](https://github.com/YusainiU/Laravel-Security-Auditor) | 0 | 2026-12-13 | Laravel package for automated vulnerability detection, secur... |
-| [PHP-Arazzo/php-arazzo](https://github.com/PHP-Arazzo/php-arazzo) | 0 | 2026-12-13 | The native Arazzo workflow engine for PHP and Laravel. Parse... |
-| [fklavyenet/webblocks-cms](https://github.com/fklavyenet/webblocks-cms) | 8 | 2026-12-13 | Open-source Laravel-native CMS for structured, multi-site pu... |
+| [jeffersongoncalves/filament-widget-configuration](https://github.com/jeffersongoncalves/filament-widget-configuration) | 1 | 2026-12-14 | Configure global Filament widget defaults (polling interval,... |
+| [jeffersongoncalves/filament-sensible-defaults](https://github.com/jeffersongoncalves/filament-sensible-defaults) | 2 | 2026-12-14 | Opinionated global Filament defaults for forms, tables, acti... |
+| [oe2i/groy](https://github.com/oe2i/groy) | 0 | 2026-12-14 | Oe2i™ Groy is a Laravel package designed to accelerate web a... |
+| [jeffersongoncalves/filament-pwa](https://github.com/jeffersongoncalves/filament-pwa) | 4 | 2026-12-14 | Inject PWA head tags (manifest, theme-color, apple-touch) in... |
+| [jeffersongoncalves/filament-teams](https://github.com/jeffersongoncalves/filament-teams) | 3 | 2026-12-14 | A Filament plugin that adds multi-tenancy with Teams, member... |
+| [jeffersongoncalves/filament-metrics-fathom](https://github.com/jeffersongoncalves/filament-metrics-fathom) | 1 | 2026-12-14 | Filament plugin for Fathom Analytics metrics - dashboard wid... |
+| [jeffersongoncalves/filament-lgpd-dsar](https://github.com/jeffersongoncalves/filament-lgpd-dsar) | 1 | 2026-12-14 | Filament plugin to handle LGPD data subject requests (art. 1... |
+| [jeffersongoncalves/filament-gdpr-dsar](https://github.com/jeffersongoncalves/filament-gdpr-dsar) | 1 | 2026-12-14 | Filament plugin for laravel-gdpr-dsar: handle GDPR data subj... |
+| [jeffersongoncalves/filament-translation-manager](https://github.com/jeffersongoncalves/filament-translation-manager) | 1 | 2026-12-14 | Translation manager for Filament: edit app, JSON and vendor ... |
+| [jeffersongoncalves/filament-umami](https://github.com/jeffersongoncalves/filament-umami) | 4 | 2026-12-14 | Filament plugin for Umami analytics — tracking script inject... |
+| [jeffersongoncalves/filament-us-privacy-assessments](https://github.com/jeffersongoncalves/filament-us-privacy-assessments) | 2 | 2026-12-14 | Filament plugin for laravel-us-privacy-assessments: data pro... |
+| [jeffersongoncalves/filament-us-privacy](https://github.com/jeffersongoncalves/filament-us-privacy) | 1 | 2026-12-14 | Filament plugin for laravel-us-privacy: the personal data in... |
+| [jeffersongoncalves/filament-testimonial](https://github.com/jeffersongoncalves/filament-testimonial) | 1 | 2026-12-14 | Filament admin UI (CRUD) for jeffersongoncalves/laravel-test... |
+| [jeffersongoncalves/filament-skeleton](https://github.com/jeffersongoncalves/filament-skeleton) | 1 | 2026-12-14 | Automatic Flux-style skeleton loading states for Filament in... |
+| [jeffersongoncalves/filament-ccpa-requests](https://github.com/jeffersongoncalves/filament-ccpa-requests) | 1 | 2026-12-14 | Filament plugin for laravel-ccpa-requests: handle CCPA consu... |
+| [jeffersongoncalves/filament-simple-analytics](https://github.com/jeffersongoncalves/filament-simple-analytics) | 1 | 2026-12-14 | Filament plugin for Simple Analytics: injects the tracking s... |
+| [jeffersongoncalves/filament-short-url](https://github.com/jeffersongoncalves/filament-short-url) | 3 | 2026-12-14 | Filament admin resource for jeffersongoncalves/laravel-short... |
+| [jeffersongoncalves/filament-session-management](https://github.com/jeffersongoncalves/filament-session-management) | 1 | 2026-12-14 | A Filament plugin to read and manage Laravel's database sess... |
+| [jeffersongoncalves/filament-security-headers](https://github.com/jeffersongoncalves/filament-security-headers) | 1 | 2026-12-14 | Filament settings page for laravel-security-headers: edit th... |
+| [capell-app/capell](https://github.com/capell-app/capell) | 6 | 2026-12-14 | Extensible Laravel CMS built on Filament, with multi-site an... |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-14T00:54 | 2 | 1744 | 8761 |
 | 2026-12-13T18:30 | 4 | 1741 | 8760 |
 | 2026-12-13T12:33 | 8 | 1737 | 8757 |
 | 2026-12-13T06:38 | 1 | 1743 | 8750 |
@@ -95,7 +96,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | 2026-12-12T06:38 | 2 | 1742 | 8741 |
 | 2026-12-12T00:50 | 3 | 1740 | 8739 |
 | 2026-12-11T18:31 | 7 | 1735 | 8736 |
-| 2026-12-11T12:35 | 9 | 1737 | 8729 |
 
 ---
 

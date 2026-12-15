@@ -2,13 +2,19 @@
 
 Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
-**Total packages tracked:** 8828  
-**Last updated:** 2026-12-15T06:42:15.529Z
+**Total packages tracked:** 8833  
+**Last updated:** 2026-12-15T12:36:37.943Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [solutionforest/filament-flow-builder](https://github.com/solutionforest/filament-flow-builder) | 0 | Card-based approval and workflow builder for Filament v5: define step types and ... |
+| [hardiksolanki90/laravel-metricool](https://github.com/hardiksolanki90/laravel-metricool) | 0 | Laravel package for Metricool's API: follower growth, posts, Reels, Stories and ... |
+| [DeZer04/fklink-laravel](https://github.com/DeZer04/fklink-laravel) | 0 | Laravel package for Fingerspot FK attendance machines over LAN TCP, without the ... |
+| [microweber-dev/laravel-package-server](https://github.com/microweber-dev/laravel-package-server) | 2 |  |
+| [hooman-mirghasemi/Laravel-iran-sms](https://github.com/hooman-mirghasemi/Laravel-iran-sms) | 25 | A well designed package for sending sms from iranian sms provider. |
+| [azcpavel/laravel-sonali-payment](https://github.com/azcpavel/laravel-sonali-payment) | 1 | A simple package for handling Sonali Bank Payment in Laravel. |
 | [amit-eiitech/filament-lucide-icons](https://github.com/amit-eiitech/filament-lucide-icons) | 0 | Lightweight Filament plugin for Lucide icons with a convenient enum and configur... |
 | [varunrajurkar/hubrela](https://github.com/varunrajurkar/hubrela) | 0 | One shared hub for your agency and its clients: projects, to-dos, messages, docs... |
 | [AsianManiac/coinvoy-laravel](https://github.com/AsianManiac/coinvoy-laravel) | 0 | Coinvoy for Laravel: accept Bitcoin and crypto payments paid straight to your ow... |
@@ -16,19 +22,13 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | [bowerbird-si/laravel-rust-sepa-xml](https://github.com/bowerbird-si/laravel-rust-sepa-xml) | 0 | Independent Rust implementation of the behaviour of digitick/sepa-xml: generate ... |
 | [siberfx/laravel-ai-search](https://github.com/siberfx/laravel-ai-search) | 0 | Laravel package for AI search readiness: generates robots.txt, XML sitemaps, llm... |
 | [Xanda-Labs/laravel-keycloak](https://github.com/Xanda-Labs/laravel-keycloak) | 0 | Read-only mirror of packages/laravel-keycloak from Xanda-Labs/keycloak-demo. Sen... |
-| [PxRishFv/avatar-check-laravel](https://github.com/PxRishFv/avatar-check-laravel) | 0 | avatar-check-laravel (Laravel package). Check a profile picture FaceOnLive face ... |
-| [Nathan-Gaudin/laravel-creator-guard](https://github.com/Nathan-Gaudin/laravel-creator-guard) | 0 | Someone is using my face. Find places your own photos appear so you can report f... |
-| [mhtmgybrd9-cell/free-tools-blade](https://github.com/mhtmgybrd9-cell/free-tools-blade) | 0 | free-tools-blade (Laravel package). A landing page for free image tools. FaceOnL... |
-| [IreshaLeo/docs-portal-laravel](https://github.com/IreshaLeo/docs-portal-laravel) | 0 | docs-portal-laravel (Laravel package). Quick-start docs, plus live widgets to se... |
-| [fliper-sys/laravel-deepfake-hub](https://github.com/fliper-sys/laravel-deepfake-hub) | 0 | laravel-deepfake-hub (Laravel package). What deepfakes are, how to spot them, an... |
-| [Dingo-4/laravel-footprint](https://github.com/Dingo-4/laravel-footprint) | 0 | A yearly checkup for your online footprint. Notes while building a Laravel packa... |
-| [brxk3n09/tools-directory-laravel](https://github.com/brxk3n09/tools-directory-laravel) | 0 | tools-directory-laravel (Laravel package). You run a site for people collecting ... |
-| [botelhofilhoc-ux/laravel-genealogy](https://github.com/botelhofilhoc-ux/laravel-genealogy) | 0 | Who is in this old photo?. Notes while building a Laravel package for family his... |
-| [B15cu1t/misinfo-desk-laravel](https://github.com/B15cu1t/misinfo-desk-laravel) | 0 | misinfo-desk-laravel. Notes while building a Laravel package for voters and volu... |
-| [Aegi31/laravel-factcheck-page](https://github.com/Aegi31/laravel-factcheck-page) | 0 | laravel-factcheck-page (Laravel package). Our desk's working notes and tools for... |
-| [mohamedsalah214/pingfox](https://github.com/mohamedsalah214/pingfox) | 0 | Self-hosted, real-time uptime & server monitoring in English and Arabic. Laravel... |
-| [ipflyworld/geolocation-php](https://github.com/ipflyworld/geolocation-php) | 0 | IPFly PHP SDK for IP geolocation with Composer. Suggest storefront currencies, l... |
-| [kavinrashminda-a11y/laravel-news-photo](https://github.com/kavinrashminda-a11y/laravel-news-photo) | 0 | laravel-news-photo (Laravel package). Check a photo that is going around before ... |
+| [PxRishFv/avatar-check-laravel](https://github.com/PxRishFv/avatar-check-laravel) | 6 | avatar-check-laravel (Laravel package). Check a profile picture FaceOnLive face ... |
+| [Nathan-Gaudin/laravel-creator-guard](https://github.com/Nathan-Gaudin/laravel-creator-guard) | 5 | Someone is using my face. Find places your own photos appear so you can report f... |
+| [mhtmgybrd9-cell/free-tools-blade](https://github.com/mhtmgybrd9-cell/free-tools-blade) | 5 | free-tools-blade (Laravel package). A landing page for free image tools. FaceOnL... |
+| [IreshaLeo/docs-portal-laravel](https://github.com/IreshaLeo/docs-portal-laravel) | 4 | docs-portal-laravel (Laravel package). Quick-start docs, plus live widgets to se... |
+| [fliper-sys/laravel-deepfake-hub](https://github.com/fliper-sys/laravel-deepfake-hub) | 4 | laravel-deepfake-hub (Laravel package). What deepfakes are, how to spot them, an... |
+| [Dingo-4/laravel-footprint](https://github.com/Dingo-4/laravel-footprint) | 5 | A yearly checkup for your online footprint. Notes while building a Laravel packa... |
+| [brxk3n09/tools-directory-laravel](https://github.com/brxk3n09/tools-directory-laravel) | 5 | tools-directory-laravel (Laravel package). You run a site for people collecting ... |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -59,26 +59,26 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [capell-app/capell](https://github.com/capell-app/capell) | 6 | 2026-12-15 | Extensible Laravel CMS built on Filament, with multi-site an... |
-| [fomongole/Laravel-School-Management-API](https://github.com/fomongole/Laravel-School-Management-API) | 0 | 2026-12-15 | A Laravel API for managing school operations across multiple... |
+| [lenorix/filament-autosave](https://github.com/lenorix/filament-autosave) | 18 | 2026-12-15 | Saves form changes after the user pauses typing |
+| [microweber-dev/laravel-package-server](https://github.com/microweber-dev/laravel-package-server) | 2 | 2026-12-15 |  |
+| [haddowg/json-api-laravel](https://github.com/haddowg/json-api-laravel) | 0 | 2026-12-15 | Laravel package for haddowg/json-api: idiomatic routing, con... |
+| [hooman-mirghasemi/Laravel-iran-sms](https://github.com/hooman-mirghasemi/Laravel-iran-sms) | 25 | 2026-12-15 | A well designed package for sending sms from iranian sms pro... |
+| [escapeboy/agent-fleet-o](https://github.com/escapeboy/agent-fleet-o) | 83 | 2026-12-15 | Open-source AI agent orchestration platform — self-hosted mi... |
+| [tkozelek/cnmx_zmeny](https://github.com/tkozelek/cnmx_zmeny) | 0 | 2026-12-15 | Shift planning app used by about 30 cinema staff: weekly sig... |
+| [haakco/custd-sdk-laravel](https://github.com/haakco/custd-sdk-laravel) | 0 | 2026-12-15 | Laravel integration for Custd (read-only mirror of custd-sdk... |
+| [elcreator/aFina](https://github.com/elcreator/aFina) | 1 | 2026-12-15 | aFina helps Evolution CMS shop owners and package authors mo... |
+| [Pharaonic/laravel-sluggable](https://github.com/Pharaonic/laravel-sluggable) | 8 | 2026-12-15 | Slugs for Laravel Eloquent models, powered by Pharaonic PHP ... |
 | [iquesters/organisation](https://github.com/iquesters/organisation) | 0 | 2026-12-15 | The Organisation Package provides a structured way to manage... |
+| [christopheraseidl/laravel-email-composer](https://github.com/christopheraseidl/laravel-email-composer) | 0 | 2026-12-15 | A simple Laravel package to compose email drafts and send to... |
 | [iquesters/foundation](https://github.com/iquesters/foundation) | 0 | 2026-12-15 | A foundational package providing base classes and utilities ... |
 | [iquesters/user-management](https://github.com/iquesters/user-management) | 0 | 2026-12-15 | A modular and extendable Laravel package that provides user ... |
-| [internetdata/sdk-php-laravel](https://github.com/internetdata/sdk-php-laravel) | 0 | 2026-12-15 | Official Laravel middleware for the InternetData API. Attach... |
-| [liviu-hariton/newsforge](https://github.com/liviu-hariton/newsforge) | 2 | 2026-12-15 | Open-source newsroom and news publishing platform on Laravel... |
-| [neuromomentum-ai/plexus](https://github.com/neuromomentum-ai/plexus) | 0 | 2026-12-15 | Plexus helps you add AI to the Laravel application you alrea... |
-| [kyledoesdev/songrank.dev](https://github.com/kyledoesdev/songrank.dev) | 9 | 2026-12-15 | https://songrank.dev - Rank your favorite artists' tracks. |
-| [bowerbird-si/laravel-rust-sepa-xml](https://github.com/bowerbird-si/laravel-rust-sepa-xml) | 0 | 2026-12-15 | Independent Rust implementation of the behaviour of digitick... |
-| [NeftaliYagua/reservas](https://github.com/NeftaliYagua/reservas) | 0 | 2026-12-15 | Sistema de Reservas Genérico PaaS - Laravel 12 + Filament 5 ... |
-| [Thiritin/meteric](https://github.com/Thiritin/meteric) | 3 | 2026-12-15 | Advanced billing engine for Laravel: subscriptions, proratio... |
-| [ITMOSOFT/laravel-payments](https://github.com/ITMOSOFT/laravel-payments) | 0 | 2026-12-15 | This will provide a payment-management layer that connects c... |
-| [cativo23/amigo-tcg](https://github.com/cativo23/amigo-tcg) | 0 | 2026-12-15 | Personal Pokémon TCG collection tracker with daily-synced ma... |
-| [finity-labs/fin-components](https://github.com/finity-labs/fin-components) | 0 | 2026-12-15 | Monorepo for Finity Labs' Filament packages |
-| [mc0de/laravel-invoices](https://github.com/mc0de/laravel-invoices) | 0 | 2026-12-15 | Laravel package to generate PDF invoices from various custom... |
-| [varunrajurkar/hubrela](https://github.com/varunrajurkar/hubrela) | 0 | 2026-12-15 | One shared hub for your agency and its clients: projects, to... |
-| [storyfeed/storyfeed](https://github.com/storyfeed/storyfeed) | 1 | 2026-12-15 | Activity feeds for Laravel, aligned with the W3C Activity St... |
-| [pushery/ai-content-marking-for-laravel](https://github.com/pushery/ai-content-marking-for-laravel) | 2 | 2026-12-15 | Marks AI-generated content in Laravel: machine-readable mark... |
-| [todperman/hybridssw](https://github.com/todperman/hybridssw) | 0 | 2026-12-15 | ระบบจองชั่วโมงเทรน Srisawan Hybrid Workout — Laravel 12 + Li... |
+| [patchlevel/laravel-event-sourcing](https://github.com/patchlevel/laravel-event-sourcing) | 8 | 2026-12-15 | An event sourcing laravel package, complete with all the ess... |
+| [MarkColeMukisa/nevela-laravel](https://github.com/MarkColeMukisa/nevela-laravel) | 1 | 2026-12-15 | Nevela for Laravel. Read-only copy of packages/laravel from ... |
+| [openric/service](https://github.com/openric/service) | 0 | 2026-12-15 | Standalone OpenRiC API service: Laravel 12, extracted from H... |
+| [azcpavel/laravel-sonali-payment](https://github.com/azcpavel/laravel-sonali-payment) | 1 | 2026-12-15 | A simple package for handling Sonali Bank Payment in Laravel... |
+| [spatie/laravel-livewire-wizard](https://github.com/spatie/laravel-livewire-wizard) | 418 | 2026-12-15 | Headless Livewire components to build wizards |
+| [omarRaafat/package-paymob-payouts](https://github.com/omarRaafat/package-paymob-payouts) | 1 | 2026-12-15 | Paymob wallet payouts for Egypt in Laravel: send money to mo... |
+| [jeffersongoncalves/filament-gdpr-dpia](https://github.com/jeffersongoncalves/filament-gdpr-dpia) | 1 | 2026-12-15 | Filament plugin for laravel-gdpr-dpia: data protection impac... |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-15T12:36 | 6 | 1735 | 8833 |
 | 2026-12-15T06:42 | 17 | 1725 | 8828 |
 | 2026-12-15T00:49 | 34 | 1708 | 8812 |
 | 2026-12-14T18:31 | 7 | 1734 | 8778 |
@@ -95,7 +96,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | 2026-12-13T18:30 | 4 | 1741 | 8760 |
 | 2026-12-13T12:33 | 8 | 1737 | 8757 |
 | 2026-12-13T06:38 | 1 | 1743 | 8750 |
-| 2026-12-13T00:54 | 5 | 1741 | 8750 |
 
 ---
 

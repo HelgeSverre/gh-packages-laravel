@@ -2,33 +2,33 @@
 
 Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
-**Total packages tracked:** 8778  
-**Last updated:** 2026-12-14T18:31:17.173Z
+**Total packages tracked:** 8812  
+**Last updated:** 2026-12-15T00:49:27.691Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
-| [amit-eiitech/filament-turnstile](https://github.com/amit-eiitech/filament-turnstile) | 2 | Strict, action-aware Cloudflare Turnstile for Filament 5 — hostname allowlisting... |
-| [mizbanha/filament-media-library](https://github.com/mizbanha/filament-media-library) | 0 | A complete media library for Filament with folders, tags, uploads, image editing... |
-| [mohamedsalah214/raqib](https://github.com/mohamedsalah214/raqib) | 0 | Self-hosted, real-time uptime & server monitoring in English and Arabic. Laravel... |
-| [mario-lasic/stockflow](https://github.com/mario-lasic/stockflow) | 0 | Multi-warehouse inventory management system built with Laravel, Livewire, and Po... |
-| [xSAMRATx/laravel-vue-lab](https://github.com/xSAMRATx/laravel-vue-lab) | 0 | Learn Vue 3 inside a Laravel 12 project, level by level (1–100): live demos, fil... |
-| [mooxphp/github](https://github.com/mooxphp/github) | 5 | GitHub API Resource for Laravel and Filament |
-| [mooxphp/hub](https://github.com/mooxphp/hub) | 5 | Package Management for Laravel and Filament |
-| [evanrden/mini-hris](https://github.com/evanrden/mini-hris) | 0 | HR system for Indonesian companies: employees, attendance, fingerprint import, h... |
-| [fomongole/Laravel-School-Management-API](https://github.com/fomongole/Laravel-School-Management-API) | 0 | A Laravel API for managing school operations across multiple schools. The codeba... |
-| [ceajans/verisunucu-bayi-laravel](https://github.com/ceajans/verisunucu-bayi-laravel) | 0 | Verisunucu.net Bayi API Laravel 8–12 paketi: VerisunucuBayi facade, artisan bağl... |
-| [syeniaazzahrama/laravel-modul15](https://github.com/syeniaazzahrama/laravel-modul15) | 0 | Third Party Packages di Laravel 13  |
-| [tikanaya430-lab/Modul-15](https://github.com/tikanaya430-lab/Modul-15) | 0 | Praktikum Laravel 13 - Third Party Packages |
-| [TyronBech/project-axiom](https://github.com/TyronBech/project-axiom) | 0 | Practice Laravel project for reviewing Laravel 13 fundamentals and packages. App... |
-| [tahir242/online-exam](https://github.com/tahir242/online-exam) | 0 | Free, self-hosted online & on-site examination system: paper authoring with revi... |
-| [SabbirHR/larashield](https://github.com/SabbirHR/larashield) | 0 | Authentication, roles and permissions for Laravel: Sanctum tokens, policies, aud... |
-| [gmllasacas/logistics-api](https://github.com/gmllasacas/logistics-api) | 0 | A Laravel 8 REST API for managing deliveries, consolidated shipments, stores, sa... |
-| [SohaibKhaliq/botble-ai-chatbot](https://github.com/SohaibKhaliq/botble-ai-chatbot) | 0 | Multi-provider AI chatbot plugin for Botble CMS — Gemini, ChatGPT, Claude, DeepS... |
-| [DefectiveCode/qrcode](https://github.com/DefectiveCode/qrcode) | 2 | A Laravel-first QR code package for PHP. Writes styled QR codes in nine formats,... |
-| [justiceroyale1/laravel-webhook-shield](https://github.com/justiceroyale1/laravel-webhook-shield) | 1 | Self-hosted webhook ingestion for Laravel with Redis Streams buffering, transact... |
-| [ark-manager/site-failure-alerts-laravel](https://github.com/ark-manager/site-failure-alerts-laravel) | 0 | E-mails you when a Laravel app fails quietly: scheduler stopped, queue not worke... |
+| [mohamedsalah214/pingfox](https://github.com/mohamedsalah214/pingfox) | 0 | Self-hosted, real-time uptime & server monitoring in English and Arabic. Laravel... |
+| [ipflyworld/geolocation-php](https://github.com/ipflyworld/geolocation-php) | 0 | IPFly PHP SDK for IP geolocation with Composer. Suggest storefront currencies, l... |
+| [kavinrashminda-a11y/laravel-news-photo](https://github.com/kavinrashminda-a11y/laravel-news-photo) | 0 | laravel-news-photo (Laravel package). Check a photo that is going around before ... |
+| [KEYBOYee/catfish-corner-laravel](https://github.com/KEYBOYee/catfish-corner-laravel) | 0 | Is that profile photo real?. Notes while building a Laravel package for people w... |
+| [josericardoborgesvieira97-eng/free-tools-blade](https://github.com/josericardoborgesvieira97-eng/free-tools-blade) | 0 | free-tools-blade (Laravel package). A landing page for free image tools. FaceOnL... |
+| [jonnycooperx-crypto/misinfo-desk-laravel](https://github.com/jonnycooperx-crypto/misinfo-desk-laravel) | 0 | misinfo-desk-laravel. Notes while building a Laravel package for voters and volu... |
+| [JinLiu-Asura/moderator-toolkit-blade](https://github.com/JinLiu-Asura/moderator-toolkit-blade) | 0 | Forum Moderator Toolkit: Laravel package. A toolkit page for moderators handling... |
+| [HILLERrs/art-check-laravel](https://github.com/HILLERrs/art-check-laravel) | 0 | art-check-laravel (Laravel package). Forgers recycle photographs and portraits. ... |
+| [fabrizzioscarponi-lang/avatar-check-laravel](https://github.com/fabrizzioscarponi-lang/avatar-check-laravel) | 0 | avatar-check-laravel (Laravel package). Check a profile picture FaceOnLive face ... |
+| [Ebrahim-71/scam-help-page-laravel](https://github.com/Ebrahim-71/scam-help-page-laravel) | 0 | scam-help-page-laravel (Laravel package). Scammers borrow photos of real people.... |
+| [ean161/portfolio-guard-laravel](https://github.com/ean161/portfolio-guard-laravel) | 0 | Model Portfolio Guard. Fake agencies reuse models' pictures. Check where yours a... |
+| [darkcrused/laravel-deepfake-hub](https://github.com/darkcrused/laravel-deepfake-hub) | 0 | laravel-deepfake-hub (Laravel package). What deepfakes are, how to spot them, an... |
+| [cuthbert2025/laravel-footprint](https://github.com/cuthbert2025/laravel-footprint) | 0 | A yearly checkup for your online footprint. Notes while building a Laravel packa... |
+| [atomicRP2026/laravel-genealogy](https://github.com/atomicRP2026/laravel-genealogy) | 0 | Who is in this old photo?. Notes while building a Laravel package for family his... |
+| [ranzfe/scam-help-page-laravel](https://github.com/ranzfe/scam-help-page-laravel) | 0 | scam-help-page-laravel (Laravel package). Scammers borrow photos of real people.... |
+| [Raj-das2004/vendor-check-blade](https://github.com/Raj-das2004/vendor-check-blade) | 0 | Wedding Vendor Check: Laravel package. Fake vendors copy portfolios. Check befor... |
+| [NVdev22/osint-directory-laravel](https://github.com/NVdev22/osint-directory-laravel) | 0 | osint-directory-laravel (Laravel package). A curated page of tools for verifying... |
+| [Nathan-Gaudin/buyer-safety-blade](https://github.com/Nathan-Gaudin/buyer-safety-blade) | 0 | buyer-safety-blade (Laravel package). Profile photos on classifieds are often st... |
+| [NasimNajand/scam-help-blade](https://github.com/NasimNajand/scam-help-blade) | 0 | scam-help-blade (Laravel package). A helper's page for sitting with a victim and... |
+| [missytemmy/osint-lab-blade](https://github.com/missytemmy/osint-lab-blade) | 0 | osint-lab-blade (Laravel package). Course notes for tracing where a photo came f... |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -59,26 +59,26 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [laranail/package-tools](https://github.com/laranail/package-tools) | 0 | 2026-12-14 | Runtime base library for building Laravel packages: fluent P... |
-| [dgtlss/capsule](https://github.com/dgtlss/capsule) | 19 | 2026-12-14 | A comprehensive Laravel package for backing up databases and... |
-| [guilhermepolicarpo/llumo](https://github.com/guilhermepolicarpo/llumo) | 0 | 2026-12-14 | Sistema de gestão para centros espíritas: assistidos, agenda... |
-| [zhoorta/magnetite](https://github.com/zhoorta/magnetite) | 0 | 2026-12-14 | Self-hosted music player with loudness meters (LUFS, true pe... |
-| [datalogix/laravel-datatable](https://github.com/datalogix/laravel-datatable) | 0 | 2026-12-14 | Laravel Datatable is a package to build dynamic tables with ... |
-| [capell-app/capell](https://github.com/capell-app/capell) | 6 | 2026-12-14 | Extensible Laravel CMS built on Filament, with multi-site an... |
-| [mario-lasic/stockflow](https://github.com/mario-lasic/stockflow) | 0 | 2026-12-14 | Multi-warehouse inventory management system built with Larav... |
-| [Grazulex/laravel-tddraft](https://github.com/Grazulex/laravel-tddraft) | 3 | 2026-12-14 | 🧪 Write, track, and promote exploratory TDD scenarios in La... |
-| [neuromomentum-ai/plexus](https://github.com/neuromomentum-ai/plexus) | 0 | 2026-12-14 | Plexus helps you add AI to the Laravel application you alrea... |
-| [jeffersongoncalves/filakitv4](https://github.com/jeffersongoncalves/filakitv4) | 10 | 2026-12-14 | FilaKit starter kit built on Laravel 13.x and Filament 4.x w... |
-| [ShieldCI/laravel](https://github.com/ShieldCI/laravel) | 5 | 2026-12-14 | Automated code analysis for Laravel applications with 73 ope... |
-| [fklavyenet/webblocks-cms](https://github.com/fklavyenet/webblocks-cms) | 8 | 2026-12-14 | Open-source Laravel-native CMS for structured, multi-site pu... |
-| [tighten/laravel-package-port](https://github.com/tighten/laravel-package-port) | 7 | 2026-12-14 |  |
-| [escalated-dev/escalated-laravel](https://github.com/escalated-dev/escalated-laravel) | 34 | 2026-12-14 | Add a complete open-source helpdesk to Laravel. Support tick... |
-| [acocorp/aco.personal](https://github.com/acocorp/aco.personal) | 0 | 2026-12-14 | Gestão de alunos e treinos para personal trainers: agenda, f... |
-| [saucebase-dev/auth](https://github.com/saucebase-dev/auth) | 2 | 2026-12-14 | Laravel authentication module for Saucebase: login, registra... |
-| [cable8mm/laravel-portone](https://github.com/cable8mm/laravel-portone) | 0 | 2026-12-14 | 한국의 PG사 포트원(PortOne) V2 단건 결제를 위한 Laravel 패키지입니다. Laravel Ca... |
-| [wire-up-dev/wire-up](https://github.com/wire-up-dev/wire-up) | 12 | 2026-12-14 | Wire Up CMS: an open-source, self-hosted Laravel CMS that up... |
-| [ShieldCI/analyzers-core](https://github.com/ShieldCI/analyzers-core) | 1 | 2026-12-14 | ShieldCI Analyzers Core - Shared foundation for building sta... |
-| [Kyon147/laravel-shopify](https://github.com/Kyon147/laravel-shopify) | 499 | 2026-12-14 | A full-featured Laravel package for aiding in Shopify App de... |
+| [mohamedsalah214/pingfox](https://github.com/mohamedsalah214/pingfox) | 0 | 2026-12-15 | Self-hosted, real-time uptime & server monitoring in English... |
+| [maiobarbero/laravel-boost-ddd](https://github.com/maiobarbero/laravel-boost-ddd) | 11 | 2026-12-15 | Laravel Boost DDD gives agents the architectural rules they ... |
+| [relaticle/custom-fields](https://github.com/relaticle/custom-fields) | 168 | 2026-12-15 | Filament plugin that allows to add dynamic, user-defined for... |
+| [makroz/mk-director-laravel](https://github.com/makroz/mk-director-laravel) | 0 | 2026-12-15 | Laravel package for mk-director monorepo — admin module scaf... |
+| [entrolytics/laravel](https://github.com/entrolytics/laravel) | 0 | 2026-12-15 | Laravel package for Entrolytics - First-party growth analyti... |
+| [liviu-hariton/newsforge](https://github.com/liviu-hariton/newsforge) | 2 | 2026-12-15 | Open-source newsroom and news publishing platform on Laravel... |
+| [storyfeed/storyfeed](https://github.com/storyfeed/storyfeed) | 1 | 2026-12-15 | Activity feeds for Laravel, aligned with the W3C Activity St... |
+| [tooinfinity/lingua](https://github.com/tooinfinity/lingua) | 0 | 2026-12-15 | A minimal Laravel localization package for Inertia.js and Re... |
+| [schoolaid/assistant](https://github.com/schoolaid/assistant) | 0 | 2026-12-15 | Panel assistant engine shared by SAID apps (Laravel package) |
+| [kavinrashminda-a11y/laravel-news-photo](https://github.com/kavinrashminda-a11y/laravel-news-photo) | 0 | 2026-12-15 | laravel-news-photo (Laravel package). Check a photo that is ... |
+| [KEYBOYee/catfish-corner-laravel](https://github.com/KEYBOYee/catfish-corner-laravel) | 0 | 2026-12-15 | Is that profile photo real?. Notes while building a Laravel ... |
+| [josericardoborgesvieira97-eng/free-tools-blade](https://github.com/josericardoborgesvieira97-eng/free-tools-blade) | 0 | 2026-12-15 | free-tools-blade (Laravel package). A landing page for free ... |
+| [jonnycooperx-crypto/misinfo-desk-laravel](https://github.com/jonnycooperx-crypto/misinfo-desk-laravel) | 0 | 2026-12-15 | misinfo-desk-laravel. Notes while building a Laravel package... |
+| [JinLiu-Asura/moderator-toolkit-blade](https://github.com/JinLiu-Asura/moderator-toolkit-blade) | 0 | 2026-12-15 | Forum Moderator Toolkit: Laravel package. A toolkit page for... |
+| [HILLERrs/art-check-laravel](https://github.com/HILLERrs/art-check-laravel) | 0 | 2026-12-15 | art-check-laravel (Laravel package). Forgers recycle photogr... |
+| [waynestate/rollcall](https://github.com/waynestate/rollcall) | 0 | 2026-12-15 | WELD's fleet scanner: every app answers present with its PHP... |
+| [fabrizzioscarponi-lang/avatar-check-laravel](https://github.com/fabrizzioscarponi-lang/avatar-check-laravel) | 0 | 2026-12-14 | avatar-check-laravel (Laravel package). Check a profile pict... |
+| [Ebrahim-71/scam-help-page-laravel](https://github.com/Ebrahim-71/scam-help-page-laravel) | 0 | 2026-12-14 | scam-help-page-laravel (Laravel package). Scammers borrow ph... |
+| [ean161/portfolio-guard-laravel](https://github.com/ean161/portfolio-guard-laravel) | 0 | 2026-12-14 | Model Portfolio Guard. Fake agencies reuse models' pictures.... |
+| [darkcrused/laravel-deepfake-hub](https://github.com/darkcrused/laravel-deepfake-hub) | 0 | 2026-12-14 | laravel-deepfake-hub (Laravel package). What deepfakes are, ... |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-15T00:49 | 34 | 1708 | 8812 |
 | 2026-12-14T18:31 | 7 | 1734 | 8778 |
 | 2026-12-14T12:36 | 6 | 1736 | 8772 |
 | 2026-12-14T06:53 | 5 | 1741 | 8766 |
@@ -95,7 +96,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | 2026-12-13T06:38 | 1 | 1743 | 8750 |
 | 2026-12-13T00:54 | 5 | 1741 | 8750 |
 | 2026-12-12T18:30 | 4 | 1741 | 8745 |
-| 2026-12-12T12:33 | 0 | 1745 | 8741 |
 
 ---
 

@@ -1613,7 +1613,7 @@
     "license": "MIT",
     "created_at": "2025-05-25T17:58:45Z",
     "updated_at": "2026-11-09T23:07:23Z",
-    "pushed_at": "2026-12-08T07:12:02Z",
+    "pushed_at": "2026-12-14T23:21:02Z",
     "discovered_at": "2026-01-29T01:22:25.333Z"
   },
   "devmahmoudmustafa/laravel-nafath": {
@@ -3618,7 +3618,7 @@
     "license": "MIT",
     "created_at": "2026-01-13T23:17:01Z",
     "updated_at": "2026-12-01T00:35:30Z",
-    "pushed_at": "2026-12-14T01:32:33Z",
+    "pushed_at": "2026-12-15T00:06:07Z",
     "discovered_at": "2026-01-29T01:22:25.333Z"
   },
   "mallardduck/blade-lucide-icons": {
@@ -4240,7 +4240,7 @@
     "license": "MIT",
     "created_at": "2025-06-10T20:09:46Z",
     "updated_at": "2026-11-03T23:43:22Z",
-    "pushed_at": "2026-12-14T15:47:50Z",
+    "pushed_at": "2026-12-14T20:46:32Z",
     "discovered_at": "2026-01-29T01:22:25.334Z"
   },
   "thtg88/journalism": {
@@ -6071,7 +6071,7 @@
     "url": "https://github.com/venturedrake/laravel-crm",
     "description": "Open Source Laravel CRM Package",
     "stars": 478,
-    "forks": 194,
+    "forks": 195,
     "topics": [
       "contact-management",
       "contact-management-system",
@@ -6875,7 +6875,7 @@
     "license": "MIT",
     "created_at": "2025-11-07T00:01:09Z",
     "updated_at": "2026-12-02T07:18:39Z",
-    "pushed_at": "2026-12-14T18:09:55Z",
+    "pushed_at": "2026-12-14T19:06:51Z",
     "discovered_at": "2026-01-29T01:22:25.334Z"
   },
   "yuges-code/laravel-ownable": {
@@ -15450,7 +15450,7 @@
     "license": "MIT",
     "created_at": "2025-03-14T20:27:54Z",
     "updated_at": "2026-10-26T06:12:40Z",
-    "pushed_at": "2026-12-10T20:02:00Z",
+    "pushed_at": "2026-12-14T19:33:04Z",
     "discovered_at": "2026-01-29T01:22:25.334Z"
   },
   "cslant/laravel-like": {
@@ -22048,7 +22048,7 @@
     "license": "MIT",
     "created_at": "2026-02-15T10:48:52Z",
     "updated_at": "2026-12-04T17:59:41Z",
-    "pushed_at": "2026-12-13T09:59:50Z",
+    "pushed_at": "2026-12-14T22:00:49Z",
     "discovered_at": "2026-02-15T12:08:35.648Z"
   },
   "gigerit/laravel-mysql-optimize": {
@@ -23579,7 +23579,7 @@
     "license": "AGPL-3.0",
     "created_at": "2024-09-11T16:29:11Z",
     "updated_at": "2026-11-29T15:25:58Z",
-    "pushed_at": "2026-12-13T20:51:14Z",
+    "pushed_at": "2026-12-15T00:21:38Z",
     "discovered_at": "2026-02-19T00:44:48.866Z"
   },
   "mostafaarafatt/laravel-ai-database": {
@@ -24736,7 +24736,7 @@
     "license": "MIT",
     "created_at": "2023-04-19T08:43:19Z",
     "updated_at": "2026-12-13T19:23:53Z",
-    "pushed_at": "2026-12-09T08:32:56Z",
+    "pushed_at": "2026-12-14T23:32:06Z",
     "discovered_at": "2026-02-19T00:44:48.866Z"
   },
   "mrgarest/firebase-sender": {
@@ -29994,7 +29994,7 @@
     "license": "MIT",
     "created_at": "2025-07-06T15:45:53Z",
     "updated_at": "2026-11-10T21:26:52Z",
-    "pushed_at": "2026-11-10T18:50:57Z",
+    "pushed_at": "2026-12-14T18:45:20Z",
     "discovered_at": "2026-02-19T00:44:48.867Z"
   },
   "spaghettijeff/laravel-chunky": {
@@ -31227,7 +31227,7 @@
     "license": "MIT",
     "created_at": "2025-08-11T02:11:39Z",
     "updated_at": "2026-11-09T16:17:19Z",
-    "pushed_at": "2026-12-14T00:25:12Z",
+    "pushed_at": "2026-12-14T19:55:42Z",
     "discovered_at": "2026-02-19T00:44:48.867Z"
   },
   "awcodes/matinee": {
@@ -32071,7 +32071,7 @@
     "license": "MIT",
     "created_at": "2024-10-14T09:25:44Z",
     "updated_at": "2026-11-15T23:04:47Z",
-    "pushed_at": "2026-12-14T12:17:58Z",
+    "pushed_at": "2026-12-14T21:12:29Z",
     "discovered_at": "2026-02-19T00:44:48.867Z"
   },
   "tomatophp/filament-media-manager": {
@@ -32780,7 +32780,7 @@
     "license": "MIT",
     "created_at": "2025-05-05T16:03:12Z",
     "updated_at": "2026-11-10T21:45:27Z",
-    "pushed_at": "2026-12-14T18:13:51Z",
+    "pushed_at": "2026-12-14T19:55:15Z",
     "discovered_at": "2026-02-19T00:44:48.867Z"
   },
   "mgeurts/genealogy": {
@@ -33148,7 +33148,7 @@
     "license": "MIT",
     "created_at": "2025-03-13T21:54:10Z",
     "updated_at": "2026-11-11T12:06:56Z",
-    "pushed_at": "2026-12-08T16:05:52Z",
+    "pushed_at": "2026-12-14T23:04:42Z",
     "discovered_at": "2026-02-19T00:44:48.867Z"
   },
   "pboivin/filament-peek": {
@@ -39244,7 +39244,7 @@
     "license": "MIT",
     "created_at": "2025-12-15T00:09:08Z",
     "updated_at": "2026-11-10T00:03:44Z",
-    "pushed_at": "2026-12-13T03:09:03Z",
+    "pushed_at": "2026-12-14T21:29:17Z",
     "discovered_at": "2026-02-24T18:21:47.432Z"
   },
   "jeffersongoncalves/teamkitv4": {
@@ -40084,7 +40084,7 @@
     "license": null,
     "created_at": "2025-08-05T20:57:34Z",
     "updated_at": "2026-10-13T23:20:53Z",
-    "pushed_at": "2026-12-14T18:29:43Z",
+    "pushed_at": "2026-12-14T18:33:12Z",
     "discovered_at": "2026-02-26T18:17:17.155Z"
   },
   "njoguamos/laravel-kenya-mobile": {
@@ -40159,7 +40159,7 @@
     "license": "MIT",
     "created_at": "2025-02-22T01:26:13Z",
     "updated_at": "2026-12-13T19:24:08Z",
-    "pushed_at": "2026-12-13T16:15:33Z",
+    "pushed_at": "2026-12-14T18:44:18Z",
     "discovered_at": "2026-02-27T00:24:03.453Z"
   },
   "aqsahmedtech-design/newsletters-master": {
@@ -46248,7 +46248,7 @@
     "name": "ash-jc-allen/email-utilities",
     "url": "https://github.com/ash-jc-allen/email-utilities",
     "description": "A small Laravel package that can be used for interacting with email addresses",
-    "stars": 132,
+    "stars": 134,
     "forks": 11,
     "topics": [
       "hacktoberfest",
@@ -46257,8 +46257,8 @@
     "language": "PHP",
     "license": "MIT",
     "created_at": "2025-10-08T21:08:12Z",
-    "updated_at": "2026-12-14T14:45:54Z",
-    "pushed_at": "2026-12-14T15:05:45Z",
+    "updated_at": "2026-12-14T23:02:19Z",
+    "pushed_at": "2026-12-14T20:57:02Z",
     "discovered_at": "2026-03-13T12:12:26.835Z"
   },
   "matthewyeend/health-status": {
@@ -48031,7 +48031,7 @@
     "license": "MIT",
     "created_at": "2023-01-17T16:45:01Z",
     "updated_at": "2026-10-04T12:01:37Z",
-    "pushed_at": "2026-10-04T12:02:16Z",
+    "pushed_at": "2026-12-14T23:20:28Z",
     "discovered_at": "2026-03-17T06:24:57.142Z"
   },
   "njoguamos/laravel-jenga": {
@@ -48167,7 +48167,7 @@
     "license": "MIT",
     "created_at": "2022-12-28T11:09:10Z",
     "updated_at": "2026-11-09T18:22:54Z",
-    "pushed_at": "2026-12-14T11:38:43Z",
+    "pushed_at": "2026-12-14T20:59:21Z",
     "discovered_at": "2026-03-17T12:17:47.964Z"
   },
   "tiknil/wire-table": {
@@ -48906,7 +48906,7 @@
     "license": "MIT",
     "created_at": "2026-03-13T15:31:57Z",
     "updated_at": "2026-11-09T21:25:18Z",
-    "pushed_at": "2026-12-10T20:02:48Z",
+    "pushed_at": "2026-12-14T21:24:02Z",
     "discovered_at": "2026-03-18T12:18:34.816Z"
   },
   "einar-hansen/laravel-toolkit": {
@@ -50512,7 +50512,7 @@
     "license": "MIT",
     "created_at": "2021-02-22T06:43:04Z",
     "updated_at": "2026-10-01T10:37:55Z",
-    "pushed_at": "2026-12-10T20:02:09Z",
+    "pushed_at": "2026-12-14T22:12:09Z",
     "discovered_at": "2026-03-20T12:12:07.631Z"
   },
   "codebar-ag/laravel-flysystem-cloudinary": {
@@ -53489,7 +53489,7 @@
     "license": "MIT",
     "created_at": "2014-12-26T14:14:30Z",
     "updated_at": "2026-11-10T11:23:07Z",
-    "pushed_at": "2026-12-14T16:05:21Z",
+    "pushed_at": "2026-12-14T22:32:14Z",
     "discovered_at": "2026-03-25T12:17:11.914Z"
   },
   "alkoumi/laravel-arabic-numbers": {
@@ -55917,7 +55917,7 @@
     "license": null,
     "created_at": "2023-06-28T21:10:23Z",
     "updated_at": "2026-12-13T19:23:56Z",
-    "pushed_at": "2026-12-14T14:26:08Z",
+    "pushed_at": "2026-12-14T22:05:22Z",
     "discovered_at": "2026-03-30T00:27:56.777Z"
   },
   "marceloeatworld/plunk-laravel": {
@@ -58768,7 +58768,7 @@
     "license": "MIT",
     "created_at": "2026-04-06T02:00:03Z",
     "updated_at": "2026-11-02T15:10:48Z",
-    "pushed_at": "2026-12-14T15:10:39Z",
+    "pushed_at": "2026-12-14T19:55:28Z",
     "discovered_at": "2026-04-06T06:39:21.578Z"
   },
   "entrepeneur4lyf/laravel-conductor": {
@@ -63408,19 +63408,27 @@
   "proofage/laravel-client": {
     "name": "ProofAge/laravel-client",
     "url": "https://github.com/ProofAge/laravel-client",
-    "description": "Official Laravel package for seamless ProofAge API integration",
+    "description": "Official Laravel package for ProofAge identity and age verification",
     "stars": 0,
     "forks": 0,
     "topics": [
       "age-verification",
       "api",
+      "document-verification",
+      "face-verification",
       "identity-verification",
-      "laravel-package"
+      "kyc",
+      "kyc-api",
+      "laravel",
+      "laravel-package",
+      "liveness-detection",
+      "php",
+      "sdk"
     ],
     "language": "PHP",
     "license": "MIT",
     "created_at": "2026-01-27T18:35:22Z",
-    "updated_at": "2026-11-06T12:04:03Z",
+    "updated_at": "2026-12-14T19:03:27Z",
     "pushed_at": "2026-12-14T16:34:32Z",
     "discovered_at": "2026-04-18T18:42:36.630Z"
   },
@@ -64497,7 +64505,7 @@
     "license": "AGPL-3.0",
     "created_at": "2026-04-18T12:09:40Z",
     "updated_at": "2026-11-17T04:06:32Z",
-    "pushed_at": "2026-12-14T07:57:13Z",
+    "pushed_at": "2026-12-14T22:48:17Z",
     "discovered_at": "2026-04-21T07:44:04.211Z"
   },
   "escolalms/auth": {
@@ -65124,7 +65132,7 @@
     "license": "AGPL-3.0",
     "created_at": "2026-02-08T19:27:13Z",
     "updated_at": "2026-12-12T12:08:45Z",
-    "pushed_at": "2026-12-14T14:57:23Z",
+    "pushed_at": "2026-12-14T23:37:54Z",
     "discovered_at": "2026-04-22T12:23:22.917Z"
   },
   "doobert-team/aws-secrets-manager": {
@@ -66732,7 +66740,7 @@
     "license": "MIT",
     "created_at": "2022-11-30T11:00:08Z",
     "updated_at": "2026-12-14T17:22:36Z",
-    "pushed_at": "2026-12-14T17:27:46Z",
+    "pushed_at": "2026-12-14T22:54:44Z",
     "discovered_at": "2026-04-28T12:37:33.255Z"
   },
   "eliseekn/laravel-metrics": {
@@ -67170,7 +67178,7 @@
     "license": "MIT",
     "created_at": "2024-02-08T03:18:28Z",
     "updated_at": "2026-10-19T02:03:23Z",
-    "pushed_at": "2026-12-14T13:22:45Z",
+    "pushed_at": "2026-12-14T23:18:23Z",
     "discovered_at": "2026-04-29T12:34:27.343Z"
   },
   "dimasnugroho673/laravel-component-js": {
@@ -70907,7 +70915,7 @@
     "license": null,
     "created_at": "2026-05-09T10:29:03Z",
     "updated_at": "2026-10-14T16:09:39Z",
-    "pushed_at": "2026-12-10T20:59:55Z",
+    "pushed_at": "2026-12-14T21:50:41Z",
     "discovered_at": "2026-05-09T18:20:38.890Z"
   },
   "highvertical/widget-package": {
@@ -71515,7 +71523,7 @@
     "license": "MIT",
     "created_at": "2026-09-06T02:07:55Z",
     "updated_at": "2026-10-06T16:48:57Z",
-    "pushed_at": "2026-12-14T09:23:43Z",
+    "pushed_at": "2026-12-14T22:56:39Z",
     "discovered_at": "2026-05-12T02:39:44.865Z"
   },
   "kejubayer/steadfast-api-integration": {
@@ -73532,7 +73540,7 @@
     "license": "MIT",
     "created_at": "2026-02-27T23:09:48Z",
     "updated_at": "2026-12-13T20:05:09Z",
-    "pushed_at": "2026-12-11T20:47:00Z",
+    "pushed_at": "2026-12-14T20:44:29Z",
     "discovered_at": "2026-05-17T18:23:24.732Z"
   },
   "m4x1c11/ai-chat-assistant-laravel": {
@@ -79959,7 +79967,7 @@
     "license": "NOASSERTION",
     "created_at": "2026-06-05T12:06:25Z",
     "updated_at": "2026-11-26T15:45:49Z",
-    "pushed_at": "2026-12-14T16:29:07Z",
+    "pushed_at": "2026-12-14T18:55:59Z",
     "discovered_at": "2026-06-06T12:28:50.782Z"
   },
   "babelqueue/laravel": {
@@ -82060,7 +82068,7 @@
     "license": null,
     "created_at": "2026-06-12T01:54:25Z",
     "updated_at": "2026-12-09T16:03:07Z",
-    "pushed_at": "2026-12-14T01:06:10Z",
+    "pushed_at": "2026-12-15T00:12:08Z",
     "discovered_at": "2026-06-12T07:39:24.377Z"
   },
   "kamerk22/amazongiftcode": {
@@ -82992,7 +83000,7 @@
     "license": "NOASSERTION",
     "created_at": "2026-06-09T14:11:16Z",
     "updated_at": "2026-12-06T18:09:09Z",
-    "pushed_at": "2026-12-11T19:43:43Z",
+    "pushed_at": "2026-12-14T19:44:54Z",
     "discovered_at": "2026-06-15T00:50:57.139Z"
   },
   "miladev95/ip-whitelist": {
@@ -83561,7 +83569,7 @@
     "license": null,
     "created_at": "2026-06-16T18:07:02Z",
     "updated_at": "2026-10-16T18:30:11Z",
-    "pushed_at": "2026-12-14T12:19:38Z",
+    "pushed_at": "2026-12-14T23:54:27Z",
     "discovered_at": "2026-06-17T00:50:24.091Z"
   },
   "rajurayhan/laravel-eloquent-order-manager": {
@@ -83718,7 +83726,7 @@
     "license": "MIT",
     "created_at": "2026-05-07T06:27:15Z",
     "updated_at": "2026-11-11T19:52:16Z",
-    "pushed_at": "2026-12-14T18:29:55Z",
+    "pushed_at": "2026-12-14T18:31:10Z",
     "discovered_at": "2026-06-17T13:17:20.712Z"
   },
   "codegenie-be/laravel-config-cache-guard": {
@@ -87176,7 +87184,7 @@
     "license": null,
     "created_at": "2021-06-11T10:54:33Z",
     "updated_at": "2026-11-12T05:52:51Z",
-    "pushed_at": "2026-12-12T00:55:37Z",
+    "pushed_at": "2026-12-14T22:05:48Z",
     "discovered_at": "2026-06-25T00:44:56.514Z"
   },
   "visanduma/laravel-lite-subscription": {
@@ -87276,7 +87284,7 @@
     "license": null,
     "created_at": "2021-10-08T06:01:55Z",
     "updated_at": "2026-11-09T00:03:42Z",
-    "pushed_at": "2026-12-14T07:11:39Z",
+    "pushed_at": "2026-12-14T22:13:13Z",
     "discovered_at": "2026-06-25T00:44:56.516Z"
   },
   "jurager/filterable": {
@@ -87402,7 +87410,7 @@
     "license": "MIT",
     "created_at": "2026-06-23T21:36:08Z",
     "updated_at": "2026-09-24T09:49:34Z",
-    "pushed_at": "2026-12-11T21:00:19Z",
+    "pushed_at": "2026-12-14T19:29:58Z",
     "discovered_at": "2026-06-25T18:46:10.422Z"
   },
   "xsirlalo/livewire-laravel-coreui-starter": {
@@ -91709,7 +91717,7 @@
     "license": "MIT",
     "created_at": "2026-07-04T00:14:38Z",
     "updated_at": "2026-11-12T16:22:38Z",
-    "pushed_at": "2026-12-14T16:42:26Z",
+    "pushed_at": "2026-12-14T21:13:37Z",
     "discovered_at": "2026-07-04T12:46:56.724Z"
   },
   "siko001/atx-ticket-event-laravel": {
@@ -94167,7 +94175,7 @@
     "license": "MIT",
     "created_at": "2026-07-11T11:11:40Z",
     "updated_at": "2026-11-12T17:25:50Z",
-    "pushed_at": "2026-12-14T18:25:31Z",
+    "pushed_at": "2026-12-14T23:20:09Z",
     "discovered_at": "2026-07-12T07:13:34.299Z"
   },
   "capell-app/navigation": {
@@ -103204,7 +103212,7 @@
     "license": "MIT",
     "created_at": "2026-08-06T20:11:33Z",
     "updated_at": "2026-08-07T19:08:04Z",
-    "pushed_at": "2026-12-14T18:25:59Z",
+    "pushed_at": "2026-12-14T18:43:11Z",
     "discovered_at": "2026-08-07T01:32:07.103Z"
   },
   "hdvinnie/laravel-joypixel-emojis": {
@@ -109643,7 +109651,7 @@
     "license": "MIT",
     "created_at": "2026-08-05T13:58:56Z",
     "updated_at": "2026-11-12T15:59:03Z",
-    "pushed_at": "2026-12-14T14:04:12Z",
+    "pushed_at": "2026-12-14T20:30:16Z",
     "discovered_at": "2026-08-25T00:35:28.032Z"
   },
   "cesarobedfl/service_tickets": {
@@ -110458,7 +110466,7 @@
     "license": "MIT",
     "created_at": "2025-07-20T18:38:15Z",
     "updated_at": "2026-12-06T20:30:42Z",
-    "pushed_at": "2026-12-14T06:04:01Z",
+    "pushed_at": "2026-12-14T19:01:55Z",
     "discovered_at": "2026-08-27T02:02:54.402Z"
   },
   "hampel/synergy-wholesale-laravel": {
@@ -114472,7 +114480,7 @@
     "license": "MIT",
     "created_at": "2026-09-07T14:43:36Z",
     "updated_at": "2026-11-19T01:14:02Z",
-    "pushed_at": "2026-12-14T02:12:26Z",
+    "pushed_at": "2026-12-14T21:03:28Z",
     "discovered_at": "2026-09-07T18:33:15.225Z"
   },
   "jeffersongoncalves/filament-plugin-cli": {
@@ -115228,7 +115236,7 @@
     "license": "MIT",
     "created_at": "2026-09-05T16:06:17Z",
     "updated_at": "2026-11-07T20:38:48Z",
-    "pushed_at": "2026-12-14T18:29:27Z",
+    "pushed_at": "2026-12-14T19:49:24Z",
     "discovered_at": "2026-09-08T01:03:31.703Z"
   },
   "senaranya/laravel-slack": {
@@ -117635,7 +117643,7 @@
     "license": "MIT",
     "created_at": "2026-04-17T11:31:22Z",
     "updated_at": "2026-11-12T12:13:59Z",
-    "pushed_at": "2026-12-14T18:08:17Z",
+    "pushed_at": "2026-12-14T22:29:09Z",
     "discovered_at": "2026-09-12T10:56:46.794Z"
   },
   "niladam/livewire-ban": {
@@ -119276,7 +119284,7 @@
     "license": "MIT",
     "created_at": "2026-09-12T23:41:12Z",
     "updated_at": "2026-11-10T05:16:20Z",
-    "pushed_at": "2026-12-05T06:32:21Z",
+    "pushed_at": "2026-12-14T22:39:09Z",
     "discovered_at": "2026-09-16T04:57:33.220Z"
   },
   "loki495/insights": {
@@ -119600,7 +119608,7 @@
     "license": "MIT",
     "created_at": "2025-07-18T14:50:55Z",
     "updated_at": "2026-11-07T06:49:04Z",
-    "pushed_at": "2026-12-14T18:22:02Z",
+    "pushed_at": "2026-12-14T19:06:34Z",
     "discovered_at": "2026-09-17T05:00:42.170Z"
   },
   "grazulex/laravel-devtoolbox": {
@@ -119639,7 +119647,7 @@
     "license": "MIT",
     "created_at": "2025-07-16T17:57:35Z",
     "updated_at": "2026-11-08T03:08:11Z",
-    "pushed_at": "2026-12-14T06:40:54Z",
+    "pushed_at": "2026-12-14T19:04:15Z",
     "discovered_at": "2026-09-17T05:00:42.170Z"
   },
   "grazulex/laravel-flowpipe": {
@@ -122484,7 +122492,7 @@
     "license": "MIT",
     "created_at": "2026-09-22T11:50:17Z",
     "updated_at": "2026-10-19T18:10:29Z",
-    "pushed_at": "2026-12-09T10:25:29Z",
+    "pushed_at": "2026-12-15T00:33:27Z",
     "discovered_at": "2026-09-24T12:42:16.896Z"
   },
   "dwoydig/laravel-l18n-translator": {
@@ -125116,7 +125124,7 @@
     "license": "MIT",
     "created_at": "2026-01-09T13:19:41Z",
     "updated_at": "2026-11-06T18:45:09Z",
-    "pushed_at": "2026-12-14T12:39:29Z",
+    "pushed_at": "2026-12-14T20:10:22Z",
     "discovered_at": "2026-09-30T12:48:46.534Z"
   },
   "sodeker-sas/package-laravel-pdf": {
@@ -125621,7 +125629,7 @@
     "license": "MIT",
     "created_at": "2024-10-21T10:54:51Z",
     "updated_at": "2026-12-10T13:20:04Z",
-    "pushed_at": "2026-12-14T17:05:27Z",
+    "pushed_at": "2026-12-14T20:15:47Z",
     "discovered_at": "2026-10-01T18:39:26.297Z"
   },
   "focalcrm/focal": {
@@ -126013,7 +126021,7 @@
     "license": "MIT",
     "created_at": "2026-08-10T16:20:31Z",
     "updated_at": "2026-10-29T22:31:25Z",
-    "pushed_at": "2026-12-14T14:07:21Z",
+    "pushed_at": "2026-12-15T00:06:13Z",
     "discovered_at": "2026-10-02T18:38:09.119Z"
   },
   "smit-backend/laravel-backup-vault": {
@@ -126081,7 +126089,7 @@
     "license": "MIT",
     "created_at": "2026-10-02T19:18:04Z",
     "updated_at": "2026-12-02T19:28:21Z",
-    "pushed_at": "2026-12-07T17:38:33Z",
+    "pushed_at": "2026-12-14T23:18:10Z",
     "discovered_at": "2026-10-03T01:05:21.379Z"
   },
   "particle-academy/laravel-jobs-reference": {
@@ -136346,7 +136354,7 @@
     "license": null,
     "created_at": "2017-08-21T15:14:35Z",
     "updated_at": "2026-11-11T21:20:19Z",
-    "pushed_at": "2026-12-14T17:13:48Z",
+    "pushed_at": "2026-12-14T23:27:43Z",
     "discovered_at": "2026-10-15T00:59:01.951Z"
   },
   "chas688/qbo-auth": {
@@ -136818,7 +136826,7 @@
     "license": "MIT",
     "created_at": "2026-10-15T23:46:46Z",
     "updated_at": "2026-10-16T00:22:15Z",
-    "pushed_at": "2026-10-16T00:22:12Z",
+    "pushed_at": "2026-12-14T22:15:49Z",
     "discovered_at": "2026-10-16T00:58:48.357Z"
   },
   "amarenkov/laravel-mutable-content-shop": {
@@ -139140,7 +139148,7 @@
     "license": "MIT",
     "created_at": "2026-10-19T15:23:45Z",
     "updated_at": "2026-11-09T22:12:22Z",
-    "pushed_at": "2026-12-07T15:42:03Z",
+    "pushed_at": "2026-12-14T18:42:52Z",
     "discovered_at": "2026-10-19T18:38:53.058Z"
   },
   "njdigitallab/laranonce": {
@@ -145083,7 +145091,7 @@
     "license": "MIT",
     "created_at": "2026-10-29T01:03:23Z",
     "updated_at": "2026-11-11T12:00:52Z",
-    "pushed_at": "2026-12-14T12:14:26Z",
+    "pushed_at": "2026-12-15T00:01:09Z",
     "discovered_at": "2026-10-29T18:29:30.009Z"
   },
   "padosoft/product_image_discovery_admin": {
@@ -146221,7 +146229,7 @@
     "license": "MIT",
     "created_at": "2026-03-19T13:22:37Z",
     "updated_at": "2026-10-31T11:02:05Z",
-    "pushed_at": "2026-12-10T20:03:05Z",
+    "pushed_at": "2026-12-14T18:54:14Z",
     "discovered_at": "2026-10-31T12:26:07.900Z"
   },
   "codebar-ag/laravel-odoo": {
@@ -146615,7 +146623,7 @@
     "license": "MIT",
     "created_at": "2026-12-04T00:16:27Z",
     "updated_at": "2026-12-04T01:43:58Z",
-    "pushed_at": "2026-12-11T20:14:34Z",
+    "pushed_at": "2026-12-14T23:39:30Z",
     "discovered_at": "2026-11-01T00:48:28.078Z"
   },
   "drivkraft/valkyrie": {
@@ -146729,7 +146737,7 @@
     "license": "NOASSERTION",
     "created_at": "2026-11-01T11:47:08Z",
     "updated_at": "2026-11-11T11:44:41Z",
-    "pushed_at": "2026-11-11T11:02:41Z",
+    "pushed_at": "2026-12-14T19:11:06Z",
     "discovered_at": "2026-11-01T12:26:39.849Z"
   },
   "thewonderjoy/gaze-laravel": {
@@ -146809,7 +146817,7 @@
     "license": "MIT",
     "created_at": "2026-11-01T11:13:13Z",
     "updated_at": "2026-11-07T09:27:22Z",
-    "pushed_at": "2026-11-06T13:10:34Z",
+    "pushed_at": "2026-12-14T20:17:50Z",
     "discovered_at": "2026-11-01T12:26:39.850Z"
   },
   "pokertour/deepsky": {
@@ -154879,7 +154887,7 @@
     "license": null,
     "created_at": "2026-11-14T02:57:16Z",
     "updated_at": "2026-11-14T21:54:23Z",
-    "pushed_at": "2026-12-11T23:18:07Z",
+    "pushed_at": "2026-12-15T00:05:24Z",
     "discovered_at": "2026-11-15T00:45:48.927Z"
   },
   "mortalkiller/filament-appearance": {
@@ -155174,7 +155182,7 @@
     "license": "MIT",
     "created_at": "2026-06-30T06:17:48Z",
     "updated_at": "2026-11-27T17:35:38Z",
-    "pushed_at": "2026-12-12T22:29:39Z",
+    "pushed_at": "2026-12-14T23:53:00Z",
     "discovered_at": "2026-11-16T00:48:11.691Z"
   },
   "kasirphp/kasir": {
@@ -155426,7 +155434,7 @@
     "license": "MIT",
     "created_at": "2026-11-16T15:12:47Z",
     "updated_at": "2026-11-16T21:19:56Z",
-    "pushed_at": "2026-12-03T22:39:40Z",
+    "pushed_at": "2026-12-14T23:45:55Z",
     "discovered_at": "2026-11-17T00:43:06.243Z"
   },
   "andrewshak/webstat-filament-analytics": {
@@ -155940,7 +155948,7 @@
     "license": "AGPL-3.0",
     "created_at": "2026-10-08T23:40:07Z",
     "updated_at": "2026-12-14T00:46:11Z",
-    "pushed_at": "2026-12-14T18:27:40Z",
+    "pushed_at": "2026-12-14T18:53:05Z",
     "discovered_at": "2026-11-17T12:29:13.308Z"
   },
   "jnrflsh/laravel-module-loader": {
@@ -157518,7 +157526,7 @@
     "license": "MIT",
     "created_at": "2026-02-07T03:44:30Z",
     "updated_at": "2026-11-18T22:39:23Z",
-    "pushed_at": "2026-12-14T17:50:58Z",
+    "pushed_at": "2026-12-14T23:44:08Z",
     "discovered_at": "2026-11-19T00:43:12.981Z"
   },
   "asteriacreations/portico": {
@@ -160393,7 +160401,7 @@
     "license": "MIT",
     "created_at": "2026-10-27T13:52:36Z",
     "updated_at": "2026-11-25T18:11:10Z",
-    "pushed_at": "2026-12-14T16:20:03Z",
+    "pushed_at": "2026-12-14T18:50:26Z",
     "discovered_at": "2026-11-25T18:26:24.815Z"
   },
   "codewithdevma/laravelepasspackage": {
@@ -160574,7 +160582,7 @@
     "license": "MIT",
     "created_at": "2026-09-16T17:18:37Z",
     "updated_at": "2026-11-26T05:13:45Z",
-    "pushed_at": "2026-12-14T17:18:23Z",
+    "pushed_at": "2026-12-14T23:54:42Z",
     "discovered_at": "2026-11-26T06:35:23.840Z"
   },
   "mixiii0006/e-commerce-mixxie": {
@@ -160771,7 +160779,7 @@
     "license": null,
     "created_at": "2026-11-26T12:37:19Z",
     "updated_at": "2026-11-26T12:37:28Z",
-    "pushed_at": "2026-12-01T07:51:17Z",
+    "pushed_at": "2026-12-15T00:11:01Z",
     "discovered_at": "2026-11-26T18:27:32.507Z"
   },
   "commisoft-dev/filament-comms": {
@@ -161183,7 +161191,7 @@
     "license": "MIT",
     "created_at": "2025-10-31T03:14:38Z",
     "updated_at": "2026-12-11T20:46:07Z",
-    "pushed_at": "2026-12-14T17:30:48Z",
+    "pushed_at": "2026-12-14T19:47:46Z",
     "discovered_at": "2026-11-27T18:26:50.109Z"
   },
   "xofactory/loggerxo": {
@@ -162492,7 +162500,7 @@
     "license": "MIT",
     "created_at": "2026-09-25T13:04:18Z",
     "updated_at": "2026-12-10T14:33:03Z",
-    "pushed_at": "2026-12-12T16:32:59Z",
+    "pushed_at": "2026-12-14T21:36:37Z",
     "discovered_at": "2026-12-01T01:00:43.324Z"
   },
   "siberfx/laravel-log-bus": {
@@ -162764,7 +162772,7 @@
     "license": "MIT",
     "created_at": "2025-10-29T11:23:03Z",
     "updated_at": "2026-12-12T12:08:58Z",
-    "pushed_at": "2026-12-14T17:34:25Z",
+    "pushed_at": "2026-12-14T21:46:55Z",
     "discovered_at": "2026-12-01T12:40:35.726Z"
   },
   "saucebase-dev/billing": {
@@ -164474,7 +164482,7 @@
     "license": "MIT",
     "created_at": "2026-12-03T14:57:27Z",
     "updated_at": "2026-12-10T14:33:04Z",
-    "pushed_at": "2026-12-12T16:35:16Z",
+    "pushed_at": "2026-12-14T21:38:00Z",
     "discovered_at": "2026-12-03T18:34:41.815Z"
   },
   "olgunozoktas/laravel-security-check": {
@@ -164699,7 +164707,7 @@
     "license": null,
     "created_at": "2026-09-25T21:00:00Z",
     "updated_at": "2026-12-03T18:59:12Z",
-    "pushed_at": "2026-12-14T17:40:50Z",
+    "pushed_at": "2026-12-14T20:48:56Z",
     "discovered_at": "2026-12-04T01:13:25.381Z"
   },
   "akaunting/laravel-version": {
@@ -165008,7 +165016,7 @@
     "license": "MIT",
     "created_at": "2026-11-20T17:10:34Z",
     "updated_at": "2026-12-09T13:14:08Z",
-    "pushed_at": "2026-11-22T12:42:02Z",
+    "pushed_at": "2026-12-14T20:05:13Z",
     "discovered_at": "2026-12-04T18:28:15.750Z"
   },
   "jeffersongoncalves/filament-domternal-editor-field": {
@@ -166481,7 +166489,7 @@
     "license": "MIT",
     "created_at": "2026-12-02T17:35:34Z",
     "updated_at": "2026-12-11T18:11:02Z",
-    "pushed_at": "2026-12-14T17:55:27Z",
+    "pushed_at": "2026-12-14T20:32:08Z",
     "discovered_at": "2026-12-07T18:28:16.743Z"
   },
   "coastlogic/syntadox": {
@@ -166912,7 +166920,7 @@
     "license": null,
     "created_at": "2026-09-06T04:04:05Z",
     "updated_at": "2026-12-08T04:09:06Z",
-    "pushed_at": "2026-12-13T13:45:52Z",
+    "pushed_at": "2026-12-14T22:34:33Z",
     "discovered_at": "2026-12-08T06:34:49.890Z"
   },
   "codebar-ag/laravel-json-body-guard": {
@@ -167442,7 +167450,7 @@
     "license": "MIT",
     "created_at": "2026-12-09T12:57:11Z",
     "updated_at": "2026-12-12T08:53:58Z",
-    "pushed_at": "2026-12-14T18:19:38Z",
+    "pushed_at": "2026-12-14T20:48:15Z",
     "discovered_at": "2026-12-09T18:28:58.990Z"
   },
   "voyanara/yandex-disk": {
@@ -167609,7 +167617,7 @@
     "license": "MIT",
     "created_at": "2026-12-04T15:26:56Z",
     "updated_at": "2026-12-09T22:02:30Z",
-    "pushed_at": "2026-12-12T16:31:14Z",
+    "pushed_at": "2026-12-14T22:37:03Z",
     "discovered_at": "2026-12-10T00:51:03.690Z"
   },
   "aantanaskovic/shadowfall": {
@@ -168066,7 +168074,7 @@
     "license": "GPL-3.0",
     "created_at": "2026-10-19T17:24:08Z",
     "updated_at": "2026-12-11T04:46:39Z",
-    "pushed_at": "2026-12-13T19:22:55Z",
+    "pushed_at": "2026-12-14T22:51:29Z",
     "discovered_at": "2026-12-11T06:41:57.389Z"
   },
   "mnaimjons/laravel-stories": {
@@ -168405,7 +168413,7 @@
     "license": "MIT",
     "created_at": "2025-03-03T20:37:16Z",
     "updated_at": "2026-12-14T06:44:32Z",
-    "pushed_at": "2026-12-14T05:56:40Z",
+    "pushed_at": "2026-12-15T00:08:39Z",
     "discovered_at": "2026-12-11T18:31:09.889Z"
   },
   "oe2i/packager": {
@@ -169422,5 +169430,828 @@
     "updated_at": "2026-12-14T15:09:00Z",
     "pushed_at": "2026-12-14T18:23:06Z",
     "discovered_at": "2026-12-14T18:31:17.126Z"
+  },
+  "kavinrashminda-a11y/laravel-news-photo": {
+    "name": "kavinrashminda-a11y/laravel-news-photo",
+    "url": "https://github.com/kavinrashminda-a11y/laravel-news-photo",
+    "description": "laravel-news-photo (Laravel package). Check a photo that is going around before you share it. FaceOnLive face recognition and liveness across platforms for identity verification.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "biometrics",
+      "computer-vision",
+      "cross-platform",
+      "face-recognition",
+      "face-sdk",
+      "faceonlive",
+      "identity-verification",
+      "liveness-detection",
+      "sample-code",
+      "sdk"
+    ],
+    "language": "PHP",
+    "license": "MIT",
+    "created_at": "2026-12-15T00:03:30Z",
+    "updated_at": "2026-12-15T00:03:42Z",
+    "pushed_at": "2026-12-15T00:03:38Z",
+    "discovered_at": "2026-12-15T00:49:27.630Z"
+  },
+  "keyboyee/catfish-corner-laravel": {
+    "name": "KEYBOYee/catfish-corner-laravel",
+    "url": "https://github.com/KEYBOYee/catfish-corner-laravel",
+    "description": "Is that profile photo real?. Notes while building a Laravel package for people who suspect a dating profile is fake. FaceOnLive face recognition and liveness across platforms for identity verification.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "biometrics",
+      "computer-vision",
+      "cross-platform",
+      "face-recognition",
+      "face-sdk",
+      "faceonlive",
+      "identity-verification",
+      "liveness-detection",
+      "sample-code",
+      "sdk"
+    ],
+    "language": "PHP",
+    "license": "MIT",
+    "created_at": "2026-12-15T00:03:30Z",
+    "updated_at": "2026-12-15T00:03:42Z",
+    "pushed_at": "2026-12-15T00:03:38Z",
+    "discovered_at": "2026-12-15T00:49:27.630Z"
+  },
+  "josericardoborgesvieira97-eng/free-tools-blade": {
+    "name": "josericardoborgesvieira97-eng/free-tools-blade",
+    "url": "https://github.com/josericardoborgesvieira97-eng/free-tools-blade",
+    "description": "free-tools-blade (Laravel package). A landing page for free image tools. FaceOnLive face recognition and liveness across platforms for identity verification.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "biometrics",
+      "computer-vision",
+      "cross-platform",
+      "face-recognition",
+      "face-sdk",
+      "faceonlive",
+      "identity-verification",
+      "liveness-detection",
+      "sample-code",
+      "sdk"
+    ],
+    "language": "PHP",
+    "license": "MIT",
+    "created_at": "2026-12-15T00:02:48Z",
+    "updated_at": "2026-12-15T00:03:16Z",
+    "pushed_at": "2026-12-15T00:03:12Z",
+    "discovered_at": "2026-12-15T00:49:27.630Z"
+  },
+  "jonnycooperx-crypto/misinfo-desk-laravel": {
+    "name": "jonnycooperx-crypto/misinfo-desk-laravel",
+    "url": "https://github.com/jonnycooperx-crypto/misinfo-desk-laravel",
+    "description": "misinfo-desk-laravel. Notes while building a Laravel package for voters and volunteers. FaceOnLive face recognition and liveness across platforms for identity verification.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "biometrics",
+      "computer-vision",
+      "cross-platform",
+      "face-recognition",
+      "face-sdk",
+      "faceonlive",
+      "identity-verification",
+      "liveness-detection",
+      "sample-code",
+      "sdk"
+    ],
+    "language": "PHP",
+    "license": "MIT",
+    "created_at": "2026-12-15T00:02:47Z",
+    "updated_at": "2026-12-15T00:03:15Z",
+    "pushed_at": "2026-12-15T00:03:11Z",
+    "discovered_at": "2026-12-15T00:49:27.630Z"
+  },
+  "jinliu-asura/moderator-toolkit-blade": {
+    "name": "JinLiu-Asura/moderator-toolkit-blade",
+    "url": "https://github.com/JinLiu-Asura/moderator-toolkit-blade",
+    "description": "Forum Moderator Toolkit: Laravel package. A toolkit page for moderators handling sock puppets and scam accounts. FaceOnLive face recognition and liveness across platforms for identity verification.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "biometrics",
+      "computer-vision",
+      "cross-platform",
+      "face-recognition",
+      "face-sdk",
+      "faceonlive",
+      "identity-verification",
+      "liveness-detection",
+      "sample-code",
+      "sdk"
+    ],
+    "language": "PHP",
+    "license": "MIT",
+    "created_at": "2026-12-15T00:02:34Z",
+    "updated_at": "2026-12-15T00:02:45Z",
+    "pushed_at": "2026-12-15T00:02:41Z",
+    "discovered_at": "2026-12-15T00:49:27.630Z"
+  },
+  "hillerrs/art-check-laravel": {
+    "name": "HILLERrs/art-check-laravel",
+    "url": "https://github.com/HILLERrs/art-check-laravel",
+    "description": "art-check-laravel (Laravel package). Forgers recycle photographs and portraits. A quick check can raise a flag. FaceOnLive face recognition and liveness across platforms for identity verification.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "biometrics",
+      "computer-vision",
+      "cross-platform",
+      "face-recognition",
+      "face-sdk",
+      "faceonlive",
+      "identity-verification",
+      "liveness-detection",
+      "sample-code",
+      "sdk"
+    ],
+    "language": "PHP",
+    "license": "MIT",
+    "created_at": "2026-12-15T00:00:58Z",
+    "updated_at": "2026-12-15T00:01:27Z",
+    "pushed_at": "2026-12-15T00:01:23Z",
+    "discovered_at": "2026-12-15T00:49:27.630Z"
+  },
+  "fabrizzioscarponi-lang/avatar-check-laravel": {
+    "name": "fabrizzioscarponi-lang/avatar-check-laravel",
+    "url": "https://github.com/fabrizzioscarponi-lang/avatar-check-laravel",
+    "description": "avatar-check-laravel (Laravel package). Check a profile picture FaceOnLive face recognition and liveness across platforms for identity verification.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "biometrics",
+      "computer-vision",
+      "cross-platform",
+      "face-recognition",
+      "face-sdk",
+      "faceonlive",
+      "identity-verification",
+      "liveness-detection",
+      "sample-code",
+      "sdk"
+    ],
+    "language": "PHP",
+    "license": "MIT",
+    "created_at": "2026-12-14T23:59:42Z",
+    "updated_at": "2026-12-14T23:59:52Z",
+    "pushed_at": "2026-12-14T23:59:49Z",
+    "discovered_at": "2026-12-15T00:49:27.630Z"
+  },
+  "ebrahim-71/scam-help-page-laravel": {
+    "name": "Ebrahim-71/scam-help-page-laravel",
+    "url": "https://github.com/Ebrahim-71/scam-help-page-laravel",
+    "description": "scam-help-page-laravel (Laravel package). Scammers borrow photos of real people. A quick reverse face search is one of the cheapest checks you can make. FaceOnLive face recognition and liveness across platforms for identity verification.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "biometrics",
+      "computer-vision",
+      "cross-platform",
+      "face-recognition",
+      "face-sdk",
+      "faceonlive",
+      "identity-verification",
+      "liveness-detection",
+      "sample-code",
+      "sdk"
+    ],
+    "language": "PHP",
+    "license": "MIT",
+    "created_at": "2026-12-14T23:59:16Z",
+    "updated_at": "2026-12-14T23:59:27Z",
+    "pushed_at": "2026-12-14T23:59:23Z",
+    "discovered_at": "2026-12-15T00:49:27.630Z"
+  },
+  "ean161/portfolio-guard-laravel": {
+    "name": "ean161/portfolio-guard-laravel",
+    "url": "https://github.com/ean161/portfolio-guard-laravel",
+    "description": "Model Portfolio Guard. Fake agencies reuse models' pictures. Check where yours are being used. This repo is a Laravel package for models and agencies, with the face search widget and ai and deepfake detector widget on the page. FaceOnLive face recognition and liveness across platforms for identity verification.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "biometrics",
+      "computer-vision",
+      "cross-platform",
+      "face-recognition",
+      "face-sdk",
+      "faceonlive",
+      "identity-verification",
+      "liveness-detection",
+      "sample-code",
+      "sdk"
+    ],
+    "language": "PHP",
+    "license": "MIT",
+    "created_at": "2026-12-14T23:59:16Z",
+    "updated_at": "2026-12-14T23:59:27Z",
+    "pushed_at": "2026-12-14T23:59:23Z",
+    "discovered_at": "2026-12-15T00:49:27.630Z"
+  },
+  "darkcrused/laravel-deepfake-hub": {
+    "name": "darkcrused/laravel-deepfake-hub",
+    "url": "https://github.com/darkcrused/laravel-deepfake-hub",
+    "description": "laravel-deepfake-hub (Laravel package). What deepfakes are, how to spot them, and a detector you can try on any image. FaceOnLive face recognition and liveness across platforms for identity verification.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "biometrics",
+      "computer-vision",
+      "cross-platform",
+      "face-recognition",
+      "face-sdk",
+      "faceonlive",
+      "identity-verification",
+      "liveness-detection",
+      "sample-code",
+      "sdk"
+    ],
+    "language": "PHP",
+    "license": "MIT",
+    "created_at": "2026-12-14T23:58:36Z",
+    "updated_at": "2026-12-14T23:58:47Z",
+    "pushed_at": "2026-12-14T23:58:43Z",
+    "discovered_at": "2026-12-15T00:49:27.630Z"
+  },
+  "cuthbert2025/laravel-footprint": {
+    "name": "cuthbert2025/laravel-footprint",
+    "url": "https://github.com/cuthbert2025/laravel-footprint",
+    "description": "A yearly checkup for your online footprint. Notes while building a Laravel package for people tidying their online presence. FaceOnLive face recognition and liveness across platforms for identity verification.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [],
+    "language": "PHP",
+    "license": "MIT",
+    "created_at": "2026-12-14T23:58:10Z",
+    "updated_at": "2026-12-14T23:58:22Z",
+    "pushed_at": "2026-12-14T23:58:19Z",
+    "discovered_at": "2026-12-15T00:49:27.630Z"
+  },
+  "atomicrp2026/laravel-genealogy": {
+    "name": "atomicRP2026/laravel-genealogy",
+    "url": "https://github.com/atomicRP2026/laravel-genealogy",
+    "description": "Who is in this old photo?. Notes while building a Laravel package for family historians. FaceOnLive face recognition and liveness across platforms for identity verification.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "biometrics",
+      "computer-vision",
+      "cross-platform",
+      "face-recognition",
+      "face-sdk",
+      "faceonlive",
+      "identity-verification",
+      "liveness-detection",
+      "sample-code",
+      "sdk"
+    ],
+    "language": "PHP",
+    "license": "MIT",
+    "created_at": "2026-12-14T23:57:10Z",
+    "updated_at": "2026-12-14T23:57:22Z",
+    "pushed_at": "2026-12-14T23:57:18Z",
+    "discovered_at": "2026-12-15T00:49:27.630Z"
+  },
+  "ranzfe/scam-help-page-laravel": {
+    "name": "ranzfe/scam-help-page-laravel",
+    "url": "https://github.com/ranzfe/scam-help-page-laravel",
+    "description": "scam-help-page-laravel (Laravel package). Scammers borrow photos of real people. A quick reverse face search is one of the cheapest checks you can make. FaceOnLive face recognition and liveness across platforms for identity verification.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "biometrics",
+      "computer-vision",
+      "cross-platform",
+      "face-recognition",
+      "face-sdk",
+      "faceonlive",
+      "identity-verification",
+      "liveness-detection",
+      "sample-code",
+      "sdk"
+    ],
+    "language": "PHP",
+    "license": "MIT",
+    "created_at": "2026-12-14T23:54:02Z",
+    "updated_at": "2026-12-15T00:12:35Z",
+    "pushed_at": "2026-12-14T23:54:09Z",
+    "discovered_at": "2026-12-15T00:49:27.630Z"
+  },
+  "raj-das2004/vendor-check-blade": {
+    "name": "Raj-das2004/vendor-check-blade",
+    "url": "https://github.com/Raj-das2004/vendor-check-blade",
+    "description": "Wedding Vendor Check: Laravel package. Fake vendors copy portfolios. Check before you pay a deposit. FaceOnLive face recognition and liveness across platforms for identity verification.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "biometrics",
+      "computer-vision",
+      "cross-platform",
+      "face-recognition",
+      "face-sdk",
+      "faceonlive",
+      "identity-verification",
+      "liveness-detection",
+      "sample-code",
+      "sdk"
+    ],
+    "language": "PHP",
+    "license": "MIT",
+    "created_at": "2026-12-14T23:53:59Z",
+    "updated_at": "2026-12-15T00:12:30Z",
+    "pushed_at": "2026-12-14T23:54:06Z",
+    "discovered_at": "2026-12-15T00:49:27.630Z"
+  },
+  "nvdev22/osint-directory-laravel": {
+    "name": "NVdev22/osint-directory-laravel",
+    "url": "https://github.com/NVdev22/osint-directory-laravel",
+    "description": "osint-directory-laravel (Laravel package). A curated page of tools for verifying photos, with working demos. FaceOnLive face recognition and liveness across platforms for identity verification.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "biometrics",
+      "computer-vision",
+      "cross-platform",
+      "face-recognition",
+      "face-sdk",
+      "faceonlive",
+      "identity-verification",
+      "liveness-detection",
+      "sample-code",
+      "sdk"
+    ],
+    "language": "PHP",
+    "license": "MIT",
+    "created_at": "2026-12-14T23:53:18Z",
+    "updated_at": "2026-12-15T00:11:14Z",
+    "pushed_at": "2026-12-14T23:53:25Z",
+    "discovered_at": "2026-12-15T00:49:27.630Z"
+  },
+  "nathan-gaudin/buyer-safety-blade": {
+    "name": "Nathan-Gaudin/buyer-safety-blade",
+    "url": "https://github.com/Nathan-Gaudin/buyer-safety-blade",
+    "description": "buyer-safety-blade (Laravel package). Profile photos on classifieds are often stolen. A quick check takes a minute. FaceOnLive face recognition and liveness across platforms for identity verification.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "biometrics",
+      "computer-vision",
+      "cross-platform",
+      "face-recognition",
+      "face-sdk",
+      "faceonlive",
+      "identity-verification",
+      "liveness-detection",
+      "sample-code",
+      "sdk"
+    ],
+    "language": "PHP",
+    "license": "MIT",
+    "created_at": "2026-12-14T23:52:52Z",
+    "updated_at": "2026-12-15T00:10:54Z",
+    "pushed_at": "2026-12-14T23:53:00Z",
+    "discovered_at": "2026-12-15T00:49:27.630Z"
+  },
+  "nasimnajand/scam-help-blade": {
+    "name": "NasimNajand/scam-help-blade",
+    "url": "https://github.com/NasimNajand/scam-help-blade",
+    "description": "scam-help-blade (Laravel package). A helper's page for sitting with a victim and checking a photo together. This repo is a Laravel package for volunteers who help scam victims, with the ai and deepfake detector widget on the page. FaceOnLive face recognition and liveness across platforms for identity verification.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "biometrics",
+      "computer-vision",
+      "cross-platform",
+      "face-recognition",
+      "face-sdk",
+      "faceonlive",
+      "identity-verification",
+      "liveness-detection",
+      "sample-code",
+      "sdk"
+    ],
+    "language": "PHP",
+    "license": "MIT",
+    "created_at": "2026-12-14T23:52:47Z",
+    "updated_at": "2026-12-15T00:10:50Z",
+    "pushed_at": "2026-12-14T23:52:56Z",
+    "discovered_at": "2026-12-15T00:49:27.630Z"
+  },
+  "missytemmy/osint-lab-blade": {
+    "name": "missytemmy/osint-lab-blade",
+    "url": "https://github.com/missytemmy/osint-lab-blade",
+    "description": "osint-lab-blade (Laravel package). Course notes for tracing where a photo came from, using public tools and clear ethics. It embeds the ai and deepfake detector widget. FaceOnLive face recognition and liveness across platforms for identity verification.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "biometrics",
+      "computer-vision",
+      "cross-platform",
+      "face-recognition",
+      "face-sdk",
+      "faceonlive",
+      "identity-verification",
+      "liveness-detection",
+      "sample-code",
+      "sdk"
+    ],
+    "language": "PHP",
+    "license": "MIT",
+    "created_at": "2026-12-14T23:51:53Z",
+    "updated_at": "2026-12-15T00:10:35Z",
+    "pushed_at": "2026-12-14T23:52:14Z",
+    "discovered_at": "2026-12-15T00:49:27.630Z"
+  },
+  "mfulab/catfish-corner-laravel": {
+    "name": "mfulab/catfish-corner-laravel",
+    "url": "https://github.com/mfulab/catfish-corner-laravel",
+    "description": "Is that profile photo real?. Notes while building a Laravel package for people who suspect a dating profile is fake. FaceOnLive face recognition and liveness across platforms for identity verification.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "biometrics",
+      "computer-vision",
+      "cross-platform",
+      "face-recognition",
+      "face-sdk",
+      "faceonlive",
+      "identity-verification",
+      "liveness-detection",
+      "sample-code",
+      "sdk"
+    ],
+    "language": "PHP",
+    "license": "MIT",
+    "created_at": "2026-12-14T23:51:25Z",
+    "updated_at": "2026-12-15T00:10:29Z",
+    "pushed_at": "2026-12-14T23:51:47Z",
+    "discovered_at": "2026-12-15T00:49:27.630Z"
+  },
+  "matheuspereiratx/portfolio-guard-laravel": {
+    "name": "matheuspereiratx/portfolio-guard-laravel",
+    "url": "https://github.com/matheuspereiratx/portfolio-guard-laravel",
+    "description": "Model Portfolio Guard. Fake agencies reuse models' pictures. Check where yours are being used. This repo is a Laravel package for models and agencies, with the face search widget and ai and deepfake detector widget on the page. FaceOnLive face recognition and liveness across platforms for identity verification.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "biometrics",
+      "computer-vision",
+      "cross-platform",
+      "face-recognition",
+      "face-sdk",
+      "faceonlive",
+      "identity-verification",
+      "liveness-detection",
+      "sample-code",
+      "sdk"
+    ],
+    "language": "PHP",
+    "license": "MIT",
+    "created_at": "2026-12-14T23:51:00Z",
+    "updated_at": "2026-12-15T00:10:15Z",
+    "pushed_at": "2026-12-14T23:51:14Z",
+    "discovered_at": "2026-12-15T00:49:27.630Z"
+  },
+  "jollabira-wq/likeness-laravel": {
+    "name": "jollabira-wq/likeness-laravel",
+    "url": "https://github.com/jollabira-wq/likeness-laravel",
+    "description": "likeness-laravel (Laravel package). Fake giveaways and scam DMs use creators' faces. Check regularly where yours is used. FaceOnLive face recognition and liveness across platforms for identity verification.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "biometrics",
+      "computer-vision",
+      "cross-platform",
+      "face-recognition",
+      "face-sdk",
+      "faceonlive",
+      "identity-verification",
+      "liveness-detection",
+      "sample-code",
+      "sdk"
+    ],
+    "language": "PHP",
+    "license": "MIT",
+    "created_at": "2026-12-14T23:49:02Z",
+    "updated_at": "2026-12-15T00:09:08Z",
+    "pushed_at": "2026-12-14T23:49:10Z",
+    "discovered_at": "2026-12-15T00:49:27.630Z"
+  },
+  "jawadsaladi78-dot/ai-avatar-laravel": {
+    "name": "jawadsaladi78-dot/ai-avatar-laravel",
+    "url": "https://github.com/jawadsaladi78-dot/ai-avatar-laravel",
+    "description": "ai-avatar-laravel (Laravel package). Many fake accounts use AI-generated faces. Check an avatar with the detector. FaceOnLive face recognition and liveness across platforms for identity verification.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "biometrics",
+      "computer-vision",
+      "cross-platform",
+      "face-recognition",
+      "face-sdk",
+      "faceonlive",
+      "identity-verification",
+      "liveness-detection",
+      "sample-code",
+      "sdk"
+    ],
+    "language": "PHP",
+    "license": "MIT",
+    "created_at": "2026-12-14T23:48:35Z",
+    "updated_at": "2026-12-15T00:08:54Z",
+    "pushed_at": "2026-12-14T23:48:43Z",
+    "discovered_at": "2026-12-15T00:49:27.630Z"
+  },
+  "irsyydl/listing-check-blade": {
+    "name": "irsyydl/listing-check-blade",
+    "url": "https://github.com/irsyydl/listing-check-blade",
+    "description": "Listing Scam Check: Laravel package. Fake listing or real landlord? FaceOnLive face recognition and liveness across platforms for identity verification.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "biometrics",
+      "computer-vision",
+      "cross-platform",
+      "face-recognition",
+      "face-sdk",
+      "faceonlive",
+      "identity-verification",
+      "liveness-detection",
+      "sample-code",
+      "sdk"
+    ],
+    "language": "PHP",
+    "license": "MIT",
+    "created_at": "2026-12-14T23:48:20Z",
+    "updated_at": "2026-12-15T00:08:42Z",
+    "pushed_at": "2026-12-14T23:48:27Z",
+    "discovered_at": "2026-12-15T00:49:27.630Z"
+  },
+  "ikarma/digital-citizenship-blade": {
+    "name": "ikarma/digital-citizenship-blade",
+    "url": "https://github.com/ikarma/digital-citizenship-blade",
+    "description": "Digital citizenship starts with checking. Notes while building a Laravel package for school staff and students. FaceOnLive face recognition and liveness across platforms for identity verification.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "biometrics",
+      "computer-vision",
+      "cross-platform",
+      "face-recognition",
+      "face-sdk",
+      "faceonlive",
+      "identity-verification",
+      "liveness-detection",
+      "sample-code",
+      "sdk"
+    ],
+    "language": "PHP",
+    "license": "MIT",
+    "created_at": "2026-12-14T23:48:06Z",
+    "updated_at": "2026-12-15T00:08:33Z",
+    "pushed_at": "2026-12-14T23:48:14Z",
+    "discovered_at": "2026-12-15T00:49:27.630Z"
+  },
+  "huyhoanghh/secnews-laravel": {
+    "name": "HuyHoanghh/secnews-laravel",
+    "url": "https://github.com/HuyHoanghh/secnews-laravel",
+    "description": "secnews-laravel (Laravel package). Readers asked for hands-on tools mentioned in our coverage. FaceOnLive face recognition and liveness across platforms for identity verification.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "biometrics",
+      "computer-vision",
+      "cross-platform",
+      "face-recognition",
+      "face-sdk",
+      "faceonlive",
+      "identity-verification",
+      "liveness-detection",
+      "sample-code",
+      "sdk"
+    ],
+    "language": "PHP",
+    "license": "MIT",
+    "created_at": "2026-12-14T23:47:57Z",
+    "updated_at": "2026-12-15T00:08:30Z",
+    "pushed_at": "2026-12-14T23:48:05Z",
+    "discovered_at": "2026-12-15T00:49:27.630Z"
+  },
+  "hi-yorichii/art-check-laravel": {
+    "name": "Hi-Yorichii/art-check-laravel",
+    "url": "https://github.com/Hi-Yorichii/art-check-laravel",
+    "description": "art-check-laravel (Laravel package). Forgers recycle photographs and portraits. A quick check can raise a flag. FaceOnLive face recognition and liveness across platforms for identity verification.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "biometrics",
+      "computer-vision",
+      "cross-platform",
+      "face-recognition",
+      "face-sdk",
+      "faceonlive",
+      "identity-verification",
+      "liveness-detection",
+      "sample-code",
+      "sdk"
+    ],
+    "language": "PHP",
+    "license": "MIT",
+    "created_at": "2026-12-14T23:47:46Z",
+    "updated_at": "2026-12-15T00:08:22Z",
+    "pushed_at": "2026-12-14T23:47:53Z",
+    "discovered_at": "2026-12-15T00:49:27.630Z"
+  },
+  "ceisa-dev-2/laravel-news-photo": {
+    "name": "ceisa-dev-2/laravel-news-photo",
+    "url": "https://github.com/ceisa-dev-2/laravel-news-photo",
+    "description": "laravel-news-photo (Laravel package). Check a photo that is going around before you share it. FaceOnLive face recognition and liveness across platforms for identity verification.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "biometrics",
+      "computer-vision",
+      "cross-platform",
+      "face-recognition",
+      "face-sdk",
+      "faceonlive",
+      "identity-verification",
+      "liveness-detection",
+      "sample-code",
+      "sdk"
+    ],
+    "language": "PHP",
+    "license": "MIT",
+    "created_at": "2026-12-14T23:45:25Z",
+    "updated_at": "2026-12-15T00:06:31Z",
+    "pushed_at": "2026-12-14T23:45:32Z",
+    "discovered_at": "2026-12-15T00:49:27.630Z"
+  },
+  "blauerderphoenix-dev/moderator-toolkit-blade": {
+    "name": "blauerderphoenix-dev/moderator-toolkit-blade",
+    "url": "https://github.com/blauerderphoenix-dev/moderator-toolkit-blade",
+    "description": "Forum Moderator Toolkit: Laravel package. A toolkit page for moderators handling sock puppets and scam accounts. FaceOnLive face recognition and liveness across platforms for identity verification.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "biometrics",
+      "computer-vision",
+      "cross-platform",
+      "face-recognition",
+      "face-sdk",
+      "faceonlive",
+      "identity-verification",
+      "liveness-detection",
+      "sample-code",
+      "sdk"
+    ],
+    "language": "PHP",
+    "license": "MIT",
+    "created_at": "2026-12-14T23:45:03Z",
+    "updated_at": "2026-12-15T00:06:18Z",
+    "pushed_at": "2026-12-14T23:45:12Z",
+    "discovered_at": "2026-12-15T00:49:27.630Z"
+  },
+  "adriencaudron800-maker/museum-lookup-laravel": {
+    "name": "adriencaudron800-maker/museum-lookup-laravel",
+    "url": "https://github.com/adriencaudron800-maker/museum-lookup-laravel",
+    "description": "Museum Online Lookup. Notes while building a Laravel package for museum visitors and researchers. FaceOnLive face recognition and liveness across platforms for identity verification.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "biometrics",
+      "computer-vision",
+      "cross-platform",
+      "face-recognition",
+      "face-sdk",
+      "faceonlive",
+      "identity-verification",
+      "liveness-detection",
+      "sample-code",
+      "sdk"
+    ],
+    "language": "PHP",
+    "license": "MIT",
+    "created_at": "2026-12-14T23:43:57Z",
+    "updated_at": "2026-12-15T00:05:30Z",
+    "pushed_at": "2026-12-14T23:44:05Z",
+    "discovered_at": "2026-12-15T00:49:27.630Z"
+  },
+  "mc0de/laravel-invoices": {
+    "name": "mc0de/laravel-invoices",
+    "url": "https://github.com/mc0de/laravel-invoices",
+    "description": "Laravel package to generate PDF invoices from various customizable parameters",
+    "stars": 0,
+    "forks": 0,
+    "topics": [],
+    "language": "PHP",
+    "license": "GPL-3.0",
+    "created_at": "2026-12-14T19:04:52Z",
+    "updated_at": "2026-12-14T22:03:08Z",
+    "pushed_at": "2026-12-14T22:10:35Z",
+    "discovered_at": "2026-12-15T00:49:27.630Z"
+  },
+  "gmllasacas/laravel-logistics-api": {
+    "name": "gmllasacas/laravel-logistics-api",
+    "url": "https://github.com/gmllasacas/laravel-logistics-api",
+    "description": "A Laravel 8 REST API for managing deliveries, consolidated shipments, stores, saved packages, financial/billing reports, and third-party logistics webhooks.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "docker",
+      "laravel",
+      "mysql",
+      "php"
+    ],
+    "language": "PHP",
+    "license": null,
+    "created_at": "2026-12-14T05:37:16Z",
+    "updated_at": "2026-12-14T21:04:34Z",
+    "pushed_at": "2026-12-14T21:03:25Z",
+    "discovered_at": "2026-12-15T00:49:27.630Z"
+  },
+  "martinshaw/coolify-laravel-php": {
+    "name": "martinshaw/coolify-laravel-php",
+    "url": "https://github.com/martinshaw/coolify-laravel-php",
+    "description": "Coolify packaging for Laravel PHP — copy into your app repo to deploy on Coolify",
+    "stars": 0,
+    "forks": 0,
+    "topics": [],
+    "language": "PHP",
+    "license": null,
+    "created_at": "2026-12-14T17:52:02Z",
+    "updated_at": "2026-12-14T18:50:02Z",
+    "pushed_at": "2026-12-14T18:47:01Z",
+    "discovered_at": "2026-12-15T00:49:27.630Z"
+  },
+  "ipflyworld/geolocation-php": {
+    "name": "ipflyworld/geolocation-php",
+    "url": "https://github.com/ipflyworld/geolocation-php",
+    "description": "IPFly PHP SDK for IP geolocation with Composer. Suggest storefront currencies, localize SaaS dashboards and run parallel IPv4 and IPv6 lookups with cURL or use PHP streams.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "composer",
+      "curl",
+      "geoip",
+      "geoip-location",
+      "geoip-lookup",
+      "geoip2",
+      "geolocation",
+      "geolocation-api",
+      "geolocation-data",
+      "ip-geolocation",
+      "ipfly",
+      "laravel",
+      "laravel-framework",
+      "laravel-package",
+      "packagist",
+      "php",
+      "php-framework",
+      "php7",
+      "php8",
+      "saas"
+    ],
+    "language": "PHP",
+    "license": "MIT",
+    "created_at": "2026-10-07T11:07:49Z",
+    "updated_at": "2026-12-14T23:48:21Z",
+    "pushed_at": "2026-12-14T23:54:56Z",
+    "discovered_at": "2026-12-15T00:49:27.632Z"
+  },
+  "mohamedsalah214/pingfox": {
+    "name": "mohamedsalah214/pingfox",
+    "url": "https://github.com/mohamedsalah214/pingfox",
+    "description": "Self-hosted, real-time uptime & server monitoring in English and Arabic. Laravel 13, Livewire 3, Tailwind 4, Reverb. One Docker container.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "arabic",
+      "docker",
+      "laravel",
+      "livewire",
+      "monitoring",
+      "rtl",
+      "self-hosted",
+      "server-monitoring",
+      "status-page",
+      "tailwindcss",
+      "uptime-kuma-alternative",
+      "uptime-monitoring"
+    ],
+    "language": "PHP",
+    "license": "MIT",
+    "created_at": "2026-12-14T15:09:51Z",
+    "updated_at": "2026-12-14T22:20:12Z",
+    "pushed_at": "2026-12-15T00:43:49Z",
+    "discovered_at": "2026-12-15T00:49:27.633Z"
   }
 }

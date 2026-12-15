@@ -2722,5 +2722,25 @@
     "discovered_at": "2026-02-19T00:44:48.867Z",
     "archived_at": "2026-12-14T18:31:17.127Z",
     "archive_reason": "Stale: not seen in search results and last pushed 365 days ago"
+  },
+  "carlin-rj/laravel-api-relations": {
+    "name": "carlin-rj/laravel-api-relations",
+    "url": "https://github.com/carlin-rj/laravel-api-relations",
+    "description": "Eloquent-like API relationships for Laravel with composite key support and N+1 prevention through intelligent batch loading.",
+    "stars": 1,
+    "forks": 0,
+    "topics": [
+      "api-relations",
+      "laravel-package",
+      "relations"
+    ],
+    "language": "PHP",
+    "license": null,
+    "created_at": "2025-12-11T03:59:16Z",
+    "updated_at": "2025-12-15T06:37:51Z",
+    "pushed_at": "2025-12-15T06:38:13Z",
+    "discovered_at": "2026-02-19T00:44:48.867Z",
+    "archived_at": "2026-12-15T06:42:15.469Z",
+    "archive_reason": "Stale: not seen in search results and last pushed 365 days ago"
   }
 }

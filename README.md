@@ -2,14 +2,22 @@
 
 Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
-**Total packages tracked:** 8833  
-**Last updated:** 2026-12-15T12:36:37.943Z
+**Total packages tracked:** 8841  
+**Last updated:** 2026-12-15T18:32:58.499Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
-| [solutionforest/filament-flow-builder](https://github.com/solutionforest/filament-flow-builder) | 0 | Card-based approval and workflow builder for Filament v5: define step types and ... |
+| [fluxie-tech/fluxie-inbox](https://github.com/fluxie-tech/fluxie-inbox) | 0 | Central de atendimento por WhatsApp, self-hosted: fila por setor, Automação sem ... |
+| [moataz-01/filament-notification-sound](https://github.com/moataz-01/filament-notification-sound) | 12 |  |
+| [fridzema/laravel-exact](https://github.com/fridzema/laravel-exact) | 0 | Exact Online for Laravel: safe OAuth, encrypted tokens, rate limits and picqer's... |
+| [aozisik/laravel-turkiye](https://github.com/aozisik/laravel-turkiye) | 20 | Türkiye için geliştirilen Laravel uygulamalarınıza yardımcı olan paket |
+| [slayerMonkeys/laravel-openapi](https://github.com/slayerMonkeys/laravel-openapi) | 0 | Generate an OpenAPI 3.0 or 3.1 document from PHP attributes on your routes, or f... |
+| [ahsharifi/SLAP](https://github.com/ahsharifi/SLAP) | 0 | SLAP (Secure Laravel Authentication Package) is a Composer package designed to p... |
+| [ijeyg/larapayamak](https://github.com/ijeyg/larapayamak) | 1 | A lightweight Laravel SMS package for Iranian SMS providers with a unified API, ... |
+| [ferdousulhaque/laravel-otp-validate](https://github.com/ferdousulhaque/laravel-otp-validate) | 70 | Laravel package for OTP validation with built-in features like max retry and res... |
+| [solutionforest/filament-flow-builder](https://github.com/solutionforest/filament-flow-builder) | 2 | Card-based approval and workflow builder for Filament v5: define step types and ... |
 | [hardiksolanki90/laravel-metricool](https://github.com/hardiksolanki90/laravel-metricool) | 0 | Laravel package for Metricool's API: follower growth, posts, Reels, Stories and ... |
 | [DeZer04/fklink-laravel](https://github.com/DeZer04/fklink-laravel) | 0 | Laravel package for Fingerspot FK attendance machines over LAN TCP, without the ... |
 | [microweber-dev/laravel-package-server](https://github.com/microweber-dev/laravel-package-server) | 2 |  |
@@ -21,14 +29,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | [seemoonrise/laravel-runtime](https://github.com/seemoonrise/laravel-runtime) | 0 | The runtime package for Laravel apps deployed with Moonrise. |
 | [bowerbird-si/laravel-rust-sepa-xml](https://github.com/bowerbird-si/laravel-rust-sepa-xml) | 0 | Independent Rust implementation of the behaviour of digitick/sepa-xml: generate ... |
 | [siberfx/laravel-ai-search](https://github.com/siberfx/laravel-ai-search) | 0 | Laravel package for AI search readiness: generates robots.txt, XML sitemaps, llm... |
-| [Xanda-Labs/laravel-keycloak](https://github.com/Xanda-Labs/laravel-keycloak) | 0 | Read-only mirror of packages/laravel-keycloak from Xanda-Labs/keycloak-demo. Sen... |
-| [PxRishFv/avatar-check-laravel](https://github.com/PxRishFv/avatar-check-laravel) | 6 | avatar-check-laravel (Laravel package). Check a profile picture FaceOnLive face ... |
-| [Nathan-Gaudin/laravel-creator-guard](https://github.com/Nathan-Gaudin/laravel-creator-guard) | 5 | Someone is using my face. Find places your own photos appear so you can report f... |
-| [mhtmgybrd9-cell/free-tools-blade](https://github.com/mhtmgybrd9-cell/free-tools-blade) | 5 | free-tools-blade (Laravel package). A landing page for free image tools. FaceOnL... |
-| [IreshaLeo/docs-portal-laravel](https://github.com/IreshaLeo/docs-portal-laravel) | 4 | docs-portal-laravel (Laravel package). Quick-start docs, plus live widgets to se... |
-| [fliper-sys/laravel-deepfake-hub](https://github.com/fliper-sys/laravel-deepfake-hub) | 4 | laravel-deepfake-hub (Laravel package). What deepfakes are, how to spot them, an... |
-| [Dingo-4/laravel-footprint](https://github.com/Dingo-4/laravel-footprint) | 5 | A yearly checkup for your online footprint. Notes while building a Laravel packa... |
-| [brxk3n09/tools-directory-laravel](https://github.com/brxk3n09/tools-directory-laravel) | 5 | tools-directory-laravel (Laravel package). You run a site for people collecting ... |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -59,26 +59,26 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [lenorix/filament-autosave](https://github.com/lenorix/filament-autosave) | 18 | 2026-12-15 | Saves form changes after the user pauses typing |
-| [microweber-dev/laravel-package-server](https://github.com/microweber-dev/laravel-package-server) | 2 | 2026-12-15 |  |
-| [haddowg/json-api-laravel](https://github.com/haddowg/json-api-laravel) | 0 | 2026-12-15 | Laravel package for haddowg/json-api: idiomatic routing, con... |
-| [hooman-mirghasemi/Laravel-iran-sms](https://github.com/hooman-mirghasemi/Laravel-iran-sms) | 25 | 2026-12-15 | A well designed package for sending sms from iranian sms pro... |
-| [escapeboy/agent-fleet-o](https://github.com/escapeboy/agent-fleet-o) | 83 | 2026-12-15 | Open-source AI agent orchestration platform — self-hosted mi... |
-| [tkozelek/cnmx_zmeny](https://github.com/tkozelek/cnmx_zmeny) | 0 | 2026-12-15 | Shift planning app used by about 30 cinema staff: weekly sig... |
+| [zhoorta/magnetite](https://github.com/zhoorta/magnetite) | 0 | 2026-12-15 | Self-hosted music player with loudness meters (LUFS, true pe... |
+| [liberusoftware/project-boilerplate-laravel-filament](https://github.com/liberusoftware/project-boilerplate-laravel-filament) | 212 | 2026-12-15 | Laravel 13, PHP 8.5, Filament 5 and Livewire 4 SaaS boilerpl... |
+| [calebdw/phpstan-laravel](https://github.com/calebdw/phpstan-laravel) | 38 | 2026-12-15 | A PHPStan extension for analysis of Laravel applications and... |
+| [ably/laravel-broadcaster](https://github.com/ably/laravel-broadcaster) | 71 | 2026-12-15 | Official Laravel Ably Broadcaster |
+| [Smansilla98/SistemaDeGestion](https://github.com/Smansilla98/SistemaDeGestion) | 0 | 2026-12-15 | Sistema de gestion para restaurantes: mesas, pedidos, cocina... |
+| [laravel-chronicle/filament](https://github.com/laravel-chronicle/filament) | 3 | 2026-12-15 | Read-only Filament panel plugin for Chronicle |
+| [cosmira/sandbox](https://github.com/cosmira/sandbox) | 0 | 2026-12-15 | Laravel package for dual-table sandbox editing |
+| [OpenSID/Laravel-Filemanager](https://github.com/OpenSID/Laravel-Filemanager) | 2 | 2026-12-15 | Storage/Flysystem-backed Laravel file manager package, deriv... |
+| [laranail/validation](https://github.com/laranail/validation) | 0 | 2026-12-15 | Type-safe fluent validation rule builders for Laravel, plus ... |
+| [laranail/toolkit](https://github.com/laranail/toolkit) | 0 | 2026-12-15 | A security-first Swiss-army toolkit for Laravel: utilities, ... |
+| [typicms/core](https://github.com/typicms/core) | 8 | 2026-12-15 | The core package of TypiCMS, containing the base architectur... |
+| [mallardduck/blade-lucide-icons](https://github.com/mallardduck/blade-lucide-icons) | 112 | 2026-12-15 | A package to easily make use of Lucide Icons in your Laravel... |
+| [laranail/package-scaffolder](https://github.com/laranail/package-scaffolder) | 0 | 2026-12-15 | Laravel package scaffolder: generate complete, convention-re... |
+| [laranail/installer-web](https://github.com/laranail/installer-web) | 0 | 2026-12-15 | Tailwind + Blade + Livewire 4 install wizard for laranail/in... |
 | [haakco/custd-sdk-laravel](https://github.com/haakco/custd-sdk-laravel) | 0 | 2026-12-15 | Laravel integration for Custd (read-only mirror of custd-sdk... |
-| [elcreator/aFina](https://github.com/elcreator/aFina) | 1 | 2026-12-15 | aFina helps Evolution CMS shop owners and package authors mo... |
-| [Pharaonic/laravel-sluggable](https://github.com/Pharaonic/laravel-sluggable) | 8 | 2026-12-15 | Slugs for Laravel Eloquent models, powered by Pharaonic PHP ... |
-| [iquesters/organisation](https://github.com/iquesters/organisation) | 0 | 2026-12-15 | The Organisation Package provides a structured way to manage... |
-| [christopheraseidl/laravel-email-composer](https://github.com/christopheraseidl/laravel-email-composer) | 0 | 2026-12-15 | A simple Laravel package to compose email drafts and send to... |
-| [iquesters/foundation](https://github.com/iquesters/foundation) | 0 | 2026-12-15 | A foundational package providing base classes and utilities ... |
-| [iquesters/user-management](https://github.com/iquesters/user-management) | 0 | 2026-12-15 | A modular and extendable Laravel package that provides user ... |
-| [patchlevel/laravel-event-sourcing](https://github.com/patchlevel/laravel-event-sourcing) | 8 | 2026-12-15 | An event sourcing laravel package, complete with all the ess... |
-| [MarkColeMukisa/nevela-laravel](https://github.com/MarkColeMukisa/nevela-laravel) | 1 | 2026-12-15 | Nevela for Laravel. Read-only copy of packages/laravel from ... |
-| [openric/service](https://github.com/openric/service) | 0 | 2026-12-15 | Standalone OpenRiC API service: Laravel 12, extracted from H... |
-| [azcpavel/laravel-sonali-payment](https://github.com/azcpavel/laravel-sonali-payment) | 1 | 2026-12-15 | A simple package for handling Sonali Bank Payment in Laravel... |
-| [spatie/laravel-livewire-wizard](https://github.com/spatie/laravel-livewire-wizard) | 418 | 2026-12-15 | Headless Livewire components to build wizards |
-| [omarRaafat/package-paymob-payouts](https://github.com/omarRaafat/package-paymob-payouts) | 1 | 2026-12-15 | Paymob wallet payouts for Egypt in Laravel: send money to mo... |
-| [jeffersongoncalves/filament-gdpr-dpia](https://github.com/jeffersongoncalves/filament-gdpr-dpia) | 1 | 2026-12-15 | Filament plugin for laravel-gdpr-dpia: data protection impac... |
+| [laranail/impersonator](https://github.com/laranail/impersonator) | 0 | 2026-12-15 | Laravel user impersonation with scoped modes, audit trails, ... |
+| [laranail/env-kit-webui](https://github.com/laranail/env-kit-webui) | 0 | 2026-12-15 | A framework-agnostic web UI for editing .env: JSON API and t... |
+| [laranail/db-tools](https://github.com/laranail/db-tools) | 1 | 2026-12-15 | Standalone Laravel database utilities: UUID/ULID traits, sch... |
+| [laranail/confetti](https://github.com/laranail/confetti) | 0 | 2026-12-15 | A fluent confetti builder for Laravel, with Blade, Livewire,... |
+| [laranail/barua](https://github.com/laranail/barua) | 0 | 2026-12-15 | Responsive, un-styled Blade email components and a fluent ma... |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-15T18:32 | 8 | 1743 | 8841 |
 | 2026-12-15T12:36 | 6 | 1735 | 8833 |
 | 2026-12-15T06:42 | 17 | 1725 | 8828 |
 | 2026-12-15T00:49 | 34 | 1708 | 8812 |
@@ -95,7 +96,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | 2026-12-14T00:54 | 2 | 1744 | 8761 |
 | 2026-12-13T18:30 | 4 | 1741 | 8760 |
 | 2026-12-13T12:33 | 8 | 1737 | 8757 |
-| 2026-12-13T06:38 | 1 | 1743 | 8750 |
 
 ---
 

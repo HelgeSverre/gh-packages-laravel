@@ -2,13 +2,20 @@
 
 Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
-**Total packages tracked:** 8844  
-**Last updated:** 2026-12-16T00:42:11.642Z
+**Total packages tracked:** 8851  
+**Last updated:** 2026-12-16T06:31:05.417Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [Silentt9879/kairos](https://github.com/Silentt9879/kairos) | 0 | Bills and subscriptions tracker built with Laravel, Livewire and MariaDB |
+| [mohamedsalah214/hideroll](https://github.com/mohamedsalah214/hideroll) | 0 | Private photos and 2FA codes, end-to-end encrypted, on your own server. Laravel ... |
+| [asimcreative/laravel-api-response](https://github.com/asimcreative/laravel-api-response) | 0 | One consistent JSON envelope for every Laravel API response: success, errors, va... |
+| [asimcreative/laravel-pakistan-rules](https://github.com/asimcreative/laravel-pakistan-rules) | 0 | Laravel validation rules and helpers for Pakistani data: CNIC, mobile numbers, I... |
+| [akaunting/laravel-menu](https://github.com/akaunting/laravel-menu) | 37 | Menu and sidebar management package for Laravel |
+| [PaulBonnette/db-modeler](https://github.com/PaulBonnette/db-modeler) | 0 | Thanks to AI, programming has changed forever. DB Modeler is a Laravel package t... |
+| [phongvanvu/osint-directory-laravel](https://github.com/phongvanvu/osint-directory-laravel) | 0 | osint-directory-laravel (Laravel package). A curated page of tools for verifying... |
 | [Eyadoo98/filamentphpAdmin](https://github.com/Eyadoo98/filamentphpAdmin) | 0 | An admin panel built with Laravel 10, Filament, and Livewire. |
 | [jtargosz/laravel-scorecard](https://github.com/jtargosz/laravel-scorecard) | 0 | Security, performance and reliability scores for your Laravel app, with a README... |
 | [jude4/laravel-api-toolkit](https://github.com/jude4/laravel-api-toolkit) | 3 | ApiToolkit is a Laravel package designed to generate Postman-compatible API coll... |
@@ -21,14 +28,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | [ahsharifi/SLAP](https://github.com/ahsharifi/SLAP) | 0 | SLAP (Secure Laravel Authentication Package) is a Composer package designed to p... |
 | [ijeyg/larapayamak](https://github.com/ijeyg/larapayamak) | 1 | A lightweight Laravel SMS package for Iranian SMS providers with a unified API, ... |
 | [ferdousulhaque/laravel-otp-validate](https://github.com/ferdousulhaque/laravel-otp-validate) | 70 | Laravel package for OTP validation with built-in features like max retry and res... |
-| [solutionforest/filament-flow-builder](https://github.com/solutionforest/filament-flow-builder) | 2 | Card-based approval and workflow builder for Filament v5: define step types and ... |
-| [hardiksolanki90/laravel-metricool](https://github.com/hardiksolanki90/laravel-metricool) | 0 | Laravel package for Metricool's API: follower growth, posts, Reels, Stories and ... |
-| [DeZer04/fklink-laravel](https://github.com/DeZer04/fklink-laravel) | 0 | Laravel package for Fingerspot FK attendance machines over LAN TCP, without the ... |
-| [microweber-dev/laravel-package-server](https://github.com/microweber-dev/laravel-package-server) | 2 |  |
-| [hooman-mirghasemi/Laravel-iran-sms](https://github.com/hooman-mirghasemi/Laravel-iran-sms) | 25 | A well designed package for sending sms from iranian sms provider. |
-| [azcpavel/laravel-sonali-payment](https://github.com/azcpavel/laravel-sonali-payment) | 1 | A simple package for handling Sonali Bank Payment in Laravel. |
-| [amit-eiitech/filament-lucide-icons](https://github.com/amit-eiitech/filament-lucide-icons) | 0 | Lightweight Filament plugin for Lucide icons with a convenient enum and configur... |
-| [varunrajurkar/hubrela](https://github.com/varunrajurkar/hubrela) | 0 | One shared hub for your agency and its clients: projects, to-dos, messages, docs... |
+| [solutionforest/filament-flow-builder](https://github.com/solutionforest/filament-flow-builder) | 3 | Card-based approval and workflow builder for Filament v5: define step types and ... |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -59,26 +59,26 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [jude4/laravel-api-toolkit](https://github.com/jude4/laravel-api-toolkit) | 3 | 2026-12-16 | ApiToolkit is a Laravel package designed to generate Postman... |
-| [fluxie-tech/fluxie-inbox](https://github.com/fluxie-tech/fluxie-inbox) | 0 | 2026-12-16 | Central de atendimento por WhatsApp, self-hosted: fila por s... |
-| [AsteriaCreations/portico](https://github.com/AsteriaCreations/portico) | 2 | 2026-12-16 | Member check-in & membership management for clubs — concurre... |
-| [promptphp/deck](https://github.com/promptphp/deck) | 123 | 2026-12-16 | A Laravel package for versioned AI prompt management with va... |
-| [teylabs/mod](https://github.com/teylabs/mod) | 0 | 2026-12-16 | Lightweight toolkit for modular development in Laravel, for ... |
-| [jeffersongoncalves/laravel-teams](https://github.com/jeffersongoncalves/laravel-teams) | 1 | 2026-12-16 | A Laravel package that adds Teams, memberships, and team inv... |
-| [liberusoftware/project-cms-laravel-filament](https://github.com/liberusoftware/project-cms-laravel-filament) | 126 | 2026-12-16 | CMS application written in Laravel 13 /  PHP 8.5 using Filam... |
-| [jeffersongoncalves/filament-quebec-pia](https://github.com/jeffersongoncalves/filament-quebec-pia) | 2 | 2026-12-16 | Filament admin for Quebec Law 25 privacy impact assessments:... |
-| [jeffersongoncalves/filament-plausible](https://github.com/jeffersongoncalves/filament-plausible) | 4 | 2026-12-16 | Filament plugin to integrate Plausible Analytics with a sett... |
-| [filagora/filagora-forums](https://github.com/filagora/filagora-forums) | 0 | 2026-12-16 | Filagora forums: forum groups, forums, threads and posts, vi... |
-| [Groundmail/groundmail-laravel](https://github.com/Groundmail/groundmail-laravel) | 0 | 2026-12-15 | Laravel mail transport for Groundmail. Keep Mail::to()->send... |
-| [ShieldCI/analyzers-core](https://github.com/ShieldCI/analyzers-core) | 1 | 2026-12-15 | ShieldCI Analyzers Core - Shared foundation for building sta... |
-| [zhoorta/ferrite](https://github.com/zhoorta/ferrite) | 3 | 2026-12-15 | Ferrite by StackCare: a small self-hosted file server. Resum... |
-| [statikbe/laravel-filament-flexible-content-block-pages](https://github.com/statikbe/laravel-filament-flexible-content-block-pages) | 17 | 2026-12-15 | A simple content page management system with a flexible cont... |
-| [BrendonPietro/laravel-admin-panel](https://github.com/BrendonPietro/laravel-admin-panel) | 0 | 2026-12-15 | Reusable, framework-free admin panel for Laravel 13 (Blade, ... |
-| [adamgreenwell/kitsune](https://github.com/adamgreenwell/kitsune) | 0 | 2026-12-15 | A multi-purpose content and application platform for Laravel... |
-| [jeffersongoncalves/filament-metrics-matomo](https://github.com/jeffersongoncalves/filament-metrics-matomo) | 3 | 2026-12-15 | Filament plugin for Matomo Analytics — Settings Page & Dashb... |
-| [kyledoesdev/songrank.dev](https://github.com/kyledoesdev/songrank.dev) | 9 | 2026-12-15 | https://songrank.dev - Rank your favorite artists' tracks. |
-| [pushery/sovereign-ai-for-laravel](https://github.com/pushery/sovereign-ai-for-laravel) | 2 | 2026-12-15 | IONOS AI Model Hub and OVHcloud AI Endpoints as providers fo... |
-| [pushery/sqlens-for-laravel](https://github.com/pushery/sqlens-for-laravel) | 11 | 2026-12-15 | Database safety for Laravel on PostgreSQL and MySQL. SQLens ... |
+| [iquesters/foundation](https://github.com/iquesters/foundation) | 0 | 2026-12-16 | A foundational package providing base classes and utilities ... |
+| [jeffersongoncalves/filament-us-privacy-assessments](https://github.com/jeffersongoncalves/filament-us-privacy-assessments) | 2 | 2026-12-16 | Filament plugin for laravel-us-privacy-assessments: data pro... |
+| [NeftaliYagua/reservas](https://github.com/NeftaliYagua/reservas) | 0 | 2026-12-16 | Sistema de Reservas Genérico PaaS - Laravel 12 + Filament 5 ... |
+| [openric/service](https://github.com/openric/service) | 0 | 2026-12-16 | Standalone OpenRiC API service: Laravel 12, extracted from H... |
+| [adamgreenwell/kitsune](https://github.com/adamgreenwell/kitsune) | 0 | 2026-12-16 | A multi-purpose content and application platform for Laravel... |
+| [Silentt9879/kairos](https://github.com/Silentt9879/kairos) | 0 | 2026-12-16 | Bills and subscriptions tracker built with Laravel, Livewire... |
+| [solutionforest/filament-flow-builder](https://github.com/solutionforest/filament-flow-builder) | 3 | 2026-12-16 | Card-based approval and workflow builder for Filament v5: de... |
+| [Mohab2Mamdouh/laravel-blueprint](https://github.com/Mohab2Mamdouh/laravel-blueprint) | 0 | 2026-12-16 | A Laravel starter package that provides a complete foundatio... |
+| [todperman/hybridssw](https://github.com/todperman/hybridssw) | 0 | 2026-12-16 | ระบบจองชั่วโมงเทรน Srisawan Hybrid Workout — Laravel 12 + Li... |
+| [jeffersongoncalves/laravel-service-desk](https://github.com/jeffersongoncalves/laravel-service-desk) | 10 | 2026-12-16 | A complete, headless Service Desk package for Laravel featur... |
+| [escapeboy/agent-fleet-o](https://github.com/escapeboy/agent-fleet-o) | 83 | 2026-12-16 | Open-source AI agent orchestration platform — self-hosted mi... |
+| [asimcreative/laravel-api-response](https://github.com/asimcreative/laravel-api-response) | 0 | 2026-12-16 | One consistent JSON envelope for every Laravel API response:... |
+| [helturkey/php-arabic-support](https://github.com/helturkey/php-arabic-support) | 0 | 2026-12-16 | PHP Arabic Support is a PHP-first package for Arabic-safe te... |
+| [asimcreative/laravel-pakistan-rules](https://github.com/asimcreative/laravel-pakistan-rules) | 0 | 2026-12-16 | Laravel validation rules and helpers for Pakistani data: CNI... |
+| [sinemacula/laravel-modules](https://github.com/sinemacula/laravel-modules) | 0 | 2026-12-16 | A lightweight, convention-driven modular architecture packag... |
+| [sinemacula/laravel-iam](https://github.com/sinemacula/laravel-iam) | 0 | 2026-12-16 | Identity and access management for Laravel: installs the aut... |
+| [sinemacula/laravel-resource-exporter](https://github.com/sinemacula/laravel-resource-exporter) | 0 | 2026-12-16 | A Laravel package that provides flexible and extensible reso... |
+| [jeffersongoncalves/laravel-metrics-posthog](https://github.com/jeffersongoncalves/laravel-metrics-posthog) | 1 | 2026-12-16 | PostHog web analytics metrics for Laravel via HogQL - visito... |
+| [cativo23/amigo-tcg](https://github.com/cativo23/amigo-tcg) | 0 | 2026-12-16 | Personal Pokémon TCG collection tracker with daily-synced ma... |
+| [albertoarena/laravel-truss](https://github.com/albertoarena/laravel-truss) | 304 | 2026-12-16 | A live database structure viewer for Laravel that renders yo... |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-16T06:31 | 7 | 1747 | 8851 |
 | 2026-12-16T00:42 | 4 | 1750 | 8844 |
 | 2026-12-15T18:32 | 8 | 1743 | 8841 |
 | 2026-12-15T12:36 | 6 | 1735 | 8833 |
@@ -95,7 +96,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | 2026-12-14T12:36 | 6 | 1736 | 8772 |
 | 2026-12-14T06:53 | 5 | 1741 | 8766 |
 | 2026-12-14T00:54 | 2 | 1744 | 8761 |
-| 2026-12-13T18:30 | 4 | 1741 | 8760 |
 
 ---
 

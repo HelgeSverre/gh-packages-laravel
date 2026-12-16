@@ -2,13 +2,21 @@
 
 Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
-**Total packages tracked:** 8868  
-**Last updated:** 2026-12-16T12:28:07.222Z
+**Total packages tracked:** 8876  
+**Last updated:** 2026-12-16T18:24:38.998Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [entityInBlack/testimonial-saas](https://github.com/entityInBlack/testimonial-saas) | 0 | Collect customer testimonials with one link, curate them in an inbox and embed a... |
+| [slavabars/awesome-llm-projects](https://github.com/slavabars/awesome-llm-projects) | 1 | Awesome LLM Projects — многоязычный каталог open-source LLM-проектов: 20 категор... |
+| [EruZerion/NEXTEAM](https://github.com/EruZerion/NEXTEAM) | 1 | Sistem Pendukung Keputusan pembentukan tim proyek mahasiswa berbasis TOPSIS (Lar... |
+| [MHasnainJafri/cpanel](https://github.com/MHasnainJafri/cpanel) | 19 | PHP client for the cPanel UAPI & WHM API: email, databases, domains, DNS, SSL, b... |
+| [SimoneCerruti/laravel-bot-detector](https://github.com/SimoneCerruti/laravel-bot-detector) | 0 | Detect bots in your Laravel app, and decide what to do about them. |
+| [akbarhossainr/laravel-erd-generator](https://github.com/akbarhossainr/laravel-erd-generator) | 1 | Laravel package to generate ERDs from Eloquent models (Mermaid.js, PlantUML, Gra... |
+| [newgeode/webguard](https://github.com/newgeode/webguard) | 1 | A configurable Laravel security middleware package providing IP filtering, rate ... |
+| [lazy-ants/laravel-agent-ready](https://github.com/lazy-ants/laravel-agent-ready) | 1 | Laravel package that makes a store readable for AI agents: llms.txt, crawler pol... |
 | [wire-drupal/wire](https://github.com/wire-drupal/wire) | 33 | Dynamic interfaces for Drupal |
 | [Dayoebe/school](https://github.com/Dayoebe/school) | 2 | This is a School web app |
 | [MBA20222375/multi-vendor-marketplace](https://github.com/MBA20222375/multi-vendor-marketplace) | 0 | Multi-vendor e-commerce marketplace built with Laravel 13 and Livewire 4 (Arabic... |
@@ -21,14 +29,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | [serkansyalcin/translation-checker](https://github.com/serkansyalcin/translation-checker) | 6 | Find missing, extra, empty, untranslated and unused translations in Laravel lang... |
 | [asimcreative/laravel-whatsapp-link](https://github.com/asimcreative/laravel-whatsapp-link) | 0 | WhatsApp click-to-chat links for Laravel: number normalisation, Urdu and emoji s... |
 | [asimcreative/laravel-maintenance-page](https://github.com/asimcreative/laravel-maintenance-page) | 0 | Beautiful, accessible maintenance and error pages for Laravel 12 and 13: 503, 40... |
-| [asimcreative/laravel-settings-db](https://github.com/asimcreative/laravel-settings-db) | 0 | Database-backed settings for Laravel 12 and 13: typed values, groups, encryption... |
-| [asimcreative/php-invoice-number](https://github.com/asimcreative/php-invoice-number) | 0 | Race-safe sequential invoice numbers for PHP and Laravel: custom formats, yearly... |
-| [asimcreative/laravel-otp](https://github.com/asimcreative/laravel-otp) | 0 | Secure one-time passwords for Laravel 12 and 13: hashed codes, expiry, attempts,... |
-| [asimcreative/laravel-health-endpoint](https://github.com/asimcreative/laravel-health-endpoint) | 0 | Health check endpoint for Laravel 12 and 13: database, cache, queue, storage, di... |
-| [kerustudio/laravel-whatsapp-cloud-api](https://github.com/kerustudio/laravel-whatsapp-cloud-api) | 0 | WhatsApp Cloud API for Laravel: send messages and templates, route webhooks to h... |
-| [Silentt9879/kairos](https://github.com/Silentt9879/kairos) | 0 | Bills and subscriptions tracker built with Laravel, Livewire and MariaDB |
-| [mohamedsalah214/hideroll](https://github.com/mohamedsalah214/hideroll) | 0 | Private photos and 2FA codes, end-to-end encrypted, on your own server. Laravel ... |
-| [asimcreative/laravel-api-response](https://github.com/asimcreative/laravel-api-response) | 0 | One consistent JSON envelope for every Laravel API response: success, errors, va... |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -59,26 +59,26 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [christopheraseidl/laravel-email-composer](https://github.com/christopheraseidl/laravel-email-composer) | 0 | 2026-12-16 | A simple Laravel package to compose email drafts and send to... |
-| [albertoarena/laravel-truss](https://github.com/albertoarena/laravel-truss) | 304 | 2026-12-16 | A live database structure viewer for Laravel that renders yo... |
-| [jeffersongoncalves/filament-quebec-requests](https://github.com/jeffersongoncalves/filament-quebec-requests) | 2 | 2026-12-16 | Filament admin for Quebec Law 25 requests: access, portabili... |
-| [finity-labs/fin-components](https://github.com/finity-labs/fin-components) | 0 | 2026-12-16 | Monorepo for Finity Labs' Filament packages |
-| [ably/laravel-broadcaster](https://github.com/ably/laravel-broadcaster) | 71 | 2026-12-16 | Official Laravel Ably Broadcaster |
-| [Ruvelo/laravel-device](https://github.com/Ruvelo/laravel-device) | 1 | 2026-12-16 | Detect devices, browsers, systems and bots (including AI cra... |
-| [laravel/package-skeleton](https://github.com/laravel/package-skeleton) | 73 | 2026-12-16 | Skeleton for Laravel packages |
-| [jeffersongoncalves/laravel-matomo](https://github.com/jeffersongoncalves/laravel-matomo) | 4 | 2026-12-16 | A Laravel package that integrates Matomo Analytics tracking ... |
-| [RatMD/laravel-ebay-sdk](https://github.com/RatMD/laravel-ebay-sdk) | 2 | 2026-12-16 | A Laravel eBay SDK for integrating with all eBay APIs, featu... |
 | [capell-app/capell](https://github.com/capell-app/capell) | 6 | 2026-12-16 | Extensible Laravel CMS built on Filament, with multi-site an... |
-| [demyanenkomaks/helpers](https://github.com/demyanenkomaks/helpers) | 0 | 2026-12-16 | Помощник для Filament |
-| [Cheezious-Pakistan/guidebook](https://github.com/Cheezious-Pakistan/guidebook) | 0 | 2026-12-16 | In-app, permission-aware user guide for Laravel apps: explai... |
-| [haddowg/json-api-laravel](https://github.com/haddowg/json-api-laravel) | 0 | 2026-12-16 | Laravel package for haddowg/json-api: idiomatic routing, con... |
-| [laravel/roster](https://github.com/laravel/roster) | 168 | 2026-12-16 | Detect packages & approaches in use within a Laravel project |
-| [tahir242/online-exam](https://github.com/tahir242/online-exam) | 0 | 2026-12-16 | Free, self-hosted online & on-site examination system: paper... |
-| [beliven-it/laravel-password-history](https://github.com/beliven-it/laravel-password-history) | 0 | 2026-12-16 | A small package for implements a password history |
-| [P2Flux/laravel](https://github.com/P2Flux/laravel) | 0 | 2026-12-16 | Laravel package for P2Flux: USDC payments and subscriptions ... |
-| [openric/service](https://github.com/openric/service) | 0 | 2026-12-16 | Standalone OpenRiC API service: Laravel 12, extracted from H... |
+| [ichinya/lekalo-php-laravel](https://github.com/ichinya/lekalo-php-laravel) | 0 | 2026-12-16 | Lekalo framework package for Laravel on top of the lekalo-ph... |
+| [adamgreenwell/kitsune](https://github.com/adamgreenwell/kitsune) | 0 | 2026-12-16 | A multi-purpose content and application platform for Laravel... |
+| [harvardartmuseums/laravel-hamapi](https://github.com/harvardartmuseums/laravel-hamapi) | 0 | 2026-12-16 | API interface Composer package for Laravel   |
+| [api-platform/laravel](https://github.com/api-platform/laravel) | 58 | 2026-12-16 | [READ ONLY] API Platform for Laravel |
+| [Al-Falaq/laravel](https://github.com/Al-Falaq/laravel) | 1 | 2026-12-16 | A Laravel package that wraps the al-falaq Islamic astronomy ... |
+| [entityInBlack/testimonial-saas](https://github.com/entityInBlack/testimonial-saas) | 0 | 2026-12-16 | Collect customer testimonials with one link, curate them in ... |
+| [saucebase-dev/auth](https://github.com/saucebase-dev/auth) | 2 | 2026-12-16 | Laravel authentication module for Saucebase: login, registra... |
+| [albertoarena/laravel-truss](https://github.com/albertoarena/laravel-truss) | 304 | 2026-12-16 | A live database structure viewer for Laravel that renders yo... |
+| [imjonos/laravel-yoo-kassa](https://github.com/imjonos/laravel-yoo-kassa) | 2 | 2026-12-16 | Laravel YooKassa package based on official PHP SDK |
+| [abitech-dev/abitech-payments-laravel](https://github.com/abitech-dev/abitech-payments-laravel) | 0 | 2026-12-16 | Cobra, reembolsa, suscribe y recibe webhooks de Mercado Pago... |
+| [graynb25/papyrus](https://github.com/graynb25/papyrus) | 1 | 2026-12-16 | A self-hosted web manga reader. Laravel 13, Livewire 4, Flux... |
+| [Phunky/laravel-messaging](https://github.com/Phunky/laravel-messaging) | 0 | 2026-12-16 | Extensible messaging package for Laravel  |
+| [eXolnet/laravel-envoy](https://github.com/eXolnet/laravel-envoy) | 23 | 2026-12-16 | Automated deployment template for Laravel Envoy based on Cap... |
 | [fluxie-tech/fluxie-inbox](https://github.com/fluxie-tech/fluxie-inbox) | 0 | 2026-12-16 | Central de atendimento por WhatsApp, self-hosted: fila por s... |
-| [hkgunawan/shop-ledger](https://github.com/hkgunawan/shop-ledger) | 0 | 2026-12-16 | Sales, stock, credit and cash records for a small shop. Lara... |
+| [datalogix/laravel-datatable](https://github.com/datalogix/laravel-datatable) | 0 | 2026-12-16 | Laravel Datatable is a package to build dynamic tables with ... |
+| [slavabars/awesome-llm-projects](https://github.com/slavabars/awesome-llm-projects) | 1 | 2026-12-16 | Awesome LLM Projects — многоязычный каталог open-source LLM-... |
+| [jeffersongoncalves/filament-amplitude](https://github.com/jeffersongoncalves/filament-amplitude) | 1 | 2026-12-16 | Filament plugin for Amplitude analytics with settings page p... |
+| [foxws/app](https://github.com/foxws/app) | 1 | 2026-12-16 | Source of foxws.nl, the documentation site for the Foxws Lar... |
+| [RatMD/laravel-ebay-sdk](https://github.com/RatMD/laravel-ebay-sdk) | 2 | 2026-12-16 | 🐘 [rat.md/laravel-ebay-sdk] Laravel SDK for eBay APIs with ... |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-16T18:24 | 8 | 1747 | 8876 |
 | 2026-12-16T12:28 | 17 | 1739 | 8868 |
 | 2026-12-16T06:31 | 7 | 1747 | 8851 |
 | 2026-12-16T00:42 | 4 | 1750 | 8844 |
@@ -95,7 +96,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | 2026-12-15T00:49 | 34 | 1708 | 8812 |
 | 2026-12-14T18:31 | 7 | 1734 | 8778 |
 | 2026-12-14T12:36 | 6 | 1736 | 8772 |
-| 2026-12-14T06:53 | 5 | 1741 | 8766 |
 
 ---
 

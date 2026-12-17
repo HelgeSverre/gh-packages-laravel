@@ -2,33 +2,33 @@
 
 Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
-**Total packages tracked:** 8876  
-**Last updated:** 2026-12-16T18:24:38.998Z
+**Total packages tracked:** 8892  
+**Last updated:** 2026-12-17T00:39:27.773Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [imranbru99/laravel-ai-playground](https://github.com/imranbru99/laravel-ai-playground) | 0 | Production-ready Laravel 13 AI Playground using the official Laravel AI SDK to t... |
+| [imranbru99/github-analytics-dashboard](https://github.com/imranbru99/github-analytics-dashboard) | 0 | Self-hosted GitHub analytics dashboard built with Laravel and Filament. Track re... |
+| [imranbru99/opensource-pulse](https://github.com/imranbru99/opensource-pulse) | 0 | Self-hostable open-source GitHub repository analytics & health score platform. T... |
+| [imranbru99/textile-ai-intelligence](https://github.com/imranbru99/textile-ai-intelligence) | 0 | Open-source textile quality control and smart manufacturing platform built with ... |
+| [liberusoftware/project-real-estate-laravel-php-filament](https://github.com/liberusoftware/project-real-estate-laravel-php-filament) | 118 | Real Estate / Estate Agent, solution for your Property Agency. Application writt... |
+| [liberusoftware/project-maintenance-laravel-php-filament](https://github.com/liberusoftware/project-maintenance-laravel-php-filament) | 76 | CMMS - Computerised maintenance management system application written in Laravel... |
+| [liberusoftware/project-genealogy-laravel-php-filament](https://github.com/liberusoftware/project-genealogy-laravel-php-filament) | 195 | Full genealogy and family tree building application using Laravel 13, PHP 8.5, F... |
+| [liberusoftware/project-ecommerce-laravel-php-filament](https://github.com/liberusoftware/project-ecommerce-laravel-php-filament) | 192 | Ecommerce system written in Laravel 13 / PHP 8.5 using Filament 5 and Livewire 4... |
+| [liberusoftware/project-cms-laravel-php-filament](https://github.com/liberusoftware/project-cms-laravel-php-filament) | 126 | CMS application written in Laravel 13 /  PHP 8.5 using Filament 5 - WordPress or... |
+| [liberusoftware/project-boilerplate-laravel-php-filament](https://github.com/liberusoftware/project-boilerplate-laravel-php-filament) | 212 | Laravel 13, PHP 8.5, Filament 5 and Livewire 4 SaaS boilerplate application with... |
+| [liberusoftware/project-automation-laravel-php-filament](https://github.com/liberusoftware/project-automation-laravel-php-filament) | 40 | Automatic provisioning system written in Laravel 12 / PHP 8.5 using Filament 5 |
+| [liberusoftware/project-accounting-erp-laravel-php-filament](https://github.com/liberusoftware/project-accounting-erp-laravel-php-filament) | 178 | Accounting application written in Laravel 13 / PHP 8.5 using Filament 5. QuickBo... |
+| [turkeryildirim/laravel-api-specs](https://github.com/turkeryildirim/laravel-api-specs) | 1 | Generate OpenAPI 3.1.0, AsyncAPI 3.1.0, and Postman Collection v2.1 specificatio... |
+| [opensuitemod/suitemod-filament-guidance](https://github.com/opensuitemod/suitemod-filament-guidance) | 0 | Contextual help, guided tours, checklists and release notes for Filament 5 panel... |
+| [shahdivya744/laravel-username-generator](https://github.com/shahdivya744/laravel-username-generator) | 0 | Laravel Username Generator is a package that allows the versatile generation of ... |
+| [kesify/microservice-skeleton](https://github.com/kesify/microservice-skeleton) | 0 | A reusable skeleton package for Laravel microservices. |
 | [entityInBlack/testimonial-saas](https://github.com/entityInBlack/testimonial-saas) | 0 | Collect customer testimonials with one link, curate them in an inbox and embed a... |
 | [slavabars/awesome-llm-projects](https://github.com/slavabars/awesome-llm-projects) | 1 | Awesome LLM Projects — многоязычный каталог open-source LLM-проектов: 20 категор... |
 | [EruZerion/NEXTEAM](https://github.com/EruZerion/NEXTEAM) | 1 | Sistem Pendukung Keputusan pembentukan tim proyek mahasiswa berbasis TOPSIS (Lar... |
 | [MHasnainJafri/cpanel](https://github.com/MHasnainJafri/cpanel) | 19 | PHP client for the cPanel UAPI & WHM API: email, databases, domains, DNS, SSL, b... |
-| [SimoneCerruti/laravel-bot-detector](https://github.com/SimoneCerruti/laravel-bot-detector) | 0 | Detect bots in your Laravel app, and decide what to do about them. |
-| [akbarhossainr/laravel-erd-generator](https://github.com/akbarhossainr/laravel-erd-generator) | 1 | Laravel package to generate ERDs from Eloquent models (Mermaid.js, PlantUML, Gra... |
-| [newgeode/webguard](https://github.com/newgeode/webguard) | 1 | A configurable Laravel security middleware package providing IP filtering, rate ... |
-| [lazy-ants/laravel-agent-ready](https://github.com/lazy-ants/laravel-agent-ready) | 1 | Laravel package that makes a store readable for AI agents: llms.txt, crawler pol... |
-| [wire-drupal/wire](https://github.com/wire-drupal/wire) | 33 | Dynamic interfaces for Drupal |
-| [Dayoebe/school](https://github.com/Dayoebe/school) | 2 | This is a School web app |
-| [MBA20222375/multi-vendor-marketplace](https://github.com/MBA20222375/multi-vendor-marketplace) | 0 | Multi-vendor e-commerce marketplace built with Laravel 13 and Livewire 4 (Arabic... |
-| [Cheezious-Pakistan/guidebook](https://github.com/Cheezious-Pakistan/guidebook) | 0 | In-app, permission-aware user guide for Laravel apps: explained screenshots, pub... |
-| [serkansyalcin/laravel-cascade-preview](https://github.com/serkansyalcin/laravel-cascade-preview) | 1 | See how many rows a single delete could affect in Laravel. Preview nested MySQL ... |
-| [asimcreative/laravel-feature-flags-lite](https://github.com/asimcreative/laravel-feature-flags-lite) | 0 | Lightweight feature flags for Laravel: global switches, per-user targeting, stab... |
-| [asimcreative/laravel-sitemap-lite](https://github.com/asimcreative/laravel-sitemap-lite) | 0 | Lightweight XML sitemap builder for Laravel: routes, Eloquent models and custom ... |
-| [asimcreative/laravel-db-backup-command](https://github.com/asimcreative/laravel-db-backup-command) | 0 | php artisan db:backup for MySQL, MariaDB, PostgreSQL and SQLite: gzip, store on ... |
-| [asimcreative/laravel-activity-timeline](https://github.com/asimcreative/laravel-activity-timeline) | 0 | Simple activity log and audit trail for Laravel Eloquent models: created, update... |
-| [serkansyalcin/translation-checker](https://github.com/serkansyalcin/translation-checker) | 6 | Find missing, extra, empty, untranslated and unused translations in Laravel lang... |
-| [asimcreative/laravel-whatsapp-link](https://github.com/asimcreative/laravel-whatsapp-link) | 0 | WhatsApp click-to-chat links for Laravel: number normalisation, Urdu and emoji s... |
-| [asimcreative/laravel-maintenance-page](https://github.com/asimcreative/laravel-maintenance-page) | 0 | Beautiful, accessible maintenance and error pages for Laravel 12 and 13: 503, 40... |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -59,26 +59,26 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [capell-app/capell](https://github.com/capell-app/capell) | 6 | 2026-12-16 | Extensible Laravel CMS built on Filament, with multi-site an... |
-| [ichinya/lekalo-php-laravel](https://github.com/ichinya/lekalo-php-laravel) | 0 | 2026-12-16 | Lekalo framework package for Laravel on top of the lekalo-ph... |
-| [adamgreenwell/kitsune](https://github.com/adamgreenwell/kitsune) | 0 | 2026-12-16 | A multi-purpose content and application platform for Laravel... |
-| [harvardartmuseums/laravel-hamapi](https://github.com/harvardartmuseums/laravel-hamapi) | 0 | 2026-12-16 | API interface Composer package for Laravel   |
-| [api-platform/laravel](https://github.com/api-platform/laravel) | 58 | 2026-12-16 | [READ ONLY] API Platform for Laravel |
-| [Al-Falaq/laravel](https://github.com/Al-Falaq/laravel) | 1 | 2026-12-16 | A Laravel package that wraps the al-falaq Islamic astronomy ... |
-| [entityInBlack/testimonial-saas](https://github.com/entityInBlack/testimonial-saas) | 0 | 2026-12-16 | Collect customer testimonials with one link, curate them in ... |
-| [saucebase-dev/auth](https://github.com/saucebase-dev/auth) | 2 | 2026-12-16 | Laravel authentication module for Saucebase: login, registra... |
-| [albertoarena/laravel-truss](https://github.com/albertoarena/laravel-truss) | 304 | 2026-12-16 | A live database structure viewer for Laravel that renders yo... |
-| [imjonos/laravel-yoo-kassa](https://github.com/imjonos/laravel-yoo-kassa) | 2 | 2026-12-16 | Laravel YooKassa package based on official PHP SDK |
-| [abitech-dev/abitech-payments-laravel](https://github.com/abitech-dev/abitech-payments-laravel) | 0 | 2026-12-16 | Cobra, reembolsa, suscribe y recibe webhooks de Mercado Pago... |
-| [graynb25/papyrus](https://github.com/graynb25/papyrus) | 1 | 2026-12-16 | A self-hosted web manga reader. Laravel 13, Livewire 4, Flux... |
-| [Phunky/laravel-messaging](https://github.com/Phunky/laravel-messaging) | 0 | 2026-12-16 | Extensible messaging package for Laravel  |
-| [eXolnet/laravel-envoy](https://github.com/eXolnet/laravel-envoy) | 23 | 2026-12-16 | Automated deployment template for Laravel Envoy based on Cap... |
-| [fluxie-tech/fluxie-inbox](https://github.com/fluxie-tech/fluxie-inbox) | 0 | 2026-12-16 | Central de atendimento por WhatsApp, self-hosted: fila por s... |
-| [datalogix/laravel-datatable](https://github.com/datalogix/laravel-datatable) | 0 | 2026-12-16 | Laravel Datatable is a package to build dynamic tables with ... |
-| [slavabars/awesome-llm-projects](https://github.com/slavabars/awesome-llm-projects) | 1 | 2026-12-16 | Awesome LLM Projects — многоязычный каталог open-source LLM-... |
-| [jeffersongoncalves/filament-amplitude](https://github.com/jeffersongoncalves/filament-amplitude) | 1 | 2026-12-16 | Filament plugin for Amplitude analytics with settings page p... |
-| [foxws/app](https://github.com/foxws/app) | 1 | 2026-12-16 | Source of foxws.nl, the documentation site for the Foxws Lar... |
-| [RatMD/laravel-ebay-sdk](https://github.com/RatMD/laravel-ebay-sdk) | 2 | 2026-12-16 | 🐘 [rat.md/laravel-ebay-sdk] Laravel SDK for eBay APIs with ... |
+| [imranbru99/laravel-ai-playground](https://github.com/imranbru99/laravel-ai-playground) | 0 | 2026-12-17 | Production-ready Laravel 13 AI Playground using the official... |
+| [kesify/microservice-skeleton](https://github.com/kesify/microservice-skeleton) | 0 | 2026-12-17 | A reusable skeleton package for Laravel microservices. |
+| [imranbru99/opensource-pulse](https://github.com/imranbru99/opensource-pulse) | 0 | 2026-12-17 | Self-hostable open-source GitHub repository analytics & heal... |
+| [vimatech-io/laravel-invitations](https://github.com/vimatech-io/laravel-invitations) | 1 | 2026-12-17 | Generic email-based invitations for Laravel. Invite anyone t... |
+| [vimatech-io/laravel-audit-log](https://github.com/vimatech-io/laravel-audit-log) | 0 | 2026-12-17 | Append-only, tenant-aware audit log for Laravel: who did wha... |
+| [vimatech-io/laravel-einvoicing](https://github.com/vimatech-io/laravel-einvoicing) | 1 | 2026-12-17 | Native Peppol BIS 3.0 (UBL) and EN 16931 (CII) e-invoice gen... |
+| [vimatech-io/laravel-integrations](https://github.com/vimatech-io/laravel-integrations) | 0 | 2026-12-17 | Config-driven ports and adapters for Laravel: integrate exte... |
+| [vimatech-io/laravel-document-numbering](https://github.com/vimatech-io/laravel-document-numbering) | 0 | 2026-12-17 | Sequential, gap-free, concurrency-safe document numbers for ... |
+| [vimatech-io/laravel-secure-fields](https://github.com/vimatech-io/laravel-secure-fields) | 0 | 2026-12-17 | Encrypted Eloquent fields for Laravel: AES-256-GCM, searchab... |
+| [jeffersongoncalves/filament-one-time-operations](https://github.com/jeffersongoncalves/filament-one-time-operations) | 2 | 2026-12-17 | This is a Laravel Filament package that provides a One Time ... |
+| [jeffersongoncalves/laravel-simple-analytics](https://github.com/jeffersongoncalves/laravel-simple-analytics) | 1 | 2026-12-17 | Simple Analytics for Laravel: inject the tracking script in ... |
+| [ahmedkalash/market-pos](https://github.com/ahmedkalash/market-pos) | 0 | 2026-12-17 | A mission-critical, concurrent, multi-store Point of Sale an... |
+| [capell-app/capell](https://github.com/capell-app/capell) | 6 | 2026-12-17 | Extensible Laravel CMS built on Filament, with multi-site an... |
+| [imranbru99/github-analytics-dashboard](https://github.com/imranbru99/github-analytics-dashboard) | 0 | 2026-12-17 | Self-hosted GitHub analytics dashboard built with Laravel an... |
+| [Thiritin/meteric](https://github.com/Thiritin/meteric) | 3 | 2026-12-17 | Advanced billing engine for Laravel: subscriptions, proratio... |
+| [jeffersongoncalves/filament-goatcounter](https://github.com/jeffersongoncalves/filament-goatcounter) | 1 | 2026-12-17 | Filament plugin for GoatCounter: injects the tracking script... |
+| [adamgreenwell/kitsune](https://github.com/adamgreenwell/kitsune) | 0 | 2026-12-17 | A multi-purpose content and application platform for Laravel... |
+| [MCore-Services-bv/teamleader-sdk](https://github.com/MCore-Services-bv/teamleader-sdk) | 0 | 2026-12-17 | An up-to-date SDK package for all your Teamleader API needs! |
+| [imranbru99/textile-ai-intelligence](https://github.com/imranbru99/textile-ai-intelligence) | 0 | 2026-12-17 | Open-source textile quality control and smart manufacturing ... |
+| [opensuitemod/suitemod-filament-guidance](https://github.com/opensuitemod/suitemod-filament-guidance) | 0 | 2026-12-17 | Contextual help, guided tours, checklists and release notes ... |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-17T00:39 | 16 | 1743 | 8892 |
 | 2026-12-16T18:24 | 8 | 1747 | 8876 |
 | 2026-12-16T12:28 | 17 | 1739 | 8868 |
 | 2026-12-16T06:31 | 7 | 1747 | 8851 |
@@ -95,7 +96,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | 2026-12-15T06:42 | 17 | 1725 | 8828 |
 | 2026-12-15T00:49 | 34 | 1708 | 8812 |
 | 2026-12-14T18:31 | 7 | 1734 | 8778 |
-| 2026-12-14T12:36 | 6 | 1736 | 8772 |
 
 ---
 

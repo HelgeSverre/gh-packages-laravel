@@ -2,13 +2,24 @@
 
 Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
-**Total packages tracked:** 8901  
-**Last updated:** 2026-12-17T12:28:08.777Z
+**Total packages tracked:** 8911  
+**Last updated:** 2026-12-17T18:24:57.493Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [gordeevpro/laravel-theme-registry](https://github.com/gordeevpro/laravel-theme-registry) | 1 | Theme registration and asset publication for Laravel. |
+| [gordeevpro/laravel-favicon](https://github.com/gordeevpro/laravel-favicon) | 1 | Website favicon and web app icon generation. |
+| [gordeevpro/filament-role-manager](https://github.com/gordeevpro/filament-role-manager) | 1 | Filament roles, permission discovery and policies. |
+| [gordeevpro/filament-panel-locale](https://github.com/gordeevpro/filament-panel-locale) | 0 | Filament panel language switcher. |
+| [gordeevpro/filament-editor-fullscreen](https://github.com/gordeevpro/filament-editor-fullscreen) | 0 | Fullscreen mode for Filament RichEditor. |
+| [gordeevpro/filament-content-translations](https://github.com/gordeevpro/filament-content-translations) | 0 | Translatable models and Filament content editing. |
+| [gordeevpro/filament-icon-picker](https://github.com/gordeevpro/filament-icon-picker) | 0 | Searchable icon picker for Filament. |
+| [agencyfirewall/laravel-guardian](https://github.com/agencyfirewall/laravel-guardian) | 0 | The open source firewall and WAF for Laravel. |
+| [easybdit/easybkash](https://github.com/easybdit/easybkash) | 0 | bKash payment gateway for Laravel: PGW tokenized checkout, refund, auto-pay agre... |
+| [esensi/loaders](https://github.com/esensi/loaders) | 7 | The missing loaders package for Laravel 5 |
+| [abhijitc900/happy_bays_backend](https://github.com/abhijitc900/happy_bays_backend) | 0 | Happy Bays is a Laravel-based REST API for automotive detailing management, hand... |
 | [DayronAR/acopio-leche-web](https://github.com/DayronAR/acopio-leche-web) | 0 | Web de gestión de acopio lechero y producción láctea para la Municipalidad de Hu... |
 | [MR7PRO/madar](https://github.com/MR7PRO/madar) | 0 | MADAR — A bilingual coworking management platform built with Laravel 12, featuri... |
 | [Alan2k2/ERPMarketplace](https://github.com/Alan2k2/ERPMarketplace) | 0 | ERP Marketplace is a multi-tenant, modular Enterprise Resource Planning (ERP) Sa... |
@@ -18,17 +29,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | [michaeljennings/refresh-database](https://github.com/michaeljennings/refresh-database) | 3 | A package to speed up your laravel database tests by only running the migrations... |
 | [orchidsoftware/fortify](https://github.com/orchidsoftware/fortify) | 31 | Orchid template optimized for Fortify, an authentication package for Laravel, co... |
 | [asimcreative/laravel-urdu-slug](https://github.com/asimcreative/laravel-urdu-slug) | 0 | Clean Roman Urdu URL slugs from Urdu titles for Laravel |
-| [lenorix/laravel-data-erasure](https://github.com/lenorix/laravel-data-erasure) | 0 | Data erasure for Laravel PHP. Support for data deletion, custom anonymization an... |
-| [imranbru99/laravel-ai-playground](https://github.com/imranbru99/laravel-ai-playground) | 0 | Production-ready Laravel 13 AI Playground using the official Laravel AI SDK to t... |
-| [imranbru99/github-analytics-dashboard](https://github.com/imranbru99/github-analytics-dashboard) | 0 | Self-hosted GitHub analytics dashboard built with Laravel and Filament. Track re... |
-| [imranbru99/opensource-pulse](https://github.com/imranbru99/opensource-pulse) | 0 | Self-hostable open-source GitHub repository analytics & health score platform. T... |
-| [imranbru99/textile-ai-intelligence](https://github.com/imranbru99/textile-ai-intelligence) | 0 | Open-source textile quality control and smart manufacturing platform built with ... |
-| [liberusoftware/project-real-estate-laravel-php-filament](https://github.com/liberusoftware/project-real-estate-laravel-php-filament) | 118 | Real Estate / Estate Agent, solution for your Property Agency. Application writt... |
-| [liberusoftware/project-maintenance-laravel-php-filament](https://github.com/liberusoftware/project-maintenance-laravel-php-filament) | 76 | CMMS - Computerised maintenance management system application written in Laravel... |
-| [liberusoftware/project-genealogy-laravel-php-filament](https://github.com/liberusoftware/project-genealogy-laravel-php-filament) | 195 | Full genealogy and family tree building application using Laravel 13, PHP 8.5, F... |
-| [liberusoftware/project-ecommerce-laravel-php-filament](https://github.com/liberusoftware/project-ecommerce-laravel-php-filament) | 192 | Ecommerce system written in Laravel 13 / PHP 8.5 using Filament 5 and Livewire 4... |
-| [liberusoftware/project-cms-laravel-php-filament](https://github.com/liberusoftware/project-cms-laravel-php-filament) | 126 | CMS application written in Laravel 13 /  PHP 8.5 using Filament 5 - WordPress or... |
-| [liberusoftware/project-boilerplate-laravel-php-filament](https://github.com/liberusoftware/project-boilerplate-laravel-php-filament) | 212 | Laravel 13, PHP 8.5, Filament 5 and Livewire 4 SaaS boilerplate application with... |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -59,26 +59,26 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [turkeryildirim/laravel-api-specs](https://github.com/turkeryildirim/laravel-api-specs) | 1 | 2026-12-17 | Generate OpenAPI 3.1.0, AsyncAPI 3.1.0, and Postman Collecti... |
-| [relaticle/custom-fields](https://github.com/relaticle/custom-fields) | 168 | 2026-12-17 | Filament plugin that allows to add dynamic, user-defined for... |
-| [openric/service](https://github.com/openric/service) | 0 | 2026-12-17 | Standalone OpenRiC API service: Laravel 12, extracted from H... |
-| [ably/laravel-broadcaster](https://github.com/ably/laravel-broadcaster) | 71 | 2026-12-17 | Official Laravel Ably Broadcaster |
-| [solutionforest/filament-firewall](https://github.com/solutionforest/filament-firewall) | 42 | 2026-12-17 | This package provides a whitelist and blacklist feature to r... |
-| [niravpatel143/laravel-smart-ocr-package](https://github.com/niravpatel143/laravel-smart-ocr-package) | 9 | 2026-12-17 | Laravel Smart OCR is a powerful Laravel and PHP OCR package ... |
-| [fluxie-tech/fluxie-inbox](https://github.com/fluxie-tech/fluxie-inbox) | 0 | 2026-12-17 | Central de atendimento por WhatsApp, self-hosted: fila por s... |
-| [spatie/security-advisories-health-check](https://github.com/spatie/security-advisories-health-check) | 55 | 2026-12-17 | A Laravel Health check that checks for known security issues... |
-| [dowardev/glitchvy](https://github.com/dowardev/glitchvy) | 0 | 2026-12-17 | Error reporter package (cliente + Laravel SDK). Minimal erro... |
-| [Alan2k2/ERPMarketplace](https://github.com/Alan2k2/ERPMarketplace) | 0 | 2026-12-17 | ERP Marketplace is a multi-tenant, modular Enterprise Resour... |
-| [webmappsrl/wm-package](https://github.com/webmappsrl/wm-package) | 0 | 2026-12-17 | Main Webampp laravel package for GEOBOX 2.0 |
-| [jeffersongoncalves/laravel-cep](https://github.com/jeffersongoncalves/laravel-cep) | 3 | 2026-12-17 | A simple and efficient PHP package for querying Brazilian po... |
-| [YusainiU/Laravel-Security-Auditor](https://github.com/YusainiU/Laravel-Security-Auditor) | 0 | 2026-12-17 | Laravel package for automated vulnerability detection, secur... |
-| [bencariaga/novel-book-maker](https://github.com/bencariaga/novel-book-maker) | 0 | 2026-12-17 | A web app for making novel books |
-| [sloukapetr/moneta-laravel-package](https://github.com/sloukapetr/moneta-laravel-package) | 1 | 2026-12-17 | Lightweight Laravel package for Moneta Money Bank REST API i... |
-| [sloukapetr/fio-laravel-package](https://github.com/sloukapetr/fio-laravel-package) | 0 | 2026-12-17 | Laravel package for the Fio banka API (transactions, officia... |
-| [sloukapetr/eet-laravel-package](https://github.com/sloukapetr/eet-laravel-package) | 0 | 2026-12-17 | Laravel package for the Czech EET 2.0 SOAP interface and CA ... |
-| [sloukapetr/bank-statements-laravel-package](https://github.com/sloukapetr/bank-statements-laravel-package) | 0 | 2026-12-17 | Czech bank statement parsers (GPC/ABO, CAMT.053, MT940) for ... |
-| [sloukapetr/bank-core-laravel-package](https://github.com/sloukapetr/bank-core-laravel-package) | 0 | 2026-12-17 | Shared banking core for Laravel: DTOs, contracts, normalizat... |
-| [Ruvelo/laravel-wiki](https://github.com/Ruvelo/laravel-wiki) | 0 | 2026-12-17 | A drop-in wiki for Laravel: Markdown pages, [[wiki links]], ... |
+| [ThaKladd/vector-lite](https://github.com/ThaKladd/vector-lite) | 5 | 2026-12-17 | Vector storage and cosine-similarity search for Laravel on y... |
+| [jeffersongoncalves/filament-translation-manager](https://github.com/jeffersongoncalves/filament-translation-manager) | 1 | 2026-12-17 | Translation manager for Filament: edit app, JSON and vendor ... |
+| [agencyfirewall/laravel-guardian](https://github.com/agencyfirewall/laravel-guardian) | 0 | 2026-12-17 | The open source firewall and WAF for Laravel. |
+| [liberusoftware/project-boilerplate-laravel-php-filament](https://github.com/liberusoftware/project-boilerplate-laravel-php-filament) | 212 | 2026-12-17 | Laravel 13, PHP 8.5, Filament 5 and Livewire 4 SaaS boilerpl... |
+| [opensuitemod/suitemod-filament-guidance](https://github.com/opensuitemod/suitemod-filament-guidance) | 0 | 2026-12-17 | Add searchable Markdown help, interactive tours, checklists ... |
+| [thecodezone/filament-mediazone](https://github.com/thecodezone/filament-mediazone) | 0 | 2026-12-17 | A media manager package for Laravel Filament. |
+| [LaraBug/LaraBug](https://github.com/LaraBug/LaraBug) | 297 | 2026-12-17 | Laravel error reporting tool |
+| [liberusoftware/project-ecommerce-laravel-php-filament](https://github.com/liberusoftware/project-ecommerce-laravel-php-filament) | 192 | 2026-12-17 | Ecommerce system written in Laravel 13 / PHP 8.5 using Filam... |
+| [ShieldCI/analyzers-core](https://github.com/ShieldCI/analyzers-core) | 1 | 2026-12-17 | ShieldCI Analyzers Core - Shared foundation for building sta... |
+| [ShieldCI/laravel](https://github.com/ShieldCI/laravel) | 5 | 2026-12-17 | Automated code analysis for Laravel applications with 73 ope... |
+| [mario-lasic/stockflow](https://github.com/mario-lasic/stockflow) | 0 | 2026-12-17 | Multi-warehouse inventory management system built with Larav... |
+| [aporat/laravel-appstore-purchases](https://github.com/aporat/laravel-appstore-purchases) | 5 | 2026-12-17 | Laravel package for handling App Store (Apple, iTunes, Amazo... |
+| [Al-Falaq/laravel](https://github.com/Al-Falaq/laravel) | 1 | 2026-12-17 | A Laravel package that wraps the al-falaq Islamic astronomy ... |
+| [easybdit/easybkash](https://github.com/easybdit/easybkash) | 0 | 2026-12-17 | bKash payment gateway for Laravel: PGW tokenized checkout, r... |
+| [Ercogx/laravel-filament-starter-kit](https://github.com/Ercogx/laravel-filament-starter-kit) | 47 | 2026-12-17 | This is a Filament v5 Starter Kit for Laravel 13, designed t... |
+| [ctrlwebinc/laravel-site-portrait](https://github.com/ctrlwebinc/laravel-site-portrait) | 0 | 2026-12-17 | ctrlweb Site Portrait - A Laravel package |
+| [esensi/loaders](https://github.com/esensi/loaders) | 7 | 2026-12-17 | The missing loaders package for Laravel 5 |
+| [laranail/package-tools](https://github.com/laranail/package-tools) | 0 | 2026-12-17 | Runtime base library for building Laravel packages: fluent P... |
+| [Thiritin/meteric](https://github.com/Thiritin/meteric) | 3 | 2026-12-17 | Advanced billing engine for Laravel: subscriptions, proratio... |
+| [jeffersongoncalves/filament-simple-analytics](https://github.com/jeffersongoncalves/filament-simple-analytics) | 1 | 2026-12-17 | Filament plugin for Simple Analytics: injects the tracking s... |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-17T18:24 | 11 | 1751 | 8911 |
 | 2026-12-17T12:28 | 8 | 1754 | 8901 |
 | 2026-12-17T06:32 | 2 | 1761 | 8894 |
 | 2026-12-17T00:39 | 16 | 1743 | 8892 |
@@ -95,7 +96,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | 2026-12-16T00:42 | 4 | 1750 | 8844 |
 | 2026-12-15T18:32 | 8 | 1743 | 8841 |
 | 2026-12-15T12:36 | 6 | 1735 | 8833 |
-| 2026-12-15T06:42 | 17 | 1725 | 8828 |
 
 ---
 

@@ -2,13 +2,15 @@
 
 Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
-**Total packages tracked:** 8892  
-**Last updated:** 2026-12-17T00:39:27.773Z
+**Total packages tracked:** 8894  
+**Last updated:** 2026-12-17T06:32:19.325Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [asimcreative/laravel-urdu-slug](https://github.com/asimcreative/laravel-urdu-slug) | 0 | Clean Roman Urdu URL slugs from Urdu titles for Laravel |
+| [lenorix/laravel-data-erasure](https://github.com/lenorix/laravel-data-erasure) | 0 | Data erasure for Laravel PHP. Support for data deletion, custom anonymization an... |
 | [imranbru99/laravel-ai-playground](https://github.com/imranbru99/laravel-ai-playground) | 0 | Production-ready Laravel 13 AI Playground using the official Laravel AI SDK to t... |
 | [imranbru99/github-analytics-dashboard](https://github.com/imranbru99/github-analytics-dashboard) | 0 | Self-hosted GitHub analytics dashboard built with Laravel and Filament. Track re... |
 | [imranbru99/opensource-pulse](https://github.com/imranbru99/opensource-pulse) | 0 | Self-hostable open-source GitHub repository analytics & health score platform. T... |
@@ -27,8 +29,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | [kesify/microservice-skeleton](https://github.com/kesify/microservice-skeleton) | 0 | A reusable skeleton package for Laravel microservices. |
 | [entityInBlack/testimonial-saas](https://github.com/entityInBlack/testimonial-saas) | 0 | Collect customer testimonials with one link, curate them in an inbox and embed a... |
 | [slavabars/awesome-llm-projects](https://github.com/slavabars/awesome-llm-projects) | 1 | Awesome LLM Projects — многоязычный каталог open-source LLM-проектов: 20 категор... |
-| [EruZerion/NEXTEAM](https://github.com/EruZerion/NEXTEAM) | 1 | Sistem Pendukung Keputusan pembentukan tim proyek mahasiswa berbasis TOPSIS (Lar... |
-| [MHasnainJafri/cpanel](https://github.com/MHasnainJafri/cpanel) | 19 | PHP client for the cPanel UAPI & WHM API: email, databases, domains, DNS, SSL, b... |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -59,26 +59,26 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [imranbru99/laravel-ai-playground](https://github.com/imranbru99/laravel-ai-playground) | 0 | 2026-12-17 | Production-ready Laravel 13 AI Playground using the official... |
-| [kesify/microservice-skeleton](https://github.com/kesify/microservice-skeleton) | 0 | 2026-12-17 | A reusable skeleton package for Laravel microservices. |
-| [imranbru99/opensource-pulse](https://github.com/imranbru99/opensource-pulse) | 0 | 2026-12-17 | Self-hostable open-source GitHub repository analytics & heal... |
-| [vimatech-io/laravel-invitations](https://github.com/vimatech-io/laravel-invitations) | 1 | 2026-12-17 | Generic email-based invitations for Laravel. Invite anyone t... |
-| [vimatech-io/laravel-audit-log](https://github.com/vimatech-io/laravel-audit-log) | 0 | 2026-12-17 | Append-only, tenant-aware audit log for Laravel: who did wha... |
-| [vimatech-io/laravel-einvoicing](https://github.com/vimatech-io/laravel-einvoicing) | 1 | 2026-12-17 | Native Peppol BIS 3.0 (UBL) and EN 16931 (CII) e-invoice gen... |
-| [vimatech-io/laravel-integrations](https://github.com/vimatech-io/laravel-integrations) | 0 | 2026-12-17 | Config-driven ports and adapters for Laravel: integrate exte... |
-| [vimatech-io/laravel-document-numbering](https://github.com/vimatech-io/laravel-document-numbering) | 0 | 2026-12-17 | Sequential, gap-free, concurrency-safe document numbers for ... |
-| [vimatech-io/laravel-secure-fields](https://github.com/vimatech-io/laravel-secure-fields) | 0 | 2026-12-17 | Encrypted Eloquent fields for Laravel: AES-256-GCM, searchab... |
-| [jeffersongoncalves/filament-one-time-operations](https://github.com/jeffersongoncalves/filament-one-time-operations) | 2 | 2026-12-17 | This is a Laravel Filament package that provides a One Time ... |
-| [jeffersongoncalves/laravel-simple-analytics](https://github.com/jeffersongoncalves/laravel-simple-analytics) | 1 | 2026-12-17 | Simple Analytics for Laravel: inject the tracking script in ... |
-| [ahmedkalash/market-pos](https://github.com/ahmedkalash/market-pos) | 0 | 2026-12-17 | A mission-critical, concurrent, multi-store Point of Sale an... |
+| [abdullahrather/career-craft](https://github.com/abdullahrather/career-craft) | 0 | 2026-12-17 | AI-assisted job search platform: one career profile, tailore... |
+| [ShieldCI/laravel](https://github.com/ShieldCI/laravel) | 5 | 2026-12-17 | Automated code analysis for Laravel applications with 73 ope... |
 | [capell-app/capell](https://github.com/capell-app/capell) | 6 | 2026-12-17 | Extensible Laravel CMS built on Filament, with multi-site an... |
-| [imranbru99/github-analytics-dashboard](https://github.com/imranbru99/github-analytics-dashboard) | 0 | 2026-12-17 | Self-hosted GitHub analytics dashboard built with Laravel an... |
-| [Thiritin/meteric](https://github.com/Thiritin/meteric) | 3 | 2026-12-17 | Advanced billing engine for Laravel: subscriptions, proratio... |
-| [jeffersongoncalves/filament-goatcounter](https://github.com/jeffersongoncalves/filament-goatcounter) | 1 | 2026-12-17 | Filament plugin for GoatCounter: injects the tracking script... |
-| [adamgreenwell/kitsune](https://github.com/adamgreenwell/kitsune) | 0 | 2026-12-17 | A multi-purpose content and application platform for Laravel... |
-| [MCore-Services-bv/teamleader-sdk](https://github.com/MCore-Services-bv/teamleader-sdk) | 0 | 2026-12-17 | An up-to-date SDK package for all your Teamleader API needs! |
-| [imranbru99/textile-ai-intelligence](https://github.com/imranbru99/textile-ai-intelligence) | 0 | 2026-12-17 | Open-source textile quality control and smart manufacturing ... |
-| [opensuitemod/suitemod-filament-guidance](https://github.com/opensuitemod/suitemod-filament-guidance) | 0 | 2026-12-17 | Contextual help, guided tours, checklists and release notes ... |
+| [jeffersongoncalves/laravel-sso-client](https://github.com/jeffersongoncalves/laravel-sso-client) | 1 | 2026-12-17 | SSO client for Laravel: Authorization Code + PKCE login, RS2... |
+| [internetdata/sdk-php-laravel](https://github.com/internetdata/sdk-php-laravel) | 0 | 2026-12-17 | Official Laravel middleware for the InternetData API. Attach... |
+| [turkeryildirim/laravel-api-specs](https://github.com/turkeryildirim/laravel-api-specs) | 1 | 2026-12-17 | Generate OpenAPI 3.1.0, AsyncAPI 3.1.0, and Postman Collecti... |
+| [orchestral/workbench](https://github.com/orchestral/workbench) | 86 | 2026-12-17 | Workbench Companion for Laravel Packages Development |
+| [mrlibelula/vintage-consoles](https://github.com/mrlibelula/vintage-consoles) | 1 | 2026-12-17 | Browser-based retro gaming platform. Play NES, SNES, Arcade,... |
+| [asimcreative/php-invoice-number](https://github.com/asimcreative/php-invoice-number) | 0 | 2026-12-17 | Race-safe sequential invoice numbers for PHP and Laravel |
+| [asimcreative/laravel-whatsapp-link](https://github.com/asimcreative/laravel-whatsapp-link) | 0 | 2026-12-17 | WhatsApp click-to-chat links and Blade button for Laravel |
+| [asimcreative/laravel-urdu-slug](https://github.com/asimcreative/laravel-urdu-slug) | 0 | 2026-12-17 | Clean Roman Urdu URL slugs from Urdu titles for Laravel |
+| [asimcreative/laravel-sitemap-lite](https://github.com/asimcreative/laravel-sitemap-lite) | 0 | 2026-12-17 | Lightweight XML sitemap builder for Laravel routes and model... |
+| [asimcreative/laravel-settings-db](https://github.com/asimcreative/laravel-settings-db) | 0 | 2026-12-17 | Database-backed, typed and cached settings for Laravel |
+| [asimcreative/laravel-pakistan-rules](https://github.com/asimcreative/laravel-pakistan-rules) | 0 | 2026-12-17 | Laravel validation rules for Pakistani CNIC, mobile, IBAN an... |
+| [vergil-lai/laravel-daily-activity](https://github.com/vergil-lai/laravel-daily-activity) | 1 | 2026-12-17 | 使用紧凑的年度位图记录每日活动，并统计连续活动天数。 |
+| [asimcreative/laravel-otp](https://github.com/asimcreative/laravel-otp) | 0 | 2026-12-17 | Secure one-time passwords for Laravel: hashed codes, rate li... |
+| [asimcreative/laravel-maintenance-page](https://github.com/asimcreative/laravel-maintenance-page) | 0 | 2026-12-17 | Accessible maintenance and error pages for Laravel 12 and 13 |
+| [asimcreative/laravel-health-endpoint](https://github.com/asimcreative/laravel-health-endpoint) | 0 | 2026-12-17 | Health check endpoint for Laravel: database, cache, queue, d... |
+| [asimcreative/laravel-feature-flags-lite](https://github.com/asimcreative/laravel-feature-flags-lite) | 0 | 2026-12-17 | Lightweight feature flags for Laravel with percentage rollou... |
+| [asimcreative/laravel-db-backup-command](https://github.com/asimcreative/laravel-db-backup-command) | 0 | 2026-12-17 | php artisan db:backup for MySQL, PostgreSQL and SQLite with ... |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-17T06:32 | 2 | 1761 | 8894 |
 | 2026-12-17T00:39 | 16 | 1743 | 8892 |
 | 2026-12-16T18:24 | 8 | 1747 | 8876 |
 | 2026-12-16T12:28 | 17 | 1739 | 8868 |
@@ -95,7 +96,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | 2026-12-15T12:36 | 6 | 1735 | 8833 |
 | 2026-12-15T06:42 | 17 | 1725 | 8828 |
 | 2026-12-15T00:49 | 34 | 1708 | 8812 |
-| 2026-12-14T18:31 | 7 | 1734 | 8778 |
 
 ---
 

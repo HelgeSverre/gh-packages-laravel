@@ -2,13 +2,21 @@
 
 Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
-**Total packages tracked:** 8894  
-**Last updated:** 2026-12-17T06:32:19.325Z
+**Total packages tracked:** 8901  
+**Last updated:** 2026-12-17T12:28:08.777Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [DayronAR/acopio-leche-web](https://github.com/DayronAR/acopio-leche-web) | 0 | Web de gestión de acopio lechero y producción láctea para la Municipalidad de Hu... |
+| [MR7PRO/madar](https://github.com/MR7PRO/madar) | 0 | MADAR — A bilingual coworking management platform built with Laravel 12, featuri... |
+| [Alan2k2/ERPMarketplace](https://github.com/Alan2k2/ERPMarketplace) | 0 | ERP Marketplace is a multi-tenant, modular Enterprise Resource Planning (ERP) Sa... |
+| [ITMOSOFT/laravel-access-control](https://github.com/ITMOSOFT/laravel-access-control) | 0 | Standalone Laravel package - Roles, Permissions, Role-permission mapping, Multip... |
+| [oonak-ai/laravel-armenian-payments](https://github.com/oonak-ai/laravel-armenian-payments) | 0 | Universal Laravel payment gateway package for 9 Armenian banks & e-wallets: ACBA... |
+| [oonak-ai/laravel-hdm-tax](https://github.com/oonak-ai/laravel-hdm-tax) | 0 | Queueable Laravel package for issuing & refunding Armenian SRC (ՊԵԿ) electronic ... |
+| [michaeljennings/refresh-database](https://github.com/michaeljennings/refresh-database) | 3 | A package to speed up your laravel database tests by only running the migrations... |
+| [orchidsoftware/fortify](https://github.com/orchidsoftware/fortify) | 31 | Orchid template optimized for Fortify, an authentication package for Laravel, co... |
 | [asimcreative/laravel-urdu-slug](https://github.com/asimcreative/laravel-urdu-slug) | 0 | Clean Roman Urdu URL slugs from Urdu titles for Laravel |
 | [lenorix/laravel-data-erasure](https://github.com/lenorix/laravel-data-erasure) | 0 | Data erasure for Laravel PHP. Support for data deletion, custom anonymization an... |
 | [imranbru99/laravel-ai-playground](https://github.com/imranbru99/laravel-ai-playground) | 0 | Production-ready Laravel 13 AI Playground using the official Laravel AI SDK to t... |
@@ -21,14 +29,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | [liberusoftware/project-ecommerce-laravel-php-filament](https://github.com/liberusoftware/project-ecommerce-laravel-php-filament) | 192 | Ecommerce system written in Laravel 13 / PHP 8.5 using Filament 5 and Livewire 4... |
 | [liberusoftware/project-cms-laravel-php-filament](https://github.com/liberusoftware/project-cms-laravel-php-filament) | 126 | CMS application written in Laravel 13 /  PHP 8.5 using Filament 5 - WordPress or... |
 | [liberusoftware/project-boilerplate-laravel-php-filament](https://github.com/liberusoftware/project-boilerplate-laravel-php-filament) | 212 | Laravel 13, PHP 8.5, Filament 5 and Livewire 4 SaaS boilerplate application with... |
-| [liberusoftware/project-automation-laravel-php-filament](https://github.com/liberusoftware/project-automation-laravel-php-filament) | 40 | Automatic provisioning system written in Laravel 12 / PHP 8.5 using Filament 5 |
-| [liberusoftware/project-accounting-erp-laravel-php-filament](https://github.com/liberusoftware/project-accounting-erp-laravel-php-filament) | 178 | Accounting application written in Laravel 13 / PHP 8.5 using Filament 5. QuickBo... |
-| [turkeryildirim/laravel-api-specs](https://github.com/turkeryildirim/laravel-api-specs) | 1 | Generate OpenAPI 3.1.0, AsyncAPI 3.1.0, and Postman Collection v2.1 specificatio... |
-| [opensuitemod/suitemod-filament-guidance](https://github.com/opensuitemod/suitemod-filament-guidance) | 0 | Contextual help, guided tours, checklists and release notes for Filament 5 panel... |
-| [shahdivya744/laravel-username-generator](https://github.com/shahdivya744/laravel-username-generator) | 0 | Laravel Username Generator is a package that allows the versatile generation of ... |
-| [kesify/microservice-skeleton](https://github.com/kesify/microservice-skeleton) | 0 | A reusable skeleton package for Laravel microservices. |
-| [entityInBlack/testimonial-saas](https://github.com/entityInBlack/testimonial-saas) | 0 | Collect customer testimonials with one link, curate them in an inbox and embed a... |
-| [slavabars/awesome-llm-projects](https://github.com/slavabars/awesome-llm-projects) | 1 | Awesome LLM Projects — многоязычный каталог open-source LLM-проектов: 20 категор... |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -59,26 +59,26 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [abdullahrather/career-craft](https://github.com/abdullahrather/career-craft) | 0 | 2026-12-17 | AI-assisted job search platform: one career profile, tailore... |
-| [ShieldCI/laravel](https://github.com/ShieldCI/laravel) | 5 | 2026-12-17 | Automated code analysis for Laravel applications with 73 ope... |
-| [capell-app/capell](https://github.com/capell-app/capell) | 6 | 2026-12-17 | Extensible Laravel CMS built on Filament, with multi-site an... |
-| [jeffersongoncalves/laravel-sso-client](https://github.com/jeffersongoncalves/laravel-sso-client) | 1 | 2026-12-17 | SSO client for Laravel: Authorization Code + PKCE login, RS2... |
-| [internetdata/sdk-php-laravel](https://github.com/internetdata/sdk-php-laravel) | 0 | 2026-12-17 | Official Laravel middleware for the InternetData API. Attach... |
 | [turkeryildirim/laravel-api-specs](https://github.com/turkeryildirim/laravel-api-specs) | 1 | 2026-12-17 | Generate OpenAPI 3.1.0, AsyncAPI 3.1.0, and Postman Collecti... |
-| [orchestral/workbench](https://github.com/orchestral/workbench) | 86 | 2026-12-17 | Workbench Companion for Laravel Packages Development |
-| [mrlibelula/vintage-consoles](https://github.com/mrlibelula/vintage-consoles) | 1 | 2026-12-17 | Browser-based retro gaming platform. Play NES, SNES, Arcade,... |
-| [asimcreative/php-invoice-number](https://github.com/asimcreative/php-invoice-number) | 0 | 2026-12-17 | Race-safe sequential invoice numbers for PHP and Laravel |
-| [asimcreative/laravel-whatsapp-link](https://github.com/asimcreative/laravel-whatsapp-link) | 0 | 2026-12-17 | WhatsApp click-to-chat links and Blade button for Laravel |
-| [asimcreative/laravel-urdu-slug](https://github.com/asimcreative/laravel-urdu-slug) | 0 | 2026-12-17 | Clean Roman Urdu URL slugs from Urdu titles for Laravel |
-| [asimcreative/laravel-sitemap-lite](https://github.com/asimcreative/laravel-sitemap-lite) | 0 | 2026-12-17 | Lightweight XML sitemap builder for Laravel routes and model... |
-| [asimcreative/laravel-settings-db](https://github.com/asimcreative/laravel-settings-db) | 0 | 2026-12-17 | Database-backed, typed and cached settings for Laravel |
-| [asimcreative/laravel-pakistan-rules](https://github.com/asimcreative/laravel-pakistan-rules) | 0 | 2026-12-17 | Laravel validation rules for Pakistani CNIC, mobile, IBAN an... |
-| [vergil-lai/laravel-daily-activity](https://github.com/vergil-lai/laravel-daily-activity) | 1 | 2026-12-17 | 使用紧凑的年度位图记录每日活动，并统计连续活动天数。 |
-| [asimcreative/laravel-otp](https://github.com/asimcreative/laravel-otp) | 0 | 2026-12-17 | Secure one-time passwords for Laravel: hashed codes, rate li... |
-| [asimcreative/laravel-maintenance-page](https://github.com/asimcreative/laravel-maintenance-page) | 0 | 2026-12-17 | Accessible maintenance and error pages for Laravel 12 and 13 |
-| [asimcreative/laravel-health-endpoint](https://github.com/asimcreative/laravel-health-endpoint) | 0 | 2026-12-17 | Health check endpoint for Laravel: database, cache, queue, d... |
-| [asimcreative/laravel-feature-flags-lite](https://github.com/asimcreative/laravel-feature-flags-lite) | 0 | 2026-12-17 | Lightweight feature flags for Laravel with percentage rollou... |
-| [asimcreative/laravel-db-backup-command](https://github.com/asimcreative/laravel-db-backup-command) | 0 | 2026-12-17 | php artisan db:backup for MySQL, PostgreSQL and SQLite with ... |
+| [relaticle/custom-fields](https://github.com/relaticle/custom-fields) | 168 | 2026-12-17 | Filament plugin that allows to add dynamic, user-defined for... |
+| [openric/service](https://github.com/openric/service) | 0 | 2026-12-17 | Standalone OpenRiC API service: Laravel 12, extracted from H... |
+| [ably/laravel-broadcaster](https://github.com/ably/laravel-broadcaster) | 71 | 2026-12-17 | Official Laravel Ably Broadcaster |
+| [solutionforest/filament-firewall](https://github.com/solutionforest/filament-firewall) | 42 | 2026-12-17 | This package provides a whitelist and blacklist feature to r... |
+| [niravpatel143/laravel-smart-ocr-package](https://github.com/niravpatel143/laravel-smart-ocr-package) | 9 | 2026-12-17 | Laravel Smart OCR is a powerful Laravel and PHP OCR package ... |
+| [fluxie-tech/fluxie-inbox](https://github.com/fluxie-tech/fluxie-inbox) | 0 | 2026-12-17 | Central de atendimento por WhatsApp, self-hosted: fila por s... |
+| [spatie/security-advisories-health-check](https://github.com/spatie/security-advisories-health-check) | 55 | 2026-12-17 | A Laravel Health check that checks for known security issues... |
+| [dowardev/glitchvy](https://github.com/dowardev/glitchvy) | 0 | 2026-12-17 | Error reporter package (cliente + Laravel SDK). Minimal erro... |
+| [Alan2k2/ERPMarketplace](https://github.com/Alan2k2/ERPMarketplace) | 0 | 2026-12-17 | ERP Marketplace is a multi-tenant, modular Enterprise Resour... |
+| [webmappsrl/wm-package](https://github.com/webmappsrl/wm-package) | 0 | 2026-12-17 | Main Webampp laravel package for GEOBOX 2.0 |
+| [jeffersongoncalves/laravel-cep](https://github.com/jeffersongoncalves/laravel-cep) | 3 | 2026-12-17 | A simple and efficient PHP package for querying Brazilian po... |
+| [YusainiU/Laravel-Security-Auditor](https://github.com/YusainiU/Laravel-Security-Auditor) | 0 | 2026-12-17 | Laravel package for automated vulnerability detection, secur... |
+| [bencariaga/novel-book-maker](https://github.com/bencariaga/novel-book-maker) | 0 | 2026-12-17 | A web app for making novel books |
+| [sloukapetr/moneta-laravel-package](https://github.com/sloukapetr/moneta-laravel-package) | 1 | 2026-12-17 | Lightweight Laravel package for Moneta Money Bank REST API i... |
+| [sloukapetr/fio-laravel-package](https://github.com/sloukapetr/fio-laravel-package) | 0 | 2026-12-17 | Laravel package for the Fio banka API (transactions, officia... |
+| [sloukapetr/eet-laravel-package](https://github.com/sloukapetr/eet-laravel-package) | 0 | 2026-12-17 | Laravel package for the Czech EET 2.0 SOAP interface and CA ... |
+| [sloukapetr/bank-statements-laravel-package](https://github.com/sloukapetr/bank-statements-laravel-package) | 0 | 2026-12-17 | Czech bank statement parsers (GPC/ABO, CAMT.053, MT940) for ... |
+| [sloukapetr/bank-core-laravel-package](https://github.com/sloukapetr/bank-core-laravel-package) | 0 | 2026-12-17 | Shared banking core for Laravel: DTOs, contracts, normalizat... |
+| [Ruvelo/laravel-wiki](https://github.com/Ruvelo/laravel-wiki) | 0 | 2026-12-17 | A drop-in wiki for Laravel: Markdown pages, [[wiki links]], ... |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-17T12:28 | 8 | 1754 | 8901 |
 | 2026-12-17T06:32 | 2 | 1761 | 8894 |
 | 2026-12-17T00:39 | 16 | 1743 | 8892 |
 | 2026-12-16T18:24 | 8 | 1747 | 8876 |
@@ -95,7 +96,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | 2026-12-15T18:32 | 8 | 1743 | 8841 |
 | 2026-12-15T12:36 | 6 | 1735 | 8833 |
 | 2026-12-15T06:42 | 17 | 1725 | 8828 |
-| 2026-12-15T00:49 | 34 | 1708 | 8812 |
 
 ---
 

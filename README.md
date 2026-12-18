@@ -2,13 +2,23 @@
 
 Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
-**Total packages tracked:** 8928  
-**Last updated:** 2026-12-18T12:28:45.462Z
+**Total packages tracked:** 8937  
+**Last updated:** 2026-12-18T18:26:53.221Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [alixcan/laravel-sap-models](https://github.com/alixcan/laravel-sap-models) | 0 | Read-only Eloquent models for SAP Business One 9.3 tables in Laravel. Publish by... |
+| [Jamexuu/faker-medicine](https://github.com/Jamexuu/faker-medicine) | 0 | A framework-agnostic FakerPHP provider with zero-config Laravel auto-discovery f... |
+| [BahaDJ/Gestion_etudiants](https://github.com/BahaDJ/Gestion_etudiants) | 0 |  |
+| [Eng-Ahmed-Mostafa/chat-messenger](https://github.com/Eng-Ahmed-Mostafa/chat-messenger) | 0 | Real-time chat app with Laravel 11, Livewire 3 and Reverb: private and group cha... |
+| [josesolis97/presentismo](https://github.com/josesolis97/presentismo) | 0 | Presentismo, turnos y horas extra para seguridad privada · Laravel 12 + Filament |
+| [faaaarii/facilityhub](https://github.com/faaaarii/facilityhub) | 0 | GMI campus facility booking system built with Laravel, Livewire and MySQL |
+| [vicksWalkiria/APPWEB-LIBRERIA](https://github.com/vicksWalkiria/APPWEB-LIBRERIA) | 0 | HARPIX — Librería web de partituras musicales con Laravel 12, Livewire 3 + Volt ... |
+| [spork-run/spork-php](https://github.com/spork-run/spork-php) | 0 | Zero-dependency PHP 8.1+ SDK for Spork: PDFs, screenshots, cutouts, WebP/AVIF & ... |
+| [medchelios/orange-money](https://github.com/medchelios/orange-money) | 0 | Laravel package for the Orange Money Business API |
+| [achyutkneupane/laravel-log-parser](https://github.com/achyutkneupane/laravel-log-parser) | 0 | A Laravel package to parse Monolog/Laravel logs into rows. |
 | [cmi-solutions/cmi-laravel](https://github.com/cmi-solutions/cmi-laravel) | 0 | CMI payment gateway package for Laravel (payment page, verified callbacks, captu... |
 | [KFoobar/laravel-meta](https://github.com/KFoobar/laravel-meta) | 0 | Meta and title tag management package for Laravel 5 and Laravel 6 |
 | [SmartGuyCodes/smart-billing](https://github.com/SmartGuyCodes/smart-billing) | 3 | A configurable Laravel billing package for SaaS businesses in Kenya. Handles M-P... |
@@ -19,16 +29,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | [ItsDragon99/UrbanInmo](https://github.com/ItsDragon99/UrbanInmo) | 0 | Plataforma para publicar y rentar inmuebles en México. Laravel 11, Livewire 3, T... |
 | [houstel-pk/hostel-rent-php](https://github.com/houstel-pk/hostel-rent-php) | 0 | Rent maths for hostels and shared rentals in PHP 8.1+: prorated rent, bill split... |
 | [anhtuank7c/vietqr](https://github.com/anhtuank7c/vietqr) | 0 | Laravel 10+ package that generates VietQR (NAPAS 247) payment QR codes offline. ... |
-| [RandikaMa/laravel-production-audit](https://github.com/RandikaMa/laravel-production-audit) | 0 | Audit a Laravel application for production readiness. |
-| [Shei254/laravel-aws-marketplace](https://github.com/Shei254/laravel-aws-marketplace) | 0 | Laravel 11 package for AWS Marketplace SaaS fulfillment: resolves registration t... |
-| [ayamilcodersdev/pakage](https://github.com/ayamilcodersdev/pakage) | 0 | Prototype of a Laravel 10 admin panel package, with package source and a Laravel... |
-| [Gabiota2806/centinela](https://github.com/Gabiota2806/centinela) | 0 | Sistema distribuido Edge-to-Hub de Triage Digital (MTS) y Alerta Temprana Epidem... |
-| [vimatech-io/laravel-comments](https://github.com/vimatech-io/laravel-comments) | 0 | Comments and internal notes on any Eloquent model. Internal by default, optional... |
-| [RussellMoore1987/laravel-api-package](https://github.com/RussellMoore1987/laravel-api-package) | 0 | REST and Context API for Laravel applications. Quick API maker. |
-| [majidkashefy1/laravel-module-manager](https://github.com/majidkashefy1/laravel-module-manager) | 0 | Laravel package for modular apps: scaffold modules with Artisan, install from ZI... |
-| [gordeevpro/laravel-theme-registry](https://github.com/gordeevpro/laravel-theme-registry) | 2 | Theme registration and asset publication for Laravel. |
-| [gordeevpro/laravel-favicon](https://github.com/gordeevpro/laravel-favicon) | 1 | Website favicon and web app icon generation. |
-| [gordeevpro/filament-role-manager](https://github.com/gordeevpro/filament-role-manager) | 1 | Filament roles, permission discovery and policies. |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -50,8 +50,8 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | [jeremykenedy/laravel-users](https://github.com/jeremykenedy/laravel-users) | 457 | Laravel user management with Bootstrap 4 and 5, roles and permissions, account s... |
 | [chinleung/laravel-multilingual-routes](https://github.com/chinleung/laravel-multilingual-routes) | 448 | A package to handle multilingual routes in your Laravel application. |
 | [clickbar/laravel-magellan](https://github.com/clickbar/laravel-magellan) | 445 | A modern PostGIS toolbox for Laravel |
+| [Zakarialabib/myStockMaster](https://github.com/Zakarialabib/myStockMaster) | 445 | Laravel TALL Stack inventory and ERP for SMEs - multi-warehouse, reports, permis... |
 | [mehdi-fathi/eloquent-filter](https://github.com/mehdi-fathi/eloquent-filter) | 444 | Eloquent Filter is a package for filter data of models by the query strings. Eas... |
-| [Zakarialabib/myStockMaster](https://github.com/Zakarialabib/myStockMaster) | 444 | Laravel TALL Stack inventory and ERP for SMEs - multi-warehouse, reports, permis... |
 | [conedevelopment/bazar](https://github.com/conedevelopment/bazar) | 443 | Bazar is an e-commerce package for Laravel applications. |
 | [awcodes/filament-curator](https://github.com/awcodes/filament-curator) | 440 | A media picker plugin for Filament Panels. |
 
@@ -59,26 +59,26 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [christopheraseidl/laravel-email-composer](https://github.com/christopheraseidl/laravel-email-composer) | 0 | 2026-12-18 | A simple Laravel package to compose email drafts and send to... |
-| [dowardev/glitchvy](https://github.com/dowardev/glitchvy) | 0 | 2026-12-18 | Error reporter package (cliente + Laravel SDK). Minimal erro... |
-| [Kyon147/laravel-shopify](https://github.com/Kyon147/laravel-shopify) | 499 | 2026-12-18 | A full-featured Laravel package for aiding in Shopify App de... |
 | [fluxie-tech/fluxie-inbox](https://github.com/fluxie-tech/fluxie-inbox) | 0 | 2026-12-18 | Central de atendimento por WhatsApp, self-hosted: fila por s... |
-| [DiVotek/tbtop-cms-php](https://github.com/DiVotek/tbtop-cms-php) | 0 | 2026-12-18 | tbtop/cms: the PHP (Laravel) cms package, maintenance only. ... |
-| [gordeevpro/filament-role-manager](https://github.com/gordeevpro/filament-role-manager) | 1 | 2026-12-18 | Filament roles, permission discovery and policies. |
-| [gordeevpro/filament-content-translations](https://github.com/gordeevpro/filament-content-translations) | 1 | 2026-12-18 | Translatable models and Filament content editing. |
-| [gordeevpro/filament-panel-locale](https://github.com/gordeevpro/filament-panel-locale) | 1 | 2026-12-18 | Filament panel language switcher. |
-| [gordeevpro/filament-editor-fullscreen](https://github.com/gordeevpro/filament-editor-fullscreen) | 1 | 2026-12-18 | Fullscreen mode for Filament RichEditor. |
-| [gordeevpro/filament-icon-picker](https://github.com/gordeevpro/filament-icon-picker) | 1 | 2026-12-18 | Searchable icon picker for Filament. |
-| [Ikong217/laravel-rest-api](https://github.com/Ikong217/laravel-rest-api) | 0 | 2026-12-18 | A lightweight Laravel package that simplifies REST API reque... |
-| [cmi-solutions/cmi-laravel](https://github.com/cmi-solutions/cmi-laravel) | 0 | 2026-12-18 | CMI payment gateway package for Laravel (payment page, verif... |
-| [CX-engine/expert-statistics-sdk](https://github.com/CX-engine/expert-statistics-sdk) | 0 | 2026-12-18 | Laravel package for expert statistics |
-| [gordeevpro/laravel-theme-registry](https://github.com/gordeevpro/laravel-theme-registry) | 2 | 2026-12-18 | Theme registration and asset publication for Laravel. |
-| [gordeevpro/laravel-favicon](https://github.com/gordeevpro/laravel-favicon) | 1 | 2026-12-18 | Website favicon and web app icon generation. |
+| [P2Flux/laravel](https://github.com/P2Flux/laravel) | 0 | 2026-12-18 | Laravel package for P2Flux: USDC payments and subscriptions ... |
+| [liberusoftware/project-boilerplate-laravel-php-filament](https://github.com/liberusoftware/project-boilerplate-laravel-php-filament) | 212 | 2026-12-18 | Laravel 13, PHP 8.5, Filament 5 and Livewire 4 SaaS boilerpl... |
+| [escalated-dev/escalated-laravel](https://github.com/escalated-dev/escalated-laravel) | 34 | 2026-12-18 | Add a complete open-source helpdesk to Laravel. Support tick... |
+| [aliqsm/laravel-authkit](https://github.com/aliqsm/laravel-authkit) | 0 | 2026-12-18 | laravel auth package |
+| [ShieldCI/analyzers-core](https://github.com/ShieldCI/analyzers-core) | 1 | 2026-12-18 | ShieldCI Analyzers Core - Shared foundation for building sta... |
+| [spork-run/spork-php](https://github.com/spork-run/spork-php) | 0 | 2026-12-18 | Zero-dependency PHP 8.1+ SDK for Spork: PDFs, screenshots, c... |
+| [wire-up-dev/wire-up](https://github.com/wire-up-dev/wire-up) | 12 | 2026-12-18 | Wire Up CMS: an open-source, self-hosted Laravel CMS that up... |
+| [rivalex/lingua](https://github.com/rivalex/lingua) | 1 | 2026-12-18 | Self-hosted translation manager for Laravel on the TALL stac... |
+| [roberteinsle/openwehr](https://github.com/roberteinsle/openwehr) | 1 | 2026-12-18 | Selbst gehostete Open-Source-Web-App für Freiwillige Feuerwe... |
 | [emoop/easyco](https://github.com/emoop/easyco) | 0 | 2026-12-18 | EasyCo is a modular Laravel commerce platform. Rather than o... |
-| [KFoobar/laravel-meta](https://github.com/KFoobar/laravel-meta) | 0 | 2026-12-18 | Meta and title tag management package for Laravel 5 and Lara... |
+| [Thiritin/meteric](https://github.com/Thiritin/meteric) | 3 | 2026-12-18 | Advanced billing engine for Laravel: subscriptions, proratio... |
+| [mario-lasic/stockflow](https://github.com/mario-lasic/stockflow) | 0 | 2026-12-18 | Multi-warehouse inventory management system built with Larav... |
+| [adiachenko/starter-laravel-package](https://github.com/adiachenko/starter-laravel-package) | 0 | 2026-12-18 |  |
 | [cosmira/sandbox](https://github.com/cosmira/sandbox) | 0 | 2026-12-18 | Laravel package for dual-table sandbox editing |
-| [relaticle/custom-fields](https://github.com/relaticle/custom-fields) | 168 | 2026-12-18 | Filament plugin that allows to add dynamic, user-defined for... |
-| [SmartGuyCodes/smart-billing](https://github.com/SmartGuyCodes/smart-billing) | 3 | 2026-12-18 | A configurable Laravel billing package for SaaS businesses i... |
+| [kayedspace/laravel-mcp-bridge](https://github.com/kayedspace/laravel-mcp-bridge) | 10 | 2026-12-18 | Turn your Laravel app into an MCP server for AI agents. Rout... |
+| [yungifez/april-ui](https://github.com/yungifez/april-ui) | 367 | 2026-12-18 | Gorgeous shadcn inspired UI library for laravel blade using ... |
+| [metalinked/laravel-settings-kit](https://github.com/metalinked/laravel-settings-kit) | 3 | 2026-12-18 | Per-user and per-model settings for Laravel, with global val... |
+| [foxws/app](https://github.com/foxws/app) | 1 | 2026-12-18 | Source of foxws.nl, the documentation site for the Foxws Lar... |
+| [openric/service](https://github.com/openric/service) | 0 | 2026-12-18 | Standalone OpenRiC API service: Laravel 12, extracted from H... |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-18T18:26 | 10 | 1747 | 8937 |
 | 2026-12-18T12:28 | 7 | 1751 | 8928 |
 | 2026-12-18T06:31 | 6 | 1754 | 8921 |
 | 2026-12-18T00:39 | 4 | 1756 | 8915 |
@@ -95,7 +96,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | 2026-12-17T00:39 | 16 | 1743 | 8892 |
 | 2026-12-16T18:24 | 8 | 1747 | 8876 |
 | 2026-12-16T12:28 | 17 | 1739 | 8868 |
-| 2026-12-16T06:31 | 7 | 1747 | 8851 |
 
 ---
 

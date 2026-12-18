@@ -2,13 +2,17 @@
 
 Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
-**Total packages tracked:** 8911  
-**Last updated:** 2026-12-17T18:24:57.493Z
+**Total packages tracked:** 8915  
+**Last updated:** 2026-12-18T00:39:16.918Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [Gabiota2806/centinela](https://github.com/Gabiota2806/centinela) | 0 | Sistema distribuido Edge-to-Hub de Triage Digital (MTS) y Alerta Temprana Epidem... |
+| [vimatech-io/laravel-comments](https://github.com/vimatech-io/laravel-comments) | 0 | Comments and internal notes on any Eloquent model. Internal by default, optional... |
+| [RussellMoore1987/laravel-api-package](https://github.com/RussellMoore1987/laravel-api-package) | 0 | REST and Context API for Laravel applications. Quick API maker. |
+| [majidkashefy1/laravel-module-manager](https://github.com/majidkashefy1/laravel-module-manager) | 0 | Laravel package for modular apps: scaffold modules with Artisan, install from ZI... |
 | [gordeevpro/laravel-theme-registry](https://github.com/gordeevpro/laravel-theme-registry) | 1 | Theme registration and asset publication for Laravel. |
 | [gordeevpro/laravel-favicon](https://github.com/gordeevpro/laravel-favicon) | 1 | Website favicon and web app icon generation. |
 | [gordeevpro/filament-role-manager](https://github.com/gordeevpro/filament-role-manager) | 1 | Filament roles, permission discovery and policies. |
@@ -25,10 +29,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | [Alan2k2/ERPMarketplace](https://github.com/Alan2k2/ERPMarketplace) | 0 | ERP Marketplace is a multi-tenant, modular Enterprise Resource Planning (ERP) Sa... |
 | [ITMOSOFT/laravel-access-control](https://github.com/ITMOSOFT/laravel-access-control) | 0 | Standalone Laravel package - Roles, Permissions, Role-permission mapping, Multip... |
 | [oonak-ai/laravel-armenian-payments](https://github.com/oonak-ai/laravel-armenian-payments) | 0 | Universal Laravel payment gateway package for 9 Armenian banks & e-wallets: ACBA... |
-| [oonak-ai/laravel-hdm-tax](https://github.com/oonak-ai/laravel-hdm-tax) | 0 | Queueable Laravel package for issuing & refunding Armenian SRC (ՊԵԿ) electronic ... |
-| [michaeljennings/refresh-database](https://github.com/michaeljennings/refresh-database) | 3 | A package to speed up your laravel database tests by only running the migrations... |
-| [orchidsoftware/fortify](https://github.com/orchidsoftware/fortify) | 31 | Orchid template optimized for Fortify, an authentication package for Laravel, co... |
-| [asimcreative/laravel-urdu-slug](https://github.com/asimcreative/laravel-urdu-slug) | 0 | Clean Roman Urdu URL slugs from Urdu titles for Laravel |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -59,26 +59,26 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [ThaKladd/vector-lite](https://github.com/ThaKladd/vector-lite) | 5 | 2026-12-17 | Vector storage and cosine-similarity search for Laravel on y... |
-| [jeffersongoncalves/filament-translation-manager](https://github.com/jeffersongoncalves/filament-translation-manager) | 1 | 2026-12-17 | Translation manager for Filament: edit app, JSON and vendor ... |
-| [agencyfirewall/laravel-guardian](https://github.com/agencyfirewall/laravel-guardian) | 0 | 2026-12-17 | The open source firewall and WAF for Laravel. |
-| [liberusoftware/project-boilerplate-laravel-php-filament](https://github.com/liberusoftware/project-boilerplate-laravel-php-filament) | 212 | 2026-12-17 | Laravel 13, PHP 8.5, Filament 5 and Livewire 4 SaaS boilerpl... |
-| [opensuitemod/suitemod-filament-guidance](https://github.com/opensuitemod/suitemod-filament-guidance) | 0 | 2026-12-17 | Add searchable Markdown help, interactive tours, checklists ... |
-| [thecodezone/filament-mediazone](https://github.com/thecodezone/filament-mediazone) | 0 | 2026-12-17 | A media manager package for Laravel Filament. |
-| [LaraBug/LaraBug](https://github.com/LaraBug/LaraBug) | 297 | 2026-12-17 | Laravel error reporting tool |
-| [liberusoftware/project-ecommerce-laravel-php-filament](https://github.com/liberusoftware/project-ecommerce-laravel-php-filament) | 192 | 2026-12-17 | Ecommerce system written in Laravel 13 / PHP 8.5 using Filam... |
+| [orchestral/testbench-dusk](https://github.com/orchestral/testbench-dusk) | 105 | 2026-12-18 | Laravel Dusk Testing Helper for Package Development |
+| [jeffersongoncalves/filament-carve](https://github.com/jeffersongoncalves/filament-carve) | 2 | 2026-12-18 | Carve markup for Filament: validated editor with preview, re... |
+| [bumpcore/editor.php](https://github.com/bumpcore/editor.php) | 47 | 2026-12-18 | Editor.php is a package designed to assist in parsing and ma... |
+| [kayedspace/laravel-mcp-bridge](https://github.com/kayedspace/laravel-mcp-bridge) | 10 | 2026-12-18 | Turn your Laravel app into an MCP server for AI agents. Rout... |
+| [patchlevel/laravel-event-sourcing](https://github.com/patchlevel/laravel-event-sourcing) | 8 | 2026-12-18 | An event sourcing laravel package, complete with all the ess... |
+| [liberusoftware/project-cms-laravel-php-filament](https://github.com/liberusoftware/project-cms-laravel-php-filament) | 126 | 2026-12-18 | CMS application written in Laravel 13 /  PHP 8.5 using Filam... |
+| [ShieldCI/laravel](https://github.com/ShieldCI/laravel) | 5 | 2026-12-18 | Automated code analysis for Laravel applications with 73 ope... |
+| [escalated-dev/escalated-laravel](https://github.com/escalated-dev/escalated-laravel) | 34 | 2026-12-17 | Add a complete open-source helpdesk to Laravel. Support tick... |
 | [ShieldCI/analyzers-core](https://github.com/ShieldCI/analyzers-core) | 1 | 2026-12-17 | ShieldCI Analyzers Core - Shared foundation for building sta... |
-| [ShieldCI/laravel](https://github.com/ShieldCI/laravel) | 5 | 2026-12-17 | Automated code analysis for Laravel applications with 73 ope... |
-| [mario-lasic/stockflow](https://github.com/mario-lasic/stockflow) | 0 | 2026-12-17 | Multi-warehouse inventory management system built with Larav... |
-| [aporat/laravel-appstore-purchases](https://github.com/aporat/laravel-appstore-purchases) | 5 | 2026-12-17 | Laravel package for handling App Store (Apple, iTunes, Amazo... |
-| [Al-Falaq/laravel](https://github.com/Al-Falaq/laravel) | 1 | 2026-12-17 | A Laravel package that wraps the al-falaq Islamic astronomy ... |
-| [easybdit/easybkash](https://github.com/easybdit/easybkash) | 0 | 2026-12-17 | bKash payment gateway for Laravel: PGW tokenized checkout, r... |
-| [Ercogx/laravel-filament-starter-kit](https://github.com/Ercogx/laravel-filament-starter-kit) | 47 | 2026-12-17 | This is a Filament v5 Starter Kit for Laravel 13, designed t... |
-| [ctrlwebinc/laravel-site-portrait](https://github.com/ctrlwebinc/laravel-site-portrait) | 0 | 2026-12-17 | ctrlweb Site Portrait - A Laravel package |
-| [esensi/loaders](https://github.com/esensi/loaders) | 7 | 2026-12-17 | The missing loaders package for Laravel 5 |
-| [laranail/package-tools](https://github.com/laranail/package-tools) | 0 | 2026-12-17 | Runtime base library for building Laravel packages: fluent P... |
-| [Thiritin/meteric](https://github.com/Thiritin/meteric) | 3 | 2026-12-17 | Advanced billing engine for Laravel: subscriptions, proratio... |
-| [jeffersongoncalves/filament-simple-analytics](https://github.com/jeffersongoncalves/filament-simple-analytics) | 1 | 2026-12-17 | Filament plugin for Simple Analytics: injects the tracking s... |
+| [RussellMoore1987/laravel-api-package](https://github.com/RussellMoore1987/laravel-api-package) | 0 | 2026-12-17 | REST and Context API for Laravel applications. Quick API mak... |
+| [wire-up-dev/wire-up](https://github.com/wire-up-dev/wire-up) | 12 | 2026-12-17 | Wire Up CMS: an open-source, self-hosted Laravel CMS that up... |
+| [yousef-aman/laravel-feedback-board](https://github.com/yousef-aman/laravel-feedback-board) | 7 | 2026-12-17 | Self-hosted in-app feedback widget for Laravel: screenshots,... |
+| [jeffersongoncalves/filament-zapsign](https://github.com/jeffersongoncalves/filament-zapsign) | 1 | 2026-12-17 | Filament plugin for ZapSign e-signatures: send documents to ... |
+| [jeffersongoncalves/laravel-autentique](https://github.com/jeffersongoncalves/laravel-autentique) | 2 | 2026-12-17 | Laravel client for the Autentique e-signature GraphQL API: d... |
+| [GiorgiGrdzelidze/laravel-bog-sdk](https://github.com/GiorgiGrdzelidze/laravel-bog-sdk) | 0 | 2026-12-17 | Laravel SDK for Bank of Georgia (BOG) APIs — Bonline, Paymen... |
+| [medchelios/nimba-sms](https://github.com/medchelios/nimba-sms) | 3 | 2026-12-17 | Un package Laravel élégant et facile à utiliser pour l'intég... |
+| [MiranSalehi/mksine](https://github.com/MiranSalehi/mksine) | 109 | 2026-12-17 | Laravel + Filament 5 CMS foundation: visual page builder, in... |
+| [cativo23/amigo-tcg](https://github.com/cativo23/amigo-tcg) | 0 | 2026-12-17 | Personal Pokémon TCG collection tracker with daily-synced ma... |
+| [filagora/filagora-cms](https://github.com/filagora/filagora-cms) | 0 | 2026-12-17 | Pages, blocks, menus, media and a draft, version, schedule a... |
+| [makroz/mk-director-laravel](https://github.com/makroz/mk-director-laravel) | 0 | 2026-12-17 | Laravel package for mk-director monorepo — admin module scaf... |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-18T00:39 | 4 | 1756 | 8915 |
 | 2026-12-17T18:24 | 11 | 1751 | 8911 |
 | 2026-12-17T12:28 | 8 | 1754 | 8901 |
 | 2026-12-17T06:32 | 2 | 1761 | 8894 |
@@ -95,7 +96,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | 2026-12-16T06:31 | 7 | 1747 | 8851 |
 | 2026-12-16T00:42 | 4 | 1750 | 8844 |
 | 2026-12-15T18:32 | 8 | 1743 | 8841 |
-| 2026-12-15T12:36 | 6 | 1735 | 8833 |
 
 ---
 

@@ -2,13 +2,16 @@
 
 Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
-**Total packages tracked:** 8940  
-**Last updated:** 2026-12-19T00:38:05.968Z
+**Total packages tracked:** 8943  
+**Last updated:** 2026-12-19T06:29:09.702Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [anilkumarthakur60/file-export](https://github.com/anilkumarthakur60/file-export) | 1 |  |
+| [IsmailElbery/laravel-transaction-guard](https://github.com/IsmailElbery/laravel-transaction-guard) | 0 | Catch Laravel HTTP calls made while a database transaction is still open, before... |
+| [vironeer/toastr](https://github.com/vironeer/toastr) | 2 | A Laravel package for displaying toast notifications. |
 | [KhderAhmed/domain-hosting-manager](https://github.com/KhderAhmed/domain-hosting-manager) | 0 | A secure multi-tenant domain and hosting management dashboard built with Laravel... |
 | [p5ych0/gameOctane](https://github.com/p5ych0/gameOctane) | 0 | Isolated Laravel Octane HTTP and worker-restart verification for the game packag... |
 | [dgtlss/owaspadvisor](https://github.com/dgtlss/owaspadvisor) | 32 | A Laravel package that helps developers ensure their applications follow OWASP T... |
@@ -26,9 +29,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | [KFoobar/laravel-meta](https://github.com/KFoobar/laravel-meta) | 0 | Meta and title tag management package for Laravel 5 and Laravel 6 |
 | [SmartGuyCodes/smart-billing](https://github.com/SmartGuyCodes/smart-billing) | 3 | A configurable Laravel billing package for SaaS businesses in Kenya. Handles M-P... |
 | [epahichan/epahichan-laravel](https://github.com/epahichan/epahichan-laravel) | 0 | Laravel package for ePahichan signing |
-| [willem-v-dam/laravel-xibo-api](https://github.com/willem-v-dam/laravel-xibo-api) | 3 | A Laravel package for using the Xibo api |
-| [treconyl/apex-master-seo](https://github.com/treconyl/apex-master-seo) | 0 | ApexSEO v2 connector package for Laravel Sanctum |
-| [DiVotek/tbtop-cms-php](https://github.com/DiVotek/tbtop-cms-php) | 0 | tbtop/cms: the PHP (Laravel) cms package, maintenance only. The Go cms lives in ... |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -59,26 +59,26 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [dgtlss/semantica](https://github.com/dgtlss/semantica) | 3 | 2026-12-19 | A Laravel package that enables semantic search using vector ... |
-| [jeffersongoncalves/filament-session-management](https://github.com/jeffersongoncalves/filament-session-management) | 1 | 2026-12-19 | A Filament plugin to read and manage Laravel's database sess... |
-| [Kisame76/filament-advanced-rich-editor](https://github.com/Kisame76/filament-advanced-rich-editor) | 13 | 2026-12-19 | A drop-in Filament v5 RichEditor with a configurable toolbar... |
-| [Users-au/laravel-client](https://github.com/Users-au/laravel-client) | 1 | 2026-12-19 | Laravel OAuth 2.0 / SSO client for Users.au: login, registra... |
+| [internetdata/sdk-php-laravel](https://github.com/internetdata/sdk-php-laravel) | 0 | 2026-12-19 | Official Laravel middleware for the InternetData API. Attach... |
+| [ShieldCI/analyzers-core](https://github.com/ShieldCI/analyzers-core) | 1 | 2026-12-19 | ShieldCI Analyzers Core - Shared foundation for building sta... |
+| [anilkumarthakur60/file-export](https://github.com/anilkumarthakur60/file-export) | 1 | 2026-12-19 |  |
+| [jeffersongoncalves/filament-cookie-consent](https://github.com/jeffersongoncalves/filament-cookie-consent) | 9 | 2026-12-19 | Filament plugin for cookie consent with settings page - GDPR... |
+| [hkgunawan/shop-ledger](https://github.com/hkgunawan/shop-ledger) | 0 | 2026-12-19 | Sales, stock, credit and cash records for a small shop. Lara... |
+| [ShieldCI/laravel](https://github.com/ShieldCI/laravel) | 5 | 2026-12-19 | Automated code analysis for Laravel applications with 73 ope... |
+| [happenv-com/laravel-ltree](https://github.com/happenv-com/laravel-ltree) | 0 | 2026-12-19 | Package exposes postgres-ltree extension through an expressi... |
+| [lara-zeus/bolt](https://github.com/lara-zeus/bolt) | 243 | 2026-12-19 | form builder for your users, with so many use cases |
 | [dowardev/glitchvy](https://github.com/dowardev/glitchvy) | 0 | 2026-12-19 | Error reporter package (cliente + Laravel SDK). Minimal erro... |
-| [jeffersongoncalves/filament-hidden-action](https://github.com/jeffersongoncalves/filament-hidden-action) | 9 | 2026-12-19 | This package provides a HiddenAction for Filament, allowing ... |
-| [pushery/visual-feedback-for-laravel](https://github.com/pushery/visual-feedback-for-laravel) | 7 | 2026-12-19 | Visual feedback for Laravel and Livewire with client-side sc... |
-| [fluxie-tech/fluxie-inbox](https://github.com/fluxie-tech/fluxie-inbox) | 0 | 2026-12-18 | Central de atendimento por WhatsApp, self-hosted: fila por s... |
-| [p5ych0/gameOctane](https://github.com/p5ych0/gameOctane) | 0 | 2026-12-18 | Isolated Laravel Octane HTTP and worker-restart verification... |
-| [owlwire/filament-ai-prompter](https://github.com/owlwire/filament-ai-prompter) | 2 | 2026-12-18 | AI assistant for Filament panels. Ask about your data in pla... |
-| [fklavyenet/webblocks-cms](https://github.com/fklavyenet/webblocks-cms) | 8 | 2026-12-18 | Open-source Laravel-native CMS for structured, multi-site pu... |
-| [capell-app/capell](https://github.com/capell-app/capell) | 6 | 2026-12-18 | Extensible Laravel CMS built on Filament, with multi-site an... |
-| [ShieldCI/analyzers-core](https://github.com/ShieldCI/analyzers-core) | 1 | 2026-12-18 | ShieldCI Analyzers Core - Shared foundation for building sta... |
-| [wire-up-dev/wire-up](https://github.com/wire-up-dev/wire-up) | 12 | 2026-12-18 | Wire Up CMS: an open-source, self-hosted Laravel CMS that up... |
-| [sinemacula/laravel-iam](https://github.com/sinemacula/laravel-iam) | 0 | 2026-12-18 | Identity and access management for Laravel: installs the aut... |
-| [jeffersongoncalves/filament-sso-server](https://github.com/jeffersongoncalves/filament-sso-server) | 1 | 2026-12-18 | Filament plugin to manage clients and active sessions of jef... |
-| [The-3Labs-Team/nova-busy-resource-field](https://github.com/The-3Labs-Team/nova-busy-resource-field) | 3 | 2026-12-18 | 🔒 The missing package for Laravel Nova that lets you know w... |
-| [escalated-dev/escalated-laravel](https://github.com/escalated-dev/escalated-laravel) | 34 | 2026-12-18 | Add a complete open-source helpdesk to Laravel. Support tick... |
-| [jeffersongoncalves/filament-page-visits](https://github.com/jeffersongoncalves/filament-page-visits) | 5 | 2026-12-18 | Filament admin resource for jeffersongoncalves/laravel-page-... |
-| [jeffersongoncalves/laravel-visitor-fingerprint](https://github.com/jeffersongoncalves/laravel-visitor-fingerprint) | 7 | 2026-12-18 | A zero-domain-knowledge visitor-fingerprinting toolkit for L... |
+| [fklavyenet/webblocks-cms](https://github.com/fklavyenet/webblocks-cms) | 8 | 2026-12-19 | Open-source Laravel-native CMS for structured, multi-site pu... |
+| [jeffersongoncalves/filament-user](https://github.com/jeffersongoncalves/filament-user) | 2 | 2026-12-19 | Filament User model, UserResource, status-aware Login page a... |
+| [kulmenevaa/laravel-packages](https://github.com/kulmenevaa/laravel-packages) | 0 | 2026-12-19 |  |
+| [kyledoesdev/songrank.dev](https://github.com/kyledoesdev/songrank.dev) | 9 | 2026-12-19 | https://songrank.dev - Rank your favorite artists' tracks. |
+| [achyutkneupane/filament-log-viewer](https://github.com/achyutkneupane/filament-log-viewer) | 54 | 2026-12-19 | A Filament package to view and manage Laravel logs. |
+| [elcreator/aFina](https://github.com/elcreator/aFina) | 1 | 2026-12-19 | aFina helps Evolution CMS shop owners and package authors mo... |
+| [pushery/sovereign-ai-for-laravel](https://github.com/pushery/sovereign-ai-for-laravel) | 2 | 2026-12-19 | IONOS AI Model Hub and OVHcloud AI Endpoints as providers fo... |
+| [StarsNet-Internal/project-super_template-laravel-package_12_api](https://github.com/StarsNet-Internal/project-super_template-laravel-package_12_api) | 0 | 2026-12-19 |  |
+| [IsmailElbery/laravel-transaction-guard](https://github.com/IsmailElbery/laravel-transaction-guard) | 0 | 2026-12-19 | Catch Laravel HTTP calls made while a database transaction i... |
+| [pushery/webhooks-for-laravel](https://github.com/pushery/webhooks-for-laravel) | 5 | 2026-12-19 | An all-in-one, config-gated Laravel toolkit for signed inbou... |
+| [fluxie-tech/fluxie-inbox](https://github.com/fluxie-tech/fluxie-inbox) | 0 | 2026-12-19 | Central de atendimento por WhatsApp, self-hosted: fila por s... |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-19T06:29 | 3 | 1751 | 8943 |
 | 2026-12-19T00:38 | 3 | 1750 | 8940 |
 | 2026-12-18T18:26 | 10 | 1747 | 8937 |
 | 2026-12-18T12:28 | 7 | 1751 | 8928 |
@@ -95,7 +96,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | 2026-12-17T12:28 | 8 | 1754 | 8901 |
 | 2026-12-17T06:32 | 2 | 1761 | 8894 |
 | 2026-12-17T00:39 | 16 | 1743 | 8892 |
-| 2026-12-16T18:24 | 8 | 1747 | 8876 |
 
 ---
 

@@ -2,13 +2,19 @@
 
 Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
-**Total packages tracked:** 8943  
-**Last updated:** 2026-12-19T06:29:09.702Z
+**Total packages tracked:** 8949  
+**Last updated:** 2026-12-19T12:26:46.036Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [islamnasf/huopsapp-backup](https://github.com/islamnasf/huopsapp-backup) | 0 | Multi-vendor delivery marketplace: Laravel 10 + Livewire backend, admin panel an... |
+| [BaraaDev/financly-php](https://github.com/BaraaDev/financly-php) | 0 | Bilingual (Arabic / English) double-entry finance app for individuals, families ... |
+| [dgtlss/routa](https://github.com/dgtlss/routa) | 3 | Routa makes working with Laravel resource routes easy by adding dynamic URL acce... |
+| [dgtlss/parqbridge](https://github.com/dgtlss/parqbridge) | 4 | ParqBridge focuses on zero PHP dependency bloat while still producing spec-compl... |
+| [capell-app/diagnostics](https://github.com/capell-app/diagnostics) | 0 | Capell operations cockpit for health, queues, config drift, permissions, and pac... |
+| [A1Gard/zaribpal](https://github.com/A1Gard/zaribpal) | 0 | A PHP package for integrating ZarinPal payment gateway into Laravel and PHP appl... |
 | [anilkumarthakur60/file-export](https://github.com/anilkumarthakur60/file-export) | 1 |  |
 | [IsmailElbery/laravel-transaction-guard](https://github.com/IsmailElbery/laravel-transaction-guard) | 0 | Catch Laravel HTTP calls made while a database transaction is still open, before... |
 | [vironeer/toastr](https://github.com/vironeer/toastr) | 2 | A Laravel package for displaying toast notifications. |
@@ -23,12 +29,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | [faaaarii/facilityhub](https://github.com/faaaarii/facilityhub) | 0 | GMI campus facility booking system built with Laravel, Livewire and MySQL |
 | [vicksWalkiria/APPWEB-LIBRERIA](https://github.com/vicksWalkiria/APPWEB-LIBRERIA) | 0 | HARPIX — Librería web de partituras musicales con Laravel 12, Livewire 3 + Volt ... |
 | [spork-run/spork-php](https://github.com/spork-run/spork-php) | 0 | Zero-dependency PHP 8.1+ SDK for Spork: PDFs, screenshots, cutouts, WebP/AVIF & ... |
-| [medchelios/orange-money](https://github.com/medchelios/orange-money) | 0 | Laravel package for the Orange Money Business API |
-| [achyutkneupane/laravel-log-parser](https://github.com/achyutkneupane/laravel-log-parser) | 0 | A Laravel package to parse Monolog/Laravel logs into rows. |
-| [cmi-solutions/cmi-laravel](https://github.com/cmi-solutions/cmi-laravel) | 0 | CMI payment gateway package for Laravel (payment page, verified callbacks, captu... |
-| [KFoobar/laravel-meta](https://github.com/KFoobar/laravel-meta) | 0 | Meta and title tag management package for Laravel 5 and Laravel 6 |
-| [SmartGuyCodes/smart-billing](https://github.com/SmartGuyCodes/smart-billing) | 3 | A configurable Laravel billing package for SaaS businesses in Kenya. Handles M-P... |
-| [epahichan/epahichan-laravel](https://github.com/epahichan/epahichan-laravel) | 0 | Laravel package for ePahichan signing |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -41,7 +41,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | [ash-jc-allen/laravel-exchange-rates](https://github.com/ash-jc-allen/laravel-exchange-rates) | 488 | A Laravel wrapper package for interacting with the exchangeratesapi.io API. |
 | [mikebronner/laravel-sign-in-with-apple](https://github.com/mikebronner/laravel-sign-in-with-apple) | 480 | Provide "Sign In With Apple" functionality to your Laravel app. |
 | [michaeldyrynda/laravel-model-uuid](https://github.com/michaeldyrynda/laravel-model-uuid) | 480 | This package allows you to easily work with UUIDs in your Laravel models |
-| [venturedrake/laravel-crm](https://github.com/venturedrake/laravel-crm) | 478 | Open Source Laravel CRM Package |
+| [venturedrake/laravel-crm](https://github.com/venturedrake/laravel-crm) | 479 | Open Source Laravel CRM Package |
 | [overtrue/laravel-filesystem-qiniu](https://github.com/overtrue/laravel-filesystem-qiniu) | 472 | A Qiniu Storage filesystem for Laravel |
 | [cloudstudio/ollama-laravel](https://github.com/cloudstudio/ollama-laravel) | 468 | Ollama-Laravel is a Laravel package providing seamless integration with the Olla... |
 | [rinvex/laravel-categories](https://github.com/rinvex/laravel-categories) | 466 | Rinvex Categorizable is a polymorphic Laravel package, for category management. ... |
@@ -59,26 +59,26 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [internetdata/sdk-php-laravel](https://github.com/internetdata/sdk-php-laravel) | 0 | 2026-12-19 | Official Laravel middleware for the InternetData API. Attach... |
-| [ShieldCI/analyzers-core](https://github.com/ShieldCI/analyzers-core) | 1 | 2026-12-19 | ShieldCI Analyzers Core - Shared foundation for building sta... |
-| [anilkumarthakur60/file-export](https://github.com/anilkumarthakur60/file-export) | 1 | 2026-12-19 |  |
-| [jeffersongoncalves/filament-cookie-consent](https://github.com/jeffersongoncalves/filament-cookie-consent) | 9 | 2026-12-19 | Filament plugin for cookie consent with settings page - GDPR... |
-| [hkgunawan/shop-ledger](https://github.com/hkgunawan/shop-ledger) | 0 | 2026-12-19 | Sales, stock, credit and cash records for a small shop. Lara... |
-| [ShieldCI/laravel](https://github.com/ShieldCI/laravel) | 5 | 2026-12-19 | Automated code analysis for Laravel applications with 73 ope... |
-| [happenv-com/laravel-ltree](https://github.com/happenv-com/laravel-ltree) | 0 | 2026-12-19 | Package exposes postgres-ltree extension through an expressi... |
-| [lara-zeus/bolt](https://github.com/lara-zeus/bolt) | 243 | 2026-12-19 | form builder for your users, with so many use cases |
-| [dowardev/glitchvy](https://github.com/dowardev/glitchvy) | 0 | 2026-12-19 | Error reporter package (cliente + Laravel SDK). Minimal erro... |
-| [fklavyenet/webblocks-cms](https://github.com/fklavyenet/webblocks-cms) | 8 | 2026-12-19 | Open-source Laravel-native CMS for structured, multi-site pu... |
-| [jeffersongoncalves/filament-user](https://github.com/jeffersongoncalves/filament-user) | 2 | 2026-12-19 | Filament User model, UserResource, status-aware Login page a... |
-| [kulmenevaa/laravel-packages](https://github.com/kulmenevaa/laravel-packages) | 0 | 2026-12-19 |  |
-| [kyledoesdev/songrank.dev](https://github.com/kyledoesdev/songrank.dev) | 9 | 2026-12-19 | https://songrank.dev - Rank your favorite artists' tracks. |
-| [achyutkneupane/filament-log-viewer](https://github.com/achyutkneupane/filament-log-viewer) | 54 | 2026-12-19 | A Filament package to view and manage Laravel logs. |
-| [elcreator/aFina](https://github.com/elcreator/aFina) | 1 | 2026-12-19 | aFina helps Evolution CMS shop owners and package authors mo... |
-| [pushery/sovereign-ai-for-laravel](https://github.com/pushery/sovereign-ai-for-laravel) | 2 | 2026-12-19 | IONOS AI Model Hub and OVHcloud AI Endpoints as providers fo... |
-| [StarsNet-Internal/project-super_template-laravel-package_12_api](https://github.com/StarsNet-Internal/project-super_template-laravel-package_12_api) | 0 | 2026-12-19 |  |
-| [IsmailElbery/laravel-transaction-guard](https://github.com/IsmailElbery/laravel-transaction-guard) | 0 | 2026-12-19 | Catch Laravel HTTP calls made while a database transaction i... |
-| [pushery/webhooks-for-laravel](https://github.com/pushery/webhooks-for-laravel) | 5 | 2026-12-19 | An all-in-one, config-gated Laravel toolkit for signed inbou... |
+| [tsitsishvili/elastic-audit](https://github.com/tsitsishvili/elastic-audit) | 0 | 2026-12-19 | Laravel package that logs third-party HTTP traffic (outgoing... |
+| [jeffersongoncalves/website](https://github.com/jeffersongoncalves/website) | 5 | 2026-12-19 | Personal portfolio and developer site of Jefferson Goncalves... |
+| [jeffersongoncalves/filament-faq](https://github.com/jeffersongoncalves/filament-faq) | 4 | 2026-12-19 | Filament admin UI (CRUD) for jeffersongoncalves/laravel-faq ... |
+| [jeffersongoncalves/laravel-faq](https://github.com/jeffersongoncalves/laravel-faq) | 1 | 2026-12-19 | A Laravel package for managing FAQs with translatable catego... |
+| [emoop/easyco](https://github.com/emoop/easyco) | 0 | 2026-12-19 | EasyCo is a modular Laravel commerce platform. Rather than o... |
+| [islamnasf/huopsapp-backup](https://github.com/islamnasf/huopsapp-backup) | 0 | 2026-12-19 | Multi-vendor delivery marketplace: Laravel 10 + Livewire bac... |
+| [dskripchenko/laravel-admin](https://github.com/dskripchenko/laravel-admin) | 1 | 2026-12-19 | Laravel admin panel constructor — Resource-first CRUD, Vue 3... |
+| [PHP-Arazzo/php-arazzo](https://github.com/PHP-Arazzo/php-arazzo) | 2 | 2026-12-19 | The native Arazzo workflow engine for PHP and Laravel. Parse... |
+| [gsferro/filament-starter-kit-easy](https://github.com/gsferro/filament-starter-kit-easy) | 4 | 2026-12-19 |  |
 | [fluxie-tech/fluxie-inbox](https://github.com/fluxie-tech/fluxie-inbox) | 0 | 2026-12-19 | Central de atendimento por WhatsApp, self-hosted: fila por s... |
+| [p5ych0/gameOctane](https://github.com/p5ych0/gameOctane) | 0 | 2026-12-19 | Isolated Laravel Octane HTTP and worker-restart verification... |
+| [marcpope/cortendesk](https://github.com/marcpope/cortendesk) | 357 | 2026-12-19 | A web based, open-source console for managing the RustDesk O... |
+| [jeffersongoncalves/laravel-page-cache](https://github.com/jeffersongoncalves/laravel-page-cache) | 2 | 2026-12-19 | Full-page response cache for stateless public pages, keyed b... |
+| [rivalex/lingua](https://github.com/rivalex/lingua) | 1 | 2026-12-19 | Self-hosted translation manager for Laravel on the TALL stac... |
+| [orchestral/testbench-dusk](https://github.com/orchestral/testbench-dusk) | 105 | 2026-12-19 | Laravel Dusk Testing Helper for Package Development |
+| [relaticle/custom-fields](https://github.com/relaticle/custom-fields) | 168 | 2026-12-19 | Filament plugin that allows to add dynamic, user-defined for... |
+| [YusainiU/Laravel-Security-Auditor](https://github.com/YusainiU/Laravel-Security-Auditor) | 0 | 2026-12-19 | Laravel package for automated vulnerability detection, secur... |
+| [pushery/sqlens-for-laravel](https://github.com/pushery/sqlens-for-laravel) | 11 | 2026-12-19 | Database safety for Laravel on PostgreSQL and MySQL. SQLens ... |
+| [capell-app/capell](https://github.com/capell-app/capell) | 6 | 2026-12-19 | Extensible Laravel CMS built on Filament, with multi-site an... |
+| [dgtlss/owaspadvisor](https://github.com/dgtlss/owaspadvisor) | 32 | 2026-12-19 | A Laravel package that helps developers ensure their applica... |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-19T12:26 | 6 | 1749 | 8949 |
 | 2026-12-19T06:29 | 3 | 1751 | 8943 |
 | 2026-12-19T00:38 | 3 | 1750 | 8940 |
 | 2026-12-18T18:26 | 10 | 1747 | 8937 |
@@ -95,7 +96,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | 2026-12-17T18:24 | 11 | 1751 | 8911 |
 | 2026-12-17T12:28 | 8 | 1754 | 8901 |
 | 2026-12-17T06:32 | 2 | 1761 | 8894 |
-| 2026-12-17T00:39 | 16 | 1743 | 8892 |
 
 ---
 

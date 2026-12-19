@@ -2,13 +2,17 @@
 
 Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
-**Total packages tracked:** 8949  
-**Last updated:** 2026-12-19T12:26:46.036Z
+**Total packages tracked:** 8953  
+**Last updated:** 2026-12-19T18:25:19.663Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [jtargosz/laravel-wrapped](https://github.com/jtargosz/laravel-wrapped) | 0 | Your Laravel project's year in review: activity, upgrades and a security recap (... |
+| [pouya1364/de-plz-laravel](https://github.com/pouya1364/de-plz-laravel) | 0 | Laravel validation rule for German postal codes (PLZ) with optional Bundesland c... |
+| [dgtlss/columbus](https://github.com/dgtlss/columbus) | 2 | Columbus is a lightweight composer package that allows you to quickly and easily... |
+| [lloydieG/laravel-lobby-kit](https://github.com/lloydieG/laravel-lobby-kit) | 0 | A package that makes it easy for people to host and join lobbies using a room co... |
 | [islamnasf/huopsapp-backup](https://github.com/islamnasf/huopsapp-backup) | 0 | Multi-vendor delivery marketplace: Laravel 10 + Livewire backend, admin panel an... |
 | [BaraaDev/financly-php](https://github.com/BaraaDev/financly-php) | 0 | Bilingual (Arabic / English) double-entry finance app for individuals, families ... |
 | [dgtlss/routa](https://github.com/dgtlss/routa) | 3 | Routa makes working with Laravel resource routes easy by adding dynamic URL acce... |
@@ -25,10 +29,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | [Jamexuu/faker-medicine](https://github.com/Jamexuu/faker-medicine) | 0 | A framework-agnostic FakerPHP provider with zero-config Laravel auto-discovery f... |
 | [BahaDJ/Gestion_etudiants](https://github.com/BahaDJ/Gestion_etudiants) | 0 |  |
 | [Eng-Ahmed-Mostafa/chat-messenger](https://github.com/Eng-Ahmed-Mostafa/chat-messenger) | 0 | Real-time chat app with Laravel 11, Livewire 3 and Reverb: private and group cha... |
-| [josesolis97/presentismo](https://github.com/josesolis97/presentismo) | 0 | Presentismo, turnos y horas extra para seguridad privada · Laravel 12 + Filament |
-| [faaaarii/facilityhub](https://github.com/faaaarii/facilityhub) | 0 | GMI campus facility booking system built with Laravel, Livewire and MySQL |
-| [vicksWalkiria/APPWEB-LIBRERIA](https://github.com/vicksWalkiria/APPWEB-LIBRERIA) | 0 | HARPIX — Librería web de partituras musicales con Laravel 12, Livewire 3 + Volt ... |
-| [spork-run/spork-php](https://github.com/spork-run/spork-php) | 0 | Zero-dependency PHP 8.1+ SDK for Spork: PDFs, screenshots, cutouts, WebP/AVIF & ... |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -59,26 +59,26 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
+| [elcreator/aFina](https://github.com/elcreator/aFina) | 1 | 2026-12-19 | aFina helps Evolution CMS shop owners and package authors mo... |
+| [jeffersongoncalves/filament-refresh-sidebar](https://github.com/jeffersongoncalves/filament-refresh-sidebar) | 12 | 2026-12-19 | Filament Refresh Sidebar is a lightweight plugin designed to... |
+| [olgunozoktas/laravel-security-check](https://github.com/olgunozoktas/laravel-security-check) | 0 | 2026-12-19 | 100 zero-AI static & runtime security checks for Laravel, PH... |
+| [laricekl/ProximaJob-livrable](https://github.com/laricekl/ProximaJob-livrable) | 0 | 2026-12-19 | Laravel livrable package for deployment |
+| [mario-lasic/stockflow](https://github.com/mario-lasic/stockflow) | 0 | 2026-12-19 | Multi-warehouse inventory management system built with Larav... |
+| [roduk/StockR](https://github.com/roduk/StockR) | 0 | 2026-12-19 | Self-hosted stock control for datacentre spares: drives, mem... |
 | [tsitsishvili/elastic-audit](https://github.com/tsitsishvili/elastic-audit) | 0 | 2026-12-19 | Laravel package that logs third-party HTTP traffic (outgoing... |
-| [jeffersongoncalves/website](https://github.com/jeffersongoncalves/website) | 5 | 2026-12-19 | Personal portfolio and developer site of Jefferson Goncalves... |
-| [jeffersongoncalves/filament-faq](https://github.com/jeffersongoncalves/filament-faq) | 4 | 2026-12-19 | Filament admin UI (CRUD) for jeffersongoncalves/laravel-faq ... |
-| [jeffersongoncalves/laravel-faq](https://github.com/jeffersongoncalves/laravel-faq) | 1 | 2026-12-19 | A Laravel package for managing FAQs with translatable catego... |
-| [emoop/easyco](https://github.com/emoop/easyco) | 0 | 2026-12-19 | EasyCo is a modular Laravel commerce platform. Rather than o... |
-| [islamnasf/huopsapp-backup](https://github.com/islamnasf/huopsapp-backup) | 0 | 2026-12-19 | Multi-vendor delivery marketplace: Laravel 10 + Livewire bac... |
-| [dskripchenko/laravel-admin](https://github.com/dskripchenko/laravel-admin) | 1 | 2026-12-19 | Laravel admin panel constructor — Resource-first CRUD, Vue 3... |
-| [PHP-Arazzo/php-arazzo](https://github.com/PHP-Arazzo/php-arazzo) | 2 | 2026-12-19 | The native Arazzo workflow engine for PHP and Laravel. Parse... |
-| [gsferro/filament-starter-kit-easy](https://github.com/gsferro/filament-starter-kit-easy) | 4 | 2026-12-19 |  |
-| [fluxie-tech/fluxie-inbox](https://github.com/fluxie-tech/fluxie-inbox) | 0 | 2026-12-19 | Central de atendimento por WhatsApp, self-hosted: fila por s... |
-| [p5ych0/gameOctane](https://github.com/p5ych0/gameOctane) | 0 | 2026-12-19 | Isolated Laravel Octane HTTP and worker-restart verification... |
-| [marcpope/cortendesk](https://github.com/marcpope/cortendesk) | 357 | 2026-12-19 | A web based, open-source console for managing the RustDesk O... |
-| [jeffersongoncalves/laravel-page-cache](https://github.com/jeffersongoncalves/laravel-page-cache) | 2 | 2026-12-19 | Full-page response cache for stateless public pages, keyed b... |
 | [rivalex/lingua](https://github.com/rivalex/lingua) | 1 | 2026-12-19 | Self-hosted translation manager for Laravel on the TALL stac... |
-| [orchestral/testbench-dusk](https://github.com/orchestral/testbench-dusk) | 105 | 2026-12-19 | Laravel Dusk Testing Helper for Package Development |
-| [relaticle/custom-fields](https://github.com/relaticle/custom-fields) | 168 | 2026-12-19 | Filament plugin that allows to add dynamic, user-defined for... |
-| [YusainiU/Laravel-Security-Auditor](https://github.com/YusainiU/Laravel-Security-Auditor) | 0 | 2026-12-19 | Laravel package for automated vulnerability detection, secur... |
-| [pushery/sqlens-for-laravel](https://github.com/pushery/sqlens-for-laravel) | 11 | 2026-12-19 | Database safety for Laravel on PostgreSQL and MySQL. SQLens ... |
-| [capell-app/capell](https://github.com/capell-app/capell) | 6 | 2026-12-19 | Extensible Laravel CMS built on Filament, with multi-site an... |
-| [dgtlss/owaspadvisor](https://github.com/dgtlss/owaspadvisor) | 32 | 2026-12-19 | A Laravel package that helps developers ensure their applica... |
+| [Thiritin/meteric](https://github.com/Thiritin/meteric) | 3 | 2026-12-19 | Advanced billing engine for Laravel: subscriptions, proratio... |
+| [fklavyenet/webblocks-cms](https://github.com/fklavyenet/webblocks-cms) | 8 | 2026-12-19 | Open-source Laravel-native CMS for structured, multi-site pu... |
+| [jtargosz/laravel-wrapped](https://github.com/jtargosz/laravel-wrapped) | 0 | 2026-12-19 | Your Laravel project's year in review: activity, upgrades an... |
+| [GiorgiGrdzelidze/laravel-fina-sdk](https://github.com/GiorgiGrdzelidze/laravel-fina-sdk) | 0 | 2026-12-19 | Laravel SDK for the FINA Web API (v10.0) — auth, operations,... |
+| [fluxie-tech/fluxie-inbox](https://github.com/fluxie-tech/fluxie-inbox) | 0 | 2026-12-19 | Central de atendimento por WhatsApp, self-hosted: fila por s... |
+| [jeffersongoncalves/laravel-created-by](https://github.com/jeffersongoncalves/laravel-created-by) | 3 | 2026-12-19 | This Laravel package automatically logs the currently logged... |
+| [jtargosz/laravel-scorecard](https://github.com/jtargosz/laravel-scorecard) | 0 | 2026-12-19 | Security, performance and reliability scores for your Larave... |
+| [jeffersongoncalves/filament-admin](https://github.com/jeffersongoncalves/filament-admin) | 2 | 2026-12-19 | Filament Admin model, AdminResource, status-aware Login page... |
+| [Pollora/framework](https://github.com/Pollora/framework) | 36 | 2026-12-19 | The Laravel framework for WordPress: Blade, Laravel routing ... |
+| [anzims/satura](https://github.com/anzims/satura) | 0 | 2026-12-19 | Satura — дизайн-система для Laravel 13 и Livewire 4: токены,... |
+| [pouya1364/de-plz-laravel](https://github.com/pouya1364/de-plz-laravel) | 0 | 2026-12-19 | Laravel validation rule for German postal codes (PLZ) with o... |
+| [emoop/easyco](https://github.com/emoop/easyco) | 0 | 2026-12-19 | EasyCo is a modular Laravel commerce platform. Rather than o... |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-19T18:25 | 4 | 1755 | 8953 |
 | 2026-12-19T12:26 | 6 | 1749 | 8949 |
 | 2026-12-19T06:29 | 3 | 1751 | 8943 |
 | 2026-12-19T00:38 | 3 | 1750 | 8940 |
@@ -95,7 +96,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | 2026-12-18T00:39 | 4 | 1756 | 8915 |
 | 2026-12-17T18:24 | 11 | 1751 | 8911 |
 | 2026-12-17T12:28 | 8 | 1754 | 8901 |
-| 2026-12-17T06:32 | 2 | 1761 | 8894 |
 
 ---
 

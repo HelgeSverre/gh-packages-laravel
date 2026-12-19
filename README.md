@@ -2,13 +2,16 @@
 
 Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
-**Total packages tracked:** 8937  
-**Last updated:** 2026-12-18T18:26:53.221Z
+**Total packages tracked:** 8940  
+**Last updated:** 2026-12-19T00:38:05.968Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [KhderAhmed/domain-hosting-manager](https://github.com/KhderAhmed/domain-hosting-manager) | 0 | A secure multi-tenant domain and hosting management dashboard built with Laravel... |
+| [p5ych0/gameOctane](https://github.com/p5ych0/gameOctane) | 0 | Isolated Laravel Octane HTTP and worker-restart verification for the game packag... |
+| [dgtlss/owaspadvisor](https://github.com/dgtlss/owaspadvisor) | 32 | A Laravel package that helps developers ensure their applications follow OWASP T... |
 | [alixcan/laravel-sap-models](https://github.com/alixcan/laravel-sap-models) | 0 | Read-only Eloquent models for SAP Business One 9.3 tables in Laravel. Publish by... |
 | [Jamexuu/faker-medicine](https://github.com/Jamexuu/faker-medicine) | 0 | A framework-agnostic FakerPHP provider with zero-config Laravel auto-discovery f... |
 | [BahaDJ/Gestion_etudiants](https://github.com/BahaDJ/Gestion_etudiants) | 0 |  |
@@ -26,9 +29,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | [willem-v-dam/laravel-xibo-api](https://github.com/willem-v-dam/laravel-xibo-api) | 3 | A Laravel package for using the Xibo api |
 | [treconyl/apex-master-seo](https://github.com/treconyl/apex-master-seo) | 0 | ApexSEO v2 connector package for Laravel Sanctum |
 | [DiVotek/tbtop-cms-php](https://github.com/DiVotek/tbtop-cms-php) | 0 | tbtop/cms: the PHP (Laravel) cms package, maintenance only. The Go cms lives in ... |
-| [ItsDragon99/UrbanInmo](https://github.com/ItsDragon99/UrbanInmo) | 0 | Plataforma para publicar y rentar inmuebles en México. Laravel 11, Livewire 3, T... |
-| [houstel-pk/hostel-rent-php](https://github.com/houstel-pk/hostel-rent-php) | 0 | Rent maths for hostels and shared rentals in PHP 8.1+: prorated rent, bill split... |
-| [anhtuank7c/vietqr](https://github.com/anhtuank7c/vietqr) | 0 | Laravel 10+ package that generates VietQR (NAPAS 247) payment QR codes offline. ... |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -49,7 +49,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | [mokhosh/filament-kanban](https://github.com/mokhosh/filament-kanban) | 465 | Add kanban boards to your Filament pages |
 | [jeremykenedy/laravel-users](https://github.com/jeremykenedy/laravel-users) | 457 | Laravel user management with Bootstrap 4 and 5, roles and permissions, account s... |
 | [chinleung/laravel-multilingual-routes](https://github.com/chinleung/laravel-multilingual-routes) | 448 | A package to handle multilingual routes in your Laravel application. |
-| [clickbar/laravel-magellan](https://github.com/clickbar/laravel-magellan) | 445 | A modern PostGIS toolbox for Laravel |
+| [clickbar/laravel-magellan](https://github.com/clickbar/laravel-magellan) | 446 | A modern PostGIS toolbox for Laravel |
 | [Zakarialabib/myStockMaster](https://github.com/Zakarialabib/myStockMaster) | 445 | Laravel TALL Stack inventory and ERP for SMEs - multi-warehouse, reports, permis... |
 | [mehdi-fathi/eloquent-filter](https://github.com/mehdi-fathi/eloquent-filter) | 444 | Eloquent Filter is a package for filter data of models by the query strings. Eas... |
 | [conedevelopment/bazar](https://github.com/conedevelopment/bazar) | 443 | Bazar is an e-commerce package for Laravel applications. |
@@ -59,26 +59,26 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
+| [dgtlss/semantica](https://github.com/dgtlss/semantica) | 3 | 2026-12-19 | A Laravel package that enables semantic search using vector ... |
+| [jeffersongoncalves/filament-session-management](https://github.com/jeffersongoncalves/filament-session-management) | 1 | 2026-12-19 | A Filament plugin to read and manage Laravel's database sess... |
+| [Kisame76/filament-advanced-rich-editor](https://github.com/Kisame76/filament-advanced-rich-editor) | 13 | 2026-12-19 | A drop-in Filament v5 RichEditor with a configurable toolbar... |
+| [Users-au/laravel-client](https://github.com/Users-au/laravel-client) | 1 | 2026-12-19 | Laravel OAuth 2.0 / SSO client for Users.au: login, registra... |
+| [dowardev/glitchvy](https://github.com/dowardev/glitchvy) | 0 | 2026-12-19 | Error reporter package (cliente + Laravel SDK). Minimal erro... |
+| [jeffersongoncalves/filament-hidden-action](https://github.com/jeffersongoncalves/filament-hidden-action) | 9 | 2026-12-19 | This package provides a HiddenAction for Filament, allowing ... |
+| [pushery/visual-feedback-for-laravel](https://github.com/pushery/visual-feedback-for-laravel) | 7 | 2026-12-19 | Visual feedback for Laravel and Livewire with client-side sc... |
 | [fluxie-tech/fluxie-inbox](https://github.com/fluxie-tech/fluxie-inbox) | 0 | 2026-12-18 | Central de atendimento por WhatsApp, self-hosted: fila por s... |
-| [P2Flux/laravel](https://github.com/P2Flux/laravel) | 0 | 2026-12-18 | Laravel package for P2Flux: USDC payments and subscriptions ... |
-| [liberusoftware/project-boilerplate-laravel-php-filament](https://github.com/liberusoftware/project-boilerplate-laravel-php-filament) | 212 | 2026-12-18 | Laravel 13, PHP 8.5, Filament 5 and Livewire 4 SaaS boilerpl... |
-| [escalated-dev/escalated-laravel](https://github.com/escalated-dev/escalated-laravel) | 34 | 2026-12-18 | Add a complete open-source helpdesk to Laravel. Support tick... |
-| [aliqsm/laravel-authkit](https://github.com/aliqsm/laravel-authkit) | 0 | 2026-12-18 | laravel auth package |
+| [p5ych0/gameOctane](https://github.com/p5ych0/gameOctane) | 0 | 2026-12-18 | Isolated Laravel Octane HTTP and worker-restart verification... |
+| [owlwire/filament-ai-prompter](https://github.com/owlwire/filament-ai-prompter) | 2 | 2026-12-18 | AI assistant for Filament panels. Ask about your data in pla... |
+| [fklavyenet/webblocks-cms](https://github.com/fklavyenet/webblocks-cms) | 8 | 2026-12-18 | Open-source Laravel-native CMS for structured, multi-site pu... |
+| [capell-app/capell](https://github.com/capell-app/capell) | 6 | 2026-12-18 | Extensible Laravel CMS built on Filament, with multi-site an... |
 | [ShieldCI/analyzers-core](https://github.com/ShieldCI/analyzers-core) | 1 | 2026-12-18 | ShieldCI Analyzers Core - Shared foundation for building sta... |
-| [spork-run/spork-php](https://github.com/spork-run/spork-php) | 0 | 2026-12-18 | Zero-dependency PHP 8.1+ SDK for Spork: PDFs, screenshots, c... |
 | [wire-up-dev/wire-up](https://github.com/wire-up-dev/wire-up) | 12 | 2026-12-18 | Wire Up CMS: an open-source, self-hosted Laravel CMS that up... |
-| [rivalex/lingua](https://github.com/rivalex/lingua) | 1 | 2026-12-18 | Self-hosted translation manager for Laravel on the TALL stac... |
-| [roberteinsle/openwehr](https://github.com/roberteinsle/openwehr) | 1 | 2026-12-18 | Selbst gehostete Open-Source-Web-App für Freiwillige Feuerwe... |
-| [emoop/easyco](https://github.com/emoop/easyco) | 0 | 2026-12-18 | EasyCo is a modular Laravel commerce platform. Rather than o... |
-| [Thiritin/meteric](https://github.com/Thiritin/meteric) | 3 | 2026-12-18 | Advanced billing engine for Laravel: subscriptions, proratio... |
-| [mario-lasic/stockflow](https://github.com/mario-lasic/stockflow) | 0 | 2026-12-18 | Multi-warehouse inventory management system built with Larav... |
-| [adiachenko/starter-laravel-package](https://github.com/adiachenko/starter-laravel-package) | 0 | 2026-12-18 |  |
-| [cosmira/sandbox](https://github.com/cosmira/sandbox) | 0 | 2026-12-18 | Laravel package for dual-table sandbox editing |
-| [kayedspace/laravel-mcp-bridge](https://github.com/kayedspace/laravel-mcp-bridge) | 10 | 2026-12-18 | Turn your Laravel app into an MCP server for AI agents. Rout... |
-| [yungifez/april-ui](https://github.com/yungifez/april-ui) | 367 | 2026-12-18 | Gorgeous shadcn inspired UI library for laravel blade using ... |
-| [metalinked/laravel-settings-kit](https://github.com/metalinked/laravel-settings-kit) | 3 | 2026-12-18 | Per-user and per-model settings for Laravel, with global val... |
-| [foxws/app](https://github.com/foxws/app) | 1 | 2026-12-18 | Source of foxws.nl, the documentation site for the Foxws Lar... |
-| [openric/service](https://github.com/openric/service) | 0 | 2026-12-18 | Standalone OpenRiC API service: Laravel 12, extracted from H... |
+| [sinemacula/laravel-iam](https://github.com/sinemacula/laravel-iam) | 0 | 2026-12-18 | Identity and access management for Laravel: installs the aut... |
+| [jeffersongoncalves/filament-sso-server](https://github.com/jeffersongoncalves/filament-sso-server) | 1 | 2026-12-18 | Filament plugin to manage clients and active sessions of jef... |
+| [The-3Labs-Team/nova-busy-resource-field](https://github.com/The-3Labs-Team/nova-busy-resource-field) | 3 | 2026-12-18 | 🔒 The missing package for Laravel Nova that lets you know w... |
+| [escalated-dev/escalated-laravel](https://github.com/escalated-dev/escalated-laravel) | 34 | 2026-12-18 | Add a complete open-source helpdesk to Laravel. Support tick... |
+| [jeffersongoncalves/filament-page-visits](https://github.com/jeffersongoncalves/filament-page-visits) | 5 | 2026-12-18 | Filament admin resource for jeffersongoncalves/laravel-page-... |
+| [jeffersongoncalves/laravel-visitor-fingerprint](https://github.com/jeffersongoncalves/laravel-visitor-fingerprint) | 7 | 2026-12-18 | A zero-domain-knowledge visitor-fingerprinting toolkit for L... |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-19T00:38 | 3 | 1750 | 8940 |
 | 2026-12-18T18:26 | 10 | 1747 | 8937 |
 | 2026-12-18T12:28 | 7 | 1751 | 8928 |
 | 2026-12-18T06:31 | 6 | 1754 | 8921 |
@@ -95,7 +96,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | 2026-12-17T06:32 | 2 | 1761 | 8894 |
 | 2026-12-17T00:39 | 16 | 1743 | 8892 |
 | 2026-12-16T18:24 | 8 | 1747 | 8876 |
-| 2026-12-16T12:28 | 17 | 1739 | 8868 |
 
 ---
 

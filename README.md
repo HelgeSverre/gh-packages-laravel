@@ -2,13 +2,15 @@
 
 Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
-**Total packages tracked:** 8960  
-**Last updated:** 2026-12-20T00:39:17.202Z
+**Total packages tracked:** 8962  
+**Last updated:** 2026-12-20T06:31:12.777Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [bryanfrisco/pemweb-2025](https://github.com/bryanfrisco/pemweb-2025) | 0 | UAS Pemrograman Web: panel admin festival musik dengan Laravel dan Filament |
+| [amrcs92/laravel-permission-manifest](https://github.com/amrcs92/laravel-permission-manifest) | 0 | Define spatie/laravel-permission roles and permissions in code, and sync them li... |
 | [KhderAhmed/Better-route-tracking-system](https://github.com/KhderAhmed/Better-route-tracking-system) | 0 | A scalable microservice platform powered by Laravel 12, Python FastAPI, and Dock... |
 | [barthjs/fin-tracker](https://github.com/barthjs/fin-tracker) | 1 | Personal finance manager |
 | [barthjs/survey](https://github.com/barthjs/survey) | 0 | Survey Creation Tool |
@@ -27,8 +29,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | [capell-app/diagnostics](https://github.com/capell-app/diagnostics) | 0 | Capell operations cockpit for health, queues, config drift, permissions, and pac... |
 | [A1Gard/zaribpal](https://github.com/A1Gard/zaribpal) | 0 | A PHP package for integrating ZarinPal payment gateway into Laravel and PHP appl... |
 | [anilkumarthakur60/file-export](https://github.com/anilkumarthakur60/file-export) | 1 |  |
-| [IsmailElbery/laravel-transaction-guard](https://github.com/IsmailElbery/laravel-transaction-guard) | 0 | Catch Laravel HTTP calls made while a database transaction is still open, before... |
-| [vironeer/toastr](https://github.com/vironeer/toastr) | 2 | A Laravel package for displaying toast notifications. |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -36,7 +36,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 |---------|-----|-------------|
 | [aimeos/pagible](https://github.com/aimeos/pagible) | 500 | Easy, flexible and powerful cloud-native Laravel CMS package powered by AI with ... |
 | [roadrunner-php/laravel-bridge](https://github.com/roadrunner-php/laravel-bridge) | 500 | Complete Laravel integration for RoadRunner with support for HTTP, Jobs, gRPC, a... |
-| [Kyon147/laravel-shopify](https://github.com/Kyon147/laravel-shopify) | 499 | A full-featured Laravel package for aiding in Shopify App development |
+| [Kyon147/laravel-shopify](https://github.com/Kyon147/laravel-shopify) | 500 | A full-featured Laravel package for aiding in Shopify App development |
 | [akaunting/laravel-setting](https://github.com/akaunting/laravel-setting) | 490 | Persistent settings package for Laravel |
 | [ash-jc-allen/laravel-exchange-rates](https://github.com/ash-jc-allen/laravel-exchange-rates) | 488 | A Laravel wrapper package for interacting with the exchangeratesapi.io API. |
 | [mikebronner/laravel-sign-in-with-apple](https://github.com/mikebronner/laravel-sign-in-with-apple) | 480 | Provide "Sign In With Apple" functionality to your Laravel app. |
@@ -59,26 +59,26 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [AI-nostra/ecosystem](https://github.com/AI-nostra/ecosystem) | 0 | 2026-12-20 | Monorepo for the AI Nostra Laravel packages: persons, life e... |
-| [pushery/webhooks-for-laravel](https://github.com/pushery/webhooks-for-laravel) | 5 | 2026-12-20 | An all-in-one, config-gated Laravel toolkit for signed inbou... |
-| [jeffersongoncalves/helpdeskkitv5](https://github.com/jeffersongoncalves/helpdeskkitv5) | 8 | 2026-12-20 | HelpDesk starter kit built on Laravel 13.x and Filament 5.x ... |
-| [jeffersongoncalves/laravel-convertkit](https://github.com/jeffersongoncalves/laravel-convertkit) | 1 | 2026-12-20 | PHP/Laravel client for the ConvertKit REST API v3: subscribe... |
-| [jeffersongoncalves/laravel-brevo](https://github.com/jeffersongoncalves/laravel-brevo) | 1 | 2026-12-20 | PHP/Laravel client for the Brevo (formerly Sendinblue) REST ... |
-| [jeffersongoncalves/laravel-customer-io](https://github.com/jeffersongoncalves/laravel-customer-io) | 1 | 2026-12-20 | Laravel client for Customer.io's Track and App APIs: custome... |
+| [fluxie-tech/fluxie-inbox](https://github.com/fluxie-tech/fluxie-inbox) | 0 | 2026-12-20 | Central de atendimento por WhatsApp, self-hosted: fila por s... |
+| [ShieldCI/analyzers-core](https://github.com/ShieldCI/analyzers-core) | 1 | 2026-12-20 | ShieldCI Analyzers Core - Shared foundation for building sta... |
+| [jeffersongoncalves/filament-whatsapp-widget](https://github.com/jeffersongoncalves/filament-whatsapp-widget) | 12 | 2026-12-20 | This Filament package provides a simple yet customizable Wha... |
 | [dowardev/glitchvy](https://github.com/dowardev/glitchvy) | 0 | 2026-12-20 | Error reporter package (cliente + Laravel SDK). Minimal erro... |
-| [spork-run/spork-php](https://github.com/spork-run/spork-php) | 0 | 2026-12-20 | Zero-dependency PHP 8.1+ SDK for Spork: PDFs, screenshots, c... |
-| [p5ych0/gameOctane](https://github.com/p5ych0/gameOctane) | 0 | 2026-12-19 | Isolated Laravel Octane HTTP and worker-restart verification... |
-| [schoolaid/assistant](https://github.com/schoolaid/assistant) | 0 | 2026-12-19 | Panel assistant engine shared by SAID apps (Laravel package) |
-| [NativePHP/nativephp.com](https://github.com/NativePHP/nativephp.com) | 340 | 2026-12-19 | The NativePHP website |
-| [BaraaDev/financly-php](https://github.com/BaraaDev/financly-php) | 0 | 2026-12-19 | Bilingual (Arabic / English) double-entry finance app for in... |
-| [myerscode/laravel-taxonomies](https://github.com/myerscode/laravel-taxonomies) | 9 | 2026-12-19 | A package to bring simple taxonomy relationships to Laravel ... |
-| [myerscode/laravel-query-strategies](https://github.com/myerscode/laravel-query-strategies) | 4 | 2026-12-19 | A package for applying filters, ordering, eager loads, resul... |
-| [myerscode/laravel-domain-validator](https://github.com/myerscode/laravel-domain-validator) | 2 | 2026-12-19 | Validate Domains names in Laravel using PHP Domain Parser |
-| [myerscode/avail](https://github.com/myerscode/avail) | 1 | 2026-12-19 | A helper package for Laravel 5 |
-| [jeffersongoncalves/filament-additional-information](https://github.com/jeffersongoncalves/filament-additional-information) | 1 | 2026-12-19 | Reusable created/updated timestamps section for Filament inf... |
-| [jeffersongoncalves/laravel-github-readme](https://github.com/jeffersongoncalves/laravel-github-readme) | 1 | 2026-12-19 | Disk-cached, rendered GitHub READMEs with conditional fetch,... |
-| [elcreator/aFina](https://github.com/elcreator/aFina) | 1 | 2026-12-19 | aFina helps Evolution CMS shop owners and package authors mo... |
-| [jeffersongoncalves/filament-sensible-defaults](https://github.com/jeffersongoncalves/filament-sensible-defaults) | 2 | 2026-12-19 | Opinionated global Filament defaults for forms, tables, acti... |
+| [orchestral/testbench-dusk](https://github.com/orchestral/testbench-dusk) | 105 | 2026-12-20 | Laravel Dusk Testing Helper for Package Development |
+| [iquesters/foundation](https://github.com/iquesters/foundation) | 0 | 2026-12-20 | A foundational package providing base classes and utilities ... |
+| [Ifsware/filament-omnisearch](https://github.com/Ifsware/filament-omnisearch) | 4 | 2026-12-20 | A keyboard-first command palette for Filament v5 |
+| [iquesters/user-management](https://github.com/iquesters/user-management) | 0 | 2026-12-20 | A modular and extendable Laravel package that provides user ... |
+| [olgunozoktas/laravel-security-check](https://github.com/olgunozoktas/laravel-security-check) | 0 | 2026-12-20 | 100 zero-AI static & runtime security checks for Laravel, PH... |
+| [ivanwilliammd/satusehat-integration](https://github.com/ivanwilliammd/satusehat-integration) | 88 | 2026-12-20 | SATUSEHAT Integration Library - easy way to create FHIR R4 r... |
+| [ShieldCI/laravel](https://github.com/ShieldCI/laravel) | 5 | 2026-12-20 | Automated code analysis for Laravel applications with 73 ope... |
+| [orchestral/workbench](https://github.com/orchestral/workbench) | 86 | 2026-12-20 | Workbench Companion for Laravel Packages Development |
+| [jeffersongoncalves/filament-bladewind](https://github.com/jeffersongoncalves/filament-bladewind) | 1 | 2026-12-20 | Per-page CSS for Filament panels: splits the fi-* theme per ... |
+| [orchestral/testbench-browser-kit](https://github.com/orchestral/testbench-browser-kit) | 36 | 2026-12-20 | Laravel Browser Kit Testing Helper for Packages Development |
+| [capell-app/capell](https://github.com/capell-app/capell) | 6 | 2026-12-20 | Extensible Laravel CMS built on Filament, with multi-site an... |
+| [bencariaga/novel-book-maker](https://github.com/bencariaga/novel-book-maker) | 0 | 2026-12-20 | A web app for making novel books |
+| [kargnas/laravel-ai-translator](https://github.com/kargnas/laravel-ai-translator) | 250 | 2026-12-20 | High quality automatic translate your language files into ma... |
+| [bryanfrisco/pemweb-2025](https://github.com/bryanfrisco/pemweb-2025) | 0 | 2026-12-20 | UAS Pemrograman Web: panel admin festival musik dengan Larav... |
+| [waterholeforum/core](https://github.com/waterholeforum/core) | 220 | 2026-12-20 | The core Waterhole package. |
+| [jeffersongoncalves/laravel-calendly](https://github.com/jeffersongoncalves/laravel-calendly) | 1 | 2026-12-20 | A lightweight Calendly REST API client for Laravel. |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-20T06:31 | 2 | 1746 | 8962 |
 | 2026-12-20T00:39 | 7 | 1738 | 8960 |
 | 2026-12-19T18:25 | 4 | 1755 | 8953 |
 | 2026-12-19T12:26 | 6 | 1749 | 8949 |
@@ -95,7 +96,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | 2026-12-18T12:28 | 7 | 1751 | 8928 |
 | 2026-12-18T06:31 | 6 | 1754 | 8921 |
 | 2026-12-18T00:39 | 4 | 1756 | 8915 |
-| 2026-12-17T18:24 | 11 | 1751 | 8911 |
 
 ---
 

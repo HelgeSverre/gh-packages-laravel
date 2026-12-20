@@ -2,13 +2,18 @@
 
 Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
-**Total packages tracked:** 8962  
-**Last updated:** 2026-12-20T06:31:12.777Z
+**Total packages tracked:** 8967  
+**Last updated:** 2026-12-20T12:27:25.560Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [fathulfahmy/urusmasjid](https://github.com/fathulfahmy/urusmasjid) | 2 | Laravel + Livewire + Filament mosque management platform: public site, prayer-ti... |
+| [fathulfahmy/corporate-website-cms](https://github.com/fathulfahmy/corporate-website-cms) | 0 | Laravel 11 + Filament 3 + Livewire corporate website and CMS: public research, p... |
+| [Sultan185/MovieApp](https://github.com/Sultan185/MovieApp) | 0 | Laravel app for browsing movies, TV shows and actors using the TMDB API, with Li... |
+| [rayusamBoy/laravel-permission-kit](https://github.com/rayusamBoy/laravel-permission-kit) | 1 | Automatically discover, synchronize, and enforce Spatie permissions from Laravel... |
+| [LauLamanApps/receipt-printer-cloudprnt-laravel](https://github.com/LauLamanApps/receipt-printer-cloudprnt-laravel) | 0 | Laravel package for the laulamanapps/receipt-printer-cloudprnt Star CloudPRNT se... |
 | [bryanfrisco/pemweb-2025](https://github.com/bryanfrisco/pemweb-2025) | 0 | UAS Pemrograman Web: panel admin festival musik dengan Laravel dan Filament |
 | [amrcs92/laravel-permission-manifest](https://github.com/amrcs92/laravel-permission-manifest) | 0 | Define spatie/laravel-permission roles and permissions in code, and sync them li... |
 | [KhderAhmed/Better-route-tracking-system](https://github.com/KhderAhmed/Better-route-tracking-system) | 0 | A scalable microservice platform powered by Laravel 12, Python FastAPI, and Dock... |
@@ -24,11 +29,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | [lloydieG/laravel-lobby-kit](https://github.com/lloydieG/laravel-lobby-kit) | 0 | A package that makes it easy for people to host and join lobbies using a room co... |
 | [islamnasf/huopsapp-backup](https://github.com/islamnasf/huopsapp-backup) | 0 | Multi-vendor delivery marketplace: Laravel 10 + Livewire backend, admin panel an... |
 | [BaraaDev/financly-php](https://github.com/BaraaDev/financly-php) | 0 | Bilingual (Arabic / English) double-entry finance app for individuals, families ... |
-| [dgtlss/routa](https://github.com/dgtlss/routa) | 3 | Routa makes working with Laravel resource routes easy by adding dynamic URL acce... |
-| [dgtlss/parqbridge](https://github.com/dgtlss/parqbridge) | 4 | ParqBridge focuses on zero PHP dependency bloat while still producing spec-compl... |
-| [capell-app/diagnostics](https://github.com/capell-app/diagnostics) | 0 | Capell operations cockpit for health, queues, config drift, permissions, and pac... |
-| [A1Gard/zaribpal](https://github.com/A1Gard/zaribpal) | 0 | A PHP package for integrating ZarinPal payment gateway into Laravel and PHP appl... |
-| [anilkumarthakur60/file-export](https://github.com/anilkumarthakur60/file-export) | 1 |  |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -59,26 +59,26 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [fluxie-tech/fluxie-inbox](https://github.com/fluxie-tech/fluxie-inbox) | 0 | 2026-12-20 | Central de atendimento por WhatsApp, self-hosted: fila por s... |
-| [ShieldCI/analyzers-core](https://github.com/ShieldCI/analyzers-core) | 1 | 2026-12-20 | ShieldCI Analyzers Core - Shared foundation for building sta... |
-| [jeffersongoncalves/filament-whatsapp-widget](https://github.com/jeffersongoncalves/filament-whatsapp-widget) | 12 | 2026-12-20 | This Filament package provides a simple yet customizable Wha... |
-| [dowardev/glitchvy](https://github.com/dowardev/glitchvy) | 0 | 2026-12-20 | Error reporter package (cliente + Laravel SDK). Minimal erro... |
-| [orchestral/testbench-dusk](https://github.com/orchestral/testbench-dusk) | 105 | 2026-12-20 | Laravel Dusk Testing Helper for Package Development |
-| [iquesters/foundation](https://github.com/iquesters/foundation) | 0 | 2026-12-20 | A foundational package providing base classes and utilities ... |
-| [Ifsware/filament-omnisearch](https://github.com/Ifsware/filament-omnisearch) | 4 | 2026-12-20 | A keyboard-first command palette for Filament v5 |
-| [iquesters/user-management](https://github.com/iquesters/user-management) | 0 | 2026-12-20 | A modular and extendable Laravel package that provides user ... |
-| [olgunozoktas/laravel-security-check](https://github.com/olgunozoktas/laravel-security-check) | 0 | 2026-12-20 | 100 zero-AI static & runtime security checks for Laravel, PH... |
-| [ivanwilliammd/satusehat-integration](https://github.com/ivanwilliammd/satusehat-integration) | 88 | 2026-12-20 | SATUSEHAT Integration Library - easy way to create FHIR R4 r... |
-| [ShieldCI/laravel](https://github.com/ShieldCI/laravel) | 5 | 2026-12-20 | Automated code analysis for Laravel applications with 73 ope... |
-| [orchestral/workbench](https://github.com/orchestral/workbench) | 86 | 2026-12-20 | Workbench Companion for Laravel Packages Development |
-| [jeffersongoncalves/filament-bladewind](https://github.com/jeffersongoncalves/filament-bladewind) | 1 | 2026-12-20 | Per-page CSS for Filament panels: splits the fi-* theme per ... |
-| [orchestral/testbench-browser-kit](https://github.com/orchestral/testbench-browser-kit) | 36 | 2026-12-20 | Laravel Browser Kit Testing Helper for Packages Development |
 | [capell-app/capell](https://github.com/capell-app/capell) | 6 | 2026-12-20 | Extensible Laravel CMS built on Filament, with multi-site an... |
+| [fluxie-tech/fluxie-inbox](https://github.com/fluxie-tech/fluxie-inbox) | 0 | 2026-12-20 | Central de atendimento por WhatsApp, self-hosted: fila por s... |
+| [jeffersongoncalves/laravel-mail](https://github.com/jeffersongoncalves/laravel-mail) | 12 | 2026-12-20 | Complete email management for Laravel: logging, database tem... |
+| [axvilab/wiretap](https://github.com/axvilab/wiretap) | 0 | 2026-12-20 | Self-hosted inspector and monitoring for Laravel: request tr... |
+| [ahmaruff/laravel-htmx-table](https://github.com/ahmaruff/laravel-htmx-table) | 0 | 2026-12-20 | A DataTables-inspired table package for Laravel, featuring s... |
 | [bencariaga/novel-book-maker](https://github.com/bencariaga/novel-book-maker) | 0 | 2026-12-20 | A web app for making novel books |
-| [kargnas/laravel-ai-translator](https://github.com/kargnas/laravel-ai-translator) | 250 | 2026-12-20 | High quality automatic translate your language files into ma... |
-| [bryanfrisco/pemweb-2025](https://github.com/bryanfrisco/pemweb-2025) | 0 | 2026-12-20 | UAS Pemrograman Web: panel admin festival musik dengan Larav... |
-| [waterholeforum/core](https://github.com/waterholeforum/core) | 220 | 2026-12-20 | The core Waterhole package. |
-| [jeffersongoncalves/laravel-calendly](https://github.com/jeffersongoncalves/laravel-calendly) | 1 | 2026-12-20 | A lightweight Calendly REST API client for Laravel. |
+| [jeffersongoncalves/filament-qrcode-field](https://github.com/jeffersongoncalves/filament-qrcode-field) | 23 | 2026-12-20 | A Laravel Filament package that provides QR Code field funct... |
+| [neuromomentum-ai/plexus](https://github.com/neuromomentum-ai/plexus) | 0 | 2026-12-20 | Plexus helps you add AI to the Laravel application you alrea... |
+| [PHP-Arazzo/php-arazzo](https://github.com/PHP-Arazzo/php-arazzo) | 2 | 2026-12-20 | The native Arazzo workflow engine for PHP and Laravel. Parse... |
+| [qiick-io/excubia-core](https://github.com/qiick-io/excubia-core) | 1 | 2026-12-20 | Excubia: health checks for Laravel apps (lockfiles, EOL, vul... |
+| [fathulfahmy/urusmasjid](https://github.com/fathulfahmy/urusmasjid) | 2 | 2026-12-20 | Laravel + Livewire + Filament mosque management platform: pu... |
+| [fathulfahmy/corporate-website-cms](https://github.com/fathulfahmy/corporate-website-cms) | 0 | 2026-12-20 | Laravel 11 + Filament 3 + Livewire corporate website and CMS... |
+| [2amigos/qrcode-library](https://github.com/2amigos/qrcode-library) | 218 | 2026-12-20 | Create QrCodes with ease |
+| [whoami15/payrex-laravel](https://github.com/whoami15/payrex-laravel) | 0 | 2026-12-20 | Unofficial Laravel package for PayRex - Modern payment platf... |
+| [relaticle/custom-fields](https://github.com/relaticle/custom-fields) | 168 | 2026-12-20 | Filament plugin that allows to add dynamic, user-defined for... |
+| [jeffersongoncalves/laravel-ahrefs](https://github.com/jeffersongoncalves/laravel-ahrefs) | 1 | 2026-12-20 | A lightweight Ahrefs API v3 client for Laravel — domain rati... |
+| [rayusamBoy/laravel-permission-kit](https://github.com/rayusamBoy/laravel-permission-kit) | 1 | 2026-12-20 | Automatically discover, synchronize, and enforce Spatie perm... |
+| [kayedspace/laravel-mcp-bridge](https://github.com/kayedspace/laravel-mcp-bridge) | 10 | 2026-12-20 | Turn your Laravel app into an MCP server for AI agents. Rout... |
+| [jeffersongoncalves/servicedeskkitv3](https://github.com/jeffersongoncalves/servicedeskkitv3) | 4 | 2026-12-20 | ServiceDesk starter kit built on Laravel 13.x and Filament 3... |
+| [jeffersongoncalves/laravel-testimonial](https://github.com/jeffersongoncalves/laravel-testimonial) | 1 | 2026-12-20 | A Laravel package for managing testimonials with translatabl... |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-20T12:27 | 5 | 1743 | 8967 |
 | 2026-12-20T06:31 | 2 | 1746 | 8962 |
 | 2026-12-20T00:39 | 7 | 1738 | 8960 |
 | 2026-12-19T18:25 | 4 | 1755 | 8953 |
@@ -95,7 +96,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | 2026-12-18T18:26 | 10 | 1747 | 8937 |
 | 2026-12-18T12:28 | 7 | 1751 | 8928 |
 | 2026-12-18T06:31 | 6 | 1754 | 8921 |
-| 2026-12-18T00:39 | 4 | 1756 | 8915 |
 
 ---
 

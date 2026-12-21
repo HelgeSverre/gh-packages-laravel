@@ -2,19 +2,23 @@
 
 Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
-**Total packages tracked:** 8969  
-**Last updated:** 2026-12-20T18:28:09.974Z
+**Total packages tracked:** 8973  
+**Last updated:** 2026-12-21T00:47:29.203Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [core45/filament-spatie-media-alt](https://github.com/core45/filament-spatie-media-alt) | 0 | Alt text editing for images uploaded with Filament's Spatie Media Library plugin... |
+| [deanhowe/laravel-pulse-packages](https://github.com/deanhowe/laravel-pulse-packages) | 0 |  |
+| [caralhoa5de5-blip/catfish-corner-laravel](https://github.com/caralhoa5de5-blip/catfish-corner-laravel) | 0 | Is that profile photo real?. Notes while building a Laravel package for people w... |
+| [andreaselia/laravel-firefly](https://github.com/andreaselia/laravel-firefly) | 25 | Firefly is a simple forum package for Laravel, created for ease of use and expan... |
 | [Antoine-Collard/laravel-irl](https://github.com/Antoine-Collard/laravel-irl) | 0 | French rent revision for Laravel: official IRL indices from INSEE, exact revised... |
 | [amit-eiitech/laravel-document-vault](https://github.com/amit-eiitech/laravel-document-vault) | 0 | Secure document archiving for Laravel. Immutable revisions, SHA-256 checksums, A... |
 | [LaraPire/laravel-vordia](https://github.com/LaraPire/laravel-vordia) | 17 | Laravel Mobile Authentication Package , Supports Multiple Drivers  |
 | [novinvision/laravel-campaign](https://github.com/novinvision/laravel-campaign) | 0 | A laravel package for marketing campaign |
-| [fathulfahmy/urusmasjid](https://github.com/fathulfahmy/urusmasjid) | 2 | Laravel + Livewire + Filament mosque management platform: public site, prayer-ti... |
-| [fathulfahmy/corporate-website-cms](https://github.com/fathulfahmy/corporate-website-cms) | 0 | Laravel 11 + Filament 3 + Livewire corporate website and CMS: public research, p... |
+| [fathulfahmy/urusmasjid](https://github.com/fathulfahmy/urusmasjid) | 2 | Mosque management system built with Laravel, Filament, and Livewire for tracking... |
+| [fathulfahmy/corporate-website-cms](https://github.com/fathulfahmy/corporate-website-cms) | 0 | Laravel and Filament content management system for a corporate research website ... |
 | [Sultan185/MovieApp](https://github.com/Sultan185/MovieApp) | 0 | Laravel app for browsing movies, TV shows and actors using the TMDB API, with Li... |
 | [rayusamBoy/laravel-permission-kit](https://github.com/rayusamBoy/laravel-permission-kit) | 1 | Automatically discover, synchronize, and enforce Spatie permissions from Laravel... |
 | [LauLamanApps/receipt-printer-cloudprnt-laravel](https://github.com/LauLamanApps/receipt-printer-cloudprnt-laravel) | 0 | Laravel package for the laulamanapps/receipt-printer-cloudprnt Star CloudPRNT se... |
@@ -23,12 +27,8 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | [KhderAhmed/Better-route-tracking-system](https://github.com/KhderAhmed/Better-route-tracking-system) | 0 | A scalable microservice platform powered by Laravel 12, Python FastAPI, and Dock... |
 | [barthjs/fin-tracker](https://github.com/barthjs/fin-tracker) | 1 | Personal finance manager |
 | [barthjs/survey](https://github.com/barthjs/survey) | 0 | Survey Creation Tool |
-| [walid1508/filament-tweak](https://github.com/walid1508/filament-tweak) | 0 | Live UI & layout customizer for Filament v5. Switch presets, accent & gray palet... |
+| [walid1508/filament-tweak](https://github.com/walid1508/filament-tweak) | 1 | Live UI & layout customizer for Filament v5. Switch presets, accent & gray palet... |
 | [AI-nostra/ecosystem](https://github.com/AI-nostra/ecosystem) | 0 | Monorepo for the AI Nostra Laravel packages: persons, life events, documents and... |
-| [xumaflux/silverleaf](https://github.com/xumaflux/silverleaf) | 0 | Lightweight Laravel package to monitor and log executed database queries into se... |
-| [jtgraham38/laravel-uploads](https://github.com/jtgraham38/laravel-uploads) | 0 | A flexible package for adding upload support to Laravel. |
-| [jtargosz/laravel-wrapped](https://github.com/jtargosz/laravel-wrapped) | 0 | Your Laravel project's year in review: activity, upgrades and a security recap (... |
-| [pouya1364/de-plz-laravel](https://github.com/pouya1364/de-plz-laravel) | 0 | Laravel validation rule for German postal codes (PLZ) with optional Bundesland c... |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -59,26 +59,26 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [rokde/laravel-pergament](https://github.com/rokde/laravel-pergament) | 3 | 2026-12-20 | A file-based CMS package for Laravel. Renders documentation,... |
-| [escalated-dev/escalated-laravel](https://github.com/escalated-dev/escalated-laravel) | 34 | 2026-12-20 | Add a complete open-source helpdesk to Laravel. Support tick... |
-| [dowardev/glitchvy](https://github.com/dowardev/glitchvy) | 0 | 2026-12-20 | Error reporter package (cliente + Laravel SDK). Minimal erro... |
-| [jeffersongoncalves/laravel-pwa-service-worker](https://github.com/jeffersongoncalves/laravel-pwa-service-worker) | 1 | 2026-12-20 | Serve a versioned PWA service worker at /sw.js from Blade — ... |
-| [akaunting/laravel-language](https://github.com/akaunting/laravel-language) | 223 | 2026-12-20 | Language switcher package for Laravel |
-| [mario-lasic/stockflow](https://github.com/mario-lasic/stockflow) | 0 | 2026-12-20 | Multi-warehouse inventory management system built with Larav... |
-| [capell-app/capell](https://github.com/capell-app/capell) | 6 | 2026-12-20 | Extensible Laravel CMS built on Filament, with multi-site an... |
-| [spork-run/spork-php](https://github.com/spork-run/spork-php) | 0 | 2026-12-20 | Zero-dependency PHP 8.1+ SDK for Spork: PDFs, screenshots, c... |
-| [MarkColeMukisa/nevela-laravel](https://github.com/MarkColeMukisa/nevela-laravel) | 1 | 2026-12-20 | Nevela for Laravel. Read-only copy of packages/laravel from ... |
-| [walid1508/filament-tweak](https://github.com/walid1508/filament-tweak) | 0 | 2026-12-20 | Live UI & layout customizer for Filament v5. Switch presets,... |
-| [Antoine-Collard/laravel-irl](https://github.com/Antoine-Collard/laravel-irl) | 0 | 2026-12-20 | French rent revision for Laravel: official IRL indices from ... |
-| [haddowg/json-api-laravel](https://github.com/haddowg/json-api-laravel) | 0 | 2026-12-20 | Laravel package for haddowg/json-api: idiomatic routing, con... |
-| [jeffersongoncalves/evolutionkitv5](https://github.com/jeffersongoncalves/evolutionkitv5) | 5 | 2026-12-20 | EvolutionKit starter kit built on Laravel 13.x and Filament ... |
-| [jeffersongoncalves/laravel-whatsapp-widget](https://github.com/jeffersongoncalves/laravel-whatsapp-widget) | 10 | 2026-12-20 | This Laravel package provides a simple yet customizable What... |
-| [yousef-aman/laravel-feedback-board](https://github.com/yousef-aman/laravel-feedback-board) | 7 | 2026-12-20 | Self-hosted in-app feedback widget for Laravel: screenshots,... |
-| [jeffersongoncalves/laravel-dub](https://github.com/jeffersongoncalves/laravel-dub) | 1 | 2026-12-20 | A lightweight Dub.co API client for Laravel — link managemen... |
-| [secondnetwork/blade-tabler-icons](https://github.com/secondnetwork/blade-tabler-icons) | 41 | 2026-12-20 | A Blade icons package for the Tabler icons set. |
-| [spesohq/laravel-ussd](https://github.com/spesohq/laravel-ussd) | 63 | 2026-12-20 | Create ussd applications with php |
-| [lara-zeus/wind](https://github.com/lara-zeus/wind) | 35 | 2026-12-20 | Contact form for your website with easy to use dashboard, wo... |
-| [Al-Falaq/laravel](https://github.com/Al-Falaq/laravel) | 1 | 2026-12-20 | A Laravel package that wraps the al-falaq Islamic astronomy ... |
+| [pushery/frontline-api-for-laravel](https://github.com/pushery/frontline-api-for-laravel) | 2 | 2026-12-21 | Puts a Laravel API behind the Frontline API gateway: publish... |
+| [jeffersongoncalves/filament-metrics-fathom](https://github.com/jeffersongoncalves/filament-metrics-fathom) | 1 | 2026-12-21 | Filament plugin for Fathom Analytics metrics - dashboard wid... |
+| [SameOldNick/laravel-suitcase-demo](https://github.com/SameOldNick/laravel-suitcase-demo) | 0 | 2026-12-21 | Demo app for sameoldnick/laravel-suitcase, a Laravel package... |
+| [fluxie-tech/fluxie-inbox](https://github.com/fluxie-tech/fluxie-inbox) | 0 | 2026-12-21 | Central de atendimento por WhatsApp, self-hosted: fila por s... |
+| [PhilippKuhlmann/dokuvault](https://github.com/PhilippKuhlmann/dokuvault) | 2 | 2026-12-21 | Open-source, self-hosted IT documentation for MSPs — servers... |
+| [roberteinsle/openwehr](https://github.com/roberteinsle/openwehr) | 2 | 2026-12-21 | Selbst gehostete Open-Source-Web-App für Freiwillige Feuerwe... |
+| [liberusoftware/project-cms-laravel-php-filament](https://github.com/liberusoftware/project-cms-laravel-php-filament) | 126 | 2026-12-21 | CMS application written in Laravel 13 /  PHP 8.5 using Filam... |
+| [andreaselia/laravel-firefly](https://github.com/andreaselia/laravel-firefly) | 25 | 2026-12-21 | Firefly is a simple forum package for Laravel, created for e... |
+| [cleaniquecoders/kickoff](https://github.com/cleaniquecoders/kickoff) | 15 | 2026-12-21 | Allow configure new Laravel project with all required packag... |
+| [andreaselia/laravel-analytics](https://github.com/andreaselia/laravel-analytics) | 198 | 2026-12-21 | Analytics for the Laravel framework. |
+| [AkibaAT/fvn.li](https://github.com/AkibaAT/fvn.li) | 11 | 2026-12-21 | A Laravel-based web application that tracks, analyzes, and p... |
+| [meirdick/auto-search-chips](https://github.com/meirdick/auto-search-chips) | 0 | 2026-12-21 | Natural-language search for Eloquent models, shown as filter... |
+| [webrek/laravel-telescope-mongodb](https://github.com/webrek/laravel-telescope-mongodb) | 0 | 2026-12-21 | Native MongoDB storage driver for Laravel Telescope |
+| [VeliraPay/velirapay-laravel](https://github.com/VeliraPay/velirapay-laravel) | 0 | 2026-12-21 | Official Laravel package for VeliraPay crypto payments: a fa... |
+| [webrek/laravel-data-retention](https://github.com/webrek/laravel-data-retention) | 0 | 2026-12-21 | Declarative data retention for Laravel: keep records for a w... |
+| [webrek/laravel-state-machine](https://github.com/webrek/laravel-state-machine) | 0 | 2026-12-21 | Declarative state machines for Eloquent models with guards, ... |
+| [webrek/laravel-health-ui](https://github.com/webrek/laravel-health-ui) | 0 | 2026-12-21 | A production health dashboard for Laravel: pluggable checks,... |
+| [webrek/laravel-idempotency](https://github.com/webrek/laravel-idempotency) | 1 | 2026-12-21 | Safe request retries for Laravel APIs via the Idempotency-Ke... |
+| [webrek/laravel-money](https://github.com/webrek/laravel-money) | 0 | 2026-12-21 | An immutable money value object for Laravel with safe arithm... |
+| [webrek/laravel-feature-flags](https://github.com/webrek/laravel-feature-flags) | 0 | 2026-12-21 | Feature flags for Laravel with percentage rollouts, rule-bas... |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-21T00:47 | 4 | 1742 | 8973 |
 | 2026-12-20T18:28 | 4 | 1743 | 8969 |
 | 2026-12-20T12:27 | 5 | 1743 | 8967 |
 | 2026-12-20T06:31 | 2 | 1746 | 8962 |
@@ -95,7 +96,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | 2026-12-19T06:29 | 3 | 1751 | 8943 |
 | 2026-12-19T00:38 | 3 | 1750 | 8940 |
 | 2026-12-18T18:26 | 10 | 1747 | 8937 |
-| 2026-12-18T12:28 | 7 | 1751 | 8928 |
 
 ---
 

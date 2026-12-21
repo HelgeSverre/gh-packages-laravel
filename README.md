@@ -2,13 +2,14 @@
 
 Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
-**Total packages tracked:** 8973  
-**Last updated:** 2026-12-21T00:47:29.203Z
+**Total packages tracked:** 8974  
+**Last updated:** 2026-12-21T06:41:14.672Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [hnhdigital-os/laravel-number-converter](https://github.com/hnhdigital-os/laravel-number-converter) | 18 | This package provides the ability to convert a numberical number to a word, roma... |
 | [core45/filament-spatie-media-alt](https://github.com/core45/filament-spatie-media-alt) | 0 | Alt text editing for images uploaded with Filament's Spatie Media Library plugin... |
 | [deanhowe/laravel-pulse-packages](https://github.com/deanhowe/laravel-pulse-packages) | 0 |  |
 | [caralhoa5de5-blip/catfish-corner-laravel](https://github.com/caralhoa5de5-blip/catfish-corner-laravel) | 0 | Is that profile photo real?. Notes while building a Laravel package for people w... |
@@ -28,7 +29,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | [barthjs/fin-tracker](https://github.com/barthjs/fin-tracker) | 1 | Personal finance manager |
 | [barthjs/survey](https://github.com/barthjs/survey) | 0 | Survey Creation Tool |
 | [walid1508/filament-tweak](https://github.com/walid1508/filament-tweak) | 1 | Live UI & layout customizer for Filament v5. Switch presets, accent & gray palet... |
-| [AI-nostra/ecosystem](https://github.com/AI-nostra/ecosystem) | 0 | Monorepo for the AI Nostra Laravel packages: persons, life events, documents and... |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -59,26 +59,26 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [pushery/frontline-api-for-laravel](https://github.com/pushery/frontline-api-for-laravel) | 2 | 2026-12-21 | Puts a Laravel API behind the Frontline API gateway: publish... |
-| [jeffersongoncalves/filament-metrics-fathom](https://github.com/jeffersongoncalves/filament-metrics-fathom) | 1 | 2026-12-21 | Filament plugin for Fathom Analytics metrics - dashboard wid... |
-| [SameOldNick/laravel-suitcase-demo](https://github.com/SameOldNick/laravel-suitcase-demo) | 0 | 2026-12-21 | Demo app for sameoldnick/laravel-suitcase, a Laravel package... |
-| [fluxie-tech/fluxie-inbox](https://github.com/fluxie-tech/fluxie-inbox) | 0 | 2026-12-21 | Central de atendimento por WhatsApp, self-hosted: fila por s... |
-| [PhilippKuhlmann/dokuvault](https://github.com/PhilippKuhlmann/dokuvault) | 2 | 2026-12-21 | Open-source, self-hosted IT documentation for MSPs — servers... |
-| [roberteinsle/openwehr](https://github.com/roberteinsle/openwehr) | 2 | 2026-12-21 | Selbst gehostete Open-Source-Web-App für Freiwillige Feuerwe... |
-| [liberusoftware/project-cms-laravel-php-filament](https://github.com/liberusoftware/project-cms-laravel-php-filament) | 126 | 2026-12-21 | CMS application written in Laravel 13 /  PHP 8.5 using Filam... |
-| [andreaselia/laravel-firefly](https://github.com/andreaselia/laravel-firefly) | 25 | 2026-12-21 | Firefly is a simple forum package for Laravel, created for e... |
-| [cleaniquecoders/kickoff](https://github.com/cleaniquecoders/kickoff) | 15 | 2026-12-21 | Allow configure new Laravel project with all required packag... |
-| [andreaselia/laravel-analytics](https://github.com/andreaselia/laravel-analytics) | 198 | 2026-12-21 | Analytics for the Laravel framework. |
-| [AkibaAT/fvn.li](https://github.com/AkibaAT/fvn.li) | 11 | 2026-12-21 | A Laravel-based web application that tracks, analyzes, and p... |
-| [meirdick/auto-search-chips](https://github.com/meirdick/auto-search-chips) | 0 | 2026-12-21 | Natural-language search for Eloquent models, shown as filter... |
-| [webrek/laravel-telescope-mongodb](https://github.com/webrek/laravel-telescope-mongodb) | 0 | 2026-12-21 | Native MongoDB storage driver for Laravel Telescope |
-| [VeliraPay/velirapay-laravel](https://github.com/VeliraPay/velirapay-laravel) | 0 | 2026-12-21 | Official Laravel package for VeliraPay crypto payments: a fa... |
-| [webrek/laravel-data-retention](https://github.com/webrek/laravel-data-retention) | 0 | 2026-12-21 | Declarative data retention for Laravel: keep records for a w... |
-| [webrek/laravel-state-machine](https://github.com/webrek/laravel-state-machine) | 0 | 2026-12-21 | Declarative state machines for Eloquent models with guards, ... |
-| [webrek/laravel-health-ui](https://github.com/webrek/laravel-health-ui) | 0 | 2026-12-21 | A production health dashboard for Laravel: pluggable checks,... |
-| [webrek/laravel-idempotency](https://github.com/webrek/laravel-idempotency) | 1 | 2026-12-21 | Safe request retries for Laravel APIs via the Idempotency-Ke... |
-| [webrek/laravel-money](https://github.com/webrek/laravel-money) | 0 | 2026-12-21 | An immutable money value object for Laravel with safe arithm... |
-| [webrek/laravel-feature-flags](https://github.com/webrek/laravel-feature-flags) | 0 | 2026-12-21 | Feature flags for Laravel with percentage rollouts, rule-bas... |
+| [asimcreative/laravel-pakistan-rules](https://github.com/asimcreative/laravel-pakistan-rules) | 0 | 2026-12-21 | Laravel validation rules for Pakistani CNIC, mobile, IBAN an... |
+| [psyao/aguet.dev](https://github.com/psyao/aguet.dev) | 1 | 2026-12-21 | Personal one-page portfolio — bilingual (FR/EN) Laravel 13 +... |
+| [asimcreative/laravel-whatsapp-link](https://github.com/asimcreative/laravel-whatsapp-link) | 0 | 2026-12-21 | WhatsApp click-to-chat links and Blade button for Laravel |
+| [asimcreative/laravel-sitemap-lite](https://github.com/asimcreative/laravel-sitemap-lite) | 0 | 2026-12-21 | Lightweight XML sitemap builder for Laravel routes and model... |
+| [elcreator/aFina](https://github.com/elcreator/aFina) | 1 | 2026-12-21 | aFina helps Evolution CMS shop owners and package authors mo... |
+| [asimcreative/laravel-health-endpoint](https://github.com/asimcreative/laravel-health-endpoint) | 0 | 2026-12-21 | Health check endpoint for Laravel: database, cache, queue, d... |
+| [asimcreative/laravel-maintenance-page](https://github.com/asimcreative/laravel-maintenance-page) | 0 | 2026-12-21 | Accessible maintenance and error pages for Laravel 12 and 13 |
+| [Coder71-Ltd/ServerPulse-LaravelAgent](https://github.com/Coder71-Ltd/ServerPulse-LaravelAgent) | 0 | 2026-12-21 | ServerPulse monitoring and license agent for Laravel applica... |
+| [asimcreative/laravel-activity-timeline](https://github.com/asimcreative/laravel-activity-timeline) | 0 | 2026-12-21 | Activity log and audit trail for Laravel Eloquent models |
+| [internetdata/sdk-php-laravel](https://github.com/internetdata/sdk-php-laravel) | 0 | 2026-12-21 | Official Laravel middleware for the InternetData API. Attach... |
+| [asimcreative/php-invoice-number](https://github.com/asimcreative/php-invoice-number) | 0 | 2026-12-21 | Race-safe sequential invoice numbers for PHP and Laravel |
+| [asimcreative/laravel-otp](https://github.com/asimcreative/laravel-otp) | 0 | 2026-12-21 | Secure one-time passwords for Laravel: hashed codes, rate li... |
+| [asimcreative/laravel-api-response](https://github.com/asimcreative/laravel-api-response) | 0 | 2026-12-21 | One consistent JSON response format for every Laravel API |
+| [laranail/db-tools](https://github.com/laranail/db-tools) | 1 | 2026-12-21 | Standalone Laravel database utilities: UUID/ULID traits, sch... |
+| [laranail/package-tools](https://github.com/laranail/package-tools) | 0 | 2026-12-21 | Runtime base library for building Laravel packages: fluent P... |
+| [laranail/package-scaffolder](https://github.com/laranail/package-scaffolder) | 0 | 2026-12-21 | Laravel package scaffolder: generate complete, convention-re... |
+| [asimcreative/laravel-db-backup-command](https://github.com/asimcreative/laravel-db-backup-command) | 0 | 2026-12-21 | php artisan db:backup for MySQL, PostgreSQL and SQLite with ... |
+| [Grazulex/laravel-turbomaker](https://github.com/Grazulex/laravel-turbomaker) | 64 | 2026-12-21 | ⚡ Laravel TurboMaker is a productivity-focused package desig... |
+| [asimcreative/laravel-urdu-slug](https://github.com/asimcreative/laravel-urdu-slug) | 0 | 2026-12-21 | Clean Roman Urdu URL slugs from Urdu titles for Laravel |
+| [anzims/satura](https://github.com/anzims/satura) | 0 | 2026-12-21 | Satura — дизайн-система для Laravel 13 и Livewire 4: токены,... |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-21T06:41 | 1 | 1742 | 8974 |
 | 2026-12-21T00:47 | 4 | 1742 | 8973 |
 | 2026-12-20T18:28 | 4 | 1743 | 8969 |
 | 2026-12-20T12:27 | 5 | 1743 | 8967 |
@@ -95,7 +96,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | 2026-12-19T12:26 | 6 | 1749 | 8949 |
 | 2026-12-19T06:29 | 3 | 1751 | 8943 |
 | 2026-12-19T00:38 | 3 | 1750 | 8940 |
-| 2026-12-18T18:26 | 10 | 1747 | 8937 |
 
 ---
 

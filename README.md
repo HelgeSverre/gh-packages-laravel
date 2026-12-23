@@ -2,33 +2,33 @@
 
 Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
-**Total packages tracked:** 9055  
-**Last updated:** 2026-12-23T12:29:24.882Z
+**Total packages tracked:** 9069  
+**Last updated:** 2026-12-23T18:27:35.574Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [DinkyTrady/IARS](https://github.com/DinkyTrady/IARS) | 0 | Laravel academic reservation system for rooms, schedules, and campus resources |
+| [juliowriter/tayonsign](https://github.com/juliowriter/tayonsign) | 0 | Free, open-source e-signature app: upload a PDF, add signers, send by email. No ... |
+| [juliowriter/webimages-converter](https://github.com/juliowriter/webimages-converter) | 0 | Free, open-source image to WebP converter. Batch upload, crop, resize, add overl... |
+| [juliowriter/giveaway-picker](https://github.com/juliowriter/giveaway-picker) | 0 | Free random winner picker for giveaways and raffles. Paste a list or import CSV/... |
+| [Power-Components/powercomponents](https://github.com/Power-Components/powercomponents) | 3 | Official documentation for Power Components: Turbine (headless data engine), Pow... |
+| [laraxot/module_xot_fila4](https://github.com/laraxot/module_xot_fila4) | 0 | Modulo Xot fila4, cuore di Laraxot: classi base, provider e convenzioni per tutt... |
+| [laraxot/module_rating](https://github.com/laraxot/module_rating) | 0 | Modulo Rating Laraxot legacy: valutazioni per applicazioni Laravel con Livewire.... |
+| [jplinson-cmyk/noodle](https://github.com/jplinson-cmyk/noodle) | 0 | A complete learning platform for schools, trainers and teams: courses, quizzes, ... |
+| [anilkumarthakur60/laravel-datatable](https://github.com/anilkumarthakur60/laravel-datatable) | 1 | Server-side Livewire data tables for Laravel, with filtering, bulk actions, inli... |
+| [pjuros/dynamic-components](https://github.com/pjuros/dynamic-components) | 0 | Dynamic forms and data tables for Laravel and Livewire, with validation, sorting... |
+| [arkatekid/filament-schema-org](https://github.com/arkatekid/filament-schema-org) | 0 | Visual JSON-LD & Structured Data Studio for Filament v5, powered by spatie/schem... |
+| [laraxot/smtp-health-check](https://github.com/laraxot/smtp-health-check) | 1 | Health check SMTP per Laravel: verifica il server di posta con Spatie Laravel He... |
+| [laraxot/installer](https://github.com/laraxot/installer) | 0 | The Laraxot application installer: package Laravel per installare e inizializzar... |
+| [harishprp370/sahmati-laravel](https://github.com/harishprp370/sahmati-laravel) | 0 | Read-only mirror of packages/laravel from harishprp370/sahmati (for Packagist) |
 | [fasttables/filament-performance-profiler](https://github.com/fasttables/filament-performance-profiler) | 0 | Find out why a Filament page is slow: SQL, PHP, download, JavaScript and layout,... |
 | [itsbykus/bukla](https://github.com/itsbykus/bukla) | 0 | Hizmet satan esnaf için tek link: online randevu, kapora, paket, üyelik ve dijit... |
 | [laraxot/module_xot_fila5](https://github.com/laraxot/module_xot_fila5) | 0 | Modulo Xot, cuore di Laraxot: classi base XotBase, trait e convenzioni condivise... |
 | [edsuuu/festa](https://github.com/edsuuu/festa) | 0 | Sistema para salão de festas e buffet: calendário sem data vendida duas vezes, o... |
 | [edsuuu/locadora](https://github.com/edsuuu/locadora) | 0 | Controle de locadora de veículos pequena, da reserva à devolução: agenda sem sob... |
 | [riteshlahabar/Florex](https://github.com/riteshlahabar/Florex) | 0 | Laravel 13 flower-shop eCommerce platform: Livewire storefront and admin, Sanctu... |
-| [laraxot/base_techplanner_fila5](https://github.com/laraxot/base_techplanner_fila5) | 0 | TechPlanner: piattaforma Laravel modulare Laraxot per pianificazione operativa, ... |
-| [sharpapi/laravel-bank-statement-parser](https://github.com/sharpapi/laravel-bank-statement-parser) | 0 | AI Bank Statement Parser for Laravel powered by SharpAPI.com: PDF, scanned, phot... |
-| [sharpapi/laravel-document-translator](https://github.com/sharpapi/laravel-document-translator) | 0 | AI Document Translator for Laravel powered by SharpAPI.com: translate DOCX, XLSX... |
-| [Kemypay/kemypay-laravel](https://github.com/Kemypay/kemypay-laravel) | 0 | Official KemyPay package for Laravel: crypto and mobile money payments, secure w... |
-| [shadcs/laravel-zaincash](https://github.com/shadcs/laravel-zaincash) | 0 | Laravel package for the ZainCash payment gateway (Iraq): payments, redirect toke... |
-| [skrynya/laravel-permissions](https://github.com/skrynya/laravel-permissions) | 0 | Discover a Laravel application's declared permissions from repeatable PHP attrib... |
-| [xumaflux/filterable](https://github.com/xumaflux/filterable) | 0 | A simple Laravel package for filtering Eloquent queries using dedicated filter c... |
-| [fivesqrd/fluent-laravel](https://github.com/fivesqrd/fluent-laravel) | 0 | Laravel package for Fluent library |
-| [wearepixel/laravel-inlay](https://github.com/wearepixel/laravel-inlay) | 0 | Let clients edit their Laravel site without letting them break it. Pages built f... |
-| [gabrielhalsya/community-service-management-system](https://github.com/gabrielhalsya/community-service-management-system) | 0 | A configurable community administration platform for resident, household, survey... |
-| [Novixa-dev/novixa-aqar](https://github.com/Novixa-dev/novixa-aqar) | 0 | Smart Real Estate Management Platform — Novixa Aqar: Laravel-based, bilingual (A... |
-| [NagiAk/Laravel-eco-livewire-filament](https://github.com/NagiAk/Laravel-eco-livewire-filament) | 0 | Electronics store built with Laravel 11, Livewire 3 and Filament 3. Cart, Stripe... |
-| [NawrasBukhari/laravel-epay](https://github.com/NawrasBukhari/laravel-epay) | 0 | Halyk Bank ePay (epayment.kz) payments for Laravel, confirmed with the bank. Lar... |
-| [andresuntoro/softexpires](https://github.com/andresuntoro/softexpires) | 0 | A trait package to add soft expires feature to eloquent laravel/lumen |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -59,26 +59,26 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [fklavyenet/webblocks-cms](https://github.com/fklavyenet/webblocks-cms) | 8 | 2026-12-23 | Open-source Laravel-native CMS for structured, multi-site pu... |
-| [RenderbitTechnologies/Backpack-2FA](https://github.com/RenderbitTechnologies/Backpack-2FA) | 0 | 2026-12-23 | 2FA integration for Laravel Backpack using Fortify. Provides... |
-| [kayedspace/laravel-mcp-bridge](https://github.com/kayedspace/laravel-mcp-bridge) | 10 | 2026-12-23 | Turn your Laravel app into an MCP server for AI agents. Rout... |
-| [fasttables/filament-performance-profiler](https://github.com/fasttables/filament-performance-profiler) | 0 | 2026-12-23 | Find out why a Filament page is slow: SQL, PHP, download, Ja... |
-| [SeadSilajdzic/ssdev-headless](https://github.com/SeadSilajdzic/ssdev-headless) | 0 | 2026-12-23 | Installable Laravel foundation: auth, users, permissions, te... |
 | [Radiergummi/laravel-openapi](https://github.com/Radiergummi/laravel-openapi) | 1 | 2026-12-23 | Generate an OpenAPI 3.1 document from your existing Laravel ... |
-| [haddowg/json-api-laravel](https://github.com/haddowg/json-api-laravel) | 0 | 2026-12-23 | Laravel package for haddowg/json-api: idiomatic routing, con... |
-| [jeffersongoncalves/teamkit](https://github.com/jeffersongoncalves/teamkit) | 4 | 2026-12-23 | TeamKit starter kit built on Laravel 13.x and Filament 3.x w... |
-| [laraxot/module_xot_fila5](https://github.com/laraxot/module_xot_fila5) | 0 | 2026-12-23 | Modulo Xot, cuore di Laraxot: classi base XotBase, trait e c... |
-| [itsbykus/bukla](https://github.com/itsbykus/bukla) | 0 | 2026-12-23 | Hizmet satan esnaf için tek link: online randevu, kapora, pa... |
-| [jeffersongoncalves/mobilekit](https://github.com/jeffersongoncalves/mobilekit) | 11 | 2026-12-23 | MobileKit starter kit built on Laravel 13.x, Filament 3.x an... |
-| [jeffersongoncalves/nativekit](https://github.com/jeffersongoncalves/nativekit) | 4 | 2026-12-23 | NativeKit starter kit built on Laravel 13.x, Filament 3.x an... |
-| [filakitphp/basev3](https://github.com/filakitphp/basev3) | 2 | 2026-12-23 | Base starter kit built on Laravel 13.x and Filament 3.x with... |
-| [jeffersongoncalves/filakit](https://github.com/jeffersongoncalves/filakit) | 13 | 2026-12-23 | FilaKit starter kit built on Laravel 13.x and Filament 3.x w... |
-| [preprio/laravel-quick-start](https://github.com/preprio/laravel-quick-start) | 0 | 2026-12-23 | The Laravel Quick Start package covers the basics of connect... |
-| [edsuuu/festa](https://github.com/edsuuu/festa) | 0 | 2026-12-23 | Sistema para salão de festas e buffet: calendário sem data v... |
-| [edsuuu/locadora](https://github.com/edsuuu/locadora) | 0 | 2026-12-23 | Controle de locadora de veículos pequena, da reserva à devol... |
-| [spectra-php/laravel-spectra](https://github.com/spectra-php/laravel-spectra) | 48 | 2026-12-23 | Observability for AI and LLM calls in Laravel. Automatically... |
-| [NativePHP/nativephp.com](https://github.com/NativePHP/nativephp.com) | 340 | 2026-12-23 | The NativePHP website |
+| [capell-app/capell](https://github.com/capell-app/capell) | 7 | 2026-12-23 | Extensible Laravel CMS built on Filament, with multi-site an... |
+| [pushery/ses-inbound-mail-for-laravel](https://github.com/pushery/ses-inbound-mail-for-laravel) | 2 | 2026-12-23 | Receive mail through Amazon SES in Laravel: a verified SNS e... |
+| [spesohq/laravel-ussd](https://github.com/spesohq/laravel-ussd) | 63 | 2026-12-23 | Create ussd applications with php |
 | [haakco/custd-sdk-laravel](https://github.com/haakco/custd-sdk-laravel) | 0 | 2026-12-23 | Laravel integration for Custd (read-only mirror of custd-sdk... |
+| [pushery/fortify-hardening-for-laravel](https://github.com/pushery/fortify-hardening-for-laravel) | 2 | 2026-12-23 | Prevent account enumeration in Laravel Fortify with neutral ... |
+| [DinkyTrady/IARS](https://github.com/DinkyTrady/IARS) | 0 | 2026-12-23 | Laravel academic reservation system for rooms, schedules, an... |
+| [SanderMuller/phpstan-preset](https://github.com/SanderMuller/phpstan-preset) | 1 | 2026-12-23 | Opinionated PHPStan preset for Laravel apps and PHP packages... |
+| [laraxot/module_xot_fila5](https://github.com/laraxot/module_xot_fila5) | 0 | 2026-12-23 | Modulo Xot, cuore di Laraxot: classi base XotBase, trait e c... |
+| [axvilab/wiretap-laravel](https://github.com/axvilab/wiretap-laravel) | 0 | 2026-12-23 | PHP package of Wiretap: sends a Laravel app's requests, quer... |
+| [BrendonPietro/laravel-admin-panel](https://github.com/BrendonPietro/laravel-admin-panel) | 0 | 2026-12-23 | Reusable, framework-free admin panel for Laravel 13 (Blade, ... |
+| [juliowriter/tayonsign](https://github.com/juliowriter/tayonsign) | 0 | 2026-12-23 | Free, open-source e-signature app: upload a PDF, add signers... |
+| [Kisame76/filament-advanced-rich-editor](https://github.com/Kisame76/filament-advanced-rich-editor) | 13 | 2026-12-23 | A drop-in Filament v5 RichEditor with a configurable toolbar... |
+| [pjuros/dynamic-components](https://github.com/pjuros/dynamic-components) | 0 | 2026-12-23 | Dynamic forms and data tables for Laravel and Livewire, with... |
+| [fatimakai/PromptGrove](https://github.com/fatimakai/PromptGrove) | 1 | 2026-12-23 | AI prompt library for discovering, versioning, improving, an... |
+| [juliowriter/webimages-converter](https://github.com/juliowriter/webimages-converter) | 0 | 2026-12-23 | Free, open-source image to WebP converter. Batch upload, cro... |
+| [juliowriter/giveaway-picker](https://github.com/juliowriter/giveaway-picker) | 0 | 2026-12-23 | Free random winner picker for giveaways and raffles. Paste a... |
+| [Power-Components/turbine](https://github.com/Power-Components/turbine) | 2 | 2026-12-23 | Framework-agnostic data engine for Laravel (search, filters,... |
+| [Power-Components/powercomponents](https://github.com/Power-Components/powercomponents) | 3 | 2026-12-23 | Official documentation for Power Components: Turbine (headle... |
+| [psyao/aguet.dev](https://github.com/psyao/aguet.dev) | 1 | 2026-12-23 | Personal one-page portfolio — bilingual (FR/EN) Laravel 13 +... |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-23T18:27 | 14 | 1724 | 9069 |
 | 2026-12-23T12:29 | 14 | 1724 | 9055 |
 | 2026-12-23T06:33 | 9 | 1730 | 9042 |
 | 2026-12-23T00:40 | 10 | 1730 | 9033 |
@@ -95,7 +96,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | 2026-12-22T00:39 | 8 | 1735 | 8994 |
 | 2026-12-21T18:27 | 7 | 1733 | 8986 |
 | 2026-12-21T12:29 | 5 | 1735 | 8979 |
-| 2026-12-21T06:41 | 1 | 1742 | 8974 |
 
 ---
 

@@ -2,13 +2,23 @@
 
 Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
-**Total packages tracked:** 9023  
-**Last updated:** 2026-12-22T18:27:18.105Z
+**Total packages tracked:** 9033  
+**Last updated:** 2026-12-23T00:40:49.472Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [Siteinel/siteinel-inengine-ui](https://github.com/Siteinel/siteinel-inengine-ui) | 0 | Settings screen for Siteinel for InEngine, which keeps AI bots away from your si... |
+| [Siteinel/siteinel-laravel-ui](https://github.com/Siteinel/siteinel-laravel-ui) | 0 | Settings screen for Siteinel for Laravel, which keeps AI bots away from your sit... |
+| [RenderbitTechnologies/Backpack-2FA](https://github.com/RenderbitTechnologies/Backpack-2FA) | 0 | 2FA integration for Laravel Backpack using Fortify. Provides Google 2-Factor Aut... |
+| [muuFisal/fisal-laravel-otp](https://github.com/muuFisal/fisal-laravel-otp) | 2 | One-time passwords for Laravel: generate, send, throttle and verify, with hashed... |
+| [durable-workflow/waterline](https://github.com/durable-workflow/waterline) | 206 | Waterline UI for the durable-workflow/workflow Laravel package. Durable Workflow... |
+| [Siteinel/siteinel-laravel](https://github.com/Siteinel/siteinel-laravel) | 0 | Laravel package that keeps AI bots away from your site, and lets people and sear... |
+| [andreaselia/filament-laravel-analytics](https://github.com/andreaselia/filament-laravel-analytics) | 6 | Filament widgets of the Laravel Analytics package. |
+| [skylence-org/filament-system-configuration](https://github.com/skylence-org/filament-system-configuration) | 0 |  |
+| [skylence-org/filament-context-sidebar](https://github.com/skylence-org/filament-context-sidebar) | 0 |  |
+| [skrynya/laravel-settings](https://github.com/skrynya/laravel-settings) | 0 | Typed database-backed runtime settings for Laravel 13 and PHP 8.3+. Supports glo... |
 | [petecoop/filament-toolbar-filters](https://github.com/petecoop/filament-toolbar-filters) | 0 | Filament Plugin to move filters into the toolbar |
 | [DamienHarper/auditor-filament](https://github.com/DamienHarper/auditor-filament) | 0 | Filament plugin for the auditor audit-log library. |
 | [morpheusadam/laravel-rtl-admin](https://github.com/morpheusadam/laravel-rtl-admin) | 10 | Responsive, feature-rich Laravel 11 admin dashboard template engineered for righ... |
@@ -19,16 +29,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | [SeadSilajdzic/ssdev-headless](https://github.com/SeadSilajdzic/ssdev-headless) | 0 | Installable Laravel foundation: auth, users, permissions, teams and multi-tenanc... |
 | [fazzinipierluigi/laraccoon_layouts](https://github.com/fazzinipierluigi/laraccoon_layouts) | 0 | Laravel package for saving and managing Raccoon Tables layouts |
 | [SanderMuller/package-boost](https://github.com/SanderMuller/package-boost) | 6 | Deprecated: AI dev tooling for Composer packages, split into package-boost-php a... |
-| [ghaffari273/SmsForge](https://github.com/ghaffari273/SmsForge) | 0 | Robust Laravel/PHP SMS & OTP package with a unified API across multiple provider... |
-| [skrynya/laravel-userstamps](https://github.com/skrynya/laravel-userstamps) | 0 | Reusable creator/last-editor attribution for Laravel 13 and PHP 8.3+. The packag... |
-| [switchfrog/laravel-poppy](https://github.com/switchfrog/laravel-poppy) | 0 | Laravel package for Personal Agent Protocol (Poppy 1.0) discovery. |
-| [ardavanshamroshan/filament-file-explorer](https://github.com/ardavanshamroshan/filament-file-explorer) | 16 | File manager for Filament 4 and 5 with per-record folders, drag-and-drop uploads... |
-| [ardavanshamroshan/isib-store](https://github.com/ardavanshamroshan/isib-store) | 0 | Laravel checkout case study with inventory locks, idempotent retries, payment we... |
-| [shailesh-ladumor/laravel-veil](https://github.com/shailesh-ladumor/laravel-veil) | 2 | Keep personal data out of your AI prompts. Masks national IDs, tax numbers, phon... |
-| [octopyid/laravel-impersonate](https://github.com/octopyid/laravel-impersonate) | 324 | Login as a different user quickly for Laravel |
-| [skrynya/laravel-translations](https://github.com/skrynya/laravel-translations) | 0 | Database-backed localization for Eloquent models. The package preserves ordinary... |
-| [axvilab/wiretap-laravel](https://github.com/axvilab/wiretap-laravel) | 0 | PHP package of Wiretap: sends a Laravel app's requests, queries, jobs, mail, log... |
-| [f-E-T/laravel-php-to-js](https://github.com/f-E-T/laravel-php-to-js) | 0 | A simple Laravel package to pass PHP variables to JavaScript. |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -59,26 +59,26 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [tsitsishvili/elastic-audit](https://github.com/tsitsishvili/elastic-audit) | 0 | 2026-12-22 | Laravel package that logs third-party HTTP traffic (outgoing... |
-| [capell-app/capell](https://github.com/capell-app/capell) | 7 | 2026-12-22 | Extensible Laravel CMS built on Filament, with multi-site an... |
-| [Ruvelo/laravel-model](https://github.com/Ruvelo/laravel-model) | 0 | 2026-12-22 | Eloquent-style models without a database, for Laravel 12 and... |
-| [ichinya/lekalo-php-laravel](https://github.com/ichinya/lekalo-php-laravel) | 0 | 2026-12-22 | Lekalo framework package for Laravel on top of the lekalo-ph... |
+| [capell-app/capell](https://github.com/capell-app/capell) | 7 | 2026-12-23 | Extensible Laravel CMS built on Filament, with multi-site an... |
+| [spdotdev/splotnikov-dev](https://github.com/spdotdev/splotnikov-dev) | 0 | 2026-12-23 | Laravel package that serves splotnikov.dev, the personal sit... |
+| [spdotdev/scuttlemail-dev](https://github.com/spdotdev/scuttlemail-dev) | 0 | 2026-12-23 | Laravel site-package for scuttlemail.dev, mounted into sd-ad... |
+| [yousef-aman/laravel-feedback-board](https://github.com/yousef-aman/laravel-feedback-board) | 8 | 2026-12-23 | Self-hosted in-app feedback for Laravel: a bug-report widget... |
+| [teylabs/mod](https://github.com/teylabs/mod) | 0 | 2026-12-23 | Lightweight toolkit for modular development in Laravel, for ... |
+| [jeffersongoncalves/laravel-teams](https://github.com/jeffersongoncalves/laravel-teams) | 1 | 2026-12-23 | A Laravel package that adds Teams, memberships, and team inv... |
+| [jeffersongoncalves/filament-quebec-pia](https://github.com/jeffersongoncalves/filament-quebec-pia) | 2 | 2026-12-23 | Filament admin for Quebec Law 25 privacy impact assessments:... |
+| [jeffersongoncalves/filament-plausible](https://github.com/jeffersongoncalves/filament-plausible) | 4 | 2026-12-23 | Filament plugin to integrate Plausible Analytics with a sett... |
+| [dowardev/glitchvy](https://github.com/dowardev/glitchvy) | 0 | 2026-12-23 | Error reporter package (cliente + Laravel SDK). Minimal erro... |
+| [Radiergummi/laravel-openapi](https://github.com/Radiergummi/laravel-openapi) | 1 | 2026-12-23 | Generate an OpenAPI 3.1 document from your existing Laravel ... |
+| [overtrue/laravel-filesystem-qiniu](https://github.com/overtrue/laravel-filesystem-qiniu) | 472 | 2026-12-22 | A Qiniu Storage filesystem for Laravel |
 | [elcreator/aFina](https://github.com/elcreator/aFina) | 1 | 2026-12-22 | aFina helps Evolution CMS shop owners and package authors mo... |
-| [RobertBoes/blade-selfhst-icons](https://github.com/RobertBoes/blade-selfhst-icons) | 0 | 2026-12-22 | A package to easily make use of selfh.st Icons in your Larav... |
-| [VanOns/laravel-attachment-library](https://github.com/VanOns/laravel-attachment-library) | 3 | 2026-12-22 | A Laravel library for attaching files to Eloquent models. |
-| [skrynya/laravel-userstamps](https://github.com/skrynya/laravel-userstamps) | 0 | 2026-12-22 | Reusable creator/last-editor attribution for Laravel 13 and ... |
-| [SanderMuller/phpstan-preset](https://github.com/SanderMuller/phpstan-preset) | 1 | 2026-12-22 | Opinionated PHPStan preset for Laravel apps and PHP packages... |
-| [n2ns/laravel-post2site](https://github.com/n2ns/laravel-post2site) | 5 | 2026-12-22 | Laravel backend package for the N2N Post2Site content publis... |
+| [durable-workflow/waterline](https://github.com/durable-workflow/waterline) | 206 | 2026-12-22 | Waterline UI for the durable-workflow/workflow Laravel packa... |
 | [BrendonPietro/laravel-admin-panel](https://github.com/BrendonPietro/laravel-admin-panel) | 0 | 2026-12-22 | Reusable, framework-free admin panel for Laravel 13 (Blade, ... |
-| [abolaradev/otp](https://github.com/abolaradev/otp) | 0 | 2026-12-22 | A flexible Laravel OTP package for generating, sending, and ... |
-| [finity-labs/fin-components](https://github.com/finity-labs/fin-components) | 0 | 2026-12-22 | Monorepo for Finity Labs' Filament packages |
-| [Gallyan/md2spip](https://github.com/Gallyan/md2spip) | 0 | 2026-12-22 | Convertisseur Markdown vers SPIP en temps réel. Laravel 13 +... |
-| [RobertBoes/patchbay](https://github.com/RobertBoes/patchbay) | 1 | 2026-12-22 | Dynamic Laravel Reverb applications. Keep your WebSocket app... |
-| [fklavyenet/webblocks-cms](https://github.com/fklavyenet/webblocks-cms) | 8 | 2026-12-22 | Open-source Laravel-native CMS for structured, multi-site pu... |
-| [capell-app/frontend](https://github.com/capell-app/frontend) | 0 | 2026-12-22 | Public routing, rendering, caching boundaries, and theme int... |
-| [capell-app/marketplace](https://github.com/capell-app/marketplace) | 0 | 2026-12-22 | Extension discovery, account linking, install authorization,... |
-| [capell-app/admin](https://github.com/capell-app/admin) | 0 | 2026-12-22 | Filament admin panel, editor workflows, settings, and extens... |
-| [capell-app/core](https://github.com/capell-app/core) | 0 | 2026-12-22 | Shared content models, services, contracts, and extension fo... |
+| [Siteinel/siteinel-inengine-ui](https://github.com/Siteinel/siteinel-inengine-ui) | 0 | 2026-12-22 | Settings screen for Siteinel for InEngine, which keeps AI bo... |
+| [ayjed/SitePulse](https://github.com/ayjed/SitePulse) | 40 | 2026-12-22 | Lightweight, self-hosted website uptime monitoring, TLS expi... |
+| [ArtisanPack-UI/cms-framework](https://github.com/ArtisanPack-UI/cms-framework) | 1 | 2026-12-22 | The flexible backbone for your next CMS. This powerful frame... |
+| [statikbe/laravel-filament-flexible-content-block-pages](https://github.com/statikbe/laravel-filament-flexible-content-block-pages) | 17 | 2026-12-22 | A simple content page management system with a flexible cont... |
+| [Siteinel/siteinel-laravel-ui](https://github.com/Siteinel/siteinel-laravel-ui) | 0 | 2026-12-22 | Settings screen for Siteinel for Laravel, which keeps AI bot... |
+| [Thiritin/meteric](https://github.com/Thiritin/meteric) | 3 | 2026-12-22 | Advanced billing engine for Laravel: subscriptions, proratio... |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-23T00:40 | 10 | 1730 | 9033 |
 | 2026-12-22T18:27 | 13 | 1729 | 9023 |
 | 2026-12-22T12:29 | 10 | 1730 | 9011 |
 | 2026-12-22T06:33 | 8 | 1734 | 9002 |
@@ -95,7 +96,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | 2026-12-21T06:41 | 1 | 1742 | 8974 |
 | 2026-12-21T00:47 | 4 | 1742 | 8973 |
 | 2026-12-20T18:28 | 4 | 1743 | 8969 |
-| 2026-12-20T12:27 | 5 | 1743 | 8967 |
 
 ---
 

@@ -2,13 +2,21 @@
 
 Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
-**Total packages tracked:** 9074  
-**Last updated:** 2026-12-24T00:40:12.240Z
+**Total packages tracked:** 9082  
+**Last updated:** 2026-12-24T06:33:19.631Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [amidesfahani/filament-persian-chrono-picker](https://github.com/amidesfahani/filament-persian-chrono-picker) | 0 | Solar (Jalali) and Imperial (Shahanshahi) date, time, month, year and range pick... |
+| [riceAllergy/community-service-management-system](https://github.com/riceAllergy/community-service-management-system) | 0 | A configurable community administration platform for resident, household, survey... |
+| [plandalf/backpack-plandalf](https://github.com/plandalf/backpack-plandalf) | 0 | Plandalf for Laravel Backpack: buy buttons, checkouts on the page and deadline t... |
+| [plandalf/orchid-plandalf](https://github.com/plandalf/orchid-plandalf) | 0 | Plandalf for Orchid: buy buttons, checkouts on the page and deadline timers as f... |
+| [plandalf/laravel-plandalf](https://github.com/plandalf/laravel-plandalf) | 0 | Plandalf for Laravel: buy buttons, checkouts on the page and deadline timers for... |
+| [amedina068/mothtrap-laravel](https://github.com/amedina068/mothtrap-laravel) | 0 | The Laravel SDK of Mothtrap, the self-hosted error tracker. |
+| [nadirblazesoar/sjdgdi](https://github.com/nadirblazesoar/sjdgdi) | 0 | 🤖 A fun and easy Laravel 13 package for building Telegram bots without the hass... |
+| [Braunson/fatsecret-laravel](https://github.com/Braunson/fatsecret-laravel) | 19 | A unofficial FatSecret API package for Laravel |
 | [edsuuu/fleetdue](https://github.com/edsuuu/fleetdue) | 0 | Controle de locadora de veículos pequena, da reserva à devolução: linha do tempo... |
 | [edsuuu/hallday](https://github.com/edsuuu/hallday) | 0 | hallday: sistema para salão de festas e buffet, com calendário sem data vendida ... |
 | [chapulauu22-create/misinfo-desk-laravel](https://github.com/chapulauu22-create/misinfo-desk-laravel) | 0 | misinfo-desk-laravel. Notes while building a Laravel package for voters and volu... |
@@ -21,14 +29,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | [juliowriter/giveaway-picker](https://github.com/juliowriter/giveaway-picker) | 0 | Free random winner picker for giveaways and raffles. Paste a list or import CSV/... |
 | [Power-Components/powercomponents](https://github.com/Power-Components/powercomponents) | 3 | Official documentation for Power Components: Turbine (headless data engine), Pow... |
 | [laraxot/module_xot_fila4](https://github.com/laraxot/module_xot_fila4) | 0 | Modulo Xot fila4, cuore di Laraxot: classi base, provider e convenzioni per tutt... |
-| [laraxot/module_rating](https://github.com/laraxot/module_rating) | 0 | Modulo Rating Laraxot legacy: valutazioni per applicazioni Laravel con Livewire.... |
-| [jplinson-cmyk/noodle](https://github.com/jplinson-cmyk/noodle) | 0 | A complete learning platform for schools, trainers and teams: courses, quizzes, ... |
-| [anilkumarthakur60/laravel-datatable](https://github.com/anilkumarthakur60/laravel-datatable) | 1 | Server-side Livewire data tables for Laravel, with filtering, bulk actions, inli... |
-| [pjuros/dynamic-components](https://github.com/pjuros/dynamic-components) | 0 | Dynamic forms and data tables for Laravel and Livewire, with validation, sorting... |
-| [arkatekid/filament-schema-org](https://github.com/arkatekid/filament-schema-org) | 0 | Visual JSON-LD & Structured Data Studio for Filament v5, powered by spatie/schem... |
-| [laraxot/smtp-health-check](https://github.com/laraxot/smtp-health-check) | 1 | Health check SMTP per Laravel: verifica il server di posta con Spatie Laravel He... |
-| [laraxot/installer](https://github.com/laraxot/installer) | 0 | The Laraxot application installer: package Laravel per installare e inizializzar... |
-| [harishprp370/sahmati-laravel](https://github.com/harishprp370/sahmati-laravel) | 0 | Read-only mirror of packages/laravel from harishprp370/sahmati (for Packagist) |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -59,26 +59,26 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
+| [minvws/nl-rdo-laravel-logging](https://github.com/minvws/nl-rdo-laravel-logging) | 1 | 2026-12-24 | This package extends the minvws/audit-logger package and pro... |
+| [imabbas8/pak-pay](https://github.com/imabbas8/pak-pay) | 31 | 2026-12-24 | One Laravel API for Pakistani payment gateways: JazzCash, Ea... |
+| [neuromomentum-ai/plexus](https://github.com/neuromomentum-ai/plexus) | 0 | 2026-12-24 | Plexus helps you add AI to the Laravel application you alrea... |
 | [capell-app/capell](https://github.com/capell-app/capell) | 7 | 2026-12-24 | Extensible Laravel CMS built on Filament, with multi-site an... |
-| [yousef-aman/laravel-feedback-board](https://github.com/yousef-aman/laravel-feedback-board) | 8 | 2026-12-24 | Self-hosted in-app feedback for Laravel: a bug-report widget... |
-| [elcreator/aFina](https://github.com/elcreator/aFina) | 1 | 2026-12-24 | aFina helps Evolution CMS shop owners and package authors mo... |
-| [ShieldCI/laravel](https://github.com/ShieldCI/laravel) | 5 | 2026-12-24 | Automated code analysis for Laravel applications with 73 ope... |
+| [jeffersongoncalves/laravel-sso-client](https://github.com/jeffersongoncalves/laravel-sso-client) | 1 | 2026-12-24 | SSO client for Laravel: Authorization Code + PKCE login, RS2... |
+| [makroz/mk-director-laravel](https://github.com/makroz/mk-director-laravel) | 0 | 2026-12-24 | Laravel package for mk-director monorepo — admin module scaf... |
+| [johnpaulmedina/laravel-usps](https://github.com/johnpaulmedina/laravel-usps) | 36 | 2026-12-24 | Laravel USPS Package to integrate USPS Address |
+| [jigar-dhulla/laravel-whatsapp-ai-agent](https://github.com/jigar-dhulla/laravel-whatsapp-ai-agent) | 27 | 2026-12-24 | A Laravel package for building WhatsApp AI agents on top of ... |
+| [bencariaga/novel-book-maker](https://github.com/bencariaga/novel-book-maker) | 0 | 2026-12-24 | A web app for making novel books |
+| [amedina068/mothtrap-laravel](https://github.com/amedina068/mothtrap-laravel) | 0 | 2026-12-24 | The Laravel SDK of Mothtrap, the self-hosted error tracker. |
 | [whoami15/payrex-laravel](https://github.com/whoami15/payrex-laravel) | 0 | 2026-12-24 | Unofficial Laravel package for PayRex - Modern payment platf... |
-| [lightszentip/laravel-release-changelog-generator](https://github.com/lightszentip/laravel-release-changelog-generator) | 11 | 2026-12-24 | Generate a changelog and releases with version management wi... |
-| [Kisame76/filament-advanced-rich-editor](https://github.com/Kisame76/filament-advanced-rich-editor) | 13 | 2026-12-24 | A drop-in Filament v5 RichEditor with a configurable toolbar... |
-| [Ruvelo/laravel-errors](https://github.com/Ruvelo/laravel-errors) | 0 | 2026-12-24 | Error tracking inside your Laravel app: errors grouped by wh... |
-| [MCore-Services-bv/teamleader-sdk](https://github.com/MCore-Services-bv/teamleader-sdk) | 0 | 2026-12-24 | An up-to-date SDK package for all your Teamleader API needs! |
-| [haakco/custd-sdk-laravel](https://github.com/haakco/custd-sdk-laravel) | 0 | 2026-12-24 | Laravel integration for Custd (read-only mirror of custd-sdk... |
-| [ShieldCI/analyzers-core](https://github.com/ShieldCI/analyzers-core) | 1 | 2026-12-24 | ShieldCI Analyzers Core - Shared foundation for building sta... |
-| [BrendonPietro/laravel-admin-panel](https://github.com/BrendonPietro/laravel-admin-panel) | 0 | 2026-12-23 | Reusable, framework-free admin panel for Laravel 13 (Blade, ... |
-| [kefyusuf/surfacerelay](https://github.com/kefyusuf/surfacerelay) | 0 | 2026-12-23 | Protocol-neutral action contract and reference runtimes for ... |
-| [jeffersongoncalves/nativekit](https://github.com/jeffersongoncalves/nativekit) | 4 | 2026-12-23 | NativeKit starter kit built on Laravel 13.x, Filament 3.x an... |
-| [roberteinsle/openwehr](https://github.com/roberteinsle/openwehr) | 2 | 2026-12-23 | Selbst gehostete Open-Source-Web-App für Freiwillige Feuerwe... |
-| [metalinked/laravel-mcp-undo](https://github.com/metalinked/laravel-mcp-undo) | 0 | 2026-12-23 | Undo what an AI agent changed in your Laravel database throu... |
-| [SanderMuller/package-boost-laravel](https://github.com/SanderMuller/package-boost-laravel) | 3 | 2026-12-23 | AI agent skills for Laravel package authors. Adds Laravel sk... |
-| [wearepixel/laravel-inlay](https://github.com/wearepixel/laravel-inlay) | 0 | 2026-12-23 | Let clients edit their Laravel site without letting them bre... |
-| [Ruvelo/laravel-generators](https://github.com/Ruvelo/laravel-generators) | 0 | 2026-12-23 | make:migration:schema and make:migration:pivot for Laravel 1... |
-| [haddowg/json-api-laravel](https://github.com/haddowg/json-api-laravel) | 0 | 2026-12-23 | Laravel package for haddowg/json-api: idiomatic routing, con... |
+| [Turjo101365/Travel-World](https://github.com/Turjo101365/Travel-World) | 0 | 2026-12-24 | TravelWorld is a comprehensive travel management system buil... |
+| [iquesters/foundation](https://github.com/iquesters/foundation) | 0 | 2026-12-24 | A foundational package providing base classes and utilities ... |
+| [mehdi-fathi/eloquent-filter](https://github.com/mehdi-fathi/eloquent-filter) | 444 | 2026-12-24 | Eloquent Filter is a package for filter data of models by th... |
+| [rayusamBoy/laravel-permission-kit](https://github.com/rayusamBoy/laravel-permission-kit) | 1 | 2026-12-24 | Automatically discover, synchronize, and enforce Spatie perm... |
+| [iquesters/user-management](https://github.com/iquesters/user-management) | 0 | 2026-12-24 | A modular and extendable Laravel package that provides user ... |
+| [iquesters/organisation](https://github.com/iquesters/organisation) | 0 | 2026-12-24 | The Organisation Package provides a structured way to manage... |
+| [nadirblazesoar/sjdgdi](https://github.com/nadirblazesoar/sjdgdi) | 0 | 2026-12-24 | 🤖 A fun and easy Laravel 13 package for building Telegram b... |
+| [Jurager/filterable](https://github.com/Jurager/filterable) | 0 | 2026-12-24 | Laravel package for building complex eloquent filters in a s... |
+| [spesohq/laravel-ussd](https://github.com/spesohq/laravel-ussd) | 63 | 2026-12-24 | Create ussd applications with php |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-24T06:33 | 8 | 1729 | 9082 |
 | 2026-12-24T00:40 | 6 | 1734 | 9074 |
 | 2026-12-23T18:27 | 14 | 1724 | 9069 |
 | 2026-12-23T12:29 | 14 | 1724 | 9055 |
@@ -95,7 +96,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | 2026-12-22T12:29 | 10 | 1730 | 9011 |
 | 2026-12-22T06:33 | 8 | 1734 | 9002 |
 | 2026-12-22T00:39 | 8 | 1735 | 8994 |
-| 2026-12-21T18:27 | 7 | 1733 | 8986 |
 
 ---
 

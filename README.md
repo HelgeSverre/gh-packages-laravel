@@ -2,13 +2,24 @@
 
 Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
-**Total packages tracked:** 9082  
-**Last updated:** 2026-12-24T06:33:19.631Z
+**Total packages tracked:** 9093  
+**Last updated:** 2026-12-24T12:29:11.421Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [apimediaru/filament-quick-login](https://github.com/apimediaru/filament-quick-login) | 0 | Quick login and account switching for local Filament development. |
+| [kodjunkie/onesignal-php-sdk](https://github.com/kodjunkie/onesignal-php-sdk) | 4 | OneSignal SDK for PHP developers with fluent API and supports Laravel out of the... |
+| [kalimulhaq/rememberry](https://github.com/kalimulhaq/rememberry) | 0 | Remember expensive Laravel results without cache tags: fresh and stale windows, ... |
+| [leoshiva8760/laravel-skipcash](https://github.com/leoshiva8760/laravel-skipcash) | 0 | Unofficial SkipCash payment integration for Laravel: create, check and refund pa... |
+| [xee25/laravel-artisan-runner](https://github.com/xee25/laravel-artisan-runner) | 0 | A guarded web page for running allowlisted artisan commands, seeders and migrati... |
+| [easybdit/easysslcommerz](https://github.com/easybdit/easysslcommerz) | 0 | SSLCommerz payment gateway for Laravel 12 and 13: hosted checkout, IPN, payment ... |
+| [gordeevpro/filament-redirects](https://github.com/gordeevpro/filament-redirects) | 1 | Manage 301, 302, and 410 URL redirects in Filament 5 with loop protection, autom... |
+| [gordeevpro/filament-inline-editor](https://github.com/gordeevpro/filament-inline-editor) | 1 | Click-to-edit frontend content for Filament 5 with optimistic locking, HTML sani... |
+| [gordeevpro/filament-activity-log](https://github.com/gordeevpro/filament-activity-log) | 1 | Human-readable audit log for Filament 5 with Old-to-New diff tables, Eloquent mo... |
+| [gordeevpro/filament-site-tree](https://github.com/gordeevpro/filament-site-tree) | 1 | Drag-and-drop nested site structure, header/footer menu toggles, search indexing... |
+| [skrynya/laravel-background-tasks](https://github.com/skrynya/laravel-background-tasks) | 0 | Frontend-independent task definitions for Laravel: manually launched and schedul... |
 | [amidesfahani/filament-persian-chrono-picker](https://github.com/amidesfahani/filament-persian-chrono-picker) | 0 | Solar (Jalali) and Imperial (Shahanshahi) date, time, month, year and range pick... |
 | [riceAllergy/community-service-management-system](https://github.com/riceAllergy/community-service-management-system) | 0 | A configurable community administration platform for resident, household, survey... |
 | [plandalf/backpack-plandalf](https://github.com/plandalf/backpack-plandalf) | 0 | Plandalf for Laravel Backpack: buy buttons, checkouts on the page and deadline t... |
@@ -18,17 +29,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | [nadirblazesoar/sjdgdi](https://github.com/nadirblazesoar/sjdgdi) | 0 | 🤖 A fun and easy Laravel 13 package for building Telegram bots without the hass... |
 | [Braunson/fatsecret-laravel](https://github.com/Braunson/fatsecret-laravel) | 19 | A unofficial FatSecret API package for Laravel |
 | [edsuuu/fleetdue](https://github.com/edsuuu/fleetdue) | 0 | Controle de locadora de veículos pequena, da reserva à devolução: linha do tempo... |
-| [edsuuu/hallday](https://github.com/edsuuu/hallday) | 0 | hallday: sistema para salão de festas e buffet, com calendário sem data vendida ... |
-| [chapulauu22-create/misinfo-desk-laravel](https://github.com/chapulauu22-create/misinfo-desk-laravel) | 0 | misinfo-desk-laravel. Notes while building a Laravel package for voters and volu... |
-| [Ruvelo/laravel-errors](https://github.com/Ruvelo/laravel-errors) | 0 | Error tracking inside your Laravel app: errors grouped by where they come from i... |
-| [Ruvelo/laravel-generators](https://github.com/Ruvelo/laravel-generators) | 0 | make:migration:schema and make:migration:pivot for Laravel 12 and 13. The drop-i... |
-| [foodineers/seo](https://github.com/foodineers/seo) | 0 | A package to handle the SEO in any Laravel application, big or small. |
-| [DinkyTrady/IARS](https://github.com/DinkyTrady/IARS) | 0 | Laravel academic reservation system for rooms, schedules, and campus resources |
-| [juliowriter/tayonsign](https://github.com/juliowriter/tayonsign) | 0 | Free, open-source e-signature app: upload a PDF, add signers, send by email. No ... |
-| [juliowriter/webimages-converter](https://github.com/juliowriter/webimages-converter) | 0 | Free, open-source image to WebP converter. Batch upload, crop, resize, add overl... |
-| [juliowriter/giveaway-picker](https://github.com/juliowriter/giveaway-picker) | 0 | Free random winner picker for giveaways and raffles. Paste a list or import CSV/... |
-| [Power-Components/powercomponents](https://github.com/Power-Components/powercomponents) | 3 | Official documentation for Power Components: Turbine (headless data engine), Pow... |
-| [laraxot/module_xot_fila4](https://github.com/laraxot/module_xot_fila4) | 0 | Modulo Xot fila4, cuore di Laraxot: classi base, provider e convenzioni per tutt... |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -59,26 +59,26 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [minvws/nl-rdo-laravel-logging](https://github.com/minvws/nl-rdo-laravel-logging) | 1 | 2026-12-24 | This package extends the minvws/audit-logger package and pro... |
-| [imabbas8/pak-pay](https://github.com/imabbas8/pak-pay) | 31 | 2026-12-24 | One Laravel API for Pakistani payment gateways: JazzCash, Ea... |
-| [neuromomentum-ai/plexus](https://github.com/neuromomentum-ai/plexus) | 0 | 2026-12-24 | Plexus helps you add AI to the Laravel application you alrea... |
+| [asimcreative/laravel-pakistan-rules](https://github.com/asimcreative/laravel-pakistan-rules) | 0 | 2026-12-24 | Laravel validation rules for Pakistani CNIC, mobile, IBAN an... |
+| [saucebase-dev/billing](https://github.com/saucebase-dev/billing) | 2 | 2026-12-24 | Laravel Stripe billing module for Saucebase: checkout, subsc... |
 | [capell-app/capell](https://github.com/capell-app/capell) | 7 | 2026-12-24 | Extensible Laravel CMS built on Filament, with multi-site an... |
-| [jeffersongoncalves/laravel-sso-client](https://github.com/jeffersongoncalves/laravel-sso-client) | 1 | 2026-12-24 | SSO client for Laravel: Authorization Code + PKCE login, RS2... |
-| [makroz/mk-director-laravel](https://github.com/makroz/mk-director-laravel) | 0 | 2026-12-24 | Laravel package for mk-director monorepo — admin module scaf... |
-| [johnpaulmedina/laravel-usps](https://github.com/johnpaulmedina/laravel-usps) | 36 | 2026-12-24 | Laravel USPS Package to integrate USPS Address |
-| [jigar-dhulla/laravel-whatsapp-ai-agent](https://github.com/jigar-dhulla/laravel-whatsapp-ai-agent) | 27 | 2026-12-24 | A Laravel package for building WhatsApp AI agents on top of ... |
-| [bencariaga/novel-book-maker](https://github.com/bencariaga/novel-book-maker) | 0 | 2026-12-24 | A web app for making novel books |
-| [amedina068/mothtrap-laravel](https://github.com/amedina068/mothtrap-laravel) | 0 | 2026-12-24 | The Laravel SDK of Mothtrap, the self-hosted error tracker. |
-| [whoami15/payrex-laravel](https://github.com/whoami15/payrex-laravel) | 0 | 2026-12-24 | Unofficial Laravel package for PayRex - Modern payment platf... |
-| [Turjo101365/Travel-World](https://github.com/Turjo101365/Travel-World) | 0 | 2026-12-24 | TravelWorld is a comprehensive travel management system buil... |
-| [iquesters/foundation](https://github.com/iquesters/foundation) | 0 | 2026-12-24 | A foundational package providing base classes and utilities ... |
-| [mehdi-fathi/eloquent-filter](https://github.com/mehdi-fathi/eloquent-filter) | 444 | 2026-12-24 | Eloquent Filter is a package for filter data of models by th... |
-| [rayusamBoy/laravel-permission-kit](https://github.com/rayusamBoy/laravel-permission-kit) | 1 | 2026-12-24 | Automatically discover, synchronize, and enforce Spatie perm... |
-| [iquesters/user-management](https://github.com/iquesters/user-management) | 0 | 2026-12-24 | A modular and extendable Laravel package that provides user ... |
-| [iquesters/organisation](https://github.com/iquesters/organisation) | 0 | 2026-12-24 | The Organisation Package provides a structured way to manage... |
-| [nadirblazesoar/sjdgdi](https://github.com/nadirblazesoar/sjdgdi) | 0 | 2026-12-24 | 🤖 A fun and easy Laravel 13 package for building Telegram b... |
-| [Jurager/filterable](https://github.com/Jurager/filterable) | 0 | 2026-12-24 | Laravel package for building complex eloquent filters in a s... |
-| [spesohq/laravel-ussd](https://github.com/spesohq/laravel-ussd) | 63 | 2026-12-24 | Create ussd applications with php |
+| [SanderMuller/phpstan-preset](https://github.com/SanderMuller/phpstan-preset) | 1 | 2026-12-24 | Opinionated PHPStan preset for Laravel apps and PHP packages... |
+| [Team-Nifty-GmbH/tall-datatables](https://github.com/Team-Nifty-GmbH/tall-datatables) | 14 | 2026-12-24 | A package to create datatables using alpinejs, tailwind, liv... |
+| [secondnetwork/blade-tabler-icons](https://github.com/secondnetwork/blade-tabler-icons) | 41 | 2026-12-24 | A Blade icons package for the Tabler icons set. |
+| [SanderMuller/package-boost-laravel](https://github.com/SanderMuller/package-boost-laravel) | 3 | 2026-12-24 | AI agent skills for Laravel package authors. Adds Laravel sk... |
+| [spectra-php/laravel-spectra](https://github.com/spectra-php/laravel-spectra) | 48 | 2026-12-24 | Observability for AI and LLM calls in Laravel. Automatically... |
+| [ryanlovett-au/WireTier](https://github.com/ryanlovett-au/WireTier) | 1 | 2026-12-24 | A self-hosted ZeroTier controller UI built with Laravel and ... |
+| [lara-zeus/dynamic-dashboard](https://github.com/lara-zeus/dynamic-dashboard) | 16 | 2026-12-24 | simple way to manage widgets and layout for your website lan... |
+| [pushimo/pushimo-laravel](https://github.com/pushimo/pushimo-laravel) | 1 | 2026-12-24 | Send push notifications from Laravel to your own phone in on... |
+| [SeadSilajdzic/ssdev-headless](https://github.com/SeadSilajdzic/ssdev-headless) | 0 | 2026-12-24 | Installable Laravel foundation: auth, users, permissions, te... |
+| [finity-labs/fin-components](https://github.com/finity-labs/fin-components) | 0 | 2026-12-24 | Monorepo for Finity Labs' Filament packages |
+| [anilkumarthakur60/file-export](https://github.com/anilkumarthakur60/file-export) | 2 | 2026-12-24 | Fluent file export and import for Laravel: XLSX, CSV, TSV, O... |
+| [anilkumarthakur60/laravel-datatable](https://github.com/anilkumarthakur60/laravel-datatable) | 1 | 2026-12-24 | Server-side Livewire data tables for Laravel, with filtering... |
+| [SanderMuller/rector-preset](https://github.com/SanderMuller/rector-preset) | 1 | 2026-12-24 | Shared Rector presets for Laravel apps and PHP packages, ver... |
+| [imabbas8/pak-pay](https://github.com/imabbas8/pak-pay) | 33 | 2026-12-24 | One Laravel API for Pakistani payment gateways: JazzCash, Ea... |
+| [laraxot/module_xot_fila5](https://github.com/laraxot/module_xot_fila5) | 0 | 2026-12-24 | Modulo Xot, cuore di Laraxot: classi base XotBase, trait e c... |
+| [MetaGrenade/MetaForge-DiscordBot](https://github.com/MetaGrenade/MetaForge-DiscordBot) | 0 | 2026-12-24 | A Discord bot companion for the MetaForger boilerplate. |
+| [saucebase-dev/laravel-playwright](https://github.com/saucebase-dev/laravel-playwright) | 9 | 2026-12-24 | Laravel end-to-end testing with Playwright: create models wi... |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-24T12:29 | 11 | 1717 | 9093 |
 | 2026-12-24T06:33 | 8 | 1729 | 9082 |
 | 2026-12-24T00:40 | 6 | 1734 | 9074 |
 | 2026-12-23T18:27 | 14 | 1724 | 9069 |
@@ -95,7 +96,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | 2026-12-22T18:27 | 13 | 1729 | 9023 |
 | 2026-12-22T12:29 | 10 | 1730 | 9011 |
 | 2026-12-22T06:33 | 8 | 1734 | 9002 |
-| 2026-12-22T00:39 | 8 | 1735 | 8994 |
 
 ---
 

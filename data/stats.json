@@ -1,21 +1,6 @@
 {
   "runs": [
     {
-      "timestamp": "2026-11-29T12:28:21.152Z",
-      "fetched": 2000,
-      "unique": 1778,
-      "new": 5,
-      "updated": 1703,
-      "archived": 1,
-      "total": 8435,
-      "queries": {
-        "laravel+package+language:PHP": 1000,
-        "topic:laravel-package+language:PHP": 500,
-        "topic:filament-plugin+language:PHP": 200,
-        "topic:livewire+language:PHP": 300
-      }
-    },
-    {
       "timestamp": "2026-11-29T18:26:51.510Z",
       "fetched": 2000,
       "unique": 1776,
@@ -1499,8 +1484,23 @@
         "topic:filament-plugin+language:PHP": 200,
         "topic:livewire+language:PHP": 300
       }
+    },
+    {
+      "timestamp": "2026-12-24T12:29:11.419Z",
+      "fetched": 2000,
+      "unique": 1793,
+      "new": 11,
+      "updated": 1717,
+      "archived": 0,
+      "total": 9093,
+      "queries": {
+        "laravel+package+language:PHP": 1000,
+        "topic:laravel-package+language:PHP": 500,
+        "topic:filament-plugin+language:PHP": 200,
+        "topic:livewire+language:PHP": 300
+      }
     }
   ],
-  "total_discovered": 9082,
-  "last_run": "2026-12-24T06:33:19.631Z"
+  "total_discovered": 9093,
+  "last_run": "2026-12-24T12:29:11.421Z"
 }

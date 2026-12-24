@@ -2,18 +2,22 @@
 
 Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
-**Total packages tracked:** 9093  
-**Last updated:** 2026-12-24T12:29:11.421Z
+**Total packages tracked:** 9097  
+**Last updated:** 2026-12-24T18:26:43.265Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [correlateops/laravel-php](https://github.com/correlateops/laravel-php) | 0 | Self-hosted monitoring and incident management for Laravel. Track exceptions, sl... |
+| [jamalapriadi/laravel-dynamic-content-builder](https://github.com/jamalapriadi/laravel-dynamic-content-builder) | 0 | Reusable Dynamic Content Builder for Laravel projects that use InertiaJS and Rea... |
+| [bankork/laravel-auth-token-fallback](https://github.com/bankork/laravel-auth-token-fallback) | 0 | Restores the Authorization header from X-Auth-Token on hosts that strip it, so P... |
+| [Flobbos/laravel-system-info](https://github.com/Flobbos/laravel-system-info) | 0 | A light weight Laravel package that outputs Laravel system information (mainly d... |
 | [apimediaru/filament-quick-login](https://github.com/apimediaru/filament-quick-login) | 0 | Quick login and account switching for local Filament development. |
 | [kodjunkie/onesignal-php-sdk](https://github.com/kodjunkie/onesignal-php-sdk) | 4 | OneSignal SDK for PHP developers with fluent API and supports Laravel out of the... |
 | [kalimulhaq/rememberry](https://github.com/kalimulhaq/rememberry) | 0 | Remember expensive Laravel results without cache tags: fresh and stale windows, ... |
 | [leoshiva8760/laravel-skipcash](https://github.com/leoshiva8760/laravel-skipcash) | 0 | Unofficial SkipCash payment integration for Laravel: create, check and refund pa... |
-| [xee25/laravel-artisan-runner](https://github.com/xee25/laravel-artisan-runner) | 0 | A guarded web page for running allowlisted artisan commands, seeders and migrati... |
+| [xee25/laravel-artisan-runner](https://github.com/xee25/laravel-artisan-runner) | 1 | A guarded web page for running allowlisted artisan commands, seeders and migrati... |
 | [easybdit/easysslcommerz](https://github.com/easybdit/easysslcommerz) | 0 | SSLCommerz payment gateway for Laravel 12 and 13: hosted checkout, IPN, payment ... |
 | [gordeevpro/filament-redirects](https://github.com/gordeevpro/filament-redirects) | 1 | Manage 301, 302, and 410 URL redirects in Filament 5 with loop protection, autom... |
 | [gordeevpro/filament-inline-editor](https://github.com/gordeevpro/filament-inline-editor) | 1 | Click-to-edit frontend content for Filament 5 with optimistic locking, HTML sani... |
@@ -25,10 +29,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | [plandalf/backpack-plandalf](https://github.com/plandalf/backpack-plandalf) | 0 | Plandalf for Laravel Backpack: buy buttons, checkouts on the page and deadline t... |
 | [plandalf/orchid-plandalf](https://github.com/plandalf/orchid-plandalf) | 0 | Plandalf for Orchid: buy buttons, checkouts on the page and deadline timers as f... |
 | [plandalf/laravel-plandalf](https://github.com/plandalf/laravel-plandalf) | 0 | Plandalf for Laravel: buy buttons, checkouts on the page and deadline timers for... |
-| [amedina068/mothtrap-laravel](https://github.com/amedina068/mothtrap-laravel) | 0 | The Laravel SDK of Mothtrap, the self-hosted error tracker. |
-| [nadirblazesoar/sjdgdi](https://github.com/nadirblazesoar/sjdgdi) | 0 | 🤖 A fun and easy Laravel 13 package for building Telegram bots without the hass... |
-| [Braunson/fatsecret-laravel](https://github.com/Braunson/fatsecret-laravel) | 19 | A unofficial FatSecret API package for Laravel |
-| [edsuuu/fleetdue](https://github.com/edsuuu/fleetdue) | 0 | Controle de locadora de veículos pequena, da reserva à devolução: linha do tempo... |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -59,26 +59,26 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [asimcreative/laravel-pakistan-rules](https://github.com/asimcreative/laravel-pakistan-rules) | 0 | 2026-12-24 | Laravel validation rules for Pakistani CNIC, mobile, IBAN an... |
-| [saucebase-dev/billing](https://github.com/saucebase-dev/billing) | 2 | 2026-12-24 | Laravel Stripe billing module for Saucebase: checkout, subsc... |
+| [jeffersongoncalves/filament-translation-manager](https://github.com/jeffersongoncalves/filament-translation-manager) | 1 | 2026-12-24 | Translation manager for Filament: edit app, JSON and vendor ... |
 | [capell-app/capell](https://github.com/capell-app/capell) | 7 | 2026-12-24 | Extensible Laravel CMS built on Filament, with multi-site an... |
-| [SanderMuller/phpstan-preset](https://github.com/SanderMuller/phpstan-preset) | 1 | 2026-12-24 | Opinionated PHPStan preset for Laravel apps and PHP packages... |
-| [Team-Nifty-GmbH/tall-datatables](https://github.com/Team-Nifty-GmbH/tall-datatables) | 14 | 2026-12-24 | A package to create datatables using alpinejs, tailwind, liv... |
-| [secondnetwork/blade-tabler-icons](https://github.com/secondnetwork/blade-tabler-icons) | 41 | 2026-12-24 | A Blade icons package for the Tabler icons set. |
-| [SanderMuller/package-boost-laravel](https://github.com/SanderMuller/package-boost-laravel) | 3 | 2026-12-24 | AI agent skills for Laravel package authors. Adds Laravel sk... |
-| [spectra-php/laravel-spectra](https://github.com/spectra-php/laravel-spectra) | 48 | 2026-12-24 | Observability for AI and LLM calls in Laravel. Automatically... |
-| [ryanlovett-au/WireTier](https://github.com/ryanlovett-au/WireTier) | 1 | 2026-12-24 | A self-hosted ZeroTier controller UI built with Laravel and ... |
-| [lara-zeus/dynamic-dashboard](https://github.com/lara-zeus/dynamic-dashboard) | 16 | 2026-12-24 | simple way to manage widgets and layout for your website lan... |
-| [pushimo/pushimo-laravel](https://github.com/pushimo/pushimo-laravel) | 1 | 2026-12-24 | Send push notifications from Laravel to your own phone in on... |
-| [SeadSilajdzic/ssdev-headless](https://github.com/SeadSilajdzic/ssdev-headless) | 0 | 2026-12-24 | Installable Laravel foundation: auth, users, permissions, te... |
-| [finity-labs/fin-components](https://github.com/finity-labs/fin-components) | 0 | 2026-12-24 | Monorepo for Finity Labs' Filament packages |
-| [anilkumarthakur60/file-export](https://github.com/anilkumarthakur60/file-export) | 2 | 2026-12-24 | Fluent file export and import for Laravel: XLSX, CSV, TSV, O... |
-| [anilkumarthakur60/laravel-datatable](https://github.com/anilkumarthakur60/laravel-datatable) | 1 | 2026-12-24 | Server-side Livewire data tables for Laravel, with filtering... |
-| [SanderMuller/rector-preset](https://github.com/SanderMuller/rector-preset) | 1 | 2026-12-24 | Shared Rector presets for Laravel apps and PHP packages, ver... |
-| [imabbas8/pak-pay](https://github.com/imabbas8/pak-pay) | 33 | 2026-12-24 | One Laravel API for Pakistani payment gateways: JazzCash, Ea... |
-| [laraxot/module_xot_fila5](https://github.com/laraxot/module_xot_fila5) | 0 | 2026-12-24 | Modulo Xot, cuore di Laraxot: classi base XotBase, trait e c... |
-| [MetaGrenade/MetaForge-DiscordBot](https://github.com/MetaGrenade/MetaForge-DiscordBot) | 0 | 2026-12-24 | A Discord bot companion for the MetaForger boilerplate. |
-| [saucebase-dev/laravel-playwright](https://github.com/saucebase-dev/laravel-playwright) | 9 | 2026-12-24 | Laravel end-to-end testing with Playwright: create models wi... |
+| [liberusoftware/project-boilerplate-laravel-php-filament](https://github.com/liberusoftware/project-boilerplate-laravel-php-filament) | 212 | 2026-12-24 | Laravel 13, PHP 8.5, Filament 5 and Livewire 4 SaaS boilerpl... |
+| [packstub/filament-session-replay](https://github.com/packstub/filament-session-replay) | 11 | 2026-12-24 | Session replay inside a Filament v5 panel, built on rrweb an... |
+| [kolaybi/mail-checker](https://github.com/kolaybi/mail-checker) | 0 | 2026-12-24 | A Laravel package providing comprehensive e-mail validation ... |
+| [edsuuu/fleetdue](https://github.com/edsuuu/fleetdue) | 0 | 2026-12-24 | Controle de locadora de veículos pequena, da reserva à devol... |
+| [aristonis/filament-shortcut-keys](https://github.com/aristonis/filament-shortcut-keys) | 1 | 2026-12-24 | Keyboard shortcuts for Filament  panels, assigned automatica... |
+| [packstub/partisan](https://github.com/packstub/partisan) | 8 | 2026-12-24 | Artisan for Laravel packages — make: generators that write i... |
+| [haztakki-yritys/auth](https://github.com/haztakki-yritys/auth) | 0 | 2026-12-24 | Auth is an authentication back end for Laravel that works wi... |
+| [kodjunkie/onesignal-php-sdk](https://github.com/kodjunkie/onesignal-php-sdk) | 4 | 2026-12-24 | OneSignal SDK for PHP developers with fluent API and support... |
+| [danielpetrica/ActivityPub-for-Laravel](https://github.com/danielpetrica/ActivityPub-for-Laravel) | 2 | 2026-12-24 | A self-hosted ActivityPub server implementation for Laravel ... |
+| [Turjo101365/Travel-World](https://github.com/Turjo101365/Travel-World) | 0 | 2026-12-24 | TravelWorld is a comprehensive travel management system buil... |
+| [ArtisanPack-UI/media-library](https://github.com/ArtisanPack-UI/media-library) | 0 | 2026-12-24 | Effortlessly manage your application's media with a powerful... |
+| [ismailkorkmaz6806/alsepete](https://github.com/ismailkorkmaz6806/alsepete) | 0 | 2026-12-24 | Laravel 12, Livewire 3 ve Gemini AI ile geliştirilen çok sat... |
+| [jeffersongoncalves/filament-simple-analytics](https://github.com/jeffersongoncalves/filament-simple-analytics) | 1 | 2026-12-24 | Filament plugin for Simple Analytics: injects the tracking s... |
+| [atendwa/filament-page-guide](https://github.com/atendwa/filament-page-guide) | 0 | 2026-12-24 | A "Guide" button and modal for Filament pages, showing a Bla... |
+| [atendwa/filament-feedback](https://github.com/atendwa/filament-feedback) | 0 | 2026-12-24 | Feedback for Filament apps: a public form with anonymous or ... |
+| [afiqiqmal/country-holiday](https://github.com/afiqiqmal/country-holiday) | 1 | 2026-12-24 | A PHP package to retrieve holiday dates for various countrie... |
+| [CodeNyra/precognition-plus](https://github.com/CodeNyra/precognition-plus) | 0 | 2026-12-24 | Same Laravel Precognition, far fewer server requests. Checks... |
+| [NobelzSushank/nepali-date-converter](https://github.com/NobelzSushank/nepali-date-converter) | 7 | 2026-12-24 | A Laravel package to convert English Date (A.D.) to Nepali D... |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-24T18:26 | 4 | 1718 | 9097 |
 | 2026-12-24T12:29 | 11 | 1717 | 9093 |
 | 2026-12-24T06:33 | 8 | 1729 | 9082 |
 | 2026-12-24T00:40 | 6 | 1734 | 9074 |
@@ -95,7 +96,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | 2026-12-23T00:40 | 10 | 1730 | 9033 |
 | 2026-12-22T18:27 | 13 | 1729 | 9023 |
 | 2026-12-22T12:29 | 10 | 1730 | 9011 |
-| 2026-12-22T06:33 | 8 | 1734 | 9002 |
 
 ---
 

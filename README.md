@@ -2,13 +2,26 @@
 
 Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
-**Total packages tracked:** 9103  
-**Last updated:** 2026-12-25T06:33:33.141Z
+**Total packages tracked:** 9116  
+**Last updated:** 2026-12-25T12:28:43.077Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [TosunDebug/laravel-contractguard](https://github.com/TosunDebug/laravel-contractguard) | 0 | Find Blade forms pointing to missing Laravel routes or using the wrong HTTP meth... |
+| [cape-ui/laravel-php](https://github.com/cape-ui/laravel-php) | 0 | The Laravel backend for Cape UI: endpoints for the datagrid, search and file man... |
+| [mostafawebdev/laravel-webhook-dispatcher](https://github.com/mostafawebdev/laravel-webhook-dispatcher) | 0 | Signed outgoing webhooks for Laravel: fan-out by event, HMAC signatures, a visib... |
+| [mostafawebdev/laravel-audit-log](https://github.com/mostafawebdev/laravel-audit-log) | 0 | An audit log for Laravel: what changed on a record, and who changed it, with a q... |
+| [mostafawebdev/laravel-feature-flags](https://github.com/mostafawebdev/laravel-feature-flags) | 0 | Feature flags for Laravel: percentage rollout that is stable per user, per-user ... |
+| [elgiborsolution/laravel-email](https://github.com/elgiborsolution/laravel-email) | 0 | Package to handle email broadcast using laravel and sendgrid |
+| [elgiborsolution/laravel-payment-bca](https://github.com/elgiborsolution/laravel-payment-bca) | 1 | Laravel Package to handle QRIS and Virtual Account integration with BCA (Bank Ce... |
+| [elgiborsolution/laravel-payment-bri](https://github.com/elgiborsolution/laravel-payment-bri) | 1 | Package to handle QRis and Virtual Account integration with BRI (Bank Rakyat Ind... |
+| [elgiborsolution/laravel-database-encryption](https://github.com/elgiborsolution/laravel-database-encryption) | 70 | Package for encrypting and decrypting eloquent model attributes for Laravel  |
+| [alcedode/laravel-audit-log](https://github.com/alcedode/laravel-audit-log) | 0 | Security-focused, multi-tenant audit logging package for Laravel applications wi... |
+| [letswebtech/relaysms-laravel-package](https://github.com/letswebtech/relaysms-laravel-package) | 0 |  |
+| [xSAMRATx/role-based-authentication](https://github.com/xSAMRATx/role-based-authentication) | 0 | Laravel custom role-based auth system with manual login, permissions, and middle... |
+| [elgiborsolution/laravel-2fa](https://github.com/elgiborsolution/laravel-2fa) | 0 | Package to handle OTP or 2FA ( Two Factor Authentication) for Laravel |
 | [billyFreeman/LAWYER-OS](https://github.com/billyFreeman/LAWYER-OS) | 0 | Multi-tenant practice-management SaaS for Moroccan law firms: clients, cases, he... |
 | [forumwright/forumwright](https://github.com/forumwright/forumwright) | 0 | Start here: your own community, a forum and a social network in one. |
 | [forumwright/core](https://github.com/forumwright/core) | 0 | The software itself: discussions, groups, courses, guides and messages. |
@@ -16,19 +29,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | [smart-sites/grades-reviews-laravel](https://github.com/smart-sites/grades-reviews-laravel) | 0 | Grades.com Reviews for Laravel: show your Google reviews and reviews from other ... |
 | [Helalbrur/sait-rtc-php](https://github.com/Helalbrur/sait-rtc-php) | 0 | Realtime voice calls, video calls and chat for any PHP website. Works with Larav... |
 | [correlateops/laravel-php](https://github.com/correlateops/laravel-php) | 0 | Self-hosted monitoring and incident management for Laravel. Track exceptions, sl... |
-| [jamalapriadi/laravel-dynamic-content-builder](https://github.com/jamalapriadi/laravel-dynamic-content-builder) | 0 | Reusable Dynamic Content Builder for Laravel projects that use InertiaJS and Rea... |
-| [bankork/laravel-auth-token-fallback](https://github.com/bankork/laravel-auth-token-fallback) | 0 | Restores the Authorization header from X-Auth-Token on hosts that strip it, so P... |
-| [Flobbos/laravel-system-info](https://github.com/Flobbos/laravel-system-info) | 0 | A light weight Laravel package that outputs Laravel system information (mainly d... |
-| [apimediaru/filament-quick-login](https://github.com/apimediaru/filament-quick-login) | 0 | Quick login and account switching for local Filament development. |
-| [kodjunkie/onesignal-php-sdk](https://github.com/kodjunkie/onesignal-php-sdk) | 4 | OneSignal SDK for PHP developers with fluent API and supports Laravel out of the... |
-| [kalimulhaq/rememberry](https://github.com/kalimulhaq/rememberry) | 0 | Remember expensive Laravel results without cache tags: fresh and stale windows, ... |
-| [leoshiva8760/laravel-skipcash](https://github.com/leoshiva8760/laravel-skipcash) | 0 | Unofficial SkipCash payment integration for Laravel: create, check and refund pa... |
-| [xee25/laravel-artisan-runner](https://github.com/xee25/laravel-artisan-runner) | 1 | A guarded web page for running allowlisted artisan commands, seeders and migrati... |
-| [easybdit/easysslcommerz](https://github.com/easybdit/easysslcommerz) | 0 | SSLCommerz payment gateway for Laravel 12 and 13: hosted checkout, IPN, payment ... |
-| [gordeevpro/filament-redirects](https://github.com/gordeevpro/filament-redirects) | 1 | Manage 301, 302, and 410 URL redirects in Filament 5 with loop protection, autom... |
-| [gordeevpro/filament-inline-editor](https://github.com/gordeevpro/filament-inline-editor) | 1 | Click-to-edit frontend content for Filament 5 with optimistic locking, HTML sani... |
-| [gordeevpro/filament-activity-log](https://github.com/gordeevpro/filament-activity-log) | 1 | Human-readable audit log for Filament 5 with Old-to-New diff tables, Eloquent mo... |
-| [gordeevpro/filament-site-tree](https://github.com/gordeevpro/filament-site-tree) | 1 | Drag-and-drop nested site structure, header/footer menu toggles, search indexing... |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -59,26 +59,26 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
+| [apartejs/laravel](https://github.com/apartejs/laravel) | 0 | 2026-12-25 | An AI chat for Blade, Livewire and Filament pages, wired to ... |
+| [eSoul-cz/laravel-ai-connector](https://github.com/eSoul-cz/laravel-ai-connector) | 0 | 2026-12-25 | AI connector for eSoul Laravel applications: a thin OAuth/MC... |
+| [elgiborsolution/laravel-2fa](https://github.com/elgiborsolution/laravel-2fa) | 0 | 2026-12-25 | Package to handle OTP or 2FA ( Two Factor Authentication) fo... |
+| [elgiborsolution/laravel-email](https://github.com/elgiborsolution/laravel-email) | 0 | 2026-12-25 | Package to handle email broadcast using laravel and sendgrid |
+| [elgiborsolution/laravel-whatsapp](https://github.com/elgiborsolution/laravel-whatsapp) | 2 | 2026-12-25 | Package to integrate laravel with Meta Whatsapp Business Clo... |
+| [elgiborsolution/laravel-payment-bca](https://github.com/elgiborsolution/laravel-payment-bca) | 1 | 2026-12-25 | Laravel Package to handle QRIS and Virtual Account integrati... |
+| [elgiborsolution/laravel-payment-bri](https://github.com/elgiborsolution/laravel-payment-bri) | 1 | 2026-12-25 | Package to handle QRis and Virtual Account integration with ... |
+| [elgiborsolution/laravel-payment-bni](https://github.com/elgiborsolution/laravel-payment-bni) | 0 | 2026-12-25 | Package to handle Virtual Account integration with BNI (Bank... |
+| [elgiborsolution/laravel-database-encryption](https://github.com/elgiborsolution/laravel-database-encryption) | 70 | 2026-12-25 | Package for encrypting and decrypting eloquent model attribu... |
+| [elgiborsolution/laravel-report-builder](https://github.com/elgiborsolution/laravel-report-builder) | 0 | 2026-12-25 | Package to build custom report using laravel |
 | [capell-app/capell](https://github.com/capell-app/capell) | 7 | 2026-12-25 | Extensible Laravel CMS built on Filament, with multi-site an... |
-| [psyao/aguet.dev](https://github.com/psyao/aguet.dev) | 1 | 2026-12-25 | Personal one-page portfolio — bilingual (FR/EN) Laravel 13 +... |
-| [WendellAdriel/laravel-idempotency](https://github.com/WendellAdriel/laravel-idempotency) | 172 | 2026-12-25 | HTTP Idempotency Middleware for Laravel applications |
-| [johnpaulmedina/laravel-usps](https://github.com/johnpaulmedina/laravel-usps) | 36 | 2026-12-25 | Laravel USPS Package to integrate USPS Address |
-| [hussiensulyman/modulate](https://github.com/hussiensulyman/modulate) | 1 | 2026-12-25 | The pragmatic middle ground between monolith spaghetti and m... |
-| [bencariaga/novel-book-maker](https://github.com/bencariaga/novel-book-maker) | 0 | 2026-12-25 | A web app for making novel books |
-| [tibor-src/a2a-laravel](https://github.com/tibor-src/a2a-laravel) | 4 | 2026-12-25 | Laravel package for the Agent2Agent (A2A) protocol with Lara... |
-| [imabbas8/pak-pay](https://github.com/imabbas8/pak-pay) | 34 | 2026-12-25 | One Laravel API for Pakistani payment gateways: JazzCash, Ea... |
-| [stackmasteraliza/laravel-api-response-builder](https://github.com/stackmasteraliza/laravel-api-response-builder) | 30 | 2026-12-25 | Laravel package for consistent JSON API responses: fluent re... |
-| [easybdit/laraveleasyai](https://github.com/easybdit/laraveleasyai) | 9 | 2026-12-25 | Unified AI chat for Laravel — Ollama, OpenAI (ChatGPT), Anth... |
-| [codebar-ag/laravel-event-logs](https://github.com/codebar-ag/laravel-event-logs) | 0 | 2026-12-25 | Event logging for HTTP requests and model events with plugga... |
-| [jeffersongoncalves/laravel-gtm](https://github.com/jeffersongoncalves/laravel-gtm) | 4 | 2026-12-25 | Laravel package for Google Tag Manager (GTM) integration wit... |
-| [thingstelemetry/laravel-traccar](https://github.com/thingstelemetry/laravel-traccar) | 6 | 2026-12-25 | Laravel package for interacting with Traccar api |
-| [makroz/mk-director-laravel](https://github.com/makroz/mk-director-laravel) | 0 | 2026-12-25 | Laravel package for mk-director monorepo — admin module scaf... |
-| [ralphjsmit/laravel-filament-seo](https://github.com/ralphjsmit/laravel-filament-seo) | 152 | 2026-12-25 | A package to combine the power of Laravel SEO and Filament A... |
-| [xSAMRATx/laravel-vue-lab](https://github.com/xSAMRATx/laravel-vue-lab) | 0 | 2026-12-25 | Learn Vue 3 inside a Laravel 12 project, level by level (1–1... |
-| [xSAMRATx/laravel-element-flow](https://github.com/xSAMRATx/laravel-element-flow) | 0 | 2026-12-25 | Alt+click any button in your Laravel app and see its full fl... |
-| [liberusoftware/project-genealogy-laravel-php-filament](https://github.com/liberusoftware/project-genealogy-laravel-php-filament) | 196 | 2026-12-25 | Full genealogy and family tree building application using La... |
-| [packstub/session-replay](https://github.com/packstub/session-replay) | 107 | 2026-12-25 | Session replay for Laravel, built on rrweb: a recorder with ... |
-| [escalated-dev/escalated-laravel](https://github.com/escalated-dev/escalated-laravel) | 34 | 2026-12-25 | Add a complete open-source helpdesk to Laravel. Support tick... |
+| [techenby/sunnyhome](https://github.com/techenby/sunnyhome) | 2 | 2026-12-25 |  |
+| [foxws/app](https://github.com/foxws/app) | 1 | 2026-12-25 | Source of foxws.nl, the documentation site for the Foxws Lar... |
+| [nvdigitalsolutions/nvoos-laravel-adapter](https://github.com/nvdigitalsolutions/nvoos-laravel-adapter) | 1 | 2026-12-25 | Concrete implementations of the 9 domain interfaces from nvo... |
+| [spectra-php/laravel-spectra](https://github.com/spectra-php/laravel-spectra) | 48 | 2026-12-25 | Observability for AI and LLM calls in Laravel. Automatically... |
+| [jeffersongoncalves/filament-fathom](https://github.com/jeffersongoncalves/filament-fathom) | 3 | 2026-12-25 | Filament plugin for Fathom analytics with a built-in setting... |
+| [alcedode/laravel-audit-log](https://github.com/alcedode/laravel-audit-log) | 0 | 2026-12-25 | Security-focused, multi-tenant audit logging package for Lar... |
+| [charchyy/charchy-send-laravel](https://github.com/charchyy/charchy-send-laravel) | 0 | 2026-12-25 | Official Laravel package for Charchy Send — transactional em... |
+| [Grazulex/laravel-tddraft](https://github.com/Grazulex/laravel-tddraft) | 3 | 2026-12-25 | 🧪 Write, track, and promote exploratory TDD scenarios in La... |
+| [finity-labs/fin-components](https://github.com/finity-labs/fin-components) | 0 | 2026-12-25 | Monorepo for Finity Labs' Filament packages |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-25T12:28 | 13 | 1709 | 9116 |
 | 2026-12-25T06:33 | 0 | 1722 | 9103 |
 | 2026-12-25T00:40 | 6 | 1717 | 9103 |
 | 2026-12-24T18:26 | 4 | 1718 | 9097 |
@@ -95,7 +96,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | 2026-12-23T18:27 | 14 | 1724 | 9069 |
 | 2026-12-23T12:29 | 14 | 1724 | 9055 |
 | 2026-12-23T06:33 | 9 | 1730 | 9042 |
-| 2026-12-23T00:40 | 10 | 1730 | 9033 |
 
 ---
 

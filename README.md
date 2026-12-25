@@ -3,7 +3,7 @@
 Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 **Total packages tracked:** 9103  
-**Last updated:** 2026-12-25T00:40:24.190Z
+**Last updated:** 2026-12-25T06:33:33.141Z
 
 ## 📦 Recently Discovered
 
@@ -59,26 +59,26 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [ayjed/SitePulse](https://github.com/ayjed/SitePulse) | 41 | 2026-12-25 | Lightweight, self-hosted website uptime monitoring, TLS expi... |
-| [Linkxtr/laravel-qrcode](https://github.com/Linkxtr/laravel-qrcode) | 44 | 2026-12-25 | A modern, fluent QR code generator for Laravel 12 & 13 — Bla... |
 | [capell-app/capell](https://github.com/capell-app/capell) | 7 | 2026-12-25 | Extensible Laravel CMS built on Filament, with multi-site an... |
-| [XBLOssia/librenms-theme-selector](https://github.com/XBLOssia/librenms-theme-selector) | 0 | 2026-12-25 | Theme Selector for LibreNMS |
-| [liberusoftware/project-cms-laravel-php-filament](https://github.com/liberusoftware/project-cms-laravel-php-filament) | 126 | 2026-12-25 | CMS application written in Laravel 13 /  PHP 8.5 using Filam... |
-| [atendwa/filament-feedback](https://github.com/atendwa/filament-feedback) | 0 | 2026-12-25 | Feedback for Filament apps: a public form with anonymous or ... |
-| [atendwa/filament-page-guide](https://github.com/atendwa/filament-page-guide) | 0 | 2026-12-25 | A "Guide" button and modal for Filament pages, showing a Bla... |
-| [aristonis/filament-shortcut-keys](https://github.com/aristonis/filament-shortcut-keys) | 1 | 2026-12-24 | Keyboard shortcuts for Filament  panels, assigned automatica... |
-| [korridor/laravel-model-validation-rules](https://github.com/korridor/laravel-model-validation-rules) | 29 | 2026-12-24 | This package is an alternative to the Laravel built-in valid... |
-| [philsquare/dev-login](https://github.com/philsquare/dev-login) | 0 | 2026-12-24 | One-click developer login button for Filament and Laravel. A... |
-| [ahmedkalash/market-pos](https://github.com/ahmedkalash/market-pos) | 0 | 2026-12-24 | A mission-critical, concurrent, multi-store Point of Sale an... |
-| [elcreator/aFina](https://github.com/elcreator/aFina) | 1 | 2026-12-24 | aFina helps Evolution CMS shop owners and package authors mo... |
-| [formfeed-dev/formfeed-laravel](https://github.com/formfeed-dev/formfeed-laravel) | 0 | 2026-12-24 | Laravel package for the Formfeed API (formfeed/laravel). Wri... |
-| [schmeits/pulse-database-table-info](https://github.com/schmeits/pulse-database-table-info) | 7 | 2026-12-24 | A Laravel Pulse card displaying the table info of the curren... |
-| [jeffersongoncalves/filament-zapsign](https://github.com/jeffersongoncalves/filament-zapsign) | 1 | 2026-12-24 | Filament plugin for ZapSign e-signatures: send documents to ... |
-| [p4scu41/route-throttler](https://github.com/p4scu41/route-throttler) | 0 | 2026-12-24 | Route Throttler is a small Laravel package that provides nam... |
-| [jeffersongoncalves/laravel-autentique](https://github.com/jeffersongoncalves/laravel-autentique) | 2 | 2026-12-24 | Laravel client for the Autentique e-signature GraphQL API: d... |
-| [billyFreeman/LAWYER-OS](https://github.com/billyFreeman/LAWYER-OS) | 0 | 2026-12-24 | Multi-tenant practice-management SaaS for Moroccan law firms... |
-| [oonak-ai/laravel-armenian-payments](https://github.com/oonak-ai/laravel-armenian-payments) | 0 | 2026-12-24 | Universal Laravel payment gateway package for 9 Armenian ban... |
-| [oonak-ai/laravel-hdm-tax](https://github.com/oonak-ai/laravel-hdm-tax) | 0 | 2026-12-24 | Queueable Laravel package for issuing & refunding Armenian S... |
+| [psyao/aguet.dev](https://github.com/psyao/aguet.dev) | 1 | 2026-12-25 | Personal one-page portfolio — bilingual (FR/EN) Laravel 13 +... |
+| [WendellAdriel/laravel-idempotency](https://github.com/WendellAdriel/laravel-idempotency) | 172 | 2026-12-25 | HTTP Idempotency Middleware for Laravel applications |
+| [johnpaulmedina/laravel-usps](https://github.com/johnpaulmedina/laravel-usps) | 36 | 2026-12-25 | Laravel USPS Package to integrate USPS Address |
+| [hussiensulyman/modulate](https://github.com/hussiensulyman/modulate) | 1 | 2026-12-25 | The pragmatic middle ground between monolith spaghetti and m... |
+| [bencariaga/novel-book-maker](https://github.com/bencariaga/novel-book-maker) | 0 | 2026-12-25 | A web app for making novel books |
+| [tibor-src/a2a-laravel](https://github.com/tibor-src/a2a-laravel) | 4 | 2026-12-25 | Laravel package for the Agent2Agent (A2A) protocol with Lara... |
+| [imabbas8/pak-pay](https://github.com/imabbas8/pak-pay) | 34 | 2026-12-25 | One Laravel API for Pakistani payment gateways: JazzCash, Ea... |
+| [stackmasteraliza/laravel-api-response-builder](https://github.com/stackmasteraliza/laravel-api-response-builder) | 30 | 2026-12-25 | Laravel package for consistent JSON API responses: fluent re... |
+| [easybdit/laraveleasyai](https://github.com/easybdit/laraveleasyai) | 9 | 2026-12-25 | Unified AI chat for Laravel — Ollama, OpenAI (ChatGPT), Anth... |
+| [codebar-ag/laravel-event-logs](https://github.com/codebar-ag/laravel-event-logs) | 0 | 2026-12-25 | Event logging for HTTP requests and model events with plugga... |
+| [jeffersongoncalves/laravel-gtm](https://github.com/jeffersongoncalves/laravel-gtm) | 4 | 2026-12-25 | Laravel package for Google Tag Manager (GTM) integration wit... |
+| [thingstelemetry/laravel-traccar](https://github.com/thingstelemetry/laravel-traccar) | 6 | 2026-12-25 | Laravel package for interacting with Traccar api |
+| [makroz/mk-director-laravel](https://github.com/makroz/mk-director-laravel) | 0 | 2026-12-25 | Laravel package for mk-director monorepo — admin module scaf... |
+| [ralphjsmit/laravel-filament-seo](https://github.com/ralphjsmit/laravel-filament-seo) | 152 | 2026-12-25 | A package to combine the power of Laravel SEO and Filament A... |
+| [xSAMRATx/laravel-vue-lab](https://github.com/xSAMRATx/laravel-vue-lab) | 0 | 2026-12-25 | Learn Vue 3 inside a Laravel 12 project, level by level (1–1... |
+| [xSAMRATx/laravel-element-flow](https://github.com/xSAMRATx/laravel-element-flow) | 0 | 2026-12-25 | Alt+click any button in your Laravel app and see its full fl... |
+| [liberusoftware/project-genealogy-laravel-php-filament](https://github.com/liberusoftware/project-genealogy-laravel-php-filament) | 196 | 2026-12-25 | Full genealogy and family tree building application using La... |
+| [packstub/session-replay](https://github.com/packstub/session-replay) | 107 | 2026-12-25 | Session replay for Laravel, built on rrweb: a recorder with ... |
+| [escalated-dev/escalated-laravel](https://github.com/escalated-dev/escalated-laravel) | 34 | 2026-12-25 | Add a complete open-source helpdesk to Laravel. Support tick... |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-25T06:33 | 0 | 1722 | 9103 |
 | 2026-12-25T00:40 | 6 | 1717 | 9103 |
 | 2026-12-24T18:26 | 4 | 1718 | 9097 |
 | 2026-12-24T12:29 | 11 | 1717 | 9093 |
@@ -95,7 +96,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | 2026-12-23T12:29 | 14 | 1724 | 9055 |
 | 2026-12-23T06:33 | 9 | 1730 | 9042 |
 | 2026-12-23T00:40 | 10 | 1730 | 9033 |
-| 2026-12-22T18:27 | 13 | 1729 | 9023 |
 
 ---
 

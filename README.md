@@ -2,18 +2,21 @@
 
 Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
-**Total packages tracked:** 9136  
-**Last updated:** 2026-12-26T06:31:53.593Z
+**Total packages tracked:** 9138  
+**Last updated:** 2026-12-26T12:27:22.642Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [typefoundry/letterpress-filament](https://github.com/typefoundry/letterpress-filament) | 0 | The account emails of a Filament panel in its brand: password reset, email verif... |
+| [elgiborsolution/laravel-starter](https://github.com/elgiborsolution/laravel-starter) | 0 | Laravel app template wired with all elgiborsolution packages (auth, permissions,... |
+| [wazzac/sync-model-to-crm](https://github.com/wazzac/sync-model-to-crm) | 2 | Laravel CRM Sync makes it effortless to connect and sync your Eloquent models wi... |
 | [insradi/northname](https://github.com/insradi/northname) | 1 | Run your own domain registrar: shop, client area, admin, DNS hosting with DNSSEC... |
 | [hlmillenium/CRM](https://github.com/hlmillenium/CRM) | 0 | CRM Servicio para gestión de servicio técnico y clientes. |
 | [edsuuu/hourpeg](https://github.com/edsuuu/hourpeg) | 0 | Página de horário marcado para salão, estúdio, clínica e oficina, sem dois clien... |
 | [ahmedlucaMagdy/legal-office](https://github.com/ahmedlucaMagdy/legal-office) | 0 | Law-firm management system for Egypt: cases, hearings, documents, billing, trust... |
-| [younusmyoffice/devicecare](https://github.com/younusmyoffice/devicecare) | 0 | Laravel platform for electronics repair, refurbished device commerce, buyback an... |
+| [younusmyoffice/devicecare](https://github.com/younusmyoffice/devicecare) | 0 | Open-source Laravel platform for electronics repair, refurbished device commerce... |
 | [LagrichMohamed/morocco-business-kit](https://github.com/LagrichMohamed/morocco-business-kit) | 0 | Laravel validation and helpers for Moroccan businesses: ICE, RIB, TVA, with an M... |
 | [ikidnapmyself/laravel-ai-billing](https://github.com/ikidnapmyself/laravel-ai-billing) | 0 | Laravel AI billing: charge users credits for AI usage. Holds the estimate before... |
 | [ikidnapmyself/laravel-double-entry-ledger](https://github.com/ikidnapmyself/laravel-double-entry-ledger) | 0 | Laravel double-entry ledger, tamper-evident and multi-currency: balanced posting... |
@@ -26,9 +29,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | [typefoundry/letterpress-laravel](https://github.com/typefoundry/letterpress-laravel) | 0 | HTML emails as components for Laravel and Blade: Outlook-safe tables, inlined CS... |
 | [typefoundry/letterpress-laravel-dev](https://github.com/typefoundry/letterpress-laravel-dev) | 0 | Development tools of Letterpress for Laravel: email preview at /_email, export a... |
 | [farisamro2005-star/osint-directory-laravel](https://github.com/farisamro2005-star/osint-directory-laravel) | 0 | osint-directory-laravel (Laravel package). A curated page of tools for verifying... |
-| [Natan1204/digital-citizenship-blade](https://github.com/Natan1204/digital-citizenship-blade) | 0 | Digital citizenship starts with checking. Notes while building a Laravel package... |
-| [sokleapphorn2929/LAR-Package](https://github.com/sokleapphorn2929/LAR-Package) | 0 | Install-and-done Laravel authentication kit: login, registration, password reset... |
-| [xumaflux/recaptcha](https://github.com/xumaflux/recaptcha) | 1 | Simple, fast, plug and play reCAPTCHA package for Laravel. |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -59,26 +59,26 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [younusmyoffice/devicecare](https://github.com/younusmyoffice/devicecare) | 0 | 2026-12-26 | Laravel platform for electronics repair, refurbished device ... |
-| [edsuuu/fleetdue](https://github.com/edsuuu/fleetdue) | 0 | 2026-12-26 | Controle de locadora de veículos pequena, da reserva à devol... |
-| [elgiborsolution/laravel-payment-bri](https://github.com/elgiborsolution/laravel-payment-bri) | 1 | 2026-12-26 | Package to handle QRis and Virtual Account integration with ... |
+| [VanOns/filament-attachment-library](https://github.com/VanOns/filament-attachment-library) | 11 | 2026-12-26 | Filament package for easy attachment uploading and browsing. |
+| [psyao/aguet.dev](https://github.com/psyao/aguet.dev) | 1 | 2026-12-26 | Personal one-page portfolio — bilingual (FR/EN) Laravel 13 +... |
+| [jeffersongoncalves/website](https://github.com/jeffersongoncalves/website) | 5 | 2026-12-26 | Personal portfolio and developer site of Jefferson Goncalves... |
+| [roberteinsle/FamilyOS](https://github.com/roberteinsle/FamilyOS) | 0 | 2026-12-26 | FamilyOS – a self-hostable, offline-friendly family hub: sha... |
+| [jeffersongoncalves/filament-faq](https://github.com/jeffersongoncalves/filament-faq) | 4 | 2026-12-26 | Filament admin UI (CRUD) for jeffersongoncalves/laravel-faq ... |
+| [jeffersongoncalves/laravel-faq](https://github.com/jeffersongoncalves/laravel-faq) | 1 | 2026-12-26 | A Laravel package for managing FAQs with translatable catego... |
+| [VanOns/laravel-attachment-library](https://github.com/VanOns/laravel-attachment-library) | 3 | 2026-12-26 | A Laravel library for attaching files to Eloquent models. |
+| [todperman/hybridssw](https://github.com/todperman/hybridssw) | 0 | 2026-12-26 | ระบบจองชั่วโมงเทรน Srisawan Hybrid Workout — Laravel 12 + Li... |
+| [Particle-Academy/laravel-jobs-reference](https://github.com/Particle-Academy/laravel-jobs-reference) | 0 | 2026-12-26 | A real Laravel consumer of laravel-jobs + job-board. The sha... |
+| [diekantankys/strepen](https://github.com/diekantankys/strepen) | 5 | 2026-12-26 | The strepen system of Scouting Die Kantanky's |
+| [neuromomentum-ai/plexus](https://github.com/neuromomentum-ai/plexus) | 0 | 2026-12-26 | Plexus helps you add AI to the Laravel application you alrea... |
+| [roberteinsle/filmlog](https://github.com/roberteinsle/filmlog) | 0 | 2026-12-26 | Personal film diary & watchlist (Laravel 13, Livewire 4): TM... |
+| [saucebase-dev/roadmap](https://github.com/saucebase-dev/roadmap) | 1 | 2026-12-26 | Laravel public roadmap and feature voting module for Sauceba... |
+| [saucebase-dev/billing](https://github.com/saucebase-dev/billing) | 2 | 2026-12-26 | Laravel Stripe billing module for Saucebase: checkout, subsc... |
+| [LagrichMohamed/morocco-business-kit](https://github.com/LagrichMohamed/morocco-business-kit) | 0 | 2026-12-26 | Laravel validation and helpers for Moroccan businesses: ICE,... |
+| [VanOns/laravel-translations-sync](https://github.com/VanOns/laravel-translations-sync) | 0 | 2026-12-26 | A package that synchronizes translations between your Larave... |
+| [YusainiU/Laravel-Security-Auditor](https://github.com/YusainiU/Laravel-Security-Auditor) | 0 | 2026-12-26 | Laravel package for automated vulnerability detection, secur... |
+| [jeffersongoncalves/laravel-page-cache](https://github.com/jeffersongoncalves/laravel-page-cache) | 2 | 2026-12-26 | Full-page response cache for stateless public pages, keyed b... |
+| [elgiborsolution/laravel-starter](https://github.com/elgiborsolution/laravel-starter) | 0 | 2026-12-26 | Laravel app template wired with all elgiborsolution packages... |
 | [LaveroAdmin/translations](https://github.com/LaveroAdmin/translations) | 0 | 2026-12-26 | Manage Laravel PHP and JSON translation files through a web-... |
-| [Al-Falaq/laravel](https://github.com/Al-Falaq/laravel) | 1 | 2026-12-26 | A Laravel package that wraps the al-falaq Islamic astronomy ... |
-| [elgiborsolution/laravel-email](https://github.com/elgiborsolution/laravel-email) | 0 | 2026-12-26 | Package to handle email broadcast using laravel and sendgrid |
-| [elgiborsolution/laravel-database-encryption](https://github.com/elgiborsolution/laravel-database-encryption) | 70 | 2026-12-26 | Package for encrypting and decrypting eloquent model attribu... |
-| [elgiborsolution/laravel-payment-bni](https://github.com/elgiborsolution/laravel-payment-bni) | 0 | 2026-12-26 | Package to handle Virtual Account integration with BNI (Bank... |
-| [Particle-Academy/laravel-fun-lab](https://github.com/Particle-Academy/laravel-fun-lab) | 13 | 2026-12-26 | Complete gamification package with optional UI |
-| [elgiborsolution/laravel-2fa](https://github.com/elgiborsolution/laravel-2fa) | 0 | 2026-12-26 | Package to handle OTP or 2FA ( Two Factor Authentication) fo... |
-| [edsuuu/hourpeg](https://github.com/edsuuu/hourpeg) | 0 | 2026-12-26 | Página de horário marcado para salão, estúdio, clínica e ofi... |
-| [capell-app/capell](https://github.com/capell-app/capell) | 7 | 2026-12-26 | Extensible Laravel CMS built on Filament, with multi-site an... |
-| [abdullahrather/career-craft](https://github.com/abdullahrather/career-craft) | 0 | 2026-12-26 | AI-assisted job search platform: one career profile, tailore... |
-| [jeffersongoncalves/filament-cookie-consent](https://github.com/jeffersongoncalves/filament-cookie-consent) | 9 | 2026-12-26 | Filament plugin for cookie consent with settings page - GDPR... |
-| [johnpaulmedina/laravel-usps](https://github.com/johnpaulmedina/laravel-usps) | 36 | 2026-12-26 | Laravel USPS Package to integrate USPS Address |
-| [elgiborsolution/laravel-report-builder](https://github.com/elgiborsolution/laravel-report-builder) | 0 | 2026-12-26 | Package to build custom report using laravel |
-| [lara-zeus/bolt](https://github.com/lara-zeus/bolt) | 243 | 2026-12-26 | form builder for your users, with so many use cases |
-| [walid1508/filament-tweak](https://github.com/walid1508/filament-tweak) | 1 | 2026-12-26 | Live UI & layout customizer for Filament v5. Switch presets,... |
-| [musab-darwish/tannour](https://github.com/musab-darwish/tannour) | 0 | 2026-12-26 | Management system for a neighbourhood bakery that sells by t... |
-| [jeffersongoncalves/filament-user](https://github.com/jeffersongoncalves/filament-user) | 2 | 2026-12-26 | Filament User model, UserResource, status-aware Login page a... |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-26T12:27 | 3 | 1719 | 9138 |
 | 2026-12-26T06:31 | 1 | 1718 | 9136 |
 | 2026-12-26T00:39 | 9 | 1711 | 9135 |
 | 2026-12-25T18:26 | 11 | 1708 | 9126 |
@@ -95,7 +96,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | 2026-12-24T18:26 | 4 | 1718 | 9097 |
 | 2026-12-24T12:29 | 11 | 1717 | 9093 |
 | 2026-12-24T06:33 | 8 | 1729 | 9082 |
-| 2026-12-24T00:40 | 6 | 1734 | 9074 |
 
 ---
 

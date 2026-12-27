@@ -2,13 +2,25 @@
 
 Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
-**Total packages tracked:** 9187  
-**Last updated:** 2026-12-27T12:28:52.948Z
+**Total packages tracked:** 9198  
+**Last updated:** 2026-12-27T18:25:37.873Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [muhammadrauf786/AI-Customer-Onboarding-Flow](https://github.com/muhammadrauf786/AI-Customer-Onboarding-Flow) | 0 | Laravel Livewire conversational onboarding sketch: chat extracts company, indust... |
+| [muhammadrauf786/AI-Job-Interview-Simulator](https://github.com/muhammadrauf786/AI-Job-Interview-Simulator) | 0 | Laravel Livewire AI mock interview sketch with five answers and transcript feedb... |
+| [auracms-ru/aura-cms](https://github.com/auracms-ru/aura-cms) | 0 | Aura CMS - платформа и скрипт доски объявлений на PHP 8.3, Laravel 12, Filament ... |
+| [thanhan92f1/laravel-csp-reports](https://github.com/thanhan92f1/laravel-csp-reports) | 0 | Collect, normalise, deduplicate and summarise CSP and Reporting API browser repo... |
+| [thanhan92f1/laravel-ratelimit-headers](https://github.com/thanhan92f1/laravel-ratelimit-headers) | 0 | IETF RateLimit / RateLimit-Policy header fields (draft-ietf-httpapi-ratelimit-he... |
+| [webmonks-technologies/filament-document-numbers](https://github.com/webmonks-technologies/filament-document-numbers) | 0 | See and move forward the invoice and document number counters of your Laravel ap... |
+| [founden-bot/filament-image-annotation](https://github.com/founden-bot/filament-image-annotation) | 0 | Image annotation for Laravel Filament 3, 4 and 5: a FileUpload whose pictures ca... |
+| [atendwa/filament-workspace-avatars](https://github.com/atendwa/filament-workspace-avatars) | 0 | Shows the Google Workspace photo of each user in your Filament panel, without sl... |
+| [atendwa/settings](https://github.com/atendwa/settings) | 0 | Settings that people change while your Laravel application runs: typed, cached, ... |
+| [trecenode/filament-feature-board](https://github.com/trecenode/filament-feature-board) | 1 | Filament Feature Board so your users can suggest new features to your web app. |
+| [muhammadrauf786/Laravel-Error-Explainer-AI](https://github.com/muhammadrauf786/Laravel-Error-Explainer-AI) | 0 | Laravel error explainer sketch: local exceptions in plain English. Read view, re... |
+| [iKarabella/laravel-sms4b](https://github.com/iKarabella/laravel-sms4b) | 0 | Laravel package for the sms4b.ru service |
 | [nourtantawy13/charityhub](https://github.com/nourtantawy13/charityhub) | 0 | Fundraising platform in Laravel 12 with a Filament admin: campaigns, Stripe and ... |
 | [Faundezz21/Vortex_Booking](https://github.com/Faundezz21/Vortex_Booking) | 2 | Sistema de reservas de salas con Laravel 13, Livewire 4, PostgreSQL y Docker. Ch... |
 | [webmonks-technologies/filament-india](https://github.com/webmonks-technologies/filament-india) | 0 | GSTIN, state and rupee fields for Filament panels of Indian businesses |
@@ -17,18 +29,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | [elgiborsolution/integration](https://github.com/elgiborsolution/integration) | 0 | Nightly integration tests for elgiborsolution Laravel packages |
 | [AzamMothana/job-shared](https://github.com/AzamMothana/job-shared) | 0 | Shared package used by 'job-backoffice' and 'job-app' . This is just a library p... |
 | [hitechcloudvn/hitechcloud-sender-laravel](https://github.com/hitechcloudvn/hitechcloud-sender-laravel) | 0 | Laravel package for the HiTechCloud Sender SDK (hitechcloud/sender-laravel) |
-| [hitechcloudvn/hitechcloud-managed-services-laravel](https://github.com/hitechcloudvn/hitechcloud-managed-services-laravel) | 0 | Laravel package for the HiTechCloud Managed Services SDK (hitechcloud/managed-se... |
-| [hitechcloudvn/hitechcloud-licensing-laravel](https://github.com/hitechcloudvn/hitechcloud-licensing-laravel) | 0 | Laravel package for the HiTechCloud Licensing (ELMS) SDK (hitechcloud/licensing-... |
-| [hitechcloudvn/hitechcloud-storage-laravel](https://github.com/hitechcloudvn/hitechcloud-storage-laravel) | 0 | Laravel package for the HiTechCloud Storage SDK (hitechcloud/storage-laravel) |
-| [hitechcloudvn/hitechcloud-status-page-laravel](https://github.com/hitechcloudvn/hitechcloud-status-page-laravel) | 0 | Laravel package for the HiTechCloud Status Page SDK (hitechcloud/status-page-lar... |
-| [hitechcloudvn/hitechcloud-software-licenses-laravel](https://github.com/hitechcloudvn/hitechcloud-software-licenses-laravel) | 0 | Laravel package for the HiTechCloud Software Licenses SDK (hitechcloud/software-... |
-| [hitechcloudvn/hitechcloud-registrar-laravel](https://github.com/hitechcloudvn/hitechcloud-registrar-laravel) | 0 | Laravel package for the HiTechCloud Registrar SDK (hitechcloud/registrar-laravel... |
-| [hitechcloudvn/hitechcloud-rdap-laravel](https://github.com/hitechcloudvn/hitechcloud-rdap-laravel) | 0 | Laravel package for the HiTechCloud RDAP SDK (hitechcloud/rdap-laravel) |
-| [hitechcloudvn/hitechcloud-pki-laravel](https://github.com/hitechcloudvn/hitechcloud-pki-laravel) | 0 | Laravel package for the HiTechCloud Private PKI — Public Repository SDK (hitechc... |
-| [hitechcloudvn/hitechcloud-pdp-laravel](https://github.com/hitechcloudvn/hitechcloud-pdp-laravel) | 0 | Laravel package for the HiTechCloud PDP Suite — Consent API SDK (hitechcloud/pdp... |
-| [hitechcloudvn/hitechcloud-payconnect-laravel](https://github.com/hitechcloudvn/hitechcloud-payconnect-laravel) | 0 | Laravel package for the HiTechCloud Pay Connect SDK (hitechcloud/payconnect-lara... |
-| [hitechcloudvn/hitechcloud-network-laravel](https://github.com/hitechcloudvn/hitechcloud-network-laravel) | 0 | Laravel package for the HiTechCloud Network SDK (hitechcloud/network-laravel) |
-| [hitechcloudvn/hitechcloud-managed-dns-laravel](https://github.com/hitechcloudvn/hitechcloud-managed-dns-laravel) | 0 | Laravel package for the HiTechCloud Managed DNS SDK (hitechcloud/managed-dns-lar... |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -59,26 +59,26 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
+| [elcreator/aFina](https://github.com/elcreator/aFina) | 2 | 2026-12-27 | aFina helps Evolution CMS shop owners and package authors mo... |
+| [rokde/laravel-pergament](https://github.com/rokde/laravel-pergament) | 3 | 2026-12-27 | A file-based CMS package for Laravel. Renders documentation,... |
+| [jeffersongoncalves/laravel-pwa-service-worker](https://github.com/jeffersongoncalves/laravel-pwa-service-worker) | 1 | 2026-12-27 | Serve a versioned PWA service worker at /sw.js from Blade — ... |
+| [laraxot/module_xot_fila5](https://github.com/laraxot/module_xot_fila5) | 0 | 2026-12-27 | Modulo Xot, cuore di Laraxot: classi base XotBase, trait e c... |
+| [finity-labs/fin-components](https://github.com/finity-labs/fin-components) | 0 | 2026-12-27 | Monorepo for Finity Labs' Filament packages |
+| [laraxot/base_techplanner_fila5](https://github.com/laraxot/base_techplanner_fila5) | 0 | 2026-12-27 | TechPlanner: piattaforma Laravel modulare Laraxot per pianif... |
 | [capell-app/capell](https://github.com/capell-app/capell) | 7 | 2026-12-27 | Extensible Laravel CMS built on Filament, with multi-site an... |
-| [fluxie-tech/fluxie-inbox](https://github.com/fluxie-tech/fluxie-inbox) | 0 | 2026-12-27 | Central de atendimento por WhatsApp, self-hosted: fila por s... |
-| [triopsi/SplitNest](https://github.com/triopsi/SplitNest) | 2 | 2026-12-27 | SplitNest helps shared households manage budgets and split e... |
-| [spdotdev/splotnikov-dev](https://github.com/spdotdev/splotnikov-dev) | 0 | 2026-12-27 | Laravel package that serves splotnikov.dev, the personal sit... |
-| [jeffersongoncalves/laravel-mail](https://github.com/jeffersongoncalves/laravel-mail) | 12 | 2026-12-27 | Complete email management for Laravel: logging, database tem... |
-| [Zairakai/PHP-Package_laravel_essentials](https://github.com/Zairakai/PHP-Package_laravel_essentials) | 0 | 2026-12-27 | Read-only mirror of gitlab.com/zairakai/php-packages/laravel... |
-| [Zairakai/PHP-Package_laravel_blade_components](https://github.com/Zairakai/PHP-Package_laravel_blade_components) | 0 | 2026-12-27 | Read-only mirror of gitlab.com/zairakai/php-packages/laravel... |
-| [Zairakai/PHP-Package_laravel_auth](https://github.com/Zairakai/PHP-Package_laravel_auth) | 0 | 2026-12-27 | Read-only mirror of gitlab.com/zairakai/php-packages/laravel... |
-| [lloydieG/laravel-lobby-kit](https://github.com/lloydieG/laravel-lobby-kit) | 0 | 2026-12-27 | A package that makes it easy for people to host and join lob... |
-| [fresns/plugin-manager](https://github.com/fresns/plugin-manager) | 53 | 2026-12-27 | Enhance Laravel Apps: Organized & Scalable |
-| [Zairakai/PHP-Package_laravel_dev_tools](https://github.com/Zairakai/PHP-Package_laravel_dev_tools) | 0 | 2026-12-27 | Read-only mirror of gitlab.com/zairakai/php-packages/laravel... |
-| [Zairakai/PHP-Package_laravel_activity](https://github.com/Zairakai/PHP-Package_laravel_activity) | 0 | 2026-12-27 | Read-only mirror of gitlab.com/zairakai/php-packages/laravel... |
-| [Zairakai/PHP-Package_laravel_eloquent](https://github.com/Zairakai/PHP-Package_laravel_eloquent) | 0 | 2026-12-27 | Read-only mirror of gitlab.com/zairakai/php-packages/laravel... |
-| [Zairakai/PHP-Package_laravel_twitch](https://github.com/Zairakai/PHP-Package_laravel_twitch) | 0 | 2026-12-27 | Read-only mirror of gitlab.com/zairakai/php-packages/laravel... |
-| [ikidnapmyself/laravel-ai-cost-tracker](https://github.com/ikidnapmyself/laravel-ai-cost-tracker) | 0 | 2026-12-27 | Laravel AI cost tracker: record every OpenAI, Anthropic and ... |
-| [jeffersongoncalves/filament-qrcode-field](https://github.com/jeffersongoncalves/filament-qrcode-field) | 23 | 2026-12-27 | A Laravel Filament package that provides QR Code field funct... |
-| [qiick-io/excubia-core](https://github.com/qiick-io/excubia-core) | 1 | 2026-12-27 | Excubia: health checks for Laravel apps (lockfiles, EOL, vul... |
-| [manoranjan2050/RestoPro-ERP-Web](https://github.com/manoranjan2050/RestoPro-ERP-Web) | 1 | 2026-12-27 | Open-source restaurant back-office (Laravel 12 + Livewire): ... |
-| [InteractionDesignFoundation/coding-standard](https://github.com/InteractionDesignFoundation/coding-standard) | 7 | 2026-12-27 | 🪷 PHPCS coding-standard for Laravel applications and packag... |
-| [ahmed-nour-dev/laravel-stream-backup](https://github.com/ahmed-nour-dev/laravel-stream-backup) | 6 | 2026-12-27 | Streaming database backup and restore for Laravel: dump → co... |
+| [adamgreenwell/kitsune](https://github.com/adamgreenwell/kitsune) | 0 | 2026-12-27 | A multi-purpose content and application platform for Laravel... |
+| [thanhan92f1/laravel-csp-reports](https://github.com/thanhan92f1/laravel-csp-reports) | 0 | 2026-12-27 | Collect, normalise, deduplicate and summarise CSP and Report... |
+| [jeffersongoncalves/evolutionkitv5](https://github.com/jeffersongoncalves/evolutionkitv5) | 5 | 2026-12-27 | EvolutionKit starter kit built on Laravel 13.x and Filament ... |
+| [jeffersongoncalves/laravel-whatsapp-widget](https://github.com/jeffersongoncalves/laravel-whatsapp-widget) | 10 | 2026-12-27 | This Laravel package provides a simple yet customizable What... |
+| [marcpope/cortendesk](https://github.com/marcpope/cortendesk) | 374 | 2026-12-27 | A web based, open-source console for managing the RustDesk O... |
+| [overtrue/laravel-filesystem-qiniu](https://github.com/overtrue/laravel-filesystem-qiniu) | 472 | 2026-12-27 | A Qiniu Storage filesystem for Laravel |
+| [yungifez/april-ui](https://github.com/yungifez/april-ui) | 367 | 2026-12-27 | Gorgeous shadcn inspired UI library for laravel blade using ... |
+| [TheBootstrapParadox/Keystone](https://github.com/TheBootstrapParadox/Keystone) | 0 | 2026-12-27 | Production-ready authentication package for Laravel 12 |
+| [jeffersongoncalves/laravel-dub](https://github.com/jeffersongoncalves/laravel-dub) | 1 | 2026-12-27 | A lightweight Dub.co API client for Laravel — link managemen... |
+| [damku999/LaraLogViewer](https://github.com/damku999/LaraLogViewer) | 1 | 2026-12-27 | Browse, filter, search, download and delete Laravel log file... |
+| [haakco/custd-sdk-laravel](https://github.com/haakco/custd-sdk-laravel) | 0 | 2026-12-27 | Laravel integration for Custd (read-only mirror of custd-sdk... |
+| [Novixa-dev/novixa-aqar](https://github.com/Novixa-dev/novixa-aqar) | 0 | 2026-12-27 | Smart Real Estate Management Platform — Novixa Aqar: Laravel... |
+| [fklavyenet/webblocks-cms](https://github.com/fklavyenet/webblocks-cms) | 8 | 2026-12-27 | Open-source Laravel-native CMS for structured, multi-site pu... |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-27T18:25 | 12 | 1725 | 9198 |
 | 2026-12-27T12:28 | 31 | 1705 | 9187 |
 | 2026-12-27T06:31 | 4 | 1730 | 9157 |
 | 2026-12-27T00:42 | 11 | 1721 | 9154 |
@@ -95,7 +96,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | 2026-12-26T00:39 | 9 | 1711 | 9135 |
 | 2026-12-25T18:26 | 11 | 1708 | 9126 |
 | 2026-12-25T12:28 | 13 | 1709 | 9116 |
-| 2026-12-25T06:33 | 0 | 1722 | 9103 |
 
 ---
 

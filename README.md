@@ -2,13 +2,24 @@
 
 Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
-**Total packages tracked:** 9143  
-**Last updated:** 2026-12-26T18:24:50.673Z
+**Total packages tracked:** 9154  
+**Last updated:** 2026-12-27T00:42:09.709Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [atendwa/laravel-reporting](https://github.com/atendwa/laravel-reporting) | 0 | Reports for Filament panels: filters, CSV and PDF files, schedules, run history ... |
+| [atendwa/laravel-ip-access](https://github.com/atendwa/laravel-ip-access) | 0 | Lets only approved IP addresses, networks and browsers reach a Laravel applicati... |
+| [damku999/LaraLogViewer](https://github.com/damku999/LaraLogViewer) | 1 | Browse, filter, search, download and delete Laravel log files in the browser. La... |
+| [webmonks-technologies/laravel-2fa](https://github.com/webmonks-technologies/laravel-2fa) | 2 | Two-factor authentication for Laravel 10 to 13: email codes, authenticator apps,... |
+| [damku999/laravelodoo](https://github.com/damku999/laravelodoo) | 1 | Odoo ERP API client for Laravel 6 to 13. By WebMonks Technologies. |
+| [damku999/excptionemail](https://github.com/damku999/excptionemail) | 4 | Emails you when your Laravel app throws an exception. Laravel 8 to 13. By WebMon... |
+| [damku999/laravel-api-modules](https://github.com/damku999/laravel-api-modules) | 1 | Artisan generator for modular Laravel APIs: controllers, services, repositories,... |
+| [damku999/exception-notifier](https://github.com/damku999/exception-notifier) | 6 | Email alerts for Laravel exceptions, with crawler and exception-type filtering. ... |
+| [jbxonline/anslet](https://github.com/jbxonline/anslet) | 0 | Laravel SaaS Business Support package |
+| [damku999/support](https://github.com/damku999/support) | 0 | Base classes and helpers for the WebMonks Laravel packages. Laravel 8 to 13. By ... |
+| [Shiplico/shiplico-laravel](https://github.com/Shiplico/shiplico-laravel) | 0 | Laravel package for the Shiplico API and its webhooks |
 | [allayar27/debtors-book](https://github.com/allayar27/debtors-book) | 0 | Это SPA веб-приложение, которое позволяет вам отслеживать своих должников и их п... |
 | [saucebase-dev/changelog](https://github.com/saucebase-dev/changelog) | 0 | Laravel changelog module for Saucebase: a public page that shows users what ship... |
 | [efureev/laravel-trees](https://github.com/efureev/laravel-trees) | 145 | Nested set trees for Laravel Eloquent: a whole branch or the path to the root in... |
@@ -18,17 +29,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | [elgiborsolution/laravel-starter](https://github.com/elgiborsolution/laravel-starter) | 0 | Laravel app template wired with all elgiborsolution packages (auth, permissions,... |
 | [wazzac/sync-model-to-crm](https://github.com/wazzac/sync-model-to-crm) | 2 | Laravel CRM Sync makes it effortless to connect and sync your Eloquent models wi... |
 | [insradi/northname](https://github.com/insradi/northname) | 1 | Run your own domain registrar: shop, client area, admin, DNS hosting with DNSSEC... |
-| [hlmillenium/CRM](https://github.com/hlmillenium/CRM) | 0 | CRM Servicio para gestión de servicio técnico y clientes. |
-| [edsuuu/hourpeg](https://github.com/edsuuu/hourpeg) | 0 | Página de horário marcado para salão, estúdio, clínica e oficina, sem dois clien... |
-| [ahmedlucaMagdy/legal-office](https://github.com/ahmedlucaMagdy/legal-office) | 0 | Law-firm management system for Egypt: cases, hearings, documents, billing, trust... |
-| [younusmyoffice/devicecare](https://github.com/younusmyoffice/devicecare) | 0 | Open-source Laravel platform for electronics repair, refurbished device commerce... |
-| [LagrichMohamed/morocco-business-kit](https://github.com/LagrichMohamed/morocco-business-kit) | 0 | Laravel validation and helpers for Moroccan businesses: ICE, RIB, TVA, with an M... |
-| [ikidnapmyself/laravel-ai-billing](https://github.com/ikidnapmyself/laravel-ai-billing) | 0 | Laravel AI billing: charge users credits for AI usage. Holds the estimate before... |
-| [ikidnapmyself/laravel-double-entry-ledger](https://github.com/ikidnapmyself/laravel-double-entry-ledger) | 0 | Laravel double-entry ledger, tamper-evident and multi-currency: balanced posting... |
-| [ikidnapmyself/laravel-ai-cost-tracker](https://github.com/ikidnapmyself/laravel-ai-cost-tracker) | 0 | Laravel AI cost tracker: record every OpenAI, Anthropic and Gemini call, price t... |
-| [bfsgradar/laravel-widerrufsbutton](https://github.com/bfsgradar/laravel-widerrufsbutton) | 0 | Widerrufsbutton nach § 356a BGB für Laravel: barrierefreies Formular, Speicherun... |
-| [amjadiqbal/filament-timekeeper](https://github.com/amjadiqbal/filament-timekeeper) | 0 | Free time tracking and timesheets for Filament 4/5: topbar timer, weekly timeshe... |
-| [alkeenani/NovaCart](https://github.com/alkeenani/NovaCart) | 0 | E-commerce store built with Laravel 12, Filament admin panel and Stripe payments... |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -39,7 +39,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | [Kyon147/laravel-shopify](https://github.com/Kyon147/laravel-shopify) | 500 | A full-featured Laravel package for aiding in Shopify App development |
 | [akaunting/laravel-setting](https://github.com/akaunting/laravel-setting) | 490 | Persistent settings package for Laravel |
 | [ash-jc-allen/laravel-exchange-rates](https://github.com/ash-jc-allen/laravel-exchange-rates) | 488 | A Laravel wrapper package for interacting with the exchangeratesapi.io API. |
-| [venturedrake/laravel-crm](https://github.com/venturedrake/laravel-crm) | 480 | Open Source Laravel CRM Package |
+| [venturedrake/laravel-crm](https://github.com/venturedrake/laravel-crm) | 481 | Open Source Laravel CRM Package |
 | [mikebronner/laravel-sign-in-with-apple](https://github.com/mikebronner/laravel-sign-in-with-apple) | 480 | Provide "Sign In With Apple" functionality to your Laravel app. |
 | [michaeldyrynda/laravel-model-uuid](https://github.com/michaeldyrynda/laravel-model-uuid) | 480 | This package allows you to easily work with UUIDs in your Laravel models |
 | [overtrue/laravel-filesystem-qiniu](https://github.com/overtrue/laravel-filesystem-qiniu) | 472 | A Qiniu Storage filesystem for Laravel |
@@ -59,26 +59,26 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [edsuuu/fleetdue](https://github.com/edsuuu/fleetdue) | 0 | 2026-12-26 | Controle de locadora de veículos pequena, da reserva à devol... |
-| [atendwa/mpesa-artisan](https://github.com/atendwa/mpesa-artisan) | 2 | 2026-12-26 | A Laravel package designed to seamlessly integrate M-Pesa da... |
-| [spdotdev/splotnikov-dev](https://github.com/spdotdev/splotnikov-dev) | 0 | 2026-12-26 | Laravel package that serves splotnikov.dev, the personal sit... |
-| [capell-app/capell](https://github.com/capell-app/capell) | 7 | 2026-12-26 | Extensible Laravel CMS built on Filament, with multi-site an... |
-| [triopsi/SplitNest](https://github.com/triopsi/SplitNest) | 2 | 2026-12-26 | SplitNest helps shared households manage budgets and split e... |
-| [jeffersongoncalves/filament-refresh-sidebar](https://github.com/jeffersongoncalves/filament-refresh-sidebar) | 12 | 2026-12-26 | Filament Refresh Sidebar is a lightweight plugin designed to... |
-| [dimmihq/dimmi-laravel](https://github.com/dimmihq/dimmi-laravel) | 0 | 2026-12-26 | Laravel package for dimmi. Read-only mirror: generated from ... |
-| [atendwa/filament-page-guide](https://github.com/atendwa/filament-page-guide) | 0 | 2026-12-26 | A "Guide" button and modal for Filament pages, showing a Bla... |
-| [atendwa/filament-feedback](https://github.com/atendwa/filament-feedback) | 0 | 2026-12-26 | Feedback for Filament apps: a public form with anonymous or ... |
-| [haakco/custd-sdk-laravel](https://github.com/haakco/custd-sdk-laravel) | 0 | 2026-12-26 | Laravel integration for Custd (read-only mirror of custd-sdk... |
-| [fluxie-tech/fluxie-inbox](https://github.com/fluxie-tech/fluxie-inbox) | 0 | 2026-12-26 | Central de atendimento por WhatsApp, self-hosted: fila por s... |
-| [phattarachai/thaidate](https://github.com/phattarachai/thaidate) | 11 | 2026-12-26 | A Laravel and PHP package for thaidate() function |
-| [allayar27/debtors-book](https://github.com/allayar27/debtors-book) | 0 | 2026-12-26 | Это SPA веб-приложение, которое позволяет вам отслеживать св... |
-| [elcreator/aFina](https://github.com/elcreator/aFina) | 2 | 2026-12-26 | aFina helps Evolution CMS shop owners and package authors mo... |
-| [AkibaAT/fvn.li](https://github.com/AkibaAT/fvn.li) | 11 | 2026-12-26 | A Laravel-based web application that tracks, analyzes, and p... |
-| [elgiborsolution/laravel-report-builder](https://github.com/elgiborsolution/laravel-report-builder) | 0 | 2026-12-26 | Package to build custom report using laravel |
-| [saucebase-dev/changelog](https://github.com/saucebase-dev/changelog) | 0 | 2026-12-26 | Laravel changelog module for Saucebase: a public page that s... |
-| [elgiborsolution/laravel-payment-bri](https://github.com/elgiborsolution/laravel-payment-bri) | 1 | 2026-12-26 | Package to handle QRis and Virtual Account integration with ... |
-| [cape-ui/laravel-php](https://github.com/cape-ui/laravel-php) | 0 | 2026-12-26 | The Laravel backend for Cape UI: endpoints for the datagrid,... |
-| [laraxot/module_xot_fila5](https://github.com/laraxot/module_xot_fila5) | 0 | 2026-12-26 | Modulo Xot, cuore di Laraxot: classi base XotBase, trait e c... |
+| [atendwa/laravel-reporting](https://github.com/atendwa/laravel-reporting) | 0 | 2026-12-27 | Reports for Filament panels: filters, CSV and PDF files, sch... |
+| [elgiborsolution/laravel-whatsapp](https://github.com/elgiborsolution/laravel-whatsapp) | 2 | 2026-12-27 | Package to integrate laravel with Meta Whatsapp Business Clo... |
+| [elgiborsolution/laravel-support](https://github.com/elgiborsolution/laravel-support) | 0 | 2026-12-27 | Shared contracts for elgiborsolution Laravel packages: opt-i... |
+| [elgiborsolution/laravel-email](https://github.com/elgiborsolution/laravel-email) | 0 | 2026-12-27 | Package to handle email broadcast using laravel and sendgrid |
+| [atendwa/laravel-ip-access](https://github.com/atendwa/laravel-ip-access) | 0 | 2026-12-27 | Lets only approved IP addresses, networks and browsers reach... |
+| [atendwa/filament-feedback](https://github.com/atendwa/filament-feedback) | 0 | 2026-12-27 | Collects feedback from the people who use your application, ... |
+| [calebdw/phpstan-laravel](https://github.com/calebdw/phpstan-laravel) | 38 | 2026-12-27 | A PHPStan extension for analysis of Laravel applications and... |
+| [jeffersongoncalves/helpdeskkitv5](https://github.com/jeffersongoncalves/helpdeskkitv5) | 8 | 2026-12-27 | HelpDesk starter kit built on Laravel 13.x and Filament 5.x ... |
+| [jeffersongoncalves/laravel-convertkit](https://github.com/jeffersongoncalves/laravel-convertkit) | 1 | 2026-12-27 | PHP/Laravel client for the ConvertKit REST API v3: subscribe... |
+| [jeffersongoncalves/laravel-brevo](https://github.com/jeffersongoncalves/laravel-brevo) | 1 | 2026-12-27 | PHP/Laravel client for the Brevo (formerly Sendinblue) REST ... |
+| [jeffersongoncalves/laravel-customer-io](https://github.com/jeffersongoncalves/laravel-customer-io) | 1 | 2026-12-27 | Laravel client for Customer.io's Track and App APIs: custome... |
+| [capell-app/capell](https://github.com/capell-app/capell) | 7 | 2026-12-27 | Extensible Laravel CMS built on Filament, with multi-site an... |
+| [liberusoftware/project-ecommerce-laravel-php-filament](https://github.com/liberusoftware/project-ecommerce-laravel-php-filament) | 193 | 2026-12-27 | Ecommerce system written in Laravel 13 / PHP 8.5 using Filam... |
+| [hlmillenium/CRM](https://github.com/hlmillenium/CRM) | 0 | 2026-12-27 | CRM Servicio para gestión de servicio técnico y clientes. |
+| [jbxonline/anslet](https://github.com/jbxonline/anslet) | 0 | 2026-12-27 | Laravel SaaS Business Support package |
+| [damku999/LaraLogViewer](https://github.com/damku999/LaraLogViewer) | 1 | 2026-12-27 | Browse, filter, search, download and delete Laravel log file... |
+| [atendwa/filament-page-guide](https://github.com/atendwa/filament-page-guide) | 0 | 2026-12-27 | Adds a Guide button to Filament pages, which opens a Blade v... |
+| [webmonks-technologies/laravel-2fa](https://github.com/webmonks-technologies/laravel-2fa) | 2 | 2026-12-27 | Two-factor authentication for Laravel 10 to 13: email codes,... |
+| [yousef-aman/laravel-feedback-board](https://github.com/yousef-aman/laravel-feedback-board) | 9 | 2026-12-26 | Let your users talk. A report button, a developer board and ... |
+| [neuromomentum-ai/plexus](https://github.com/neuromomentum-ai/plexus) | 0 | 2026-12-26 | Plexus helps you add AI to the Laravel application you alrea... |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-27T00:42 | 11 | 1721 | 9154 |
 | 2026-12-26T18:24 | 5 | 1720 | 9143 |
 | 2026-12-26T12:27 | 3 | 1719 | 9138 |
 | 2026-12-26T06:31 | 1 | 1718 | 9136 |
@@ -95,7 +96,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | 2026-12-25T06:33 | 0 | 1722 | 9103 |
 | 2026-12-25T00:40 | 6 | 1717 | 9103 |
 | 2026-12-24T18:26 | 4 | 1718 | 9097 |
-| 2026-12-24T12:29 | 11 | 1717 | 9093 |
 
 ---
 

@@ -3085,5 +3085,26 @@
     "discovered_at": "2026-02-19T00:44:48.867Z",
     "archived_at": "2026-12-26T12:27:22.454Z",
     "archive_reason": "Stale: not seen in search results and last pushed 365 days ago"
+  },
+  "grgdharma/laravel-video-uploader": {
+    "name": "grgdharma/laravel-video-uploader",
+    "url": "https://github.com/grgdharma/laravel-video-uploader",
+    "description": "A simple and elegant Laravel package to handle video uploads effortlessly. Supports single or multiple video uploads with optional validation and storage support. Perfect for modern Laravel applications.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "laravel",
+      "laravel-package",
+      "video",
+      "video-uploader"
+    ],
+    "language": "PHP",
+    "license": null,
+    "created_at": "2025-12-23T19:40:44Z",
+    "updated_at": "2026-01-07T16:06:00Z",
+    "pushed_at": "2025-12-27T05:05:37Z",
+    "discovered_at": "2026-02-19T00:44:48.867Z",
+    "archived_at": "2026-12-27T06:31:10.630Z",
+    "archive_reason": "Stale: not seen in search results and last pushed 365 days ago"
   }
 }

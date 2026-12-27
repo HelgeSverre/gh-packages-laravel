@@ -2,13 +2,17 @@
 
 Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
-**Total packages tracked:** 9154  
-**Last updated:** 2026-12-27T00:42:09.709Z
+**Total packages tracked:** 9157  
+**Last updated:** 2026-12-27T06:31:10.696Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [atendwa/action-watch](https://github.com/atendwa/action-watch) | 0 | Shows how long your Laravel actions take, how many queries they run and how much... |
+| [atendwa/nativephp-sms-reader](https://github.com/atendwa/nativephp-sms-reader) | 3 | Reads SMS messages on Android in NativePHP Mobile apps, and tells your app when ... |
+| [moonformoonica/SoyaCore](https://github.com/moonformoonica/SoyaCore) | 0 | POS, QR self-order (SoyaScan), loyalty points (LoyalSeed), and manager reporting... |
+| [hitechcloudvn/hitechcloud-laravel-core](https://github.com/hitechcloudvn/hitechcloud-laravel-core) | 0 | Shared Laravel foundation for HiTechCloud SDK packages (service provider base, c... |
 | [atendwa/laravel-reporting](https://github.com/atendwa/laravel-reporting) | 0 | Reports for Filament panels: filters, CSV and PDF files, schedules, run history ... |
 | [atendwa/laravel-ip-access](https://github.com/atendwa/laravel-ip-access) | 0 | Lets only approved IP addresses, networks and browsers reach a Laravel applicati... |
 | [damku999/LaraLogViewer](https://github.com/damku999/LaraLogViewer) | 1 | Browse, filter, search, download and delete Laravel log files in the browser. La... |
@@ -25,10 +29,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | [efureev/laravel-trees](https://github.com/efureev/laravel-trees) | 145 | Nested set trees for Laravel Eloquent: a whole branch or the path to the root in... |
 | [naifalshaye/php-cpanel-email](https://github.com/naifalshaye/php-cpanel-email) | 20 | A php laravel package to manage cPanel email accounts |
 | [elgiborsolution/laravel-support](https://github.com/elgiborsolution/laravel-support) | 0 | Shared contracts for elgiborsolution Laravel packages: opt-in API envelope, tena... |
-| [typefoundry/letterpress-filament](https://github.com/typefoundry/letterpress-filament) | 0 | The account emails of a Filament panel in its brand: password reset, email verif... |
-| [elgiborsolution/laravel-starter](https://github.com/elgiborsolution/laravel-starter) | 0 | Laravel app template wired with all elgiborsolution packages (auth, permissions,... |
-| [wazzac/sync-model-to-crm](https://github.com/wazzac/sync-model-to-crm) | 2 | Laravel CRM Sync makes it effortless to connect and sync your Eloquent models wi... |
-| [insradi/northname](https://github.com/insradi/northname) | 1 | Run your own domain registrar: shop, client area, admin, DNS hosting with DNSSEC... |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -59,26 +59,26 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [atendwa/laravel-reporting](https://github.com/atendwa/laravel-reporting) | 0 | 2026-12-27 | Reports for Filament panels: filters, CSV and PDF files, sch... |
-| [elgiborsolution/laravel-whatsapp](https://github.com/elgiborsolution/laravel-whatsapp) | 2 | 2026-12-27 | Package to integrate laravel with Meta Whatsapp Business Clo... |
-| [elgiborsolution/laravel-support](https://github.com/elgiborsolution/laravel-support) | 0 | 2026-12-27 | Shared contracts for elgiborsolution Laravel packages: opt-i... |
-| [elgiborsolution/laravel-email](https://github.com/elgiborsolution/laravel-email) | 0 | 2026-12-27 | Package to handle email broadcast using laravel and sendgrid |
-| [atendwa/laravel-ip-access](https://github.com/atendwa/laravel-ip-access) | 0 | 2026-12-27 | Lets only approved IP addresses, networks and browsers reach... |
-| [atendwa/filament-feedback](https://github.com/atendwa/filament-feedback) | 0 | 2026-12-27 | Collects feedback from the people who use your application, ... |
-| [calebdw/phpstan-laravel](https://github.com/calebdw/phpstan-laravel) | 38 | 2026-12-27 | A PHPStan extension for analysis of Laravel applications and... |
-| [jeffersongoncalves/helpdeskkitv5](https://github.com/jeffersongoncalves/helpdeskkitv5) | 8 | 2026-12-27 | HelpDesk starter kit built on Laravel 13.x and Filament 5.x ... |
-| [jeffersongoncalves/laravel-convertkit](https://github.com/jeffersongoncalves/laravel-convertkit) | 1 | 2026-12-27 | PHP/Laravel client for the ConvertKit REST API v3: subscribe... |
-| [jeffersongoncalves/laravel-brevo](https://github.com/jeffersongoncalves/laravel-brevo) | 1 | 2026-12-27 | PHP/Laravel client for the Brevo (formerly Sendinblue) REST ... |
-| [jeffersongoncalves/laravel-customer-io](https://github.com/jeffersongoncalves/laravel-customer-io) | 1 | 2026-12-27 | Laravel client for Customer.io's Track and App APIs: custome... |
+| [moonformoonica/SoyaCore](https://github.com/moonformoonica/SoyaCore) | 0 | 2026-12-27 | POS, QR self-order (SoyaScan), loyalty points (LoyalSeed), a... |
+| [elcreator/aFina](https://github.com/elcreator/aFina) | 2 | 2026-12-27 | aFina helps Evolution CMS shop owners and package authors mo... |
 | [capell-app/capell](https://github.com/capell-app/capell) | 7 | 2026-12-27 | Extensible Laravel CMS built on Filament, with multi-site an... |
 | [liberusoftware/project-ecommerce-laravel-php-filament](https://github.com/liberusoftware/project-ecommerce-laravel-php-filament) | 193 | 2026-12-27 | Ecommerce system written in Laravel 13 / PHP 8.5 using Filam... |
+| [hitechcloudvn/hitechcloud-laravel-core](https://github.com/hitechcloudvn/hitechcloud-laravel-core) | 0 | 2026-12-27 | Shared Laravel foundation for HiTechCloud SDK packages (serv... |
+| [jeffersongoncalves/filament-whatsapp-widget](https://github.com/jeffersongoncalves/filament-whatsapp-widget) | 12 | 2026-12-27 | This Filament package provides a simple yet customizable Wha... |
+| [johnpaulmedina/laravel-usps](https://github.com/johnpaulmedina/laravel-usps) | 36 | 2026-12-27 | Laravel USPS Package to integrate USPS Address |
+| [dowardev/glitchvy](https://github.com/dowardev/glitchvy) | 0 | 2026-12-27 | Error reporter package (cliente + Laravel SDK). Minimal erro... |
+| [mikeyperes/laravel-hexa-package-telegram](https://github.com/mikeyperes/laravel-hexa-package-telegram) | 0 | 2026-12-27 | HWS Package: Telegram bot notifications and commands |
+| [afsakar/filament-otp-login](https://github.com/afsakar/filament-otp-login) | 67 | 2026-12-27 | OTP Login for FilamentPHP |
+| [jeffersongoncalves/filament-bladewind](https://github.com/jeffersongoncalves/filament-bladewind) | 1 | 2026-12-27 | Per-page CSS for Filament panels: splits the fi-* theme per ... |
+| [mikeyperes/laravel-hexa-package-google-docs](https://github.com/mikeyperes/laravel-hexa-package-google-docs) | 0 | 2026-12-27 | Hexa package for reading public Google Docs content without ... |
+| [mikeyperes/laravel-hexa-package-nordvpn](https://github.com/mikeyperes/laravel-hexa-package-nordvpn) | 0 | 2026-12-27 | NordVPN SOCKS5 route package for Hexa (settings, encrypted s... |
+| [mikeyperes/laravel-hexa-package-originality](https://github.com/mikeyperes/laravel-hexa-package-originality) | 0 | 2026-12-27 | Originality.ai — AI detection and plagiarism for Hexa Web Sy... |
+| [mikeyperes/laravel-hexa-package-gptzero](https://github.com/mikeyperes/laravel-hexa-package-gptzero) | 0 | 2026-12-27 | GPTZero — AI content detection package for Hexa Web Systems |
 | [hlmillenium/CRM](https://github.com/hlmillenium/CRM) | 0 | 2026-12-27 | CRM Servicio para gestión de servicio técnico y clientes. |
-| [jbxonline/anslet](https://github.com/jbxonline/anslet) | 0 | 2026-12-27 | Laravel SaaS Business Support package |
-| [damku999/LaraLogViewer](https://github.com/damku999/LaraLogViewer) | 1 | 2026-12-27 | Browse, filter, search, download and delete Laravel log file... |
-| [atendwa/filament-page-guide](https://github.com/atendwa/filament-page-guide) | 0 | 2026-12-27 | Adds a Guide button to Filament pages, which opens a Blade v... |
-| [webmonks-technologies/laravel-2fa](https://github.com/webmonks-technologies/laravel-2fa) | 2 | 2026-12-27 | Two-factor authentication for Laravel 10 to 13: email codes,... |
-| [yousef-aman/laravel-feedback-board](https://github.com/yousef-aman/laravel-feedback-board) | 9 | 2026-12-26 | Let your users talk. A report button, a developer board and ... |
-| [neuromomentum-ai/plexus](https://github.com/neuromomentum-ai/plexus) | 0 | 2026-12-26 | Plexus helps you add AI to the Laravel application you alrea... |
+| [ingsivan/reservapro](https://github.com/ingsivan/reservapro) | 0 | 2026-12-27 | Una plataforma para que negocios administren sus servicios, ... |
+| [mikeyperes/laravel-hexa-package-wordpress](https://github.com/mikeyperes/laravel-hexa-package-wordpress) | 0 | 2026-12-27 | HWS Package: WordPress REST API connector (create posts, upl... |
+| [mikeyperes/laravel-hexa-package-wptoolkit](https://github.com/mikeyperes/laravel-hexa-package-wptoolkit) | 0 | 2026-12-27 | HWS Package: cPanel WP Toolkit integration (WordPress instal... |
+| [mikeyperes/laravel-hexa-package-zerogpt](https://github.com/mikeyperes/laravel-hexa-package-zerogpt) | 0 | 2026-12-27 | ZeroGPT — AI content detection for Hexa Web Systems |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-27T06:31 | 4 | 1730 | 9157 |
 | 2026-12-27T00:42 | 11 | 1721 | 9154 |
 | 2026-12-26T18:24 | 5 | 1720 | 9143 |
 | 2026-12-26T12:27 | 3 | 1719 | 9138 |
@@ -95,7 +96,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | 2026-12-25T12:28 | 13 | 1709 | 9116 |
 | 2026-12-25T06:33 | 0 | 1722 | 9103 |
 | 2026-12-25T00:40 | 6 | 1717 | 9103 |
-| 2026-12-24T18:26 | 4 | 1718 | 9097 |
 
 ---
 

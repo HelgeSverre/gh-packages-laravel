@@ -2,13 +2,17 @@
 
 Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
-**Total packages tracked:** 9201  
-**Last updated:** 2026-12-28T00:43:44.851Z
+**Total packages tracked:** 9203  
+**Last updated:** 2026-12-28T06:43:18.387Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [viy122/lendly](https://github.com/viy122/lendly) | 0 | Rental marketplace with listings, requests, agreements and rental workflows. My ... |
+| [sanskar-mk2/web-forum](https://github.com/sanskar-mk2/web-forum) | 0 | Laravel based imageboard for submission as mini-project in the 3rd semester of M... |
+| [Tronergy/laravel-tron-payout-guard](https://github.com/Tronergy/laravel-tron-payout-guard) | 0 | Laravel job middleware that forecasts the TRX fee of a USDT (TRC-20) payout on T... |
+| [elgiborsolution/laravel-module-kit](https://github.com/elgiborsolution/laravel-module-kit) | 0 | Generate production-grade Laravel modules from a YAML spec using the elgiborsolu... |
 | [ariatapin/toko-tani](https://github.com/ariatapin/toko-tani) | 0 | Agricultural marketplace built with Laravel and PostgreSQL, featuring multi-sell... |
 | [hamzameziani/certwatch](https://github.com/hamzameziani/certwatch) | 0 | Self-hosted TLS certificate expiry and validity monitoring built with Laravel, L... |
 | [amyla-net/laravel-insights](https://github.com/amyla-net/laravel-insights) | 0 | Laravel package that reports daily totals for page views and confirmed contact s... |
@@ -25,10 +29,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | [muhammadrauf786/Laravel-Error-Explainer-AI](https://github.com/muhammadrauf786/Laravel-Error-Explainer-AI) | 0 | Laravel error explainer sketch: local exceptions in plain English. Read view, re... |
 | [iKarabella/laravel-sms4b](https://github.com/iKarabella/laravel-sms4b) | 0 | Laravel package for the sms4b.ru service |
 | [nourtantawy13/charityhub](https://github.com/nourtantawy13/charityhub) | 0 | Fundraising platform in Laravel 12 with a Filament admin: campaigns, Stripe and ... |
-| [Faundezz21/Vortex_Booking](https://github.com/Faundezz21/Vortex_Booking) | 2 | Sistema de reservas de salas con Laravel 13, Livewire 4, PostgreSQL y Docker. Ch... |
-| [webmonks-technologies/filament-india](https://github.com/webmonks-technologies/filament-india) | 0 | GSTIN, state and rupee fields for Filament panels of Indian businesses |
-| [webmonks-technologies/filament-encrypted-api-logs](https://github.com/webmonks-technologies/filament-encrypted-api-logs) | 0 | Read the encrypted API logs of your Laravel app in a Filament panel, for approve... |
-| [Lakshan-Madushanka/laravel-comments](https://github.com/Lakshan-Madushanka/laravel-comments) | 403 | Commenter — a feature-rich, self-hosted commenting system for Laravel (Livewire ... |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -59,26 +59,26 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [moonformoonica/SoyaCore](https://github.com/moonformoonica/SoyaCore) | 0 | 2026-12-28 | POS, QR self-order (SoyaScan), loyalty points (LoyalSeed), a... |
-| [PhilippKuhlmann/dokuvault](https://github.com/PhilippKuhlmann/dokuvault) | 2 | 2026-12-28 | Open-source, self-hosted IT documentation for MSPs — servers... |
-| [imabbas8/pak-pay](https://github.com/imabbas8/pak-pay) | 34 | 2026-12-28 | One Laravel API for Pakistani payment gateways: JazzCash, Ea... |
-| [fluxie-tech/fluxie-inbox](https://github.com/fluxie-tech/fluxie-inbox) | 0 | 2026-12-28 | Central de atendimento por WhatsApp, self-hosted: fila por s... |
-| [cape-ui/laravel-php](https://github.com/cape-ui/laravel-php) | 0 | 2026-12-28 | The Laravel backend for Cape UI: endpoints for the datagrid,... |
-| [roberteinsle/openwehr](https://github.com/roberteinsle/openwehr) | 2 | 2026-12-28 | Selbst gehostete Open-Source-Web-App für Freiwillige Feuerwe... |
-| [albertoarena/filament-truss](https://github.com/albertoarena/filament-truss) | 3 | 2026-12-28 | Live ER diagram (ERD) of your real database inside a Filamen... |
-| [liberusoftware/project-cms-laravel-php-filament](https://github.com/liberusoftware/project-cms-laravel-php-filament) | 127 | 2026-12-28 | CMS application written in Laravel 13 /  PHP 8.5 using Filam... |
-| [jeffersongoncalves/filament-qrcode-field](https://github.com/jeffersongoncalves/filament-qrcode-field) | 23 | 2026-12-28 | A Laravel Filament package that provides QR Code field funct... |
-| [jeffersongoncalves/filament-domternal-editor-field](https://github.com/jeffersongoncalves/filament-domternal-editor-field) | 1 | 2026-12-28 | A Filament form field that integrates the Domternal rich tex... |
-| [jeffersongoncalves/filament-action-export](https://github.com/jeffersongoncalves/filament-action-export) | 8 | 2026-12-28 | Export Filament tables to CSV, XLSX and PDF with preview and... |
-| [jeffersongoncalves/helpdeskkitv4](https://github.com/jeffersongoncalves/helpdeskkitv4) | 6 | 2026-12-28 | HelpDesk starter kit built on Laravel 13.x and Filament 4.x ... |
-| [jeffersongoncalves/filament-ace-editor-field](https://github.com/jeffersongoncalves/filament-ace-editor-field) | 4 | 2026-12-28 | A Laravel Filament field that integrates the Ace code editor... |
-| [jeffersongoncalves/mfakitv5](https://github.com/jeffersongoncalves/mfakitv5) | 3 | 2026-12-28 | MFAKit starter kit built on Laravel 13.x and Filament 5.x wi... |
-| [jeffersongoncalves/teamkitv5](https://github.com/jeffersongoncalves/teamkitv5) | 17 | 2026-12-28 | TeamKit starter kit built on Laravel 13.x and Filament 5.x w... |
-| [data-health-php/data-health](https://github.com/data-health-php/data-health) | 1 | 2026-12-28 | A Laravel package for detecting, verifying, organizing, and ... |
-| [capell-app/capell](https://github.com/capell-app/capell) | 7 | 2026-12-28 | Extensible Laravel CMS built on Filament, with multi-site an... |
-| [pushery/billing-for-laravel](https://github.com/pushery/billing-for-laravel) | 4 | 2026-12-28 | An all-in-one Laravel billing toolkit for subscriptions, inv... |
-| [benhartwich/leihregal](https://github.com/benhartwich/leihregal) | 0 | 2026-12-28 | Medienbibliothek mit Ausleihe, Reservierung und KI-gestützte... |
-| [njoguamos/laravel-otp](https://github.com/njoguamos/laravel-otp) | 8 | 2026-12-28 | Laravel OTP is a Laravel package that enables developers to ... |
+| [adamgreenwell/kitsune](https://github.com/adamgreenwell/kitsune) | 0 | 2026-12-28 | A multi-purpose content and application platform for Laravel... |
+| [dimmihq/dimmi-laravel](https://github.com/dimmihq/dimmi-laravel) | 0 | 2026-12-28 | Laravel package for dimmi. Read-only mirror: generated from ... |
+| [zeroit789/meetcita](https://github.com/zeroit789/meetcita) | 0 | 2026-12-28 | Reservas de citas autoalojadas para Laravel: calendario, cit... |
+| [internetdata/sdk-php-laravel](https://github.com/internetdata/sdk-php-laravel) | 0 | 2026-12-28 | Official Laravel middleware for the InternetData API. Attach... |
+| [nb3n/filament-record-nav](https://github.com/nb3n/filament-record-nav) | 17 | 2026-12-28 | A Laravel package that adds elegant next/previous record nav... |
+| [Lakshan-Madushanka/laravel-comments](https://github.com/Lakshan-Madushanka/laravel-comments) | 403 | 2026-12-28 | Commenter — a feature-rich, self-hosted commenting system fo... |
+| [escalated-dev/escalated-laravel](https://github.com/escalated-dev/escalated-laravel) | 34 | 2026-12-28 | Add a complete open-source helpdesk to Laravel. Support tick... |
+| [younusmyoffice/devicecare](https://github.com/younusmyoffice/devicecare) | 0 | 2026-12-28 | Open-source Laravel platform for electronics repair, refurbi... |
+| [devanoxltd/core](https://github.com/devanoxltd/core) | 0 | 2026-12-28 | Core package for Laravel projects providing module support, ... |
+| [relaticle/flowforge](https://github.com/relaticle/flowforge) | 422 | 2026-12-28 | Laravel Kanban boards with intelligent pagination, drag-and-... |
+| [laranail/package-tools](https://github.com/laranail/package-tools) | 0 | 2026-12-28 | Runtime base library for building Laravel packages: fluent P... |
+| [laranail/package-scaffolder](https://github.com/laranail/package-scaffolder) | 0 | 2026-12-28 | Laravel package scaffolder: generate complete, convention-re... |
+| [laranail/db-tools](https://github.com/laranail/db-tools) | 1 | 2026-12-28 | Standalone Laravel database utilities: UUID/ULID traits, sch... |
+| [ichinya/lekalo-php-laravel](https://github.com/ichinya/lekalo-php-laravel) | 0 | 2026-12-28 | Lekalo framework package for Laravel on top of the lekalo-ph... |
+| [qiick-io/excubia-core](https://github.com/qiick-io/excubia-core) | 1 | 2026-12-28 | Excubia: health checks for Laravel apps (lockfiles, EOL, vul... |
+| [scify/laravel-cookie-guard](https://github.com/scify/laravel-cookie-guard) | 146 | 2026-12-28 | A Laravel package that provides a Cookies consent floating w... |
+| [elgiborsolution/laravel-starter](https://github.com/elgiborsolution/laravel-starter) | 0 | 2026-12-28 | Laravel app template wired with all elgiborsolution packages... |
+| [johnpaulmedina/laravel-usps](https://github.com/johnpaulmedina/laravel-usps) | 36 | 2026-12-28 | Laravel USPS Package to integrate USPS Address |
+| [Tronergy/laravel-tron-payout-guard](https://github.com/Tronergy/laravel-tron-payout-guard) | 0 | 2026-12-28 | Laravel job middleware that forecasts the TRX fee of a USDT ... |
+| [viy122/lendly](https://github.com/viy122/lendly) | 0 | 2026-12-28 | Rental marketplace with listings, requests, agreements and r... |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-28T06:43 | 4 | 1730 | 9203 |
 | 2026-12-28T00:43 | 3 | 1732 | 9201 |
 | 2026-12-27T18:25 | 12 | 1725 | 9198 |
 | 2026-12-27T12:28 | 31 | 1705 | 9187 |
@@ -95,7 +96,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | 2026-12-26T12:27 | 3 | 1719 | 9138 |
 | 2026-12-26T06:31 | 1 | 1718 | 9136 |
 | 2026-12-26T00:39 | 9 | 1711 | 9135 |
-| 2026-12-25T18:26 | 11 | 1708 | 9126 |
 
 ---
 

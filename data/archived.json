@@ -3175,5 +3175,48 @@
     "discovered_at": "2026-02-19T00:44:48.867Z",
     "archived_at": "2026-12-27T18:25:37.827Z",
     "archive_reason": "Stale: not seen in search results and last pushed 365 days ago"
+  },
+  "saeedvir/laravelprofileprovider": {
+    "name": "saeedvir/LaravelProfileProvider",
+    "url": "https://github.com/saeedvir/LaravelProfileProvider",
+    "description": "aravel package to profile and analyze service provider performance with timing, memory usage and diagnostic analysis",
+    "stars": 2,
+    "forks": 0,
+    "topics": [
+      "laravel",
+      "laravel-package",
+      "optimization",
+      "package"
+    ],
+    "language": "PHP",
+    "license": "NOASSERTION",
+    "created_at": "2025-12-28T03:33:12Z",
+    "updated_at": "2026-02-17T10:14:45Z",
+    "pushed_at": "2025-12-28T03:56:52Z",
+    "discovered_at": "2026-02-19T00:44:48.867Z",
+    "archived_at": "2026-12-28T06:43:18.324Z",
+    "archive_reason": "Stale: not seen in search results and last pushed 365 days ago"
+  },
+  "saeedvir/laravel-pluginable": {
+    "name": "saeedvir/laravel-pluginable",
+    "url": "https://github.com/saeedvir/laravel-pluginable",
+    "description": "An extensive Laravel plugin system that provides automatic registration of routes, controllers, services, views, and configurations for modular application development.",
+    "stars": 2,
+    "forks": 0,
+    "topics": [
+      "laravel",
+      "laravel-package",
+      "modular",
+      "package",
+      "plugin"
+    ],
+    "language": "PHP",
+    "license": null,
+    "created_at": "2025-12-27T14:01:02Z",
+    "updated_at": "2026-01-06T07:24:50Z",
+    "pushed_at": "2025-12-28T02:47:17Z",
+    "discovered_at": "2026-02-19T00:44:48.867Z",
+    "archived_at": "2026-12-28T06:43:18.324Z",
+    "archive_reason": "Stale: not seen in search results and last pushed 365 days ago"
   }
 }

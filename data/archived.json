@@ -3218,5 +3218,37 @@
     "discovered_at": "2026-02-19T00:44:48.867Z",
     "archived_at": "2026-12-28T06:43:18.324Z",
     "archive_reason": "Stale: not seen in search results and last pushed 365 days ago"
+  },
+  "misterdebug/crud-generator-laravel": {
+    "name": "misterdebug/crud-generator-laravel",
+    "url": "https://github.com/misterdebug/crud-generator-laravel",
+    "description": "Create a Laravel 12 CRUD in a few seconds",
+    "stars": 318,
+    "forks": 42,
+    "topics": [
+      "composer-package",
+      "crud",
+      "crud-generator",
+      "generator",
+      "laravel",
+      "laravel-12",
+      "laravel-crud",
+      "laravel-crud-generator",
+      "laravel-package",
+      "laravel10",
+      "laravel11",
+      "laravel8",
+      "laravel9",
+      "rest",
+      "rest-api"
+    ],
+    "language": "PHP",
+    "license": null,
+    "created_at": "2016-11-11T19:28:17Z",
+    "updated_at": "2026-01-06T13:12:16Z",
+    "pushed_at": "2025-12-28T16:48:04Z",
+    "discovered_at": "2026-02-19T00:44:48.867Z",
+    "archived_at": "2026-12-28T18:26:56.167Z",
+    "archive_reason": "Stale: not seen in search results and last pushed 365 days ago"
   }
 }

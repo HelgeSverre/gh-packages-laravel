@@ -2,16 +2,23 @@
 
 Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
-**Total packages tracked:** 9244  
-**Last updated:** 2026-12-29T18:28:31.366Z
+**Total packages tracked:** 9251  
+**Last updated:** 2026-12-30T00:40:36.439Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [SanderMuller/dipcatch](https://github.com/SanderMuller/dipcatch) | 2 | Track product prices across the web. Get notified when a price drops more than y... |
+| [usepolar/laravel-ecommerce](https://github.com/usepolar/laravel-ecommerce) | 0 | A simple ecommerce solution for Laravel apps |
+| [arabybot/laravel-whatsapp-otp](https://github.com/arabybot/laravel-whatsapp-otp) | 0 | Phone login for Laravel with an OTP code on WhatsApp instead of SMS. Ready pages... |
+| [nevueweb/laravel-nevue](https://github.com/nevueweb/laravel-nevue) | 0 | Nevue web analytics for Laravel: see which post, ad, search or AI assistant brin... |
+| [bezhanSalleh/filament-panel-switch](https://github.com/bezhanSalleh/filament-panel-switch) | 164 | The Panel Switch Plugin for Filament offers a robust and customizable component ... |
+| [mix-code/mix-pixel](https://github.com/mix-code/mix-pixel) | 0 | A provider-independent Laravel conversion tracking package with integrated Faceb... |
+| [egyjs/dbml-to-laravel](https://github.com/egyjs/dbml-to-laravel) | 75 | Laravel package to generate Eloquent  models and migration files from DBML schem... |
 | [Tanzeel05/triage](https://github.com/Tanzeel05/triage) | 0 | Support helpdesk / ticketing system on the TALL stack (Laravel 12 + Livewire + T... |
 | [acocorp/treinaco.personal](https://github.com/acocorp/treinaco.personal) | 0 | Gestão de alunos e treinos para personal trainers: agenda, fases de treino, regi... |
-| [pdmfc/filament-ai-filters](https://github.com/pdmfc/filament-ai-filters) | 0 | Filter Filament tables by describing what you are looking for. AI fills in the f... |
+| [pdmfc/filament-ai-filters](https://github.com/pdmfc/filament-ai-filters) | 1 | Filter Filament tables by describing what you are looking for. AI fills in the f... |
 | [BrunosCode/twill-seo-geo](https://github.com/BrunosCode/twill-seo-geo) | 0 | SEO and GEO for Twill 3: SEO fields, head tags, sitemap, redirects, structured d... |
 | [BrunosCode/filament-live-preview](https://github.com/BrunosCode/filament-live-preview) | 0 | A live preview window for any Filament form, rendered by your own pages. |
 | [BrunosCode/filament-blocks](https://github.com/BrunosCode/filament-blocks) | 0 | Filament forms, a builder field and a relation manager for laravel-blocks, gener... |
@@ -22,13 +29,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | [01pay-io/crypto-payment-gateway-laravel](https://github.com/01pay-io/crypto-payment-gateway-laravel) | 0 | Crypto payment gateway package for Laravel 10–13: accept USDT, USDC, Bitcoin and... |
 | [itsumeshp/leaderboard](https://github.com/itsumeshp/leaderboard) | 0 | Laravel and Livewire leaderboard with daily, weekly and monthly rankings |
 | [imshailesh593/GaneshPandal](https://github.com/imshailesh593/GaneshPandal) | 0 | Community festival platform: aarti and mahaprasad bookings, games, certificates ... |
-| [MidnightHuntress/morph-track](https://github.com/MidnightHuntress/morph-track) | 0 | Tracks Laravel API and codebase changes |
-| [mohamedfathy9895/laravel-pdf-flipbook](https://github.com/mohamedfathy9895/laravel-pdf-flipbook) | 0 | PDF flipbook for Laravel: publish PDFs as page-flip magazines on your own server... |
-| [brx-zyy/cms](https://github.com/brx-zyy/cms) | 0 | The core Laravel CMS Composer package |
-| [jshubham1/bagisto-tally-sync](https://github.com/jshubham1/bagisto-tally-sync) | 0 | Open-source MIT Bagisto 2.5 package for Livekeeping-parity TallyPrime & Tally.ER... |
-| [Paymos-labs/bagisto-paymos](https://github.com/Paymos-labs/bagisto-paymos) | 0 | Official Paymos stablecoin payment gateway package for Bagisto 2.x / Laravel (US... |
-| [nagorikpay/nagorikpay-laravel](https://github.com/nagorikpay/nagorikpay-laravel) | 1 | NagorikPay payment gateway package for Laravel |
-| [s950329/laravel-notification-channel-line](https://github.com/s950329/laravel-notification-channel-line) | 1 | A laravel notification channel package for LINE |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -59,26 +59,26 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [triopsi/SplitNest](https://github.com/triopsi/SplitNest) | 2 | 2026-12-29 | SplitNest helps shared households manage budgets and split e... |
-| [pdmfc/filament-ai-filters](https://github.com/pdmfc/filament-ai-filters) | 0 | 2026-12-29 | Filter Filament tables by describing what you are looking fo... |
-| [jeffersongoncalves/filament-help-desk](https://github.com/jeffersongoncalves/filament-help-desk) | 17 | 2026-12-29 | Filament plugin for Help Desk ticket management — User, Oper... |
-| [forumwright/forumwright](https://github.com/forumwright/forumwright) | 0 | 2026-12-29 | Start here: your own community, a forum and a social network... |
-| [forumwright/core](https://github.com/forumwright/core) | 1 | 2026-12-29 | The software itself: discussions, groups, courses, guides an... |
-| [capell-app/capell](https://github.com/capell-app/capell) | 7 | 2026-12-29 | Extensible Laravel CMS built on Filament, with multi-site an... |
-| [adamgreenwell/kitsune](https://github.com/adamgreenwell/kitsune) | 0 | 2026-12-29 | A multi-purpose content and application platform for Laravel... |
-| [neuromomentum-ai/plexus](https://github.com/neuromomentum-ai/plexus) | 0 | 2026-12-29 | Plexus helps you add AI to the Laravel application you alrea... |
-| [atendwa/laravel-reporting](https://github.com/atendwa/laravel-reporting) | 0 | 2026-12-29 | Reports for Filament panels: filters, CSV and PDF files, sch... |
-| [BrunosCode/twill-seo-geo](https://github.com/BrunosCode/twill-seo-geo) | 0 | 2026-12-29 | SEO and GEO for Twill 3: SEO fields, head tags, sitemap, red... |
-| [jeffersongoncalves/laravel-help-desk](https://github.com/jeffersongoncalves/laravel-help-desk) | 13 | 2026-12-29 | A comprehensive help desk and ticket management system for L... |
-| [ash-jc-allen/email-utilities](https://github.com/ash-jc-allen/email-utilities) | 134 | 2026-12-29 | A small Laravel package that can be used for interacting wit... |
-| [01pay-io/crypto-payment-gateway-laravel](https://github.com/01pay-io/crypto-payment-gateway-laravel) | 0 | 2026-12-29 | Crypto payment gateway package for Laravel 10–13: accept USD... |
-| [m77mdabdo/riyadat_al_jawhara](https://github.com/m77mdabdo/riyadat_al_jawhara) | 0 | 2026-12-29 | Bilingual (Arabic/English) website, stone catalogue, CRM and... |
-| [amyla-net/laravel-insights](https://github.com/amyla-net/laravel-insights) | 0 | 2026-12-29 | Laravel package that reports daily totals for page views and... |
-| [atendwa/filament-feedback](https://github.com/atendwa/filament-feedback) | 0 | 2026-12-29 | Collects feedback from the people who use your application, ... |
-| [atendwa/nativephp-sms-reader](https://github.com/atendwa/nativephp-sms-reader) | 3 | 2026-12-29 | Reads SMS messages on Android in NativePHP Mobile apps, and ... |
-| [atendwa/filament-workspace-avatars](https://github.com/atendwa/filament-workspace-avatars) | 0 | 2026-12-29 | Shows the Google Workspace photo of each user in your Filame... |
-| [yousef-aman/laravel-feedback-board](https://github.com/yousef-aman/laravel-feedback-board) | 9 | 2026-12-29 | Let your users talk. A report button, a developer board and ... |
-| [Pvngu/laravel-chat](https://github.com/Pvngu/laravel-chat) | 0 | 2026-12-29 | pvngu/laravel-chat: Laravel backend package for @pvngu/vue-c... |
+| [adamgreenwell/kitsune](https://github.com/adamgreenwell/kitsune) | 0 | 2026-12-30 | A multi-purpose content and application platform for Laravel... |
+| [livetennisapi/livetennisapi-laravel](https://github.com/livetennisapi/livetennisapi-laravel) | 0 | 2026-12-30 | Laravel package for the Live Tennis API, with a facade, conf... |
+| [ArtisanPack-UI/accessibility](https://github.com/ArtisanPack-UI/accessibility) | 0 | 2026-12-30 | Build inclusive and compliant web applications with essentia... |
+| [qiick-io/excubia-core](https://github.com/qiick-io/excubia-core) | 1 | 2026-12-30 | Excubia: health checks for Laravel apps (lockfiles, EOL, vul... |
+| [capell-app/capell](https://github.com/capell-app/capell) | 7 | 2026-12-30 | Extensible Laravel CMS built on Filament, with multi-site an... |
+| [elgiborsolution/laravel-starter](https://github.com/elgiborsolution/laravel-starter) | 0 | 2026-12-30 | Laravel app template wired with all elgiborsolution packages... |
+| [jeffersongoncalves/laravel-teams](https://github.com/jeffersongoncalves/laravel-teams) | 1 | 2026-12-30 | A Laravel package that adds Teams, memberships, and team inv... |
+| [TosunDebug/saas-preflight](https://github.com/TosunDebug/saas-preflight) | 0 | 2026-12-30 | Twelve local checks for Laravel queues, tenant isolation, sc... |
+| [TosunDebug/laravel-contractguard](https://github.com/TosunDebug/laravel-contractguard) | 0 | 2026-12-30 | Find Blade forms pointing to missing Laravel routes or using... |
+| [arabybot/laravel-whatsapp-otp](https://github.com/arabybot/laravel-whatsapp-otp) | 0 | 2026-12-30 | Phone login for Laravel with an OTP code on WhatsApp instead... |
+| [jeffersongoncalves/filament-quebec-pia](https://github.com/jeffersongoncalves/filament-quebec-pia) | 2 | 2026-12-30 | Filament admin for Quebec Law 25 privacy impact assessments:... |
+| [BrendonPietro/laravel-admin-panel](https://github.com/BrendonPietro/laravel-admin-panel) | 0 | 2026-12-30 | Reusable, framework-free admin panel for Laravel 13 (Blade, ... |
+| [jeffersongoncalves/filament-plausible](https://github.com/jeffersongoncalves/filament-plausible) | 4 | 2026-12-30 | Filament plugin to integrate Plausible Analytics with a sett... |
+| [yousef-aman/laravel-feedback-board](https://github.com/yousef-aman/laravel-feedback-board) | 9 | 2026-12-30 | Let your users talk. A report button, a developer board and ... |
+| [pushery/sqlens-for-laravel](https://github.com/pushery/sqlens-for-laravel) | 11 | 2026-12-30 | Database safety for Laravel on PostgreSQL and MySQL. SQLens ... |
+| [cativo23/amigo-tcg](https://github.com/cativo23/amigo-tcg) | 0 | 2026-12-30 | Personal Pokémon TCG collection tracker with daily-synced ma... |
+| [pushery/legal-consent-for-laravel](https://github.com/pushery/legal-consent-for-laravel) | 4 | 2026-12-30 | Built to support GDPR/DSGVO-compliant legal consent workflow... |
+| [pnscripts/filament-sheafgate-lite](https://github.com/pnscripts/filament-sheafgate-lite) | 0 | 2026-12-30 | Free Filament 5 import action for XLSX, ODS and CSV files th... |
+| [mix-code/mix-pixel](https://github.com/mix-code/mix-pixel) | 0 | 2026-12-30 | A provider-independent Laravel conversion tracking package w... |
+| [jbxonline/anslet](https://github.com/jbxonline/anslet) | 0 | 2026-12-29 | Laravel SaaS Business Support package |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-30T00:40 | 7 | 1738 | 9251 |
 | 2026-12-29T18:28 | 11 | 1737 | 9244 |
 | 2026-12-29T12:29 | 9 | 1738 | 9234 |
 | 2026-12-29T06:34 | 2 | 1744 | 9226 |
@@ -95,7 +96,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | 2026-12-28T06:43 | 4 | 1730 | 9203 |
 | 2026-12-28T00:43 | 3 | 1732 | 9201 |
 | 2026-12-27T18:25 | 12 | 1725 | 9198 |
-| 2026-12-27T12:28 | 31 | 1705 | 9187 |
 
 ---
 

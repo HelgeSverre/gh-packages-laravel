@@ -2,33 +2,33 @@
 
 Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
-**Total packages tracked:** 9260  
-**Last updated:** 2026-12-30T12:29:53.658Z
+**Total packages tracked:** 9274  
+**Last updated:** 2026-12-30T18:27:48.023Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [ibrahem-kezzo/Multi-salon-appointment-booking-system](https://github.com/ibrahem-kezzo/Multi-salon-appointment-booking-system) | 1 | End-to-end multi-salon discovery & appointment booking platform built with Larav... |
+| [RyanPeacan/tarmac](https://github.com/RyanPeacan/tarmac) | 0 | Self-hosted task board that people and AI agents share |
+| [TopalliAlesjo/Tracker](https://github.com/TopalliAlesjo/Tracker) | 0 | Self-hosted issue tracker with configurable workflows, per-customer access, REST... |
+| [jiordiviera/filament-soft-theme](https://github.com/jiordiviera/filament-soft-theme) | 0 | A soft, compact and customisable theme for Filament panels. No build step. |
+| [SeadSilajdzic/ssdev-laravel-api-contracts](https://github.com/SeadSilajdzic/ssdev-laravel-api-contracts) | 0 | API response contract snapshot testing for Laravel — catch breaking changes befo... |
+| [p5ych0/email-validator](https://github.com/p5ych0/email-validator) | 0 | Laravel email validator for PHP with disposable email detection, Unicode spoof c... |
+| [GalantisHQ/galantis-engine-php](https://github.com/GalantisHQ/galantis-engine-php) | 0 | PHP package for Galantis Engine: send email and WhatsApp messages with one API. ... |
+| [laradarapp/laradar-beacon](https://github.com/laradarapp/laradar-beacon) | 0 | Laravel package that records what an application does, for Laradar |
+| [arup4066/sbi-nextgen-eis](https://github.com/arup4066/sbi-nextgen-eis) | 0 | bi-nextgen-eis is a Laravel package designed to integrate applications with the ... |
+| [raulfraile/ladybug-laravel](https://github.com/raulfraile/ladybug-laravel) | 0 | Laravel package for Ladybug, a simple PHP variable dumper: models, collections a... |
+| [fallahalireza/laravel-php-jalali](https://github.com/fallahalireza/laravel-php-jalali) | 0 | Jalali (Solar Hijri) calendar package for Laravel PHP |
+| [melemmel/mel-modular-installer](https://github.com/melemmel/mel-modular-installer) | 0 | A Laravel package for building modular monolith applications with Artisan comman... |
+| [lphilippo/laravel-castable-form-request](https://github.com/lphilippo/laravel-castable-form-request) | 8 | Laravel/Lumen package to add Eloquent-like casts to Form Requests |
+| [TA-Brasschaat/laravel-auth-client](https://github.com/TA-Brasschaat/laravel-auth-client) | 0 | Laravel Composer package for connecting internal web applications to the central... |
+| [abdu1hanan/Relay](https://github.com/abdu1hanan/Relay) | 0 | A professional workspace chat application designed as a drop-in, open-source Lar... |
 | [usnunesdev/laravel-gestao-contratos](https://github.com/usnunesdev/laravel-gestao-contratos) | 0 | Aplicação didática para aulas de desenvolvimento: gestão de contratos com contro... |
 | [ZeinabRadwan/Accounting-System](https://github.com/ZeinabRadwan/Accounting-System) | 0 | Accounting and inventory system: sales, purchases, stock, treasury, expenses, br... |
 | [dCreations-Freelance/Client-Flow](https://github.com/dCreations-Freelance/Client-Flow) | 0 | Portal open source para que freelancers y agencias gestionen clientes, proyectos... |
 | [datashaman/explicate](https://github.com/datashaman/explicate) | 0 | Collaborative workspace where teams write, organise and publish posts with help ... |
 | [automatio-co/laravel-automatio](https://github.com/automatio-co/laravel-automatio) | 0 | The Automatio agent in Laravel: hand it research and web tasks from your queue a... |
-| [M4Dev-code/shamcash-laravel](https://github.com/M4Dev-code/shamcash-laravel) | 0 | Laravel SDK for ShamCash . use the official Gateway but it is not an official ve... |
-| [berejant/kneu-laravel-socialite-provider](https://github.com/berejant/kneu-laravel-socialite-provider) | 0 | KNEU Provider for package laravel/socialite |
-| [edvinHdyt/pbw-web-sudah-rusak-kel-4](https://github.com/edvinHdyt/pbw-web-sudah-rusak-kel-4) | 0 | Platform web layanan perbaikan perangkat teknologi berbasis Laravel, Filament v3... |
-| [JoDeveloper/filament-dga-components](https://github.com/JoDeveloper/filament-dga-components) | 1 | Unofficial community package with 70 Arabic and English components for Filament ... |
-| [SanderMuller/dipcatch](https://github.com/SanderMuller/dipcatch) | 2 | Track product prices across the web. Get notified when a price drops more than y... |
-| [usepolar/laravel-ecommerce](https://github.com/usepolar/laravel-ecommerce) | 0 | A simple ecommerce solution for Laravel apps |
-| [arabybot/laravel-whatsapp-otp](https://github.com/arabybot/laravel-whatsapp-otp) | 0 | Phone login for Laravel with an OTP code on WhatsApp instead of SMS. Ready pages... |
-| [nevueweb/laravel-nevue](https://github.com/nevueweb/laravel-nevue) | 0 | Nevue web analytics for Laravel: see which post, ad, search or AI assistant brin... |
-| [bezhanSalleh/filament-panel-switch](https://github.com/bezhanSalleh/filament-panel-switch) | 164 | The Panel Switch Plugin for Filament offers a robust and customizable component ... |
-| [mix-code/mix-pixel](https://github.com/mix-code/mix-pixel) | 0 | A provider-independent Laravel conversion tracking package with integrated Faceb... |
-| [egyjs/dbml-to-laravel](https://github.com/egyjs/dbml-to-laravel) | 75 | Laravel package to generate Eloquent  models and migration files from DBML schem... |
-| [Tanzeel05/triage](https://github.com/Tanzeel05/triage) | 0 | Support helpdesk / ticketing system on the TALL stack (Laravel 12 + Livewire + T... |
-| [acocorp/treinaco.personal](https://github.com/acocorp/treinaco.personal) | 0 | Gestão de alunos e treinos para personal trainers: agenda, fases de treino, regi... |
-| [pdmfc/filament-ai-filters](https://github.com/pdmfc/filament-ai-filters) | 1 | Filter Filament tables by describing what you are looking for. AI fills in your ... |
-| [BrunosCode/twill-seo-geo](https://github.com/BrunosCode/twill-seo-geo) | 0 | SEO and GEO for Twill 3: SEO fields, head tags, sitemap, redirects, structured d... |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -59,26 +59,26 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [kruger1984/family_budget](https://github.com/kruger1984/family_budget) | 0 | 2026-12-30 | Family budgeting app: shared accounts, categories, income, e... |
-| [AlwaysCuriousCo/package-pipeline](https://github.com/AlwaysCuriousCo/package-pipeline) | 131 | 2026-12-30 | Your software. Your distribution. Your terms. |
-| [jeffersongoncalves/filament-quebec-requests](https://github.com/jeffersongoncalves/filament-quebec-requests) | 2 | 2026-12-30 | Filament admin for Quebec Law 25 requests: access, portabili... |
-| [Flatroy/laravel-apify](https://github.com/Flatroy/laravel-apify) | 3 | 2026-12-30 | A Laravel package that provides a convenient interface for i... |
-| [makroz/mk-director-laravel](https://github.com/makroz/mk-director-laravel) | 0 | 2026-12-30 | Laravel package for mk-director monorepo — admin module scaf... |
-| [filagora/filagora-forums](https://github.com/filagora/filagora-forums) | 0 | 2026-12-30 | Filagora forums: forum groups, forums, threads and posts, vi... |
-| [Laravel-Backpack/demo](https://github.com/Laravel-Backpack/demo) | 342 | 2026-12-30 | A working demo of Laravel with all Backpack packages install... |
-| [emoop/easyco](https://github.com/emoop/easyco) | 0 | 2026-12-30 | EasyCo is a modular Laravel commerce platform. Rather than o... |
-| [capell-app/capell](https://github.com/capell-app/capell) | 7 | 2026-12-30 | Extensible Laravel CMS built on Filament, with multi-site an... |
-| [laravel/package-skeleton](https://github.com/laravel/package-skeleton) | 73 | 2026-12-30 | Skeleton for Laravel packages |
-| [neuromomentum-ai/plexus](https://github.com/neuromomentum-ai/plexus) | 0 | 2026-12-30 | Plexus helps you add AI to the Laravel application you alrea... |
-| [unitpostcom/unitpost-laravel](https://github.com/unitpostcom/unitpost-laravel) | 0 | 2026-12-30 | Laravel package for Unitpost: send email and SMS |
-| [jeffersongoncalves/laravel-matomo](https://github.com/jeffersongoncalves/laravel-matomo) | 5 | 2026-12-30 | A Laravel package that integrates Matomo Analytics tracking ... |
-| [founden-bot/filament-image-annotation](https://github.com/founden-bot/filament-image-annotation) | 1 | 2026-12-30 | Image annotation for Laravel Filament 3, 4 and 5: a FileUplo... |
+| [Power-Components/turbine](https://github.com/Power-Components/turbine) | 2 | 2026-12-30 | Framework-agnostic data engine for Laravel (search, filters,... |
 | [adamgreenwell/kitsune](https://github.com/adamgreenwell/kitsune) | 0 | 2026-12-30 | A multi-purpose content and application platform for Laravel... |
-| [haakco/custd-sdk-laravel](https://github.com/haakco/custd-sdk-laravel) | 0 | 2026-12-30 | Laravel integration for Custd (read-only mirror of custd-sdk... |
-| [pdmfc/filament-ai-filters](https://github.com/pdmfc/filament-ai-filters) | 1 | 2026-12-30 | Filter Filament tables by describing what you are looking fo... |
-| [stefanzweifel/laravel-backup-restore](https://github.com/stefanzweifel/laravel-backup-restore) | 218 | 2026-12-30 | A package to restore database backups made with spatie/larav... |
-| [roberteinsle/openwehr](https://github.com/roberteinsle/openwehr) | 2 | 2026-12-30 | Selbst gehostete Open-Source-Web-App für Freiwillige Feuerwe... |
-| [HRADigital/php-datatypes-laravel-doctrine](https://github.com/HRADigital/php-datatypes-laravel-doctrine) | 0 | 2026-12-30 | Persist PHP Datatypes value objects with Doctrine DBAL - Lar... |
+| [capell-app/capell](https://github.com/capell-app/capell) | 7 | 2026-12-30 | Extensible Laravel CMS built on Filament, with multi-site an... |
+| [dskripchenko/laravel-admin](https://github.com/dskripchenko/laravel-admin) | 1 | 2026-12-30 | Laravel admin panel constructor — Resource-first CRUD, Vue 3... |
+| [calebdw/phpstan-laravel](https://github.com/calebdw/phpstan-laravel) | 39 | 2026-12-30 | A PHPStan extension for analysis of Laravel applications and... |
+| [fallahalireza/laravel-php-jalali](https://github.com/fallahalireza/laravel-php-jalali) | 0 | 2026-12-30 | Jalali (Solar Hijri) calendar package for Laravel PHP |
+| [jonytonet/ptah](https://github.com/jonytonet/ptah) | 2 | 2026-12-30 | Ptah — Laravel package that forges complete module structure... |
+| [NativePHP/nativephp.com](https://github.com/NativePHP/nativephp.com) | 340 | 2026-12-30 | The NativePHP website |
+| [01pay-io/crypto-payment-gateway-laravel](https://github.com/01pay-io/crypto-payment-gateway-laravel) | 0 | 2026-12-30 | Crypto payment gateway package for Laravel 10–13: accept USD... |
+| [nereauweb/mercatura](https://github.com/nereauweb/mercatura) | 0 | 2026-12-30 | Open-source e-commerce core for B2B and B2C shops on Laravel... |
+| [cativo23/amigo-tcg](https://github.com/cativo23/amigo-tcg) | 0 | 2026-12-30 | Personal Pokémon TCG collection tracker with daily-synced ma... |
+| [StoryKode/Krubot](https://github.com/StoryKode/Krubot) | 3 | 2026-12-30 | The Ultimate Laravel DX for building Enterprise bot architec... |
+| [neuromomentum-ai/plexus](https://github.com/neuromomentum-ai/plexus) | 0 | 2026-12-30 | Plexus helps you add AI to the Laravel application you alrea... |
+| [younusmyoffice/devicecare](https://github.com/younusmyoffice/devicecare) | 0 | 2026-12-30 | Open-source Laravel platform for electronics repair, refurbi... |
+| [jiordiviera/filament-soft-theme](https://github.com/jiordiviera/filament-soft-theme) | 0 | 2026-12-30 | A soft, compact and customisable theme for Filament panels. ... |
+| [lara-zeus/bolt](https://github.com/lara-zeus/bolt) | 243 | 2026-12-30 | form builder for your users, with so many use cases |
+| [lara-zeus/sky](https://github.com/lara-zeus/sky) | 216 | 2026-12-30 | CMS for your website. it include posts, pages, tags, and cat... |
+| [diekantankys/strepen](https://github.com/diekantankys/strepen) | 5 | 2026-12-30 | The strepen system of Scouting Die Kantanky's |
+| [GalantisHQ/galantis-engine-php](https://github.com/GalantisHQ/galantis-engine-php) | 0 | 2026-12-30 | PHP package for Galantis Engine: send email and WhatsApp mes... |
+| [sinemacula/laravel-iam](https://github.com/sinemacula/laravel-iam) | 0 | 2026-12-30 | Identity and access management for Laravel: installs the aut... |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-30T18:27 | 15 | 1737 | 9274 |
 | 2026-12-30T12:29 | 7 | 1737 | 9260 |
 | 2026-12-30T06:33 | 2 | 1743 | 9253 |
 | 2026-12-30T00:40 | 7 | 1738 | 9251 |
@@ -95,7 +96,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | 2026-12-29T00:49 | 4 | 1732 | 9224 |
 | 2026-12-28T18:26 | 13 | 1722 | 9221 |
 | 2026-12-28T12:30 | 6 | 1732 | 9209 |
-| 2026-12-28T06:43 | 4 | 1730 | 9203 |
 
 ---
 

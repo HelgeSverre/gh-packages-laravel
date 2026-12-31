@@ -2,13 +2,18 @@
 
 Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
-**Total packages tracked:** 9274  
-**Last updated:** 2026-12-30T18:27:48.023Z
+**Total packages tracked:** 9279  
+**Last updated:** 2026-12-31T00:39:09.512Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [mkantem/reclamnet](https://github.com/mkantem/reclamnet) | 0 | Open-source ISP outage tracker, bill-credit calculator, and bilingual (FR/EN) PD... |
+| [jdias95/laravel-asana](https://github.com/jdias95/laravel-asana) | 1 | A typed Laravel SDK for the Asana API, with webhooks, event feeds, file uploads ... |
+| [birchseek/laravel](https://github.com/birchseek/laravel) | 0 | Receives SEO articles from BirchSeek in a Laravel app: signature check, typed ar... |
+| [MohamedLamineTbal/tinker-safe](https://github.com/MohamedLamineTbal/tinker-safe) | 0 | Tinker Safe is a Laravel package. It adds the command `php artisan tinker:safe`,... |
+| [4jawaly-api/4jawaly-laravel-SDK](https://github.com/4jawaly-api/4jawaly-laravel-SDK) | 0 | Laravel package for the 4Jawaly SMS gateway: send SMS, retrieve sender names and... |
 | [ibrahem-kezzo/Multi-salon-appointment-booking-system](https://github.com/ibrahem-kezzo/Multi-salon-appointment-booking-system) | 1 | End-to-end multi-salon discovery & appointment booking platform built with Larav... |
 | [RyanPeacan/tarmac](https://github.com/RyanPeacan/tarmac) | 0 | Self-hosted task board that people and AI agents share |
 | [TopalliAlesjo/Tracker](https://github.com/TopalliAlesjo/Tracker) | 0 | Self-hosted issue tracker with configurable workflows, per-customer access, REST... |
@@ -24,11 +29,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | [lphilippo/laravel-castable-form-request](https://github.com/lphilippo/laravel-castable-form-request) | 8 | Laravel/Lumen package to add Eloquent-like casts to Form Requests |
 | [TA-Brasschaat/laravel-auth-client](https://github.com/TA-Brasschaat/laravel-auth-client) | 0 | Laravel Composer package for connecting internal web applications to the central... |
 | [abdu1hanan/Relay](https://github.com/abdu1hanan/Relay) | 0 | A professional workspace chat application designed as a drop-in, open-source Lar... |
-| [usnunesdev/laravel-gestao-contratos](https://github.com/usnunesdev/laravel-gestao-contratos) | 0 | Aplicação didática para aulas de desenvolvimento: gestão de contratos com contro... |
-| [ZeinabRadwan/Accounting-System](https://github.com/ZeinabRadwan/Accounting-System) | 0 | Accounting and inventory system: sales, purchases, stock, treasury, expenses, br... |
-| [dCreations-Freelance/Client-Flow](https://github.com/dCreations-Freelance/Client-Flow) | 0 | Portal open source para que freelancers y agencias gestionen clientes, proyectos... |
-| [datashaman/explicate](https://github.com/datashaman/explicate) | 0 | Collaborative workspace where teams write, organise and publish posts with help ... |
-| [automatio-co/laravel-automatio](https://github.com/automatio-co/laravel-automatio) | 0 | The Automatio agent in Laravel: hand it research and web tasks from your queue a... |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -59,26 +59,26 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [Power-Components/turbine](https://github.com/Power-Components/turbine) | 2 | 2026-12-30 | Framework-agnostic data engine for Laravel (search, filters,... |
-| [adamgreenwell/kitsune](https://github.com/adamgreenwell/kitsune) | 0 | 2026-12-30 | A multi-purpose content and application platform for Laravel... |
-| [capell-app/capell](https://github.com/capell-app/capell) | 7 | 2026-12-30 | Extensible Laravel CMS built on Filament, with multi-site an... |
-| [dskripchenko/laravel-admin](https://github.com/dskripchenko/laravel-admin) | 1 | 2026-12-30 | Laravel admin panel constructor — Resource-first CRUD, Vue 3... |
-| [calebdw/phpstan-laravel](https://github.com/calebdw/phpstan-laravel) | 39 | 2026-12-30 | A PHPStan extension for analysis of Laravel applications and... |
-| [fallahalireza/laravel-php-jalali](https://github.com/fallahalireza/laravel-php-jalali) | 0 | 2026-12-30 | Jalali (Solar Hijri) calendar package for Laravel PHP |
-| [jonytonet/ptah](https://github.com/jonytonet/ptah) | 2 | 2026-12-30 | Ptah — Laravel package that forges complete module structure... |
-| [NativePHP/nativephp.com](https://github.com/NativePHP/nativephp.com) | 340 | 2026-12-30 | The NativePHP website |
-| [01pay-io/crypto-payment-gateway-laravel](https://github.com/01pay-io/crypto-payment-gateway-laravel) | 0 | 2026-12-30 | Crypto payment gateway package for Laravel 10–13: accept USD... |
-| [nereauweb/mercatura](https://github.com/nereauweb/mercatura) | 0 | 2026-12-30 | Open-source e-commerce core for B2B and B2C shops on Laravel... |
-| [cativo23/amigo-tcg](https://github.com/cativo23/amigo-tcg) | 0 | 2026-12-30 | Personal Pokémon TCG collection tracker with daily-synced ma... |
-| [StoryKode/Krubot](https://github.com/StoryKode/Krubot) | 3 | 2026-12-30 | The Ultimate Laravel DX for building Enterprise bot architec... |
-| [neuromomentum-ai/plexus](https://github.com/neuromomentum-ai/plexus) | 0 | 2026-12-30 | Plexus helps you add AI to the Laravel application you alrea... |
-| [younusmyoffice/devicecare](https://github.com/younusmyoffice/devicecare) | 0 | 2026-12-30 | Open-source Laravel platform for electronics repair, refurbi... |
-| [jiordiviera/filament-soft-theme](https://github.com/jiordiviera/filament-soft-theme) | 0 | 2026-12-30 | A soft, compact and customisable theme for Filament panels. ... |
-| [lara-zeus/bolt](https://github.com/lara-zeus/bolt) | 243 | 2026-12-30 | form builder for your users, with so many use cases |
-| [lara-zeus/sky](https://github.com/lara-zeus/sky) | 216 | 2026-12-30 | CMS for your website. it include posts, pages, tags, and cat... |
-| [diekantankys/strepen](https://github.com/diekantankys/strepen) | 5 | 2026-12-30 | The strepen system of Scouting Die Kantanky's |
-| [GalantisHQ/galantis-engine-php](https://github.com/GalantisHQ/galantis-engine-php) | 0 | 2026-12-30 | PHP package for Galantis Engine: send email and WhatsApp mes... |
-| [sinemacula/laravel-iam](https://github.com/sinemacula/laravel-iam) | 0 | 2026-12-30 | Identity and access management for Laravel: installs the aut... |
+| [guilhermepolicarpo/llumo](https://github.com/guilhermepolicarpo/llumo) | 0 | 2026-12-31 | Sistema de gestão para centros espíritas: assistidos, agenda... |
+| [capell-app/capell](https://github.com/capell-app/capell) | 7 | 2026-12-31 | Extensible Laravel CMS built on Filament, with multi-site an... |
+| [jeffersongoncalves/laravel-simple-analytics](https://github.com/jeffersongoncalves/laravel-simple-analytics) | 1 | 2026-12-31 | Simple Analytics for Laravel: inject the tracking script in ... |
+| [jeffersongoncalves/filament-one-time-operations](https://github.com/jeffersongoncalves/filament-one-time-operations) | 2 | 2026-12-31 | This is a Laravel Filament package that provides a One Time ... |
+| [SanderMuller/dipcatch](https://github.com/SanderMuller/dipcatch) | 2 | 2026-12-31 | Track product prices across the web. Get notified when a pri... |
+| [spokospace/filament-ops-notify](https://github.com/spokospace/filament-ops-notify) | 2 | 2026-12-31 | Ops notifications (inquiries, errors, builds) for Laravel + ... |
+| [venturedrake/laravel-crm](https://github.com/venturedrake/laravel-crm) | 483 | 2026-12-31 | Open Source Laravel CRM Package |
+| [nvdigitalsolutions/nvoos-laravel-adapter](https://github.com/nvdigitalsolutions/nvoos-laravel-adapter) | 1 | 2026-12-31 | Concrete implementations of the 9 domain interfaces from nvo... |
+| [jeffersongoncalves/filament-goatcounter](https://github.com/jeffersongoncalves/filament-goatcounter) | 1 | 2026-12-31 | Filament plugin for GoatCounter: injects the tracking script... |
+| [nae6/flea-market-app](https://github.com/nae6/flea-market-app) | 1 | 2026-12-31 | CoachTech 模擬案件1 |
+| [sinemacula/laravel-modules](https://github.com/sinemacula/laravel-modules) | 0 | 2026-12-31 | A lightweight, convention-driven modular architecture packag... |
+| [sinemacula/laravel-resource-exporter](https://github.com/sinemacula/laravel-resource-exporter) | 0 | 2026-12-31 | A Laravel package that provides flexible and extensible reso... |
+| [sinemacula/laravel-iam](https://github.com/sinemacula/laravel-iam) | 0 | 2026-12-31 | Identity and access management for Laravel: installs the aut... |
+| [ayjed/SitePulse](https://github.com/ayjed/SitePulse) | 41 | 2026-12-31 | Lightweight, self-hosted website uptime monitoring, TLS expi... |
+| [luinuxscl/lnx](https://github.com/luinuxscl/lnx) | 0 | 2026-12-31 | Kit de desarrollo Laravel + Livewire (MIT) de LikePlatform: ... |
+| [laradarapp/laradar-beacon](https://github.com/laradarapp/laradar-beacon) | 0 | 2026-12-31 | Laravel package that records what an application does, for L... |
+| [pushery/legal-consent-for-laravel](https://github.com/pushery/legal-consent-for-laravel) | 5 | 2026-12-31 | Built to support GDPR/DSGVO-compliant legal consent workflow... |
+| [pushery/polyslug-for-laravel](https://github.com/pushery/polyslug-for-laravel) | 6 | 2026-12-31 | Polyslug gives Laravel Eloquent models multilingual, polymor... |
+| [jeffersongoncalves/laravel-image-cache](https://github.com/jeffersongoncalves/laravel-image-cache) | 1 | 2026-12-31 | SSRF-safe remote image fetch-and-cache for Laravel: pinned r... |
+| [barthjs/fin-tracker](https://github.com/barthjs/fin-tracker) | 1 | 2026-12-31 | Personal finance manager |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-31T00:39 | 5 | 1746 | 9279 |
 | 2026-12-30T18:27 | 15 | 1737 | 9274 |
 | 2026-12-30T12:29 | 7 | 1737 | 9260 |
 | 2026-12-30T06:33 | 2 | 1743 | 9253 |
@@ -95,7 +96,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | 2026-12-29T06:34 | 2 | 1744 | 9226 |
 | 2026-12-29T00:49 | 4 | 1732 | 9224 |
 | 2026-12-28T18:26 | 13 | 1722 | 9221 |
-| 2026-12-28T12:30 | 6 | 1732 | 9209 |
 
 ---
 

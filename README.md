@@ -2,33 +2,33 @@
 
 Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
-**Total packages tracked:** 9288  
-**Last updated:** 2026-12-31T12:29:08.354Z
+**Total packages tracked:** 9329  
+**Last updated:** 2026-12-31T18:26:37.830Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
-| [Iqbolshoh/sam-ecobench.uz](https://github.com/Iqbolshoh/sam-ecobench.uz) | 5 | 🌿 Sam EcoBench 🚀 – A company website with: 🛍 Product catalogue, 📰 News, 🛠 F... |
-| [Iqbolshoh/laravel-business-website](https://github.com/Iqbolshoh/laravel-business-website) | 3 | 🏢 Laravel Business Website 🚀 – A company site with: 🖼 Banner slider, 🛍 Produ... |
-| [sliusardev/hata-shop](https://github.com/sliusardev/hata-shop) | 0 | A shop for Hata, the content management framework for Laravel: multilingual cata... |
-| [amwal-pay/laravel_package](https://github.com/amwal-pay/laravel_package) | 2 |  |
-| [webdevshayan/laravel-webhook-guard](https://github.com/webdevshayan/laravel-webhook-guard) | 0 | Laravel package: webhook signature verification + idempotency + replay protectio... |
-| [TamkeenTech/laravel-payfort](https://github.com/TamkeenTech/laravel-payfort) | 5 | Laravel payfort package |
-| [lets-make-dev/livewire-security](https://github.com/lets-make-dev/livewire-security) | 0 | Ban the IPs that probe your Livewire app: object-injection payloads, Livewire ta... |
-| [onstage2426/fuzor-scout](https://github.com/onstage2426/fuzor-scout) | 0 | Laravel Scout engine for Fuzor: search your models with typo tolerance, filters,... |
-| [Lakshan-Madushanka/laravel-comments-admin-panel](https://github.com/Lakshan-Madushanka/laravel-comments-admin-panel) | 17 | Admin panel for the laravel-comments package |
-| [liangzhhai/clawhunt-19558-laravel-vue-bugfix](https://github.com/liangzhhai/clawhunt-19558-laravel-vue-bugfix) | 0 | ClawHunt problem 19558 delivery: Laravel + Vue defect-fix task package (defectiv... |
-| [mkantem/reclamnet](https://github.com/mkantem/reclamnet) | 0 | Open-source ISP outage tracker, bill-credit calculator, and bilingual (FR/EN) PD... |
-| [jdias95/laravel-asana](https://github.com/jdias95/laravel-asana) | 1 | A typed Laravel SDK for the Asana API, with webhooks, event feeds, file uploads ... |
-| [birchseek/laravel](https://github.com/birchseek/laravel) | 0 | Receives SEO articles from BirchSeek in a Laravel app: signature check, typed ar... |
-| [MohamedLamineTbal/tinker-safe](https://github.com/MohamedLamineTbal/tinker-safe) | 0 | Tinker Safe is a Laravel package. It adds the command `php artisan tinker:safe`,... |
-| [4jawaly-api/4jawaly-laravel-SDK](https://github.com/4jawaly-api/4jawaly-laravel-SDK) | 0 | Laravel package for the 4Jawaly SMS gateway: send SMS, retrieve sender names and... |
-| [ibrahem-kezzo/Multi-salon-appointment-booking-system](https://github.com/ibrahem-kezzo/Multi-salon-appointment-booking-system) | 1 | End-to-end multi-salon discovery & appointment booking platform built with Larav... |
-| [RyanPeacan/tarmac](https://github.com/RyanPeacan/tarmac) | 0 | Self-hosted task board that people and AI agents share |
-| [TopalliAlesjo/Tracker](https://github.com/TopalliAlesjo/Tracker) | 0 | Self-hosted issue tracker with configurable workflows, per-customer access, REST... |
-| [jiordiviera/filament-soft-theme](https://github.com/jiordiviera/filament-soft-theme) | 0 | A soft, compact and customisable theme for Filament panels. No build step. |
-| [SeadSilajdzic/ssdev-laravel-api-contracts](https://github.com/SeadSilajdzic/ssdev-laravel-api-contracts) | 0 | API response contract snapshot testing for Laravel — catch breaking changes befo... |
+| [Iqbolshoh/laravel-ecobench-website](https://github.com/Iqbolshoh/laravel-ecobench-website) | 5 | 🌿 Laravel EcoBench Website 🚀 – A company site for an eco-tech brand with: 🛍 P... |
+| [tikhomirov/moontrail](https://github.com/tikhomirov/moontrail) | 1 | Track Eloquent changes, compare field values and restore model versions in Larav... |
+| [Birdycom/OmniaUI-livewire-starter-kit](https://github.com/Birdycom/OmniaUI-livewire-starter-kit) | 0 | OmniaUI Livewire starter kit for Laravel: auth, passkeys, 2FA, settings and a da... |
+| [Birdycom/OmniaUI-Livewire](https://github.com/Birdycom/OmniaUI-Livewire) | 0 | OmniaUI components for Laravel Livewire, on OmniaCSS |
+| [assinafy/laravel-sdk](https://github.com/assinafy/laravel-sdk) | 0 | SDK oficial Laravel da Assinafy para assinatura eletrônica de documentos: API RE... |
+| [metaphorized-soul/laravel-bloom](https://github.com/metaphorized-soul/laravel-bloom) | 0 | Portable Bloom filters for PHP and Laravel with memory, filesystem, SQL, Redis a... |
+| [assinafy/filament-plugin](https://github.com/assinafy/filament-plugin) | 0 | Plugin oficial Filament da Assinafy para assinatura eletrônica de documentos: si... |
+| [SchilinskiAlexander/moonshine-wishlist](https://github.com/SchilinskiAlexander/moonshine-wishlist) | 0 | Wishlist for guests and customers with share link for moonshine-shop |
+| [SchilinskiAlexander/moonshine-two-factor](https://github.com/SchilinskiAlexander/moonshine-two-factor) | 0 | Optional two-factor authentication (TOTP) for MoonShine admins and customers |
+| [SchilinskiAlexander/moonshine-translatable](https://github.com/SchilinskiAlexander/moonshine-translatable) | 0 | Translatable fields, slugs and locale prefixes for MoonShine |
+| [SchilinskiAlexander/moonshine-shop-channels](https://github.com/SchilinskiAlexander/moonshine-shop-channels) | 0 | Sales channels (e.g. B2C and B2B) with access control and preview for moonshine-... |
+| [SchilinskiAlexander/moonshine-tier-prices](https://github.com/SchilinskiAlexander/moonshine-tier-prices) | 0 | Tier prices and minimum quantities per product and channel for moonshine-shop |
+| [SchilinskiAlexander/moonshine-services](https://github.com/SchilinskiAlexander/moonshine-services) | 0 | Services with overview, detail pages and admin for MoonShine |
+| [SchilinskiAlexander/moonshine-shop](https://github.com/SchilinskiAlexander/moonshine-shop) | 0 | Shop for MoonShine: catalogue, cart, checkout, orders, promotions and customer a... |
+| [SchilinskiAlexander/moonshine-seo](https://github.com/SchilinskiAlexander/moonshine-seo) | 0 | SEO for MoonShine: meta tags, Open Graph, Schema.org, sitemap, robots.txt, redir... |
+| [SchilinskiAlexander/moonshine-reviews](https://github.com/SchilinskiAlexander/moonshine-reviews) | 0 | Product reviews after completed orders with notices and reminders for moonshine-... |
+| [SchilinskiAlexander/moonshine-product-designer](https://github.com/SchilinskiAlexander/moonshine-product-designer) | 0 | Product designer for moonshine-shop: templates, customer designs and logo upload... |
+| [SchilinskiAlexander/moonshine-product-options](https://github.com/SchilinskiAlexander/moonshine-product-options) | 0 | Personalisation fields for products in moonshine-shop |
+| [SchilinskiAlexander/moonshine-pos](https://github.com/SchilinskiAlexander/moonshine-pos) | 0 | Point of sale for moonshine-shop: create an invoice on your phone and send it by... |
+| [SchilinskiAlexander/moonshine-quotes](https://github.com/SchilinskiAlexander/moonshine-quotes) | 0 | PDF quotes created from the cart, switchable per channel, for moonshine-shop |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -59,26 +59,26 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [ubayedtanvir/laravel-tenancy](https://github.com/ubayedtanvir/laravel-tenancy) | 2 | 2026-12-31 | Single-database multi-tenancy for Laravel that fails closed ... |
-| [roberteinsle/FamilyOS](https://github.com/roberteinsle/FamilyOS) | 0 | 2026-12-31 | FamilyOS – a self-hostable, offline-friendly family hub: sha... |
-| [Pollora/framework](https://github.com/Pollora/framework) | 36 | 2026-12-31 | The Laravel framework for WordPress: Blade, Laravel routing ... |
-| [laradarapp/laradar-beacon](https://github.com/laradarapp/laradar-beacon) | 0 | 2026-12-31 | Laravel package that records what an application does, for L... |
-| [SanderMuller/dipcatch](https://github.com/SanderMuller/dipcatch) | 2 | 2026-12-31 | Track product prices across the web. Get notified when a pri... |
-| [finity-labs/fin-components](https://github.com/finity-labs/fin-components) | 0 | 2026-12-31 | Monorepo for Finity Labs' Filament packages |
-| [haakco/custd-sdk-laravel](https://github.com/haakco/custd-sdk-laravel) | 0 | 2026-12-31 | Laravel integration for Custd (read-only mirror of custd-sdk... |
-| [promptphp/deck](https://github.com/promptphp/deck) | 126 | 2026-12-31 | A Laravel package for versioned AI prompt management with va... |
-| [Iqbolshoh/sam-ecobench.uz](https://github.com/Iqbolshoh/sam-ecobench.uz) | 5 | 2026-12-31 | 🌿 Sam EcoBench 🚀 – A company website with: 🛍 Product cata... |
-| [Iqbolshoh/laravel-business-website](https://github.com/Iqbolshoh/laravel-business-website) | 3 | 2026-12-31 | 🏢 Laravel Business Website 🚀 – A company site with: 🖼 Ban... |
-| [karpovigorok/subkit](https://github.com/karpovigorok/subkit) | 37 | 2026-12-31 | Laravel subscription management with a Filament UI. Eliminat... |
-| [php-opcua/laravel-opcua](https://github.com/php-opcua/laravel-opcua) | 7 | 2026-12-31 | OPC UA client integration for Laravel with Facade, named con... |
-| [dskripchenko/laravel-admin](https://github.com/dskripchenko/laravel-admin) | 1 | 2026-12-31 | Laravel admin panel constructor — Resource-first CRUD, Vue 3... |
+| [juaniquillo/laravel-backend-component](https://github.com/juaniquillo/laravel-backend-component) | 0 | 2026-12-31 | A package that facilitates the creation of Laravel component... |
+| [thefirstjt/maker-checker-laravel](https://github.com/thefirstjt/maker-checker-laravel) | 22 | 2026-12-31 | A package for simplifying the integration of a maker-checker... |
+| [assinafy/laravel-sdk](https://github.com/assinafy/laravel-sdk) | 0 | 2026-12-31 | SDK oficial Laravel da Assinafy para assinatura eletrônica d... |
+| [dowardev/glitchvy](https://github.com/dowardev/glitchvy) | 0 | 2026-12-31 | Error reporter package (cliente + Laravel SDK). Minimal erro... |
+| [jeffersongoncalves/filament-review-rateable](https://github.com/jeffersongoncalves/filament-review-rateable) | 1 | 2026-12-31 | Filament components (star rating field, column, entry and re... |
+| [thefirstjt/laravel-prompt-manager](https://github.com/thefirstjt/laravel-prompt-manager) | 7 | 2026-12-31 | A package for simplifying prompt management for the next gen... |
 | [capell-app/capell](https://github.com/capell-app/capell) | 7 | 2026-12-31 | Extensible Laravel CMS built on Filament, with multi-site an... |
-| [amarwave/amarwave-laravel](https://github.com/amarwave/amarwave-laravel) | 0 | 2026-12-31 | Laravel  Composer package for triggering events from laravel... |
-| [amarwave/amarwave-php](https://github.com/amarwave/amarwave-php) | 0 | 2026-12-31 | Laravel and Symfony support included. Composer package for t... |
-| [venturedrake/laravel-crm](https://github.com/venturedrake/laravel-crm) | 483 | 2026-12-31 | Open Source Laravel CRM Package |
-| [sliusardev/hata-shop](https://github.com/sliusardev/hata-shop) | 0 | 2026-12-31 | A shop for Hata, the content management framework for Larave... |
-| [amwal-pay/laravel_package](https://github.com/amwal-pay/laravel_package) | 2 | 2026-12-31 |  |
-| [LagrichMohamed/morocco-business-kit](https://github.com/LagrichMohamed/morocco-business-kit) | 0 | 2026-12-31 | Laravel validation and helpers for Moroccan businesses: ICE,... |
+| [topukhan/geokit](https://github.com/topukhan/geokit) | 0 | 2026-12-31 | Laravel package for countries, states, cities, and location ... |
+| [dskripchenko/laravel-admin](https://github.com/dskripchenko/laravel-admin) | 1 | 2026-12-31 | Laravel admin panel constructor — Resource-first CRUD, Vue 3... |
+| [metaphorized-soul/laravel-bloom](https://github.com/metaphorized-soul/laravel-bloom) | 0 | 2026-12-31 | Portable Bloom filters for PHP and Laravel with memory, file... |
+| [qiick-io/excubia-core](https://github.com/qiick-io/excubia-core) | 1 | 2026-12-31 | Excubia: health checks for Laravel apps (lockfiles, EOL, vul... |
+| [StoryKode/Krubot](https://github.com/StoryKode/Krubot) | 3 | 2026-12-31 | The Ultimate Laravel DX for building Enterprise bot architec... |
+| [Ruvelo/laravel-errors](https://github.com/Ruvelo/laravel-errors) | 1 | 2026-12-31 | Error tracking inside your Laravel app: errors grouped by wh... |
+| [zvizvi/filament-column-filters](https://github.com/zvizvi/filament-column-filters) | 22 | 2026-12-31 | Bring familiar Excel-style filtering to your Filament tables... |
+| [assinafy/filament-plugin](https://github.com/assinafy/filament-plugin) | 0 | 2026-12-31 | Plugin oficial Filament da Assinafy para assinatura eletrôni... |
+| [elcreator/aFina](https://github.com/elcreator/aFina) | 2 | 2026-12-31 | aFina helps Evolution CMS shop owners and package authors mo... |
+| [salaroca/backup-ui](https://github.com/salaroca/backup-ui) | 0 | 2026-12-31 | Laravel Backup UI para Laravel Backup package |
+| [jtargosz/filament-action-otp](https://github.com/jtargosz/filament-action-otp) | 1 | 2026-12-31 | Confirm dangerous Filament actions (delete, export, bulk act... |
+| [adamgreenwell/kitsune](https://github.com/adamgreenwell/kitsune) | 0 | 2026-12-31 | A multi-purpose content and application platform for Laravel... |
+| [cativo23/amigo-tcg](https://github.com/cativo23/amigo-tcg) | 0 | 2026-12-31 | Personal Pokémon TCG collection tracker with daily-synced ma... |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-31T18:26 | 43 | 1712 | 9329 |
 | 2026-12-31T12:29 | 6 | 1746 | 9288 |
 | 2026-12-31T06:35 | 4 | 1747 | 9282 |
 | 2026-12-31T00:39 | 5 | 1746 | 9279 |
@@ -95,7 +96,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | 2026-12-30T00:40 | 7 | 1738 | 9251 |
 | 2026-12-29T18:28 | 11 | 1737 | 9244 |
 | 2026-12-29T12:29 | 9 | 1738 | 9234 |
-| 2026-12-29T06:34 | 2 | 1744 | 9226 |
 
 ---
 

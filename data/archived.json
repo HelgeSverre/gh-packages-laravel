@@ -3379,5 +3379,52 @@
     "discovered_at": "2026-02-19T00:44:48.867Z",
     "archived_at": "2026-12-31T06:35:19.290Z",
     "archive_reason": "Stale: not seen in search results and last pushed 365 days ago"
+  },
+  "maherremita/laravel-dev": {
+    "name": "MaherRemita/laravel-dev",
+    "url": "https://github.com/MaherRemita/laravel-dev",
+    "description": "A Laravel package that allows you to launch and manage all your development servers and commands in separate terminal windows with a single Artisan command.",
+    "stars": 13,
+    "forks": 1,
+    "topics": [
+      "development-environment",
+      "laravel",
+      "laravel-package"
+    ],
+    "language": "PHP",
+    "license": "MIT",
+    "created_at": "2025-09-02T13:03:28Z",
+    "updated_at": "2026-01-05T18:01:48Z",
+    "pushed_at": "2025-12-31T17:54:34Z",
+    "discovered_at": "2026-02-19T00:44:48.867Z",
+    "archived_at": "2026-12-31T18:26:37.611Z",
+    "archive_reason": "Stale: not seen in search results and last pushed 365 days ago"
+  },
+  "pb-media-strony-sklepy-marketing/crm-pbmediaonline-pl": {
+    "name": "PB-MEDIA-Strony-Sklepy-Marketing/crm-pbmediaonline-pl",
+    "url": "https://github.com/PB-MEDIA-Strony-Sklepy-Marketing/crm-pbmediaonline-pl",
+    "description": "Pliki zainstalowanej na hostingu cPanel aplikacji na production Krayin CRM Laravel",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "apache",
+      "cpanel",
+      "crm-platform",
+      "crm-system",
+      "git",
+      "hosting",
+      "laravel",
+      "laravel-framework",
+      "laravel-package",
+      "php"
+    ],
+    "language": "PHP",
+    "license": "MIT",
+    "created_at": "2025-12-31T04:43:15Z",
+    "updated_at": "2025-12-31T14:28:10Z",
+    "pushed_at": "2025-12-31T14:28:05Z",
+    "discovered_at": "2026-02-19T00:44:48.867Z",
+    "archived_at": "2026-12-31T18:26:37.611Z",
+    "archive_reason": "Stale: not seen in search results and last pushed 365 days ago"
   }
 }

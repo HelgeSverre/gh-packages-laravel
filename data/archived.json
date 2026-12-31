@@ -3351,5 +3351,33 @@
     "discovered_at": "2026-02-19T00:44:48.867Z",
     "archived_at": "2026-12-30T18:27:47.971Z",
     "archive_reason": "Stale: not seen in search results and last pushed 365 days ago"
+  },
+  "ip2location/ip2proxy-laravel": {
+    "name": "ip2location/ip2proxy-laravel",
+    "url": "https://github.com/ip2location/ip2proxy-laravel",
+    "description": "IP2Proxy Laravel extension enables the user to query an IP address if it was being used as open proxy, web proxy, VPN anonymizer and TOR exits.",
+    "stars": 10,
+    "forks": 4,
+    "topics": [
+      "ip2proxy",
+      "ip2proxy-database",
+      "ip2proxy-laravel",
+      "laravel",
+      "laravel-extension",
+      "laravel-framework",
+      "laravel-package",
+      "proxy-database",
+      "tor-exits",
+      "vpn-anonymizer",
+      "web-proxy"
+    ],
+    "language": "PHP",
+    "license": "MIT",
+    "created_at": "2017-10-03T06:46:55Z",
+    "updated_at": "2025-12-31T05:15:10Z",
+    "pushed_at": "2025-12-31T05:15:07Z",
+    "discovered_at": "2026-02-19T00:44:48.867Z",
+    "archived_at": "2026-12-31T06:35:19.290Z",
+    "archive_reason": "Stale: not seen in search results and last pushed 365 days ago"
   }
 }

@@ -2,13 +2,17 @@
 
 Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
-**Total packages tracked:** 9279  
-**Last updated:** 2026-12-31T00:39:09.512Z
+**Total packages tracked:** 9282  
+**Last updated:** 2026-12-31T06:35:19.355Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [lets-make-dev/livewire-security](https://github.com/lets-make-dev/livewire-security) | 0 | Ban the IPs that probe your Livewire app: object-injection payloads, Livewire ta... |
+| [onstage2426/fuzor-scout](https://github.com/onstage2426/fuzor-scout) | 0 | Laravel Scout engine for Fuzor: search your models with typo tolerance, filters,... |
+| [Lakshan-Madushanka/laravel-comments-admin-panel](https://github.com/Lakshan-Madushanka/laravel-comments-admin-panel) | 17 | Admin panel for the laravel-comments package |
+| [liangzhhai/clawhunt-19558-laravel-vue-bugfix](https://github.com/liangzhhai/clawhunt-19558-laravel-vue-bugfix) | 0 | ClawHunt problem 19558 delivery: Laravel + Vue defect-fix task package (defectiv... |
 | [mkantem/reclamnet](https://github.com/mkantem/reclamnet) | 0 | Open-source ISP outage tracker, bill-credit calculator, and bilingual (FR/EN) PD... |
 | [jdias95/laravel-asana](https://github.com/jdias95/laravel-asana) | 1 | A typed Laravel SDK for the Asana API, with webhooks, event feeds, file uploads ... |
 | [birchseek/laravel](https://github.com/birchseek/laravel) | 0 | Receives SEO articles from BirchSeek in a Laravel app: signature check, typed ar... |
@@ -25,10 +29,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | [arup4066/sbi-nextgen-eis](https://github.com/arup4066/sbi-nextgen-eis) | 0 | bi-nextgen-eis is a Laravel package designed to integrate applications with the ... |
 | [raulfraile/ladybug-laravel](https://github.com/raulfraile/ladybug-laravel) | 0 | Laravel package for Ladybug, a simple PHP variable dumper: models, collections a... |
 | [fallahalireza/laravel-php-jalali](https://github.com/fallahalireza/laravel-php-jalali) | 0 | Jalali (Solar Hijri) calendar package for Laravel PHP |
-| [melemmel/mel-modular-installer](https://github.com/melemmel/mel-modular-installer) | 0 | A Laravel package for building modular monolith applications with Artisan comman... |
-| [lphilippo/laravel-castable-form-request](https://github.com/lphilippo/laravel-castable-form-request) | 8 | Laravel/Lumen package to add Eloquent-like casts to Form Requests |
-| [TA-Brasschaat/laravel-auth-client](https://github.com/TA-Brasschaat/laravel-auth-client) | 0 | Laravel Composer package for connecting internal web applications to the central... |
-| [abdu1hanan/Relay](https://github.com/abdu1hanan/Relay) | 0 | A professional workspace chat application designed as a drop-in, open-source Lar... |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -59,26 +59,26 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [guilhermepolicarpo/llumo](https://github.com/guilhermepolicarpo/llumo) | 0 | 2026-12-31 | Sistema de gestão para centros espíritas: assistidos, agenda... |
-| [capell-app/capell](https://github.com/capell-app/capell) | 7 | 2026-12-31 | Extensible Laravel CMS built on Filament, with multi-site an... |
-| [jeffersongoncalves/laravel-simple-analytics](https://github.com/jeffersongoncalves/laravel-simple-analytics) | 1 | 2026-12-31 | Simple Analytics for Laravel: inject the tracking script in ... |
-| [jeffersongoncalves/filament-one-time-operations](https://github.com/jeffersongoncalves/filament-one-time-operations) | 2 | 2026-12-31 | This is a Laravel Filament package that provides a One Time ... |
-| [SanderMuller/dipcatch](https://github.com/SanderMuller/dipcatch) | 2 | 2026-12-31 | Track product prices across the web. Get notified when a pri... |
-| [spokospace/filament-ops-notify](https://github.com/spokospace/filament-ops-notify) | 2 | 2026-12-31 | Ops notifications (inquiries, errors, builds) for Laravel + ... |
+| [cable8mm/laravel-portone](https://github.com/cable8mm/laravel-portone) | 0 | 2026-12-31 | 한국의 PG사 포트원(PortOne) V2 단건 결제를 위한 Laravel 패키지입니다. Laravel Ca... |
+| [wazzac/laravel-translate](https://github.com/wazzac/laravel-translate) | 4 | 2026-12-31 | The Laravel Auto-Translation Package enables seamless multil... |
+| [internetdata/sdk-php-laravel](https://github.com/internetdata/sdk-php-laravel) | 0 | 2026-12-31 | Official Laravel middleware for the InternetData API. Attach... |
 | [venturedrake/laravel-crm](https://github.com/venturedrake/laravel-crm) | 483 | 2026-12-31 | Open Source Laravel CRM Package |
-| [nvdigitalsolutions/nvoos-laravel-adapter](https://github.com/nvdigitalsolutions/nvoos-laravel-adapter) | 1 | 2026-12-31 | Concrete implementations of the 9 domain interfaces from nvo... |
-| [jeffersongoncalves/filament-goatcounter](https://github.com/jeffersongoncalves/filament-goatcounter) | 1 | 2026-12-31 | Filament plugin for GoatCounter: injects the tracking script... |
-| [nae6/flea-market-app](https://github.com/nae6/flea-market-app) | 1 | 2026-12-31 | CoachTech 模擬案件1 |
-| [sinemacula/laravel-modules](https://github.com/sinemacula/laravel-modules) | 0 | 2026-12-31 | A lightweight, convention-driven modular architecture packag... |
-| [sinemacula/laravel-resource-exporter](https://github.com/sinemacula/laravel-resource-exporter) | 0 | 2026-12-31 | A Laravel package that provides flexible and extensible reso... |
-| [sinemacula/laravel-iam](https://github.com/sinemacula/laravel-iam) | 0 | 2026-12-31 | Identity and access management for Laravel: installs the aut... |
-| [ayjed/SitePulse](https://github.com/ayjed/SitePulse) | 41 | 2026-12-31 | Lightweight, self-hosted website uptime monitoring, TLS expi... |
-| [luinuxscl/lnx](https://github.com/luinuxscl/lnx) | 0 | 2026-12-31 | Kit de desarrollo Laravel + Livewire (MIT) de LikePlatform: ... |
-| [laradarapp/laradar-beacon](https://github.com/laradarapp/laradar-beacon) | 0 | 2026-12-31 | Laravel package that records what an application does, for L... |
-| [pushery/legal-consent-for-laravel](https://github.com/pushery/legal-consent-for-laravel) | 5 | 2026-12-31 | Built to support GDPR/DSGVO-compliant legal consent workflow... |
-| [pushery/polyslug-for-laravel](https://github.com/pushery/polyslug-for-laravel) | 6 | 2026-12-31 | Polyslug gives Laravel Eloquent models multilingual, polymor... |
-| [jeffersongoncalves/laravel-image-cache](https://github.com/jeffersongoncalves/laravel-image-cache) | 1 | 2026-12-31 | SSRF-safe remote image fetch-and-cache for Laravel: pinned r... |
-| [barthjs/fin-tracker](https://github.com/barthjs/fin-tracker) | 1 | 2026-12-31 | Personal finance manager |
+| [asimcreative/laravel-pakistan-rules](https://github.com/asimcreative/laravel-pakistan-rules) | 0 | 2026-12-31 | Laravel validation rules for Pakistani CNIC, mobile, IBAN an... |
+| [johnpaulmedina/laravel-usps](https://github.com/johnpaulmedina/laravel-usps) | 36 | 2026-12-31 | Laravel USPS Package to integrate USPS Address |
+| [elcreator/aFina](https://github.com/elcreator/aFina) | 2 | 2026-12-31 | aFina helps Evolution CMS shop owners and package authors mo... |
+| [laravel/roster](https://github.com/laravel/roster) | 168 | 2026-12-31 | Detect packages & approaches in use within a Laravel project |
+| [devanoxltd/core](https://github.com/devanoxltd/core) | 0 | 2026-12-31 | Core package for Laravel projects providing module support, ... |
+| [cativo23/amigo-tcg](https://github.com/cativo23/amigo-tcg) | 0 | 2026-12-31 | Personal Pokémon TCG collection tracker with daily-synced ma... |
+| [Lakshan-Madushanka/laravel-comments](https://github.com/Lakshan-Madushanka/laravel-comments) | 403 | 2026-12-31 | Commenter — a feature-rich, self-hosted commenting system fo... |
+| [packstub/filament-gantt](https://github.com/packstub/filament-gantt) | 5 | 2026-12-31 | A fast Gantt chart and resource timeline for Filament: any E... |
+| [spokospace/filament-ops-notify](https://github.com/spokospace/filament-ops-notify) | 2 | 2026-12-31 | Ops notifications (inquiries, errors, builds) for Laravel + ... |
+| [haakco/custd-sdk-laravel](https://github.com/haakco/custd-sdk-laravel) | 0 | 2026-12-31 | Laravel integration for Custd (read-only mirror of custd-sdk... |
+| [mallardduck/blade-lucide-icons](https://github.com/mallardduck/blade-lucide-icons) | 115 | 2026-12-31 | A package to easily make use of Lucide Icons in your Laravel... |
+| [askdkc/livewire-csv](https://github.com/askdkc/livewire-csv) | 17 | 2026-12-31 | Add importing large CSV (and TSV) data feature to your Larav... |
+| [GrafiteInc/Mission-Control-Laravel-Package](https://github.com/GrafiteInc/Mission-Control-Laravel-Package) | 2 | 2026-12-31 | Mission Control integration for Laravel apps |
+| [ItsMurumba/laravel-otp](https://github.com/ItsMurumba/laravel-otp) | 0 | 2026-12-31 | A flexible and feature-rich Laravel package for generating a... |
+| [adamgreenwell/kitsune](https://github.com/adamgreenwell/kitsune) | 0 | 2026-12-31 | A multi-purpose content and application platform for Laravel... |
+| [Lakshan-Madushanka/laravel-comments-admin-panel](https://github.com/Lakshan-Madushanka/laravel-comments-admin-panel) | 17 | 2026-12-31 | Admin panel for the laravel-comments package |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-31T06:35 | 4 | 1747 | 9282 |
 | 2026-12-31T00:39 | 5 | 1746 | 9279 |
 | 2026-12-30T18:27 | 15 | 1737 | 9274 |
 | 2026-12-30T12:29 | 7 | 1737 | 9260 |
@@ -95,7 +96,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | 2026-12-29T12:29 | 9 | 1738 | 9234 |
 | 2026-12-29T06:34 | 2 | 1744 | 9226 |
 | 2026-12-29T00:49 | 4 | 1732 | 9224 |
-| 2026-12-28T18:26 | 13 | 1722 | 9221 |
 
 ---
 

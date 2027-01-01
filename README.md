@@ -2,8 +2,8 @@
 
 Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
-**Total packages tracked:** 9336  
-**Last updated:** 2027-01-01T00:44:59.117Z
+**Total packages tracked:** 9334  
+**Last updated:** 2027-01-01T06:34:38.342Z
 
 ## 📦 Recently Discovered
 
@@ -59,26 +59,26 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [capell-app/capell](https://github.com/capell-app/capell) | 7 | 2027-01-01 | Extensible Laravel CMS built on Filament, with multi-site an... |
-| [tikhomirov/moontrail](https://github.com/tikhomirov/moontrail) | 1 | 2027-01-01 | Track Eloquent changes, compare field values and restore mod... |
-| [dowardev/glitchvy](https://github.com/dowardev/glitchvy) | 0 | 2027-01-01 | Error reporter package (cliente + Laravel SDK). Minimal erro... |
-| [PhilippKuhlmann/dokuvault](https://github.com/PhilippKuhlmann/dokuvault) | 2 | 2027-01-01 | Open-source, self-hosted IT documentation for MSPs — servers... |
-| [benhartwich/leihregal](https://github.com/benhartwich/leihregal) | 0 | 2027-01-01 | Medienbibliothek mit Ausleihe, Reservierung und KI-gestützte... |
+| [LaveroAdmin/LaveroAdmin](https://github.com/LaveroAdmin/LaveroAdmin) | 0 | 2027-01-01 | Independent Laravel administration panel based on Open Admin... |
+| [qiick-io/excubia-core](https://github.com/qiick-io/excubia-core) | 1 | 2027-01-01 | Excubia: health checks for Laravel apps (lockfiles, EOL, vul... |
 | [venturedrake/laravel-crm](https://github.com/venturedrake/laravel-crm) | 483 | 2027-01-01 | Open Source Laravel CRM Package |
-| [albertoarena/filament-truss](https://github.com/albertoarena/filament-truss) | 3 | 2027-01-01 | Live ER diagram (ERD) of your real database inside a Filamen... |
-| [bernskiold/laravel-ppt](https://github.com/bernskiold/laravel-ppt) | 2 | 2027-01-01 | A wrapper around PHP Presentation to easily create powerful ... |
-| [durable-workflow/waterline](https://github.com/durable-workflow/waterline) | 207 | 2027-01-01 | Waterline UI for the durable-workflow/workflow Laravel packa... |
-| [adamgreenwell/kitsune](https://github.com/adamgreenwell/kitsune) | 0 | 2026-12-31 | A multi-purpose content and application platform for Laravel... |
-| [Linkxtr/laravel-qrcode](https://github.com/Linkxtr/laravel-qrcode) | 44 | 2026-12-31 | A modern, fluent QR code generator for Laravel 12 & 13 — Bla... |
-| [rorecek/laravel-ulid](https://github.com/rorecek/laravel-ulid) | 52 | 2026-12-31 | Laravel package for ULID (Universally Unique Lexicographical... |
-| [makroz/mk-director-laravel](https://github.com/makroz/mk-director-laravel) | 0 | 2026-12-31 | Laravel package for mk-director monorepo — admin module scaf... |
-| [jeffersongoncalves/filament-review-rateable](https://github.com/jeffersongoncalves/filament-review-rateable) | 1 | 2026-12-31 | Filament components (star rating field, column, entry and re... |
-| [laradarapp/laradar-beacon](https://github.com/laradarapp/laradar-beacon) | 0 | 2026-12-31 | Laravel package that records what an application does, for L... |
-| [Novixa-dev/novixa-aqar](https://github.com/Novixa-dev/novixa-aqar) | 0 | 2026-12-31 | Smart Real Estate Management Platform — Novixa Aqar: Laravel... |
-| [slimani-dev/filament-ai-assistant](https://github.com/slimani-dev/filament-ai-assistant) | 0 | 2026-12-31 | An AI assistant for Filament panels: it reads the open page,... |
-| [kylemilloy/blackwall-laravel](https://github.com/kylemilloy/blackwall-laravel) | 0 | 2026-12-31 | Laravel package for Blackwall. Read-only copy of laravel/ in... |
-| [kylemilloy/blackwall](https://github.com/kylemilloy/blackwall) | 0 | 2026-12-31 | Detects and blocks AI-driven attackers such as ARTEX in any ... |
-| [ArtisanPack-UI/ai](https://github.com/ArtisanPack-UI/ai) | 0 | 2026-12-31 | The shared AI foundation for ArtisanPack UI packages — BYOK ... |
+| [itxshakil/laravel-aadhaar-offline](https://github.com/itxshakil/laravel-aadhaar-offline) | 0 | 2027-01-01 | Read and verify Aadhaar Offline e-KYC (share-code ZIP / sign... |
+| [adamgreenwell/kitsune](https://github.com/adamgreenwell/kitsune) | 0 | 2027-01-01 | A multi-purpose content and application platform for Laravel... |
+| [musab-darwish/tannour](https://github.com/musab-darwish/tannour) | 0 | 2027-01-01 | Management system for a neighbourhood bakery that sells by t... |
+| [LaveroAdmin/marketplace](https://github.com/LaveroAdmin/marketplace) | 0 | 2027-01-01 | Browse, install, and manage LaveroAdmin extensions directly ... |
+| [LaveroAdmin/log-viewer](https://github.com/LaveroAdmin/log-viewer) | 0 | 2027-01-01 | View and inspect Laravel application log files directly from... |
+| [LaveroAdmin/wafu](https://github.com/LaveroAdmin/wafu) | 0 | 2027-01-01 | Manage web application firewall rules, IP access policies, a... |
+| [capell-app/capell](https://github.com/capell-app/capell) | 7 | 2027-01-01 | Extensible Laravel CMS built on Filament, with multi-site an... |
+| [bencariaga/novel-book-maker](https://github.com/bencariaga/novel-book-maker) | 0 | 2027-01-01 | A web app for making novel books |
+| [asimcreative/laravel-sitemap-lite](https://github.com/asimcreative/laravel-sitemap-lite) | 0 | 2027-01-01 | Lightweight XML sitemap builder for Laravel routes and model... |
+| [lara-zeus/demo](https://github.com/lara-zeus/demo) | 11 | 2027-01-01 | demo for all zeus packages based on filamentphp plugins |
+| [johnpaulmedina/laravel-usps](https://github.com/johnpaulmedina/laravel-usps) | 36 | 2027-01-01 | Laravel USPS Package to integrate USPS Address |
+| [pushery/email-magic-link-for-laravel](https://github.com/pushery/email-magic-link-for-laravel) | 50 | 2027-01-01 | Passwordless email magic-link & OTP authentication for Larav... |
+| [dowardev/glitchvy](https://github.com/dowardev/glitchvy) | 0 | 2027-01-01 | Error reporter package (cliente + Laravel SDK). Minimal erro... |
+| [albertoarena/laravel-truss](https://github.com/albertoarena/laravel-truss) | 306 | 2027-01-01 | A live database structure viewer for Laravel that renders yo... |
+| [schoolaid/said-reports](https://github.com/schoolaid/said-reports) | 0 | 2027-01-01 | This package offers a modular, scalable solution for dynamic... |
+| [pnscripts/filament-sheafgate-lite](https://github.com/pnscripts/filament-sheafgate-lite) | 0 | 2027-01-01 | Free Filament 5 import action for XLSX, ODS and CSV files th... |
+| [Grazulex/laravel-chronotrace](https://github.com/Grazulex/laravel-chronotrace) | 134 | 2027-01-01 | 🎥 Record and replay Laravel requests deterministically and ... |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2027-01-01T06:34 | 0 | 1760 | 9334 |
 | 2027-01-01T00:44 | 8 | 1753 | 9336 |
 | 2026-12-31T18:26 | 43 | 1712 | 9329 |
 | 2026-12-31T12:29 | 6 | 1746 | 9288 |
@@ -95,7 +96,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | 2026-12-30T12:29 | 7 | 1737 | 9260 |
 | 2026-12-30T06:33 | 2 | 1743 | 9253 |
 | 2026-12-30T00:40 | 7 | 1738 | 9251 |
-| 2026-12-29T18:28 | 11 | 1737 | 9244 |
 
 ---
 

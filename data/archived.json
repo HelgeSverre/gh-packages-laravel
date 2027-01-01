@@ -3463,5 +3463,51 @@
     "discovered_at": "2026-02-19T00:44:48.867Z",
     "archived_at": "2027-01-01T00:44:59.053Z",
     "archive_reason": "Stale: not seen in search results and last pushed 365 days ago"
+  },
+  "arafat-dev/laravel-repository-old": {
+    "name": "arafat-dev/laravel-repository-old",
+    "url": "https://github.com/arafat-dev/laravel-repository-old",
+    "description": "A simple, lightweight, and powerful Laravel repository pattern package with built-in Artisan commands for generating repositories quickly.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "laravel",
+      "laravel-package",
+      "packages",
+      "php",
+      "repository",
+      "repository-pattern"
+    ],
+    "language": "PHP",
+    "license": "MIT",
+    "created_at": "2026-01-01T05:09:43Z",
+    "updated_at": "2026-01-01T05:54:14Z",
+    "pushed_at": "2026-01-01T05:46:06Z",
+    "discovered_at": "2026-02-19T00:44:48.867Z",
+    "archived_at": "2027-01-01T06:34:38.294Z",
+    "archive_reason": "Stale: not seen in search results and last pushed 365 days ago"
+  },
+  "mosweed/laravel-auto-crud": {
+    "name": "Mosweed/laravel-auto-crud",
+    "url": "https://github.com/Mosweed/laravel-auto-crud",
+    "description": "Laravel package for automatic CRUD generation - scaffolds controllers, models, migrations, and routes with a single command.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "automation",
+      "crud",
+      "generator",
+      "laravel",
+      "laravel-package",
+      "php"
+    ],
+    "language": "PHP",
+    "license": "MIT",
+    "created_at": "2025-12-31T23:55:42Z",
+    "updated_at": "2026-01-24T02:22:18Z",
+    "pushed_at": "2026-01-01T04:15:55Z",
+    "discovered_at": "2026-02-19T00:44:48.867Z",
+    "archived_at": "2027-01-01T06:34:38.294Z",
+    "archive_reason": "Stale: not seen in search results and last pushed 365 days ago"
   }
 }

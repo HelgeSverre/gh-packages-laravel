@@ -2,13 +2,20 @@
 
 Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
-**Total packages tracked:** 9339  
-**Last updated:** 2027-01-01T12:28:59.466Z
+**Total packages tracked:** 9346  
+**Last updated:** 2027-01-01T18:26:23.920Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [m3taz-ahmed/laravel-audit-ready-starter](https://github.com/m3taz-ahmed/laravel-audit-ready-starter) | 0 | Production-grade Laravel 13 + Filament 5 starter with explicit RBAC, tamper-evid... |
+| [konanyhin/modular-pest](https://github.com/konanyhin/modular-pest) | 0 | Pest plugin for internachi/modular: run the tests of a single module, and enforc... |
+| [konanyhin/modular-boot](https://github.com/konanyhin/modular-boot) | 0 | Load config files, schedules, closure commands and broadcast channels from inter... |
+| [konanyhin/modular-commands](https://github.com/konanyhin/modular-commands) | 0 | Add a --module option to any third-party Artisan command, for Laravel apps built... |
+| [freepeace13/laravel-eloquent-category](https://github.com/freepeace13/laravel-eloquent-category) | 0 | Nested, per-model category trees for Laravel Eloquent, built on nested sets |
+| [sohrabazinfar/laravel-comment](https://github.com/sohrabazinfar/laravel-comment) | 0 | laravel comment package |
+| [bnacci/gamio](https://github.com/bnacci/gamio) | 0 | Gamio Level System and XP is a Laravel package that adds an experience (XP) and ... |
 | [p5ych0/laravel-id-obfuscator](https://github.com/p5ych0/laravel-id-obfuscator) | 0 | Hide sequential IDs in Laravel URLs and APIs with short public IDs. Keep integer... |
 | [romicchi/insiderdivers](https://github.com/romicchi/insiderdivers) | 0 | Trip management system for a dive company: clients, trips, flights and trip lead... |
 | [MUKE-coder/dgateway-laravel](https://github.com/MUKE-coder/dgateway-laravel) | 0 | Official Laravel package for DGateway — facade, signed webhook middleware and a ... |
@@ -22,13 +29,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | [kylemilloy/blackwall](https://github.com/kylemilloy/blackwall) | 0 | Detects and blocks AI-driven attackers such as ARTEX in any PHP application, wit... |
 | [WhiteWhaleWeb/threat-dashboard-laravel](https://github.com/WhiteWhaleWeb/threat-dashboard-laravel) | 0 | Laravel agent for the White Whale Web Threat Dashboard: reports installed Compos... |
 | [avored/framework](https://github.com/avored/framework) | 76 | Core package for avored shopping cart |
-| [Iqbolshoh/laravel-ecobench-website](https://github.com/Iqbolshoh/laravel-ecobench-website) | 5 | 🌿 Laravel EcoBench Website 🚀 – A company site for an eco-tech brand with: 🛍 P... |
-| [tikhomirov/moontrail](https://github.com/tikhomirov/moontrail) | 1 | Track Eloquent changes, compare field values and restore model versions in Larav... |
-| [Birdycom/OmniaUI-livewire-starter-kit](https://github.com/Birdycom/OmniaUI-livewire-starter-kit) | 0 | OmniaUI Livewire starter kit for Laravel: auth, passkeys, 2FA, settings and a da... |
-| [Birdycom/OmniaUI-Livewire](https://github.com/Birdycom/OmniaUI-Livewire) | 0 | OmniaUI components for Laravel Livewire, on OmniaCSS |
-| [assinafy/laravel-sdk](https://github.com/assinafy/laravel-sdk) | 0 | SDK oficial Laravel da Assinafy para assinatura eletrônica de documentos: API RE... |
-| [metaphorized-soul/laravel-bloom](https://github.com/metaphorized-soul/laravel-bloom) | 1 | Portable Bloom filters for PHP and Laravel with memory, filesystem, SQL, Redis a... |
-| [assinafy/filament-plugin](https://github.com/assinafy/filament-plugin) | 0 | Plugin oficial Filament da Assinafy para assinatura eletrônica de documentos: si... |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -59,26 +59,26 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [internetdata/sdk-php-laravel](https://github.com/internetdata/sdk-php-laravel) | 0 | 2027-01-01 | Official Laravel middleware for the InternetData API. Attach... |
 | [ellaisys/aws-cognito](https://github.com/ellaisys/aws-cognito) | 122 | 2027-01-01 | AWS Cognito package (with MFA, SRP and Passkeys Feature) for... |
-| [p5ych0/laravel-id-obfuscator](https://github.com/p5ych0/laravel-id-obfuscator) | 0 | 2027-01-01 | Hide sequential IDs in Laravel URLs and APIs with short publ... |
-| [adamgreenwell/kitsune](https://github.com/adamgreenwell/kitsune) | 0 | 2027-01-01 | A multi-purpose content and application platform for Laravel... |
-| [diekantankys/strepen](https://github.com/diekantankys/strepen) | 5 | 2027-01-01 | The strepen system of Scouting Die Kantanky's |
+| [intel1590/laravel-ai-email-assistant](https://github.com/intel1590/laravel-ai-email-assistant) | 5 | 2027-01-01 | AI-powered Email Assistant for Laravel — generate personaliz... |
+| [mikeyperes/laravel-hexa-package-wordpress](https://github.com/mikeyperes/laravel-hexa-package-wordpress) | 0 | 2027-01-01 | HWS Package: WordPress REST API connector (create posts, upl... |
+| [ONyklicek/WireStack](https://github.com/ONyklicek/WireStack) | 0 | 2027-01-01 | WireStack — a Livewire admin framework for Laravel: core, fo... |
+| [amyla-net/laravel-insights](https://github.com/amyla-net/laravel-insights) | 0 | 2027-01-01 | Laravel package that reports daily totals for page views and... |
 | [roberteinsle/FamilyOS](https://github.com/roberteinsle/FamilyOS) | 0 | 2027-01-01 | FamilyOS – a self-hostable, offline-friendly family hub: sha... |
-| [capell-app/capell](https://github.com/capell-app/capell) | 7 | 2027-01-01 | Extensible Laravel CMS built on Filament, with multi-site an... |
-| [krrish-halder/laravel-monday](https://github.com/krrish-halder/laravel-monday) | 4 | 2027-01-01 | A Laravel package for the monday.com API: boards, items, sea... |
-| [ikidnapmyself/laravel-double-entry-ledger](https://github.com/ikidnapmyself/laravel-double-entry-ledger) | 0 | 2027-01-01 | Laravel double-entry ledger, tamper-evident and multi-curren... |
-| [roberteinsle/openwehr](https://github.com/roberteinsle/openwehr) | 3 | 2027-01-01 | Selbst gehostete Open-Source-Web-App für Freiwillige Feuerwe... |
-| [StoryKode/Krubot](https://github.com/StoryKode/Krubot) | 3 | 2027-01-01 | The Ultimate Laravel DX for building Enterprise bot architec... |
-| [roberteinsle/filmlog](https://github.com/roberteinsle/filmlog) | 0 | 2027-01-01 | Personal film diary & watchlist (Laravel 13, Livewire 4): TM... |
-| [venturedrake/laravel-crm](https://github.com/venturedrake/laravel-crm) | 483 | 2027-01-01 | Open Source Laravel CRM Package |
-| [romicchi/insiderdivers](https://github.com/romicchi/insiderdivers) | 0 | 2027-01-01 | Trip management system for a dive company: clients, trips, f... |
-| [rurumiru/novel-site-platform](https://github.com/rurumiru/novel-site-platform) | 3 | 2027-01-01 | Современная платформа чтения новелл и ранобэ / A modern plat... |
-| [triopsi/SplitNest](https://github.com/triopsi/SplitNest) | 3 | 2027-01-01 | SplitNest helps shared households manage budgets and split e... |
-| [p5ych0/email-validator](https://github.com/p5ych0/email-validator) | 0 | 2027-01-01 | Laravel email validator for PHP with disposable email detect... |
-| [pushery/email-magic-link-for-laravel](https://github.com/pushery/email-magic-link-for-laravel) | 50 | 2027-01-01 | Passwordless email magic-link & OTP authentication for Larav... |
-| [LaveroAdmin/marketplace](https://github.com/LaveroAdmin/marketplace) | 0 | 2027-01-01 | Browse, install, and manage LaveroAdmin extensions directly ... |
-| [LaveroAdmin/wafu](https://github.com/LaveroAdmin/wafu) | 0 | 2027-01-01 | Manage web application firewall rules, IP access policies, a... |
+| [stephanfo/club-o-clock](https://github.com/stephanfo/club-o-clock) | 0 | 2027-01-01 | Club'O'Clock — Nage, pédale, cavale… fini le planning infern... |
+| [jbxonline/anslet](https://github.com/jbxonline/anslet) | 0 | 2027-01-01 | Laravel SaaS Business Support package |
+| [dowardev/glitchvy](https://github.com/dowardev/glitchvy) | 0 | 2027-01-01 | Error reporter package (cliente + Laravel SDK). Minimal erro... |
+| [guilhermepolicarpo/llumo](https://github.com/guilhermepolicarpo/llumo) | 0 | 2027-01-01 | Sistema de gestão para centros espíritas: assistidos, agenda... |
+| [kyledoesdev/songrank.dev](https://github.com/kyledoesdev/songrank.dev) | 9 | 2027-01-01 | https://songrank.dev - Rank your favorite artists' tracks. |
+| [laradarapp/laradar-beacon](https://github.com/laradarapp/laradar-beacon) | 0 | 2027-01-01 | Laravel package that records what an application does, for L... |
+| [AsteriaCreations/portico](https://github.com/AsteriaCreations/portico) | 2 | 2027-01-01 | Member check-in & membership management for clubs — concurre... |
+| [adamgreenwell/kitsune](https://github.com/adamgreenwell/kitsune) | 0 | 2027-01-01 | A multi-purpose content and application platform for Laravel... |
+| [konanyhin/modular-pest](https://github.com/konanyhin/modular-pest) | 0 | 2027-01-01 | Pest plugin for internachi/modular: run the tests of a singl... |
+| [webdevshayan/laravel-webhook-guard](https://github.com/webdevshayan/laravel-webhook-guard) | 0 | 2027-01-01 | Laravel package: webhook signature verification + idempotenc... |
+| [konanyhin/modular-boot](https://github.com/konanyhin/modular-boot) | 0 | 2027-01-01 | Load config files, schedules, closure commands and broadcast... |
+| [konanyhin/modular-commands](https://github.com/konanyhin/modular-commands) | 0 | 2027-01-01 | Add a --module option to any third-party Artisan command, fo... |
+| [jeffersongoncalves/filament-domternal-editor-field](https://github.com/jeffersongoncalves/filament-domternal-editor-field) | 1 | 2027-01-01 | A Filament form field that integrates the Domternal rich tex... |
+| [jeffersongoncalves/filament-qrcode-field](https://github.com/jeffersongoncalves/filament-qrcode-field) | 23 | 2027-01-01 | A Laravel Filament package that provides QR Code field funct... |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2027-01-01T18:26 | 7 | 1752 | 9346 |
 | 2027-01-01T12:28 | 5 | 1753 | 9339 |
 | 2027-01-01T06:34 | 0 | 1760 | 9334 |
 | 2027-01-01T00:44 | 8 | 1753 | 9336 |
@@ -95,7 +96,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | 2026-12-31T00:39 | 5 | 1746 | 9279 |
 | 2026-12-30T18:27 | 15 | 1737 | 9274 |
 | 2026-12-30T12:29 | 7 | 1737 | 9260 |
-| 2026-12-30T06:33 | 2 | 1743 | 9253 |
 
 ---
 

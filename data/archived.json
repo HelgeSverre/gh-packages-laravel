@@ -3426,5 +3426,42 @@
     "discovered_at": "2026-02-19T00:44:48.867Z",
     "archived_at": "2026-12-31T18:26:37.611Z",
     "archive_reason": "Stale: not seen in search results and last pushed 365 days ago"
+  },
+  "willvincent/laravel-email-verifier": {
+    "name": "willvincent/laravel-email-verifier",
+    "url": "https://github.com/willvincent/laravel-email-verifier",
+    "description": "Email sanity checks + MX + disposable detection + optional external verification for Laravel 11/12.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "deliverability",
+      "disposable-email",
+      "dns-validation",
+      "email-quality",
+      "email-validation",
+      "email-verification",
+      "email-verifier",
+      "fake-email",
+      "kickbox",
+      "laravel",
+      "laravel-11",
+      "laravel-12",
+      "laravel-package",
+      "mx-records",
+      "neverbounce",
+      "php8",
+      "spam-prevention",
+      "temporary-email",
+      "validation-rules",
+      "zerobounce"
+    ],
+    "language": "PHP",
+    "license": "MIT",
+    "created_at": "2025-12-31T06:44:11Z",
+    "updated_at": "2025-12-31T22:10:12Z",
+    "pushed_at": "2025-12-31T22:11:48Z",
+    "discovered_at": "2026-02-19T00:44:48.867Z",
+    "archived_at": "2027-01-01T00:44:59.053Z",
+    "archive_reason": "Stale: not seen in search results and last pushed 365 days ago"
   }
 }

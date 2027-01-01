@@ -2,33 +2,33 @@
 
 Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
-**Total packages tracked:** 9329  
-**Last updated:** 2026-12-31T18:26:37.830Z
+**Total packages tracked:** 9336  
+**Last updated:** 2027-01-01T00:44:59.117Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [slimani-dev/filament-ai-assistant](https://github.com/slimani-dev/filament-ai-assistant) | 0 | An AI assistant for Filament panels: it reads the open page, fills forms live an... |
+| [jiordiviera/filament-mochi-theme](https://github.com/jiordiviera/filament-mochi-theme) | 0 | A soft, compact and customisable theme for Filament panels. No build step. |
+| [Netero-mac/ordem-servico](https://github.com/Netero-mac/ordem-servico) | 0 | Sistema de ordens de serviço para assistência técnica, com orçamento, aprovação ... |
+| [rorecek/laravel-ulid](https://github.com/rorecek/laravel-ulid) | 52 | Laravel package for ULID (Universally Unique Lexicographically Sortable Identifi... |
+| [kylemilloy/blackwall-laravel](https://github.com/kylemilloy/blackwall-laravel) | 0 | Laravel package for Blackwall. Read-only copy of laravel/ in kylemilloy/blackwal... |
+| [kylemilloy/blackwall](https://github.com/kylemilloy/blackwall) | 0 | Detects and blocks AI-driven attackers such as ARTEX in any PHP application, wit... |
+| [WhiteWhaleWeb/threat-dashboard-laravel](https://github.com/WhiteWhaleWeb/threat-dashboard-laravel) | 0 | Laravel agent for the White Whale Web Threat Dashboard: reports installed Compos... |
+| [avored/framework](https://github.com/avored/framework) | 76 | Core package for avored shopping cart |
 | [Iqbolshoh/laravel-ecobench-website](https://github.com/Iqbolshoh/laravel-ecobench-website) | 5 | 🌿 Laravel EcoBench Website 🚀 – A company site for an eco-tech brand with: 🛍 P... |
 | [tikhomirov/moontrail](https://github.com/tikhomirov/moontrail) | 1 | Track Eloquent changes, compare field values and restore model versions in Larav... |
 | [Birdycom/OmniaUI-livewire-starter-kit](https://github.com/Birdycom/OmniaUI-livewire-starter-kit) | 0 | OmniaUI Livewire starter kit for Laravel: auth, passkeys, 2FA, settings and a da... |
 | [Birdycom/OmniaUI-Livewire](https://github.com/Birdycom/OmniaUI-Livewire) | 0 | OmniaUI components for Laravel Livewire, on OmniaCSS |
 | [assinafy/laravel-sdk](https://github.com/assinafy/laravel-sdk) | 0 | SDK oficial Laravel da Assinafy para assinatura eletrônica de documentos: API RE... |
-| [metaphorized-soul/laravel-bloom](https://github.com/metaphorized-soul/laravel-bloom) | 0 | Portable Bloom filters for PHP and Laravel with memory, filesystem, SQL, Redis a... |
+| [metaphorized-soul/laravel-bloom](https://github.com/metaphorized-soul/laravel-bloom) | 1 | Portable Bloom filters for PHP and Laravel with memory, filesystem, SQL, Redis a... |
 | [assinafy/filament-plugin](https://github.com/assinafy/filament-plugin) | 0 | Plugin oficial Filament da Assinafy para assinatura eletrônica de documentos: si... |
 | [SchilinskiAlexander/moonshine-wishlist](https://github.com/SchilinskiAlexander/moonshine-wishlist) | 0 | Wishlist for guests and customers with share link for moonshine-shop |
 | [SchilinskiAlexander/moonshine-two-factor](https://github.com/SchilinskiAlexander/moonshine-two-factor) | 0 | Optional two-factor authentication (TOTP) for MoonShine admins and customers |
 | [SchilinskiAlexander/moonshine-translatable](https://github.com/SchilinskiAlexander/moonshine-translatable) | 0 | Translatable fields, slugs and locale prefixes for MoonShine |
 | [SchilinskiAlexander/moonshine-shop-channels](https://github.com/SchilinskiAlexander/moonshine-shop-channels) | 0 | Sales channels (e.g. B2C and B2B) with access control and preview for moonshine-... |
 | [SchilinskiAlexander/moonshine-tier-prices](https://github.com/SchilinskiAlexander/moonshine-tier-prices) | 0 | Tier prices and minimum quantities per product and channel for moonshine-shop |
-| [SchilinskiAlexander/moonshine-services](https://github.com/SchilinskiAlexander/moonshine-services) | 0 | Services with overview, detail pages and admin for MoonShine |
-| [SchilinskiAlexander/moonshine-shop](https://github.com/SchilinskiAlexander/moonshine-shop) | 0 | Shop for MoonShine: catalogue, cart, checkout, orders, promotions and customer a... |
-| [SchilinskiAlexander/moonshine-seo](https://github.com/SchilinskiAlexander/moonshine-seo) | 0 | SEO for MoonShine: meta tags, Open Graph, Schema.org, sitemap, robots.txt, redir... |
-| [SchilinskiAlexander/moonshine-reviews](https://github.com/SchilinskiAlexander/moonshine-reviews) | 0 | Product reviews after completed orders with notices and reminders for moonshine-... |
-| [SchilinskiAlexander/moonshine-product-designer](https://github.com/SchilinskiAlexander/moonshine-product-designer) | 0 | Product designer for moonshine-shop: templates, customer designs and logo upload... |
-| [SchilinskiAlexander/moonshine-product-options](https://github.com/SchilinskiAlexander/moonshine-product-options) | 0 | Personalisation fields for products in moonshine-shop |
-| [SchilinskiAlexander/moonshine-pos](https://github.com/SchilinskiAlexander/moonshine-pos) | 0 | Point of sale for moonshine-shop: create an invoice on your phone and send it by... |
-| [SchilinskiAlexander/moonshine-quotes](https://github.com/SchilinskiAlexander/moonshine-quotes) | 0 | PDF quotes created from the cart, switchable per channel, for moonshine-shop |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -59,26 +59,26 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [juaniquillo/laravel-backend-component](https://github.com/juaniquillo/laravel-backend-component) | 0 | 2026-12-31 | A package that facilitates the creation of Laravel component... |
-| [thefirstjt/maker-checker-laravel](https://github.com/thefirstjt/maker-checker-laravel) | 22 | 2026-12-31 | A package for simplifying the integration of a maker-checker... |
-| [assinafy/laravel-sdk](https://github.com/assinafy/laravel-sdk) | 0 | 2026-12-31 | SDK oficial Laravel da Assinafy para assinatura eletrônica d... |
-| [dowardev/glitchvy](https://github.com/dowardev/glitchvy) | 0 | 2026-12-31 | Error reporter package (cliente + Laravel SDK). Minimal erro... |
-| [jeffersongoncalves/filament-review-rateable](https://github.com/jeffersongoncalves/filament-review-rateable) | 1 | 2026-12-31 | Filament components (star rating field, column, entry and re... |
-| [thefirstjt/laravel-prompt-manager](https://github.com/thefirstjt/laravel-prompt-manager) | 7 | 2026-12-31 | A package for simplifying prompt management for the next gen... |
-| [capell-app/capell](https://github.com/capell-app/capell) | 7 | 2026-12-31 | Extensible Laravel CMS built on Filament, with multi-site an... |
-| [topukhan/geokit](https://github.com/topukhan/geokit) | 0 | 2026-12-31 | Laravel package for countries, states, cities, and location ... |
-| [dskripchenko/laravel-admin](https://github.com/dskripchenko/laravel-admin) | 1 | 2026-12-31 | Laravel admin panel constructor — Resource-first CRUD, Vue 3... |
-| [metaphorized-soul/laravel-bloom](https://github.com/metaphorized-soul/laravel-bloom) | 0 | 2026-12-31 | Portable Bloom filters for PHP and Laravel with memory, file... |
-| [qiick-io/excubia-core](https://github.com/qiick-io/excubia-core) | 1 | 2026-12-31 | Excubia: health checks for Laravel apps (lockfiles, EOL, vul... |
-| [StoryKode/Krubot](https://github.com/StoryKode/Krubot) | 3 | 2026-12-31 | The Ultimate Laravel DX for building Enterprise bot architec... |
-| [Ruvelo/laravel-errors](https://github.com/Ruvelo/laravel-errors) | 1 | 2026-12-31 | Error tracking inside your Laravel app: errors grouped by wh... |
-| [zvizvi/filament-column-filters](https://github.com/zvizvi/filament-column-filters) | 22 | 2026-12-31 | Bring familiar Excel-style filtering to your Filament tables... |
-| [assinafy/filament-plugin](https://github.com/assinafy/filament-plugin) | 0 | 2026-12-31 | Plugin oficial Filament da Assinafy para assinatura eletrôni... |
-| [elcreator/aFina](https://github.com/elcreator/aFina) | 2 | 2026-12-31 | aFina helps Evolution CMS shop owners and package authors mo... |
-| [salaroca/backup-ui](https://github.com/salaroca/backup-ui) | 0 | 2026-12-31 | Laravel Backup UI para Laravel Backup package |
-| [jtargosz/filament-action-otp](https://github.com/jtargosz/filament-action-otp) | 1 | 2026-12-31 | Confirm dangerous Filament actions (delete, export, bulk act... |
+| [capell-app/capell](https://github.com/capell-app/capell) | 7 | 2027-01-01 | Extensible Laravel CMS built on Filament, with multi-site an... |
+| [tikhomirov/moontrail](https://github.com/tikhomirov/moontrail) | 1 | 2027-01-01 | Track Eloquent changes, compare field values and restore mod... |
+| [dowardev/glitchvy](https://github.com/dowardev/glitchvy) | 0 | 2027-01-01 | Error reporter package (cliente + Laravel SDK). Minimal erro... |
+| [PhilippKuhlmann/dokuvault](https://github.com/PhilippKuhlmann/dokuvault) | 2 | 2027-01-01 | Open-source, self-hosted IT documentation for MSPs — servers... |
+| [benhartwich/leihregal](https://github.com/benhartwich/leihregal) | 0 | 2027-01-01 | Medienbibliothek mit Ausleihe, Reservierung und KI-gestützte... |
+| [venturedrake/laravel-crm](https://github.com/venturedrake/laravel-crm) | 483 | 2027-01-01 | Open Source Laravel CRM Package |
+| [albertoarena/filament-truss](https://github.com/albertoarena/filament-truss) | 3 | 2027-01-01 | Live ER diagram (ERD) of your real database inside a Filamen... |
+| [bernskiold/laravel-ppt](https://github.com/bernskiold/laravel-ppt) | 2 | 2027-01-01 | A wrapper around PHP Presentation to easily create powerful ... |
+| [durable-workflow/waterline](https://github.com/durable-workflow/waterline) | 207 | 2027-01-01 | Waterline UI for the durable-workflow/workflow Laravel packa... |
 | [adamgreenwell/kitsune](https://github.com/adamgreenwell/kitsune) | 0 | 2026-12-31 | A multi-purpose content and application platform for Laravel... |
-| [cativo23/amigo-tcg](https://github.com/cativo23/amigo-tcg) | 0 | 2026-12-31 | Personal Pokémon TCG collection tracker with daily-synced ma... |
+| [Linkxtr/laravel-qrcode](https://github.com/Linkxtr/laravel-qrcode) | 44 | 2026-12-31 | A modern, fluent QR code generator for Laravel 12 & 13 — Bla... |
+| [rorecek/laravel-ulid](https://github.com/rorecek/laravel-ulid) | 52 | 2026-12-31 | Laravel package for ULID (Universally Unique Lexicographical... |
+| [makroz/mk-director-laravel](https://github.com/makroz/mk-director-laravel) | 0 | 2026-12-31 | Laravel package for mk-director monorepo — admin module scaf... |
+| [jeffersongoncalves/filament-review-rateable](https://github.com/jeffersongoncalves/filament-review-rateable) | 1 | 2026-12-31 | Filament components (star rating field, column, entry and re... |
+| [laradarapp/laradar-beacon](https://github.com/laradarapp/laradar-beacon) | 0 | 2026-12-31 | Laravel package that records what an application does, for L... |
+| [Novixa-dev/novixa-aqar](https://github.com/Novixa-dev/novixa-aqar) | 0 | 2026-12-31 | Smart Real Estate Management Platform — Novixa Aqar: Laravel... |
+| [slimani-dev/filament-ai-assistant](https://github.com/slimani-dev/filament-ai-assistant) | 0 | 2026-12-31 | An AI assistant for Filament panels: it reads the open page,... |
+| [kylemilloy/blackwall-laravel](https://github.com/kylemilloy/blackwall-laravel) | 0 | 2026-12-31 | Laravel package for Blackwall. Read-only copy of laravel/ in... |
+| [kylemilloy/blackwall](https://github.com/kylemilloy/blackwall) | 0 | 2026-12-31 | Detects and blocks AI-driven attackers such as ARTEX in any ... |
+| [ArtisanPack-UI/ai](https://github.com/ArtisanPack-UI/ai) | 0 | 2026-12-31 | The shared AI foundation for ArtisanPack UI packages — BYOK ... |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2027-01-01T00:44 | 8 | 1753 | 9336 |
 | 2026-12-31T18:26 | 43 | 1712 | 9329 |
 | 2026-12-31T12:29 | 6 | 1746 | 9288 |
 | 2026-12-31T06:35 | 4 | 1747 | 9282 |
@@ -95,7 +96,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | 2026-12-30T06:33 | 2 | 1743 | 9253 |
 | 2026-12-30T00:40 | 7 | 1738 | 9251 |
 | 2026-12-29T18:28 | 11 | 1737 | 9244 |
-| 2026-12-29T12:29 | 9 | 1738 | 9234 |
 
 ---
 

@@ -2,13 +2,18 @@
 
 Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
-**Total packages tracked:** 9334  
-**Last updated:** 2027-01-01T06:34:38.342Z
+**Total packages tracked:** 9339  
+**Last updated:** 2027-01-01T12:28:59.466Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [p5ych0/laravel-id-obfuscator](https://github.com/p5ych0/laravel-id-obfuscator) | 0 | Hide sequential IDs in Laravel URLs and APIs with short public IDs. Keep integer... |
+| [romicchi/insiderdivers](https://github.com/romicchi/insiderdivers) | 0 | Trip management system for a dive company: clients, trips, flights and trip lead... |
+| [MUKE-coder/dgateway-laravel](https://github.com/MUKE-coder/dgateway-laravel) | 0 | Official Laravel package for DGateway — facade, signed webhook middleware and a ... |
+| [Rawat-Aashish/laravel-zero-to-ready](https://github.com/Rawat-Aashish/laravel-zero-to-ready) | 6 | Laravel Zero to Ready is a package that Aims to solve the pain of setting-up sim... |
+| [krrish-halder/laravel-monday](https://github.com/krrish-halder/laravel-monday) | 4 | A Laravel package for the monday.com API: boards, items, search, subitems, updat... |
 | [slimani-dev/filament-ai-assistant](https://github.com/slimani-dev/filament-ai-assistant) | 0 | An AI assistant for Filament panels: it reads the open page, fills forms live an... |
 | [jiordiviera/filament-mochi-theme](https://github.com/jiordiviera/filament-mochi-theme) | 0 | A soft, compact and customisable theme for Filament panels. No build step. |
 | [Netero-mac/ordem-servico](https://github.com/Netero-mac/ordem-servico) | 0 | Sistema de ordens de serviço para assistência técnica, com orçamento, aprovação ... |
@@ -24,11 +29,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | [assinafy/laravel-sdk](https://github.com/assinafy/laravel-sdk) | 0 | SDK oficial Laravel da Assinafy para assinatura eletrônica de documentos: API RE... |
 | [metaphorized-soul/laravel-bloom](https://github.com/metaphorized-soul/laravel-bloom) | 1 | Portable Bloom filters for PHP and Laravel with memory, filesystem, SQL, Redis a... |
 | [assinafy/filament-plugin](https://github.com/assinafy/filament-plugin) | 0 | Plugin oficial Filament da Assinafy para assinatura eletrônica de documentos: si... |
-| [SchilinskiAlexander/moonshine-wishlist](https://github.com/SchilinskiAlexander/moonshine-wishlist) | 0 | Wishlist for guests and customers with share link for moonshine-shop |
-| [SchilinskiAlexander/moonshine-two-factor](https://github.com/SchilinskiAlexander/moonshine-two-factor) | 0 | Optional two-factor authentication (TOTP) for MoonShine admins and customers |
-| [SchilinskiAlexander/moonshine-translatable](https://github.com/SchilinskiAlexander/moonshine-translatable) | 0 | Translatable fields, slugs and locale prefixes for MoonShine |
-| [SchilinskiAlexander/moonshine-shop-channels](https://github.com/SchilinskiAlexander/moonshine-shop-channels) | 0 | Sales channels (e.g. B2C and B2B) with access control and preview for moonshine-... |
-| [SchilinskiAlexander/moonshine-tier-prices](https://github.com/SchilinskiAlexander/moonshine-tier-prices) | 0 | Tier prices and minimum quantities per product and channel for moonshine-shop |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -59,26 +59,26 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [LaveroAdmin/LaveroAdmin](https://github.com/LaveroAdmin/LaveroAdmin) | 0 | 2027-01-01 | Independent Laravel administration panel based on Open Admin... |
-| [qiick-io/excubia-core](https://github.com/qiick-io/excubia-core) | 1 | 2027-01-01 | Excubia: health checks for Laravel apps (lockfiles, EOL, vul... |
-| [venturedrake/laravel-crm](https://github.com/venturedrake/laravel-crm) | 483 | 2027-01-01 | Open Source Laravel CRM Package |
-| [itxshakil/laravel-aadhaar-offline](https://github.com/itxshakil/laravel-aadhaar-offline) | 0 | 2027-01-01 | Read and verify Aadhaar Offline e-KYC (share-code ZIP / sign... |
+| [internetdata/sdk-php-laravel](https://github.com/internetdata/sdk-php-laravel) | 0 | 2027-01-01 | Official Laravel middleware for the InternetData API. Attach... |
+| [ellaisys/aws-cognito](https://github.com/ellaisys/aws-cognito) | 122 | 2027-01-01 | AWS Cognito package (with MFA, SRP and Passkeys Feature) for... |
+| [p5ych0/laravel-id-obfuscator](https://github.com/p5ych0/laravel-id-obfuscator) | 0 | 2027-01-01 | Hide sequential IDs in Laravel URLs and APIs with short publ... |
 | [adamgreenwell/kitsune](https://github.com/adamgreenwell/kitsune) | 0 | 2027-01-01 | A multi-purpose content and application platform for Laravel... |
-| [musab-darwish/tannour](https://github.com/musab-darwish/tannour) | 0 | 2027-01-01 | Management system for a neighbourhood bakery that sells by t... |
-| [LaveroAdmin/marketplace](https://github.com/LaveroAdmin/marketplace) | 0 | 2027-01-01 | Browse, install, and manage LaveroAdmin extensions directly ... |
-| [LaveroAdmin/log-viewer](https://github.com/LaveroAdmin/log-viewer) | 0 | 2027-01-01 | View and inspect Laravel application log files directly from... |
-| [LaveroAdmin/wafu](https://github.com/LaveroAdmin/wafu) | 0 | 2027-01-01 | Manage web application firewall rules, IP access policies, a... |
+| [diekantankys/strepen](https://github.com/diekantankys/strepen) | 5 | 2027-01-01 | The strepen system of Scouting Die Kantanky's |
+| [roberteinsle/FamilyOS](https://github.com/roberteinsle/FamilyOS) | 0 | 2027-01-01 | FamilyOS – a self-hostable, offline-friendly family hub: sha... |
 | [capell-app/capell](https://github.com/capell-app/capell) | 7 | 2027-01-01 | Extensible Laravel CMS built on Filament, with multi-site an... |
-| [bencariaga/novel-book-maker](https://github.com/bencariaga/novel-book-maker) | 0 | 2027-01-01 | A web app for making novel books |
-| [asimcreative/laravel-sitemap-lite](https://github.com/asimcreative/laravel-sitemap-lite) | 0 | 2027-01-01 | Lightweight XML sitemap builder for Laravel routes and model... |
-| [lara-zeus/demo](https://github.com/lara-zeus/demo) | 11 | 2027-01-01 | demo for all zeus packages based on filamentphp plugins |
-| [johnpaulmedina/laravel-usps](https://github.com/johnpaulmedina/laravel-usps) | 36 | 2027-01-01 | Laravel USPS Package to integrate USPS Address |
+| [krrish-halder/laravel-monday](https://github.com/krrish-halder/laravel-monday) | 4 | 2027-01-01 | A Laravel package for the monday.com API: boards, items, sea... |
+| [ikidnapmyself/laravel-double-entry-ledger](https://github.com/ikidnapmyself/laravel-double-entry-ledger) | 0 | 2027-01-01 | Laravel double-entry ledger, tamper-evident and multi-curren... |
+| [roberteinsle/openwehr](https://github.com/roberteinsle/openwehr) | 3 | 2027-01-01 | Selbst gehostete Open-Source-Web-App für Freiwillige Feuerwe... |
+| [StoryKode/Krubot](https://github.com/StoryKode/Krubot) | 3 | 2027-01-01 | The Ultimate Laravel DX for building Enterprise bot architec... |
+| [roberteinsle/filmlog](https://github.com/roberteinsle/filmlog) | 0 | 2027-01-01 | Personal film diary & watchlist (Laravel 13, Livewire 4): TM... |
+| [venturedrake/laravel-crm](https://github.com/venturedrake/laravel-crm) | 483 | 2027-01-01 | Open Source Laravel CRM Package |
+| [romicchi/insiderdivers](https://github.com/romicchi/insiderdivers) | 0 | 2027-01-01 | Trip management system for a dive company: clients, trips, f... |
+| [rurumiru/novel-site-platform](https://github.com/rurumiru/novel-site-platform) | 3 | 2027-01-01 | Современная платформа чтения новелл и ранобэ / A modern plat... |
+| [triopsi/SplitNest](https://github.com/triopsi/SplitNest) | 3 | 2027-01-01 | SplitNest helps shared households manage budgets and split e... |
+| [p5ych0/email-validator](https://github.com/p5ych0/email-validator) | 0 | 2027-01-01 | Laravel email validator for PHP with disposable email detect... |
 | [pushery/email-magic-link-for-laravel](https://github.com/pushery/email-magic-link-for-laravel) | 50 | 2027-01-01 | Passwordless email magic-link & OTP authentication for Larav... |
-| [dowardev/glitchvy](https://github.com/dowardev/glitchvy) | 0 | 2027-01-01 | Error reporter package (cliente + Laravel SDK). Minimal erro... |
-| [albertoarena/laravel-truss](https://github.com/albertoarena/laravel-truss) | 306 | 2027-01-01 | A live database structure viewer for Laravel that renders yo... |
-| [schoolaid/said-reports](https://github.com/schoolaid/said-reports) | 0 | 2027-01-01 | This package offers a modular, scalable solution for dynamic... |
-| [pnscripts/filament-sheafgate-lite](https://github.com/pnscripts/filament-sheafgate-lite) | 0 | 2027-01-01 | Free Filament 5 import action for XLSX, ODS and CSV files th... |
-| [Grazulex/laravel-chronotrace](https://github.com/Grazulex/laravel-chronotrace) | 134 | 2027-01-01 | 🎥 Record and replay Laravel requests deterministically and ... |
+| [LaveroAdmin/marketplace](https://github.com/LaveroAdmin/marketplace) | 0 | 2027-01-01 | Browse, install, and manage LaveroAdmin extensions directly ... |
+| [LaveroAdmin/wafu](https://github.com/LaveroAdmin/wafu) | 0 | 2027-01-01 | Manage web application firewall rules, IP access policies, a... |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2027-01-01T12:28 | 5 | 1753 | 9339 |
 | 2027-01-01T06:34 | 0 | 1760 | 9334 |
 | 2027-01-01T00:44 | 8 | 1753 | 9336 |
 | 2026-12-31T18:26 | 43 | 1712 | 9329 |
@@ -95,7 +96,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | 2026-12-30T18:27 | 15 | 1737 | 9274 |
 | 2026-12-30T12:29 | 7 | 1737 | 9260 |
 | 2026-12-30T06:33 | 2 | 1743 | 9253 |
-| 2026-12-30T00:40 | 7 | 1738 | 9251 |
 
 ---
 

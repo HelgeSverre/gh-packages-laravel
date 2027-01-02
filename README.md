@@ -2,13 +2,19 @@
 
 Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
-**Total packages tracked:** 9348  
-**Last updated:** 2027-01-02T00:39:01.340Z
+**Total packages tracked:** 9352  
+**Last updated:** 2027-01-02T06:31:03.673Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [easybdit/laravel-mikrotik](https://github.com/easybdit/laravel-mikrotik) | 1 | MikroTik RouterOS package for Laravel: read, manage and monitor routers over the... |
+| [omitpavel/laravel-scheduler-watchdog](https://github.com/omitpavel/laravel-scheduler-watchdog) | 0 | Laravel Artisan scheduler heartbeat and freshness checks with JSON output, stale... |
+| [omitpavel/laravel-deploy-doctor](https://github.com/omitpavel/laravel-deploy-doctor) | 0 | Read-only Laravel deployment diagnostics: check PHP extensions, app configuratio... |
+| [omitpavel/laravel-slow-query-monitor](https://github.com/omitpavel/laravel-slow-query-monitor) | 0 | Opt-in slow database query monitoring for Laravel 11–13: configurable timing thr... |
+| [Gallyan/laravel-email-cloak](https://github.com/Gallyan/laravel-email-cloak) | 0 | Email obfuscation for Laravel — zero JavaScript, encrypted mailto proxy, Core We... |
+| [open-mapsight/pulp-jobs](https://github.com/open-mapsight/pulp-jobs) | 0 | Named, scheduled Pulp jobs with run history, pause/resume and console commands t... |
 | [php-stdnum/filament](https://github.com/php-stdnum/filament) | 0 | Offline identifier fields and formatting for Filament 5. |
 | [EG-Mohamed/Email-validation](https://github.com/EG-Mohamed/Email-validation) | 0 | A comprehensive Laravel package for advanced email validation combining RFC comp... |
 | [m3taz-ahmed/laravel-audit-ready-starter](https://github.com/m3taz-ahmed/laravel-audit-ready-starter) | 0 | Production-grade Laravel 13 + Filament 5 starter with explicit RBAC, tamper-evid... |
@@ -23,12 +29,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | [MUKE-coder/dgateway-laravel](https://github.com/MUKE-coder/dgateway-laravel) | 0 | Official Laravel package for DGateway — facade, signed webhook middleware and a ... |
 | [Rawat-Aashish/laravel-zero-to-ready](https://github.com/Rawat-Aashish/laravel-zero-to-ready) | 6 | Laravel Zero to Ready is a package that Aims to solve the pain of setting-up sim... |
 | [krrish-halder/laravel-monday](https://github.com/krrish-halder/laravel-monday) | 4 | A Laravel package for the monday.com API: boards, items, search, subitems, updat... |
-| [slimani-dev/filament-ai-assistant](https://github.com/slimani-dev/filament-ai-assistant) | 0 | An AI assistant for Filament panels: it reads the open page, fills forms live an... |
-| [jiordiviera/filament-mochi-theme](https://github.com/jiordiviera/filament-mochi-theme) | 0 | A soft, compact and customisable theme for Filament panels. No build step. |
-| [Netero-mac/ordem-servico](https://github.com/Netero-mac/ordem-servico) | 0 | Sistema de ordens de serviço para assistência técnica, com orçamento, aprovação ... |
-| [rorecek/laravel-ulid](https://github.com/rorecek/laravel-ulid) | 52 | Laravel package for ULID (Universally Unique Lexicographically Sortable Identifi... |
-| [kylemilloy/blackwall-laravel](https://github.com/kylemilloy/blackwall-laravel) | 0 | Laravel package for Blackwall. Read-only copy of laravel/ in kylemilloy/blackwal... |
-| [kylemilloy/blackwall](https://github.com/kylemilloy/blackwall) | 0 | Detects and blocks AI-driven attackers such as ARTEX in any PHP application, wit... |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -59,26 +59,26 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [laravolt/laravolt](https://github.com/laravolt/laravolt) | 62 | 2027-01-02 | AI-ready Laravel application platform: Thunderclap CRUD scaf... |
-| [wearepixel/laravel-inlay](https://github.com/wearepixel/laravel-inlay) | 0 | 2027-01-02 | Let clients edit their Laravel site without letting them bre... |
+| [ellaisys/aws-cognito](https://github.com/ellaisys/aws-cognito) | 122 | 2027-01-02 | AWS Cognito package (with MFA, SRP and Passkeys Feature) for... |
+| [sinemacula/laravel-iam](https://github.com/sinemacula/laravel-iam) | 0 | 2027-01-02 | Identity and access management for Laravel: installs the aut... |
 | [escalated-dev/escalated-laravel](https://github.com/escalated-dev/escalated-laravel) | 34 | 2027-01-02 | Add a complete open-source helpdesk to Laravel. Support tick... |
-| [capell-app/structured-content-library](https://github.com/capell-app/structured-content-library) | 0 | 2027-01-02 | Typed, portable content records for safe reuse across Capell... |
-| [jbxonline/anslet](https://github.com/jbxonline/anslet) | 0 | 2027-01-02 | Laravel SaaS Business Support package |
-| [capell-app/frontend-authoring](https://github.com/capell-app/frontend-authoring) | 0 | 2027-01-02 | Admin-only in-page editing controls for Capell without leaki... |
-| [capell-app/filament-peek](https://github.com/capell-app/filament-peek) | 0 | 2027-01-02 | Private expiring previews of unsaved Capell page and Layout ... |
-| [capell-app/diagnostics](https://github.com/capell-app/diagnostics) | 0 | 2027-01-02 | Capell operations cockpit for health, queues, config drift, ... |
-| [capell-app/demo-kit](https://github.com/capell-app/demo-kit) | 0 | 2027-01-02 | Deterministic Capell demo data, fixtures, showcase content, ... |
-| [capell-app/tags](https://github.com/capell-app/tags) | 0 | 2027-01-02 | Shared multilingual tagging and taxonomy for Capell content ... |
-| [capell-app/navigation](https://github.com/capell-app/navigation) | 0 | 2027-01-02 | Multilingual, multi-site Capell navigation with visual menus... |
-| [capell-app/layout-builder](https://github.com/capell-app/layout-builder) | 0 | 2027-01-02 | Visual Capell page composition with reusable widgets, named ... |
-| [capell-app/ai-orchestrator](https://github.com/capell-app/ai-orchestrator) | 0 | 2027-01-02 | Governed AI capability registry and execution contracts for ... |
-| [php-stdnum/filament](https://github.com/php-stdnum/filament) | 0 | 2027-01-02 | Offline identifier fields and formatting for Filament 5. |
-| [usepolar/laravel-ecommerce](https://github.com/usepolar/laravel-ecommerce) | 0 | 2027-01-02 | A simple ecommerce solution for Laravel apps |
-| [jtargosz/filament-action-otp](https://github.com/jtargosz/filament-action-otp) | 1 | 2027-01-01 | Confirm dangerous Filament actions (delete, export, bulk act... |
-| [kefyusuf/surfacerelay](https://github.com/kefyusuf/surfacerelay) | 0 | 2027-01-01 | Protocol-neutral action contract and reference runtimes for ... |
-| [adamgreenwell/kitsune](https://github.com/adamgreenwell/kitsune) | 0 | 2027-01-01 | A multi-purpose content and application platform for Laravel... |
-| [capell-app/capell](https://github.com/capell-app/capell) | 7 | 2027-01-01 | Extensible Laravel CMS built on Filament, with multi-site an... |
-| [capell-app/marketplace](https://github.com/capell-app/marketplace) | 0 | 2027-01-01 | Extension discovery, account linking, install authorization,... |
+| [moonformoonica/SoyaCore](https://github.com/moonformoonica/SoyaCore) | 0 | 2027-01-02 | POS, QR self-order (SoyaScan), loyalty points (LoyalSeed), a... |
+| [sinemacula/laravel-resource-exporter](https://github.com/sinemacula/laravel-resource-exporter) | 0 | 2027-01-02 | A Laravel package that provides flexible and extensible reso... |
+| [sinemacula/laravel-modules](https://github.com/sinemacula/laravel-modules) | 0 | 2027-01-02 | A lightweight, convention-driven modular architecture packag... |
+| [johnpaulmedina/laravel-usps](https://github.com/johnpaulmedina/laravel-usps) | 36 | 2027-01-02 | Laravel USPS Package to integrate USPS Address |
+| [LaveroAdmin/LaveroAdmin](https://github.com/LaveroAdmin/LaveroAdmin) | 0 | 2027-01-02 | Independent Laravel administration panel based on Open Admin... |
+| [LaveroAdmin/helpers](https://github.com/LaveroAdmin/helpers) | 0 | 2027-01-02 | Development helpers and code scaffolding tools for LaveroAdm... |
+| [LaveroAdmin/marketplace](https://github.com/LaveroAdmin/marketplace) | 0 | 2027-01-02 | Browse, install, and manage LaveroAdmin extensions directly ... |
+| [topukhan/geokit](https://github.com/topukhan/geokit) | 0 | 2027-01-02 | Laravel package for countries, states, cities, and location ... |
+| [PushkinSharma/market-screenr](https://github.com/PushkinSharma/market-screenr) | 0 | 2027-01-02 | Personal stock screener for India (NSE) and US markets — wei... |
+| [avored/framework](https://github.com/avored/framework) | 76 | 2027-01-02 | Core package for avored shopping cart |
+| [Grazulex/laravel-statecraft](https://github.com/Grazulex/laravel-statecraft) | 8 | 2027-01-02 | 🧩 Define entity workflows declaratively (YAML), and control... |
+| [Grazulex/laravel-snapshot](https://github.com/Grazulex/laravel-snapshot) | 10 | 2027-01-02 | 📸 Track, store and compare snapshots of your Eloquent model... |
+| [Grazulex/laravel-modelschema](https://github.com/Grazulex/laravel-modelschema) | 8 | 2027-01-02 | 📐 Laravel ModelSchema is a foundational package for definin... |
+| [Grazulex/laravel-flowpipe](https://github.com/Grazulex/laravel-flowpipe) | 19 | 2027-01-02 | 🔁 Composable, traceable and declarative Flow Pipelines for ... |
+| [Grazulex/laravel-draftable](https://github.com/Grazulex/laravel-draftable) | 23 | 2027-01-02 | 📝 Add drafts, versioning, and publication workflow to any E... |
+| [Grazulex/laravel-chronoview](https://github.com/Grazulex/laravel-chronoview) | 7 | 2027-01-02 | Horizon-style dashboard for the Laravel scheduler: every run... |
+| [Grazulex/laravel-autobuilder](https://github.com/Grazulex/laravel-autobuilder) | 113 | 2027-01-02 | Visual automation builder for Laravel - Create workflows wit... |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2027-01-02T06:31 | 6 | 1749 | 9352 |
 | 2027-01-02T00:39 | 2 | 1755 | 9348 |
 | 2027-01-01T18:26 | 7 | 1752 | 9346 |
 | 2027-01-01T12:28 | 5 | 1753 | 9339 |
@@ -95,7 +96,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | 2026-12-31T12:29 | 6 | 1746 | 9288 |
 | 2026-12-31T06:35 | 4 | 1747 | 9282 |
 | 2026-12-31T00:39 | 5 | 1746 | 9279 |
-| 2026-12-30T18:27 | 15 | 1737 | 9274 |
 
 ---
 

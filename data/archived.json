@@ -3509,5 +3509,51 @@
     "discovered_at": "2026-02-19T00:44:48.867Z",
     "archived_at": "2027-01-01T06:34:38.294Z",
     "archive_reason": "Stale: not seen in search results and last pushed 365 days ago"
+  },
+  "hsuan1117/laravel-hasher-ntlm": {
+    "name": "hsuan1117/laravel-hasher-ntlm",
+    "url": "https://github.com/hsuan1117/laravel-hasher-ntlm",
+    "description": "",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "laravel",
+      "laravel-package",
+      "ntlm"
+    ],
+    "language": "PHP",
+    "license": null,
+    "created_at": "2025-05-03T15:05:46Z",
+    "updated_at": "2026-01-02T02:45:12Z",
+    "pushed_at": "2026-01-02T02:45:08Z",
+    "discovered_at": "2026-02-19T00:44:48.867Z",
+    "archived_at": "2027-01-02T06:31:03.624Z",
+    "archive_reason": "Stale: not seen in search results and last pushed 365 days ago"
+  },
+  "brokeyourbike/uid-keys-laravel": {
+    "name": "brokeyourbike/uid-keys-laravel",
+    "url": "https://github.com/brokeyourbike/uid-keys-laravel",
+    "description": "A simple drop-in solution for providing UUID and ULID support for the IDs of your Eloquent models. ",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "eloquent",
+      "hacktoberfest",
+      "laravel",
+      "laravel-package",
+      "laravel-packages",
+      "php",
+      "php8",
+      "ulid",
+      "uuid"
+    ],
+    "language": "PHP",
+    "license": "MPL-2.0",
+    "created_at": "2022-01-16T09:59:26Z",
+    "updated_at": "2026-01-02T00:43:45Z",
+    "pushed_at": "2026-01-02T00:43:55Z",
+    "discovered_at": "2026-02-19T00:44:48.867Z",
+    "archived_at": "2027-01-02T06:31:03.624Z",
+    "archive_reason": "Stale: not seen in search results and last pushed 365 days ago"
   }
 }

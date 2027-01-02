@@ -2,13 +2,15 @@
 
 Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
-**Total packages tracked:** 9346  
-**Last updated:** 2027-01-01T18:26:23.920Z
+**Total packages tracked:** 9348  
+**Last updated:** 2027-01-02T00:39:01.340Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [php-stdnum/filament](https://github.com/php-stdnum/filament) | 0 | Offline identifier fields and formatting for Filament 5. |
+| [EG-Mohamed/Email-validation](https://github.com/EG-Mohamed/Email-validation) | 0 | A comprehensive Laravel package for advanced email validation combining RFC comp... |
 | [m3taz-ahmed/laravel-audit-ready-starter](https://github.com/m3taz-ahmed/laravel-audit-ready-starter) | 0 | Production-grade Laravel 13 + Filament 5 starter with explicit RBAC, tamper-evid... |
 | [konanyhin/modular-pest](https://github.com/konanyhin/modular-pest) | 0 | Pest plugin for internachi/modular: run the tests of a single module, and enforc... |
 | [konanyhin/modular-boot](https://github.com/konanyhin/modular-boot) | 0 | Load config files, schedules, closure commands and broadcast channels from inter... |
@@ -27,8 +29,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | [rorecek/laravel-ulid](https://github.com/rorecek/laravel-ulid) | 52 | Laravel package for ULID (Universally Unique Lexicographically Sortable Identifi... |
 | [kylemilloy/blackwall-laravel](https://github.com/kylemilloy/blackwall-laravel) | 0 | Laravel package for Blackwall. Read-only copy of laravel/ in kylemilloy/blackwal... |
 | [kylemilloy/blackwall](https://github.com/kylemilloy/blackwall) | 0 | Detects and blocks AI-driven attackers such as ARTEX in any PHP application, wit... |
-| [WhiteWhaleWeb/threat-dashboard-laravel](https://github.com/WhiteWhaleWeb/threat-dashboard-laravel) | 0 | Laravel agent for the White Whale Web Threat Dashboard: reports installed Compos... |
-| [avored/framework](https://github.com/avored/framework) | 76 | Core package for avored shopping cart |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -59,26 +59,26 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [ellaisys/aws-cognito](https://github.com/ellaisys/aws-cognito) | 122 | 2027-01-01 | AWS Cognito package (with MFA, SRP and Passkeys Feature) for... |
-| [intel1590/laravel-ai-email-assistant](https://github.com/intel1590/laravel-ai-email-assistant) | 5 | 2027-01-01 | AI-powered Email Assistant for Laravel — generate personaliz... |
-| [mikeyperes/laravel-hexa-package-wordpress](https://github.com/mikeyperes/laravel-hexa-package-wordpress) | 0 | 2027-01-01 | HWS Package: WordPress REST API connector (create posts, upl... |
-| [ONyklicek/WireStack](https://github.com/ONyklicek/WireStack) | 0 | 2027-01-01 | WireStack — a Livewire admin framework for Laravel: core, fo... |
-| [amyla-net/laravel-insights](https://github.com/amyla-net/laravel-insights) | 0 | 2027-01-01 | Laravel package that reports daily totals for page views and... |
-| [roberteinsle/FamilyOS](https://github.com/roberteinsle/FamilyOS) | 0 | 2027-01-01 | FamilyOS – a self-hostable, offline-friendly family hub: sha... |
-| [stephanfo/club-o-clock](https://github.com/stephanfo/club-o-clock) | 0 | 2027-01-01 | Club'O'Clock — Nage, pédale, cavale… fini le planning infern... |
-| [jbxonline/anslet](https://github.com/jbxonline/anslet) | 0 | 2027-01-01 | Laravel SaaS Business Support package |
-| [dowardev/glitchvy](https://github.com/dowardev/glitchvy) | 0 | 2027-01-01 | Error reporter package (cliente + Laravel SDK). Minimal erro... |
-| [guilhermepolicarpo/llumo](https://github.com/guilhermepolicarpo/llumo) | 0 | 2027-01-01 | Sistema de gestão para centros espíritas: assistidos, agenda... |
-| [kyledoesdev/songrank.dev](https://github.com/kyledoesdev/songrank.dev) | 9 | 2027-01-01 | https://songrank.dev - Rank your favorite artists' tracks. |
-| [laradarapp/laradar-beacon](https://github.com/laradarapp/laradar-beacon) | 0 | 2027-01-01 | Laravel package that records what an application does, for L... |
-| [AsteriaCreations/portico](https://github.com/AsteriaCreations/portico) | 2 | 2027-01-01 | Member check-in & membership management for clubs — concurre... |
+| [laravolt/laravolt](https://github.com/laravolt/laravolt) | 62 | 2027-01-02 | AI-ready Laravel application platform: Thunderclap CRUD scaf... |
+| [wearepixel/laravel-inlay](https://github.com/wearepixel/laravel-inlay) | 0 | 2027-01-02 | Let clients edit their Laravel site without letting them bre... |
+| [escalated-dev/escalated-laravel](https://github.com/escalated-dev/escalated-laravel) | 34 | 2027-01-02 | Add a complete open-source helpdesk to Laravel. Support tick... |
+| [capell-app/structured-content-library](https://github.com/capell-app/structured-content-library) | 0 | 2027-01-02 | Typed, portable content records for safe reuse across Capell... |
+| [jbxonline/anslet](https://github.com/jbxonline/anslet) | 0 | 2027-01-02 | Laravel SaaS Business Support package |
+| [capell-app/frontend-authoring](https://github.com/capell-app/frontend-authoring) | 0 | 2027-01-02 | Admin-only in-page editing controls for Capell without leaki... |
+| [capell-app/filament-peek](https://github.com/capell-app/filament-peek) | 0 | 2027-01-02 | Private expiring previews of unsaved Capell page and Layout ... |
+| [capell-app/diagnostics](https://github.com/capell-app/diagnostics) | 0 | 2027-01-02 | Capell operations cockpit for health, queues, config drift, ... |
+| [capell-app/demo-kit](https://github.com/capell-app/demo-kit) | 0 | 2027-01-02 | Deterministic Capell demo data, fixtures, showcase content, ... |
+| [capell-app/tags](https://github.com/capell-app/tags) | 0 | 2027-01-02 | Shared multilingual tagging and taxonomy for Capell content ... |
+| [capell-app/navigation](https://github.com/capell-app/navigation) | 0 | 2027-01-02 | Multilingual, multi-site Capell navigation with visual menus... |
+| [capell-app/layout-builder](https://github.com/capell-app/layout-builder) | 0 | 2027-01-02 | Visual Capell page composition with reusable widgets, named ... |
+| [capell-app/ai-orchestrator](https://github.com/capell-app/ai-orchestrator) | 0 | 2027-01-02 | Governed AI capability registry and execution contracts for ... |
+| [php-stdnum/filament](https://github.com/php-stdnum/filament) | 0 | 2027-01-02 | Offline identifier fields and formatting for Filament 5. |
+| [usepolar/laravel-ecommerce](https://github.com/usepolar/laravel-ecommerce) | 0 | 2027-01-02 | A simple ecommerce solution for Laravel apps |
+| [jtargosz/filament-action-otp](https://github.com/jtargosz/filament-action-otp) | 1 | 2027-01-01 | Confirm dangerous Filament actions (delete, export, bulk act... |
+| [kefyusuf/surfacerelay](https://github.com/kefyusuf/surfacerelay) | 0 | 2027-01-01 | Protocol-neutral action contract and reference runtimes for ... |
 | [adamgreenwell/kitsune](https://github.com/adamgreenwell/kitsune) | 0 | 2027-01-01 | A multi-purpose content and application platform for Laravel... |
-| [konanyhin/modular-pest](https://github.com/konanyhin/modular-pest) | 0 | 2027-01-01 | Pest plugin for internachi/modular: run the tests of a singl... |
-| [webdevshayan/laravel-webhook-guard](https://github.com/webdevshayan/laravel-webhook-guard) | 0 | 2027-01-01 | Laravel package: webhook signature verification + idempotenc... |
-| [konanyhin/modular-boot](https://github.com/konanyhin/modular-boot) | 0 | 2027-01-01 | Load config files, schedules, closure commands and broadcast... |
-| [konanyhin/modular-commands](https://github.com/konanyhin/modular-commands) | 0 | 2027-01-01 | Add a --module option to any third-party Artisan command, fo... |
-| [jeffersongoncalves/filament-domternal-editor-field](https://github.com/jeffersongoncalves/filament-domternal-editor-field) | 1 | 2027-01-01 | A Filament form field that integrates the Domternal rich tex... |
-| [jeffersongoncalves/filament-qrcode-field](https://github.com/jeffersongoncalves/filament-qrcode-field) | 23 | 2027-01-01 | A Laravel Filament package that provides QR Code field funct... |
+| [capell-app/capell](https://github.com/capell-app/capell) | 7 | 2027-01-01 | Extensible Laravel CMS built on Filament, with multi-site an... |
+| [capell-app/marketplace](https://github.com/capell-app/marketplace) | 0 | 2027-01-01 | Extension discovery, account linking, install authorization,... |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2027-01-02T00:39 | 2 | 1755 | 9348 |
 | 2027-01-01T18:26 | 7 | 1752 | 9346 |
 | 2027-01-01T12:28 | 5 | 1753 | 9339 |
 | 2027-01-01T06:34 | 0 | 1760 | 9334 |
@@ -95,7 +96,6 @@ Auto-discovered Laravel packages from GitHub, updated every 6 hours.
 | 2026-12-31T06:35 | 4 | 1747 | 9282 |
 | 2026-12-31T00:39 | 5 | 1746 | 9279 |
 | 2026-12-30T18:27 | 15 | 1737 | 9274 |
-| 2026-12-30T12:29 | 7 | 1737 | 9260 |
 
 ---
 
